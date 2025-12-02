@@ -90,7 +90,7 @@ local function WriteText(startAddr, text, length, charmap, memoryDomain)
 		if chr == nil or i + textOffset > string.len(text) then
 			byte = terminator
 		else
-			if chr == "'" then --combine ' with following char
+			if false and chr == "'" then --combine ' with following char
 				textOffset = textOffset + 1
 				chr = chr .. string.char(text:byte(i + textOffset))
 			elseif string.byte(chr, 1) >= 0xC0 then --combine unicode
@@ -107,7 +107,7 @@ local function WriteText(startAddr, text, length, charmap, memoryDomain)
 			end
 			byte = charmapInverted[chr]
 			if byte == nil then
-				if chr[1] == "'" then --couldn't combine ', throw it in individually
+				if false and chr[1] == "'" then --couldn't combine ', throw it in individually
 					byte = charmapInverted["'"]
 					textOffset = textOffset - 1
 				else

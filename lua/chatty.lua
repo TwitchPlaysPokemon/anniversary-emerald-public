@@ -41,7 +41,7 @@ end
 
 function ChopString(str, lineLength)
     if lineLength == nil then
-        lineLength = 40
+        lineLength = 36
     end
     local chopped = ""
     local line = ""
