@@ -18,6 +18,7 @@ IWRAM_DATA u16 sChattyEnemyChatterMove = 0;
 void EnableChatty(void)
 {
     gSaveBlock1Ptr->chattyEnabled = TRUE;
+    sChattyReady = FALSE;
 }
 
 void DisableChatty(void)
