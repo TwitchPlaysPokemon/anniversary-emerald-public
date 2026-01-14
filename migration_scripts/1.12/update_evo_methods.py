@@ -225,6 +225,7 @@ species_files = [
     "gen_7_families.h",
     "gen_8_families.h",
     "gen_9_families.h",
+    "extra_species.h",
 ]
 
 PATH = "src/data/pokemon/species_info/"

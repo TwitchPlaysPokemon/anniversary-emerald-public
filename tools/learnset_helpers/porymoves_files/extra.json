@@ -1,0 +1,136 @@
+{
+  "MACHU": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_GROWL"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_THUNDER_SHOCK"
+      },
+      {
+        "Level": "5",
+        "Move": "MOVE_LEER"
+      },
+      {
+        "Level": "10",
+        "Move": "MOVE_FORESIGHT"
+      },
+      {
+        "Level": "13",
+        "Move": "MOVE_KARATE_CHOP"
+      },
+      {
+        "Level": "18",
+        "Move": "MOVE_ROLLING_KICK"
+      },
+      {
+        "Level": "21",
+        "Move": "MOVE_DOUBLE_TEAM"
+      },
+      {
+        "Level": "26",
+        "Move": "MOVE_THUNDER_PUNCH"
+      },
+      {
+        "Level": "29",
+        "Move": "MOVE_BULLET_PUNCH"
+      },
+      {
+        "Level": "34",
+        "Move": "MOVE_AURA_SPHERE"
+      },
+      {
+        "Level": "37",
+        "Move": "MOVE_DETECT"
+      },
+      {
+        "Level": "42",
+        "Move": "MOVE_WILD_CHARGE"
+      },
+      {
+        "Level": "45",
+        "Move": "MOVE_BULK_UP"
+      },
+      {
+        "Level": "50",
+        "Move": "MOVE_DYNAMIC_PUNCH"
+      }
+    ],
+    "PreEvoMoves": [
+      "MOVE_CHARM",
+      "MOVE_SWEET_KISS",
+      "MOVE_VOLT_TACKLE",
+      "MOVE_GROWL",
+      "MOVE_QUICK_ATTACK",
+      "MOVE_ELECTROWEB",
+      "MOVE_DOUBLE_TEAM",
+      "MOVE_SLAM",
+      "MOVE_THUNDERBOLT",
+      "MOVE_AGILITY",
+      "MOVE_LIGHT_SCREEN",
+      "MOVE_THUNDER",
+      "MOVE_TAIL_WHIP"
+	],
+    "TMMoves": [
+      "MOVE_SWORDS_DANCE",
+      "MOVE_MAGNET_BOMB",
+      "MOVE_THUNDER_WAVE",
+      "MOVE_HEADBUTT",
+      "MOVE_BULK_UP",
+      "MOVE_ROCK_SLIDE",
+      "MOVE_SUBSTITUTE",
+      "MOVE_SIGNAL_BEAM",
+      "MOVE_POISON_JAB",
+      "MOVE_ZAP_CANNON",
+      "MOVE_BRICK_BREAK",
+      "MOVE_WOOD_HAMMER",
+      "MOVE_FOCUS_BLAST",
+      "MOVE_DISCHARGE",
+      "MOVE_STRENGTH",
+      "MOVE_FLASH",
+      "MOVE_ROCK_SMASH"
+    ],
+    "TutorMoves": [
+      "MOVE_HIDDEN_POWER",
+      "MOVE_REST",
+      "MOVE_TOXIC",
+      "MOVE_NASTY_PLOT",
+      "MOVE_DIG",
+      "MOVE_ICICLE_CRASH"
+	],
+    "EggMoves": [
+      "MOVE_BIDE",
+      "MOVE_CHARGE",
+      "MOVE_DOUBLE_SLAP",
+      "MOVE_ENCORE",
+      "MOVE_ENDEAVOR",
+      "MOVE_ENDURE",
+      "MOVE_FAKE_OUT",
+      "MOVE_FLAIL",
+      "MOVE_FOLLOW_ME",
+      "MOVE_FRUSTRATION",
+      "MOVE_HELPING_HAND",
+      "MOVE_KNOCK_OFF",
+      "MOVE_LIGHT_SCREEN",
+      "MOVE_MIMIC",
+      "MOVE_PAIN_SPLIT",
+      "MOVE_PRESENT",
+      "MOVE_RAIN_DANCE",
+      "MOVE_RETURN",
+      "MOVE_REVERSAL",
+      "MOVE_ROLLOUT",
+      "MOVE_SPARK",
+      "MOVE_SWIFT",
+      "MOVE_TEETER_DANCE",
+      "MOVE_THUNDER_PUNCH",
+      "MOVE_TICKLE",
+      "MOVE_UPROAR",
+      "MOVE_VOLT_TACKLE",
+      "MOVE_WILD_CHARGE",
+      "MOVE_WISH",
+      "MOVE_YAWN"
+	  ]
+  }
+}

@@ -2424,6 +2424,10 @@ gCryTable::
 .if P_FAMILY_PECHARUNT == TRUE
 	cry Cry_Pecharunt
 .endif @ P_FAMILY_PECHARUNT
+
+.if P_FAMILY_PIKACHU == TRUE
+	cry Cry_Machu
+.endif @ P_FAMILY_PIKACHU
 .endif @ P_CRIES_ENABLED
 
 	.align 2
@@ -4852,4 +4856,8 @@ gCryTable_Reverse::
 .if P_FAMILY_PECHARUNT == TRUE
 	cry_reverse Cry_Pecharunt
 .endif @ P_FAMILY_PECHARUNT
+
+.if P_FAMILY_PIKACHU == TRUE
+	cry_reverse Cry_Machu
+.endif @ P_FAMILY_PIKACHU
 .endif @ P_CRIES_ENABLED

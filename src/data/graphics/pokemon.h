@@ -26732,6 +26732,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_PECHARUNT
 
+#if P_FAMILY_PIKACHU
+    const u32 gMonFrontPic_Machu[] = INCBIN_U32("graphics/pokemon/machu/anim_front.4bpp.smol");
+    const u16 gMonPalette_Machu[] = INCBIN_U16("graphics/pokemon/machu/normal.gbapal");
+    const u32 gMonBackPic_Machu[] = INCBIN_U32("graphics/pokemon/machu/back.4bpp.smol");
+    const u16 gMonShinyPalette_Machu[] = INCBIN_U16("graphics/pokemon/machu/shiny.gbapal");
+    const u8 gMonIcon_Machu[] = INCBIN_U8("graphics/pokemon/machu/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Machu[] = INCBIN_U8("graphics/pokemon/machu/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Machu[] = INCBIN_COMP("graphics/pokemon/machu/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Machu[] = INCBIN_U16("graphics/pokemon/machu/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Machu[] = INCBIN_U16("graphics/pokemon/machu/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_PIKACHU
+
     const u32 gMonFrontPic_Egg[] = INCBIN_U32("graphics/pokemon/egg/anim_front.4bpp.smol");
     const u16 gMonPalette_Egg[] = INCBIN_U16("graphics/pokemon/egg/normal.gbapal");
     const u8 gMonIcon_Egg[] = INCBIN_U8("graphics/pokemon/egg/icon.4bpp");

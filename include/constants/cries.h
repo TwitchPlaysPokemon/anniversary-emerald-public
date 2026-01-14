@@ -2427,7 +2427,14 @@ enum PokemonCry
 #if P_FAMILY_PECHARUNT
     CRY_PECHARUNT,
 #endif //P_FAMILY_PECHARUNT
+
+// Extra
+#if P_FAMILY_PIKACHU
+    CRY_MACHU,
+#endif //P_FAMILY_PIKACHU
+
     CRY_COUNT,
+
 };
 
 #endif // GUARD_CONSTANTS_CRIES_H

@@ -6154,6 +6154,12 @@ Cry_Terapagos::
 Cry_Pecharunt::
 	.incbin "sound/direct_sound_samples/cries/pecharunt.bin"
 .endif @ P_FAMILY_PECHARUNT
+
+.if P_FAMILY_PIKACHU == TRUE
+	.align 2
+Cry_Machu::
+	.incbin "sound/direct_sound_samples/cries/machu.bin"
+.endif @ P_FAMILY_PIKACHU
 .endif @ P_CRIES_ENABLED
 
 	.align 2
