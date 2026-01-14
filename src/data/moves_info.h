@@ -22792,4 +22792,34 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .ignoresProtect = TRUE,
         .battleAnimScript = gBattleAnimMove_GMaxRapidFlow,
     },
+	
+	// Extra moves
+	
+	
+    [MOVE_PALEOBREATH] =
+    {
+        .name = COMPOUND_STRING("Paleobreath"),
+        .description = COMPOUND_STRING(
+            "Breathes out antique energy.\n"
+            "May raise Sp. Atk."),
+        .effect = EFFECT_HIT,
+        .power = 55,
+        .type = TYPE_ROCK,
+        .accuracy = 100,
+        .pp = 25,
+        .target = MOVE_TARGET_BOTH,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_SP_ATK_PLUS_1,
+            .self = TRUE,
+            .chance = 60,
+        }),
+        .contestEffect = CONTEST_EFFECT_BETTER_WITH_GOOD_CONDITION,
+        .contestCategory = CONTEST_CATEGORY_TOUGH,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_Sandstorm, // Placeholder
+    },
+	
 };
