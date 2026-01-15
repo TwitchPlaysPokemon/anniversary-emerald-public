@@ -22819,7 +22819,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestCategory = CONTEST_CATEGORY_TOUGH,
         .contestComboStarterId = 0,
         .contestComboMoves = {0},
-        .battleAnimScript = gBattleAnimMove_Sandstorm, // Placeholder
+        .battleAnimScript = gBattleAnimMove_Paleobreath, // Placeholder
     },
 	
 };

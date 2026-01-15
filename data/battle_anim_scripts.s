@@ -38020,3 +38020,32 @@ gBattleAnimGeneral_DynamaxGrowth:: @ PORTED FROM CFRU
 	createvisualtask AnimTask_DynamaxGrowth, 0x5, 0x1, 0x0
 	waitforvisualfinish
 	end
+
+@@@@@@@@@@ EXTRA MOVES @@@@@@@@@@
+gBattleAnimMove_Paleobreath::
+	loadspritegfx ANIM_TAG_ROCKS
+	monbg ANIM_DEF_PARTNER
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG | F_PAL_ATK_SIDE, 4, 0, 4, RGB_BLACK
+	playsewithpan SE_M_ICY_WIND, 0
+	waitforvisualfinish
+	panse SE_M_GUST, SOUND_PAN_ATTACKER, SOUND_PAN_TARGET, +2, 0
+	call PaleobreathSwirlingRocks
+	delay 5
+	call PaleobreathSwirlingRocks
+	playsewithpan SE_M_GUST2, SOUND_PAN_TARGET
+	delay 55
+	waitforvisualfinish
+	clearmonbg ANIM_DEF_PARTNER
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG | F_PAL_ATK_SIDE, 4, 4, 0, RGB_BLACK
+	end
+PaleobreathSwirlingRocks:
+	createsprite gSwirlingRocksSpriteTemplate, ANIM_TARGET, 40, 0, 0, 0, 0, 72, 1
+	delay 5
+	createsprite gSwirlingRocksSpriteTemplate, ANIM_TARGET, 40, 0, 10, 0, 10, 72, 1
+	delay 5
+	createsprite gSwirlingRocksSpriteTemplate, ANIM_TARGET, 40, 0, -10, 0, -10, 72, 1
+	delay 5
+	createsprite gSwirlingRocksSpriteTemplate, ANIM_TARGET, 40, 0, 15, 0, 15, 72, 1
+	delay 5
+	createsprite gSwirlingRocksSpriteTemplate, ANIM_TARGET, 40, 0, -5, 0, -5, 72, 1
+	return
