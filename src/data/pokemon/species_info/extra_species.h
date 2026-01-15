@@ -76,6 +76,75 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 	
 #endif //P_FAMILY_PIKACHU
 
+#if P_FAMILY_PSYCOLT
+    [SPECIES_KINEGASUS] =
+    {
+        .baseHP        = 90,
+        .baseAttack    = 84,
+        .baseDefense   = 69,
+        .baseSpeed     = 72,
+        .baseSpAttack  = 109,
+        .baseSpDefense = 71,
+        .types = MON_TYPES(TYPE_PSYCHIC, TYPE_FLYING),
+        .catchRate = 45,
+        .expYield = 162,
+        .evYield_SpAttack = 2,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 25,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FAIRY, EGG_GROUP_FIELD),
+        .abilities = { ABILITY_RUN_AWAY, ABILITY_NATURAL_CURE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Kinegasus"),
+        .cryId = CRY_KINEGASUS,
+        .natDexNum = NATIONAL_DEX_KINEGASUS,
+        .categoryName = _("Wing Horse"),
+        .height = 16,
+        .weight = 701,
+        .description = COMPOUND_STRING(
+            "Large wings sprout from its back.\n"
+			"The elegant attacks it can dish out\n"
+			"with them are truly a beautiful sight."),
+        .pokemonScale = 256,
+        .pokemonOffset = 6,
+        .trainerScale = 296,
+        .trainerOffset = 2,
+        .frontPic = gMonFrontPic_Kinegasus,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 40),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_CIRCULAR_VIBRATE,
+        .backPic = gMonBackPic_Kinegasus,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 6,
+        .backAnimId = BACK_ANIM_JOLT_RIGHT,
+        .palette = gMonPalette_Kinegasus,
+        .shinyPalette = gMonShinyPalette_Kinegasus,
+        .iconSprite = gMonIcon_Kinegasus,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(3, 12, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Kinegasus)
+        /*OVERWORLD(
+            sPicTable_Machu,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Machu,
+            gShinyOverworldPalette_Machu
+        )*/
+        .levelUpLearnset = sKinegasusLevelUpLearnset,
+        .teachableLearnset = sKinegasusTeachableLearnset,
+    },
+	
+#endif //P_FAMILY_PSYCOLT
+
 #if P_FAMILY_GRINDON
     [SPECIES_SCIMITOOTH] =
     {
@@ -145,8 +214,6 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 	
 #endif //P_FAMILY_GRINDON
-
-
 
 #ifdef __INTELLISENSE__
 };

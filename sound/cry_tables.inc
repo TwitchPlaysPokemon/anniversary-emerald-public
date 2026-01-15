@@ -2428,6 +2428,9 @@ gCryTable::
 .if P_FAMILY_PIKACHU == TRUE
 	cry Cry_Machu
 .endif @ P_FAMILY_PIKACHU
+.if P_FAMILY_PSYCOLT == TRUE
+	cry Cry_Kinegasus
+.endif @ P_FAMILY_PSYCOLT
 .if P_FAMILY_GRINDON == TRUE
 	cry Cry_Scimitooth
 .endif @ P_FAMILY_GRINDON
@@ -4864,6 +4867,9 @@ gCryTable_Reverse::
 .if P_FAMILY_PIKACHU == TRUE
 	cry_reverse Cry_Machu
 .endif @ P_FAMILY_PIKACHU
+.if P_FAMILY_PSYCOLT == TRUE
+	cry_reverse Cry_Kinegasus
+.endif @ P_FAMILY_PSYCOLT
 .if P_FAMILY_GRINDON == TRUE
 	cry_reverse Cry_Scimitooth
 .endif @ P_FAMILY_GRINDON

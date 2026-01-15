@@ -22334,6 +22334,22 @@ static const struct LevelUpMove sMachuLevelUpLearnset[] = {
 };
 #endif //P_FAMILY_PIKACHU
 
+#if P_FAMILY_PSYCOLT
+static const struct LevelUpMove sKinegasusLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 1, MOVE_TACKLE),
+    LEVEL_UP_MOVE( 1, MOVE_GROWL),
+    LEVEL_UP_MOVE( 1, MOVE_FEATHER_DANCE),
+    LEVEL_UP_MOVE( 1, MOVE_SKY_ATTACK),
+    LEVEL_UP_MOVE( 1, MOVE_AIR_CUTTER),
+    LEVEL_UP_MOVE( 23, MOVE_WING_ATTACK),
+    LEVEL_UP_MOVE( 33, MOVE_AERIAL_ACE),
+    LEVEL_UP_MOVE( 45, MOVE_AIR_SLASH),
+    LEVEL_UP_MOVE( 55, MOVE_BRAVE_BIRD),
+    //LEVEL_UP_MOVE( 65, MOVE_TYPHOON),
+    LEVEL_UP_END
+};
+#endif //P_FAMILY_PSYCOLT
+
 #if P_FAMILY_GRINDON
 static const struct LevelUpMove sScimitoothLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_THUNDER_SHOCK),

@@ -6161,6 +6161,12 @@ Cry_Machu::
 	.incbin "sound/direct_sound_samples/cries/machu.bin"
 .endif @ P_FAMILY_PIKACHU
 
+.if P_FAMILY_PSYCOLT == TRUE
+	.align 2
+Cry_Kinegasus::
+	.incbin "sound/direct_sound_samples/cries/kinegasus.bin"
+.endif @ P_FAMILY_PSYCOLT
+
 .if P_FAMILY_GRINDON == TRUE
 	.align 2
 Cry_Scimitooth::

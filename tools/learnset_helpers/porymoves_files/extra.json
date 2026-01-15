@@ -133,6 +133,109 @@
       "MOVE_YAWN"
 	  ]
   },
+  "KINEGASUS": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_TACKLE"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_GROWL"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_FEATHER_DANCE"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_SKY_ATTACK"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_AIR_CUTTER"
+      },
+      {
+        "Level": "23",
+        "Move": "MOVE_WING_ATTACK"
+      },
+      {
+        "Level": "33",
+        "Move": "MOVE_AERIAL_ACE"
+      },
+      {
+        "Level": "45",
+        "Move": "MOVE_AIR_SLASH"
+      },
+      {
+        "Level": "55",
+        "Move": "MOVE_BRAVE_BIRD"
+      }
+    ],
+    "PreEvoMoves": [
+      "MOVE_CONFUSION",
+      "MOVE_HORN_ATTACK",
+      "MOVE_SAFEGUARD",
+      "MOVE_RECOVER",
+      "MOVE_PSYBEAM",
+      "MOVE_MAGIC_COAT",
+      "MOVE_AGILITY",
+      "MOVE_BOUNCE",
+      "MOVE_PSYCH_UP",
+      "MOVE_THUNDER"
+	],
+    "TMMoves": [
+      "MOVE_AIR_SLASH",
+      "MOVE_THUNDER_WAVE",
+      "MOVE_HEADBUTT",
+      "MOVE_AMNESIA",
+      "MOVE_SUBSTITUTE",
+      "MOVE_SIGNAL_BEAM",
+      "MOVE_ENERGY_BALL",
+      "MOVE_ICY_WIND",
+      "MOVE_IRON_TAIL",
+      "MOVE_BRAVE_BIRD",
+      "MOVE_PSYCHIC",
+      "MOVE_SHADOW_BALL",
+      "MOVE_BATON_PASS",
+      "MOVE_HEAT_WAVE",
+      "MOVE_FEATHER_DANCE",
+      "MOVE_FLY",
+      "MOVE_FLASH"
+    ],
+    "TutorMoves": [
+      "MOVE_HIDDEN_POWER",
+      "MOVE_REST",
+      "MOVE_TOXIC",
+      "MOVE_NASTY_PLOT"
+	],
+    "EggMoves": [
+      "MOVE_AIR_CUTTER",
+      "MOVE_CALM_MIND",
+      "MOVE_COVET",
+      "MOVE_DOUBLE_KICK",
+      "MOVE_DOUBLE_EDGE",
+      "MOVE_DREAM_EATER",
+      "MOVE_EXTRASENSORY",
+      "MOVE_FRUSTRATION",
+      "MOVE_FUTURE_SIGHT",
+      "MOVE_HYPER_BEAM",
+      "MOVE_HYPNOSIS",
+      "MOVE_LIGHT_SCREEN",
+      "MOVE_MIRROR_COAT",
+      "MOVE_MUD_SLAP",
+      "MOVE_PSYCH_UP",
+      "MOVE_RAIN_DANCE",
+      "MOVE_REFLECT",
+      "MOVE_RETURN",
+      "MOVE_SAFEGUARD",
+      "MOVE_SKULL_BASH",
+      "MOVE_SMOKESCREEN",
+      "MOVE_SUNNY_DAY",
+      "MOVE_WATER_PULSE",
+      "MOVE_WILD_CHARGE"
+	  ]
+  },
   "SCIMITOOTH": {
     "LevelMoves": [
       {

@@ -35947,6 +35947,34 @@ static const u16 sMachuTeachableLearnset[] = {
 };
 #endif //P_FAMILY_PIKACHU
 
+#if P_FAMILY_PSYCOLT
+static const u16 sKinegasusTeachableLearnset[] = {
+    MOVE_AERIAL_ACE,
+    MOVE_CALM_MIND,
+    MOVE_DOUBLE_EDGE,
+    MOVE_DREAM_EATER,
+    MOVE_FLASH,
+    MOVE_FLY,
+    MOVE_HYPER_BEAM,
+    MOVE_ICY_WIND,
+    MOVE_IRON_TAIL,
+    MOVE_LIGHT_SCREEN,
+    MOVE_MUD_SLAP,
+    MOVE_PSYCHIC,
+    MOVE_PSYCH_UP,
+    MOVE_RAIN_DANCE,
+    MOVE_REFLECT,
+    MOVE_REST,
+    MOVE_SAFEGUARD,
+    MOVE_SHADOW_BALL,
+    MOVE_SUNNY_DAY,
+    MOVE_THUNDER_WAVE,
+    MOVE_TOXIC,
+    MOVE_WATER_PULSE,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_PSYCOLT
+
 #if P_FAMILY_GRINDON
 static const u16 sScimitoothTeachableLearnset[] = {
     MOVE_CUT,

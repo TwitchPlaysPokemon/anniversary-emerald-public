@@ -26750,6 +26750,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_PIKACHU
 
+#if P_FAMILY_PSYCOLT
+    const u32 gMonFrontPic_Kinegasus[] = INCBIN_U32("graphics/pokemon/kinegasus/anim_front.4bpp.smol");
+    const u16 gMonPalette_Kinegasus[] = INCBIN_U16("graphics/pokemon/kinegasus/normal.gbapal");
+    const u32 gMonBackPic_Kinegasus[] = INCBIN_U32("graphics/pokemon/kinegasus/back.4bpp.smol");
+    const u16 gMonShinyPalette_Kinegasus[] = INCBIN_U16("graphics/pokemon/kinegasus/shiny.gbapal");
+    const u8 gMonIcon_Kinegasus[] = INCBIN_U8("graphics/pokemon/kinegasus/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Kinegasus[] = INCBIN_U8("graphics/pokemon/kinegasus/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Kinegasus[] = INCBIN_COMP("graphics/pokemon/kinegasus/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Kinegasus[] = INCBIN_U16("graphics/pokemon/kinegasus/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Kinegasus[] = INCBIN_U16("graphics/pokemon/kinegasus/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_PSYCOLT
+
 #if P_FAMILY_GRINDON
     const u32 gMonFrontPic_Scimitooth[] = INCBIN_U32("graphics/pokemon/scimitooth/anim_front.4bpp.smol");
     const u16 gMonPalette_Scimitooth[] = INCBIN_U16("graphics/pokemon/scimitooth/normal.gbapal");
