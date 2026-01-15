@@ -1667,8 +1667,9 @@
 
 // Extra - Vega
 #define SPECIES_MACHU                                   1550
+#define SPECIES_SCIMITOOTH                              1551
 
-#define SPECIES_EGG                                     (SPECIES_MACHU + 1)
+#define SPECIES_EGG                                     (SPECIES_SCIMITOOTH + 1)
 
 #define NUM_SPECIES SPECIES_EGG
 

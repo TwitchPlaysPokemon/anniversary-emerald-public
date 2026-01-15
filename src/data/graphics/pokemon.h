@@ -26750,6 +26750,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_PIKACHU
 
+#if P_FAMILY_GRINDON
+    const u32 gMonFrontPic_Scimitooth[] = INCBIN_U32("graphics/pokemon/scimitooth/anim_front.4bpp.smol");
+    const u16 gMonPalette_Scimitooth[] = INCBIN_U16("graphics/pokemon/scimitooth/normal.gbapal");
+    const u32 gMonBackPic_Scimitooth[] = INCBIN_U32("graphics/pokemon/scimitooth/back.4bpp.smol");
+    const u16 gMonShinyPalette_Scimitooth[] = INCBIN_U16("graphics/pokemon/scimitooth/shiny.gbapal");
+    const u8 gMonIcon_Scimitooth[] = INCBIN_U8("graphics/pokemon/scimitooth/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Scimitooth[] = INCBIN_U8("graphics/pokemon/scimitooth/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Scimitooth[] = INCBIN_COMP("graphics/pokemon/scimitooth/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Scimitooth[] = INCBIN_U16("graphics/pokemon/scimitooth/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Scimitooth[] = INCBIN_U16("graphics/pokemon/scimitooth/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_GRINDON
+
     const u32 gMonFrontPic_Egg[] = INCBIN_U32("graphics/pokemon/egg/anim_front.4bpp.smol");
     const u16 gMonPalette_Egg[] = INCBIN_U16("graphics/pokemon/egg/normal.gbapal");
     const u8 gMonIcon_Egg[] = INCBIN_U8("graphics/pokemon/egg/icon.4bpp");

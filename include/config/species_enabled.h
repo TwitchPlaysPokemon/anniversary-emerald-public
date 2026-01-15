@@ -607,4 +607,6 @@
 #define P_FAMILY_TERAPAGOS               P_GEN_9_POKEMON
 #define P_FAMILY_PECHARUNT               P_GEN_9_POKEMON
 
+#define P_FAMILY_GRINDON                 P_EXTRA_POKEMON
+
 #endif // GUARD_CONFIG_SPECIES_ENABLED_H

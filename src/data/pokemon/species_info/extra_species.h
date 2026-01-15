@@ -3,15 +3,17 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 {
 #endif
 
+// Vega
+
 #if P_FAMILY_PIKACHU
     [SPECIES_MACHU] =
     {
         .baseHP        = 85,
         .baseAttack    = 130,
         .baseDefense   = 80,
-        .baseSpeed     = 50,
-        .baseSpAttack  = 40,
-        .baseSpDefense = 90,
+        .baseSpeed     = 90,
+        .baseSpAttack  = 50,
+        .baseSpDefense = 40,
         .types = MON_TYPES(TYPE_ELECTRIC, TYPE_FIGHTING),
         .catchRate = 35,
         .expYield = 152,
@@ -73,6 +75,76 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 	
 #endif //P_FAMILY_PIKACHU
+
+#if P_FAMILY_GRINDON
+    [SPECIES_SCIMITOOTH] =
+    {
+        .baseHP        = 70,
+        .baseAttack    = 100,
+        .baseDefense   = 45,
+        .baseSpeed     = 90,
+        .baseSpAttack  = 120,
+        .baseSpDefense = 50,
+        .types = MON_TYPES(TYPE_ROCK, TYPE_ELECTRIC),
+        .catchRate = 45,
+        .expYield = 199,
+        .evYield_SpAttack = 2,
+        .genderRatio = PERCENT_FEMALE(12.5),
+        .eggCycles = 30,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_STATIC, ABILITY_LIGHTNING_ROD, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_PINK,
+        .speciesName = _("Scimitooth"),
+        .cryId = CRY_SCIMITOOTH,
+        .natDexNum = NATIONAL_DEX_SCIMITOOTH,
+        .categoryName = _("Saber"),
+        .height = 20,
+        .weight = 2822,
+        .description = COMPOUND_STRING(
+            "It viciously attacks prey with its\n"
+            "two enormous fangs, landing the final\n"
+            "blow by skewering them straight\n"
+			"through."),
+        .pokemonScale = 256,
+        .pokemonOffset = 1,
+        .trainerScale = 312,
+        .trainerOffset = 4,
+        .frontPic = gMonFrontPic_Scimitooth,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 50),
+            ANIMCMD_FRAME(1, 30),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_H_SHAKE,
+        .backPic = gMonBackPic_Scimitooth,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 9,
+        .backAnimId = BACK_ANIM_SHAKE_FLASH_YELLOW,
+        .palette = gMonPalette_Scimitooth,
+        .shinyPalette = gMonShinyPalette_Scimitooth,
+        .iconSprite = gMonIcon_Scimitooth,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(2, 9, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Scimitooth)
+        /*OVERWORLD(
+            sPicTable_Machu,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Machu,
+            gShinyOverworldPalette_Machu
+        )*/
+        .levelUpLearnset = sScimitoothLevelUpLearnset,
+        .teachableLearnset = sScimitoothTeachableLearnset,
+    },
+	
+#endif //P_FAMILY_GRINDON
 
 
 

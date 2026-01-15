@@ -6160,6 +6160,13 @@ Cry_Pecharunt::
 Cry_Machu::
 	.incbin "sound/direct_sound_samples/cries/machu.bin"
 .endif @ P_FAMILY_PIKACHU
+
+.if P_FAMILY_GRINDON == TRUE
+	.align 2
+Cry_Scimitooth::
+	.incbin "sound/direct_sound_samples/cries/scimitooth.bin"
+.endif @ P_FAMILY_GRINDON
+
 .endif @ P_CRIES_ENABLED
 
 	.align 2
