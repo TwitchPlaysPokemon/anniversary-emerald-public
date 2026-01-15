@@ -1799,8 +1799,8 @@ const struct SpriteTemplate gSwirlingRocksSpriteTemplate =
     .tileTag = ANIM_TAG_ROCKS,
     .paletteTag = ANIM_TAG_ROCKS,
     .oam = &gOamData_AffineNormal_ObjNormal_32x32,
-    .anims = sAnims_BasicRock,
+    .anims = gAnims_FlyingRock,
     .images = NULL,
-    .affineAnims = gAffineAnims_BasicRock,
+    .affineAnims = gDummySpriteAffineAnimTable,
     .callback = AnimSwirlingSnowball,
 };
