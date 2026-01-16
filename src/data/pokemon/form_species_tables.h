@@ -660,6 +660,9 @@ static const u16 sAmpharosFormSpeciesIdTable[] = {
 #if P_MEGA_EVOLUTIONS
     SPECIES_AMPHAROS_MEGA,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_AMPHAROS_AMOGUS,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_MAREEP
@@ -2480,3 +2483,9 @@ static const u16 sTogeticFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_TOGEPI
+
+#if P_FAMILY_MAREEP
+//
+// SPECIES_AMPHAROS_AMOGUS is defined in the already existing Ampharos table.
+//
+#endif //P_FAMILY_MAREEP

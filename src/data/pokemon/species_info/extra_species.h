@@ -291,7 +291,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 
 #if P_FAMILY_MAGMAR
 
-	    [SPECIES_MAGMAR_AMOGUS] =
+	[SPECIES_MAGMAR_AMOGUS] =
     {
         .baseHP        = 65,
         .baseAttack    = 95,
@@ -423,6 +423,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .teachableLearnset = sChikoritaTeachableLearnset,
         .eggMoveLearnset = sChikoritaEggMoveLearnset,
         //.evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_BAYLEEF_AMOGUS}),
+        .formSpeciesIdTable = sChikoritaFormSpeciesIdTable,
     },
 
     [SPECIES_MEGANIUM_AMOGUS] =
@@ -494,7 +495,6 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .levelUpLearnset = sMeganiumLevelUpLearnset,
         .teachableLearnset = sMeganiumTeachableLearnset,
         .formSpeciesIdTable = sMeganiumFormSpeciesIdTable,
-        .formChangeTable = sMeganiumFormChangeTable,
     },
 
 #endif //P_FAMILY_CHIKORITA
@@ -565,6 +565,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         )*/
         .levelUpLearnset = sLanturnLevelUpLearnset,
         .teachableLearnset = sLanturnTeachableLearnset,
+        .formSpeciesIdTable = sLanturnFormSpeciesIdTable,
     },
 #endif //P_FAMILY_CHINCHOU
 
@@ -631,8 +632,86 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         )*/
         .levelUpLearnset = sTogeticLevelUpLearnset,
         .teachableLearnset = sTogeticTeachableLearnset,
+        .formSpeciesIdTable = sTogeticFormSpeciesIdTable,
     },
 #endif //P_FAMILY_TOGEPI
+
+#if P_FAMILY_MAREEP
+#define AMPHAROS_DEFENSE (P_UPDATED_STATS >= GEN_6 ? 85 : 75)
+    [SPECIES_AMPHAROS_AMOGUS] =
+    {
+        .baseHP        = 90,
+        .baseAttack    = 75,
+        .baseDefense   = AMPHAROS_DEFENSE,
+        .baseSpeed     = 55,
+        .baseSpAttack  = 115,
+        .baseSpDefense = 90,
+        .types = MON_TYPES(TYPE_ELECTRIC),
+        .catchRate = 45,
+    #if P_UPDATED_EXP_YIELDS >= GEN_8
+        .expYield = 255,
+    #elif P_UPDATED_EXP_YIELDS >= GEN_7
+        .expYield = 230,
+    #elif P_UPDATED_EXP_YIELDS >= GEN_5
+        .expYield = 225,
+    #else
+        .expYield = 194,
+    #endif
+        .evYield_SpAttack = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_FIELD),
+        .abilities = { ABILITY_STATIC, ABILITY_NONE, ABILITY_PLUS },
+        .bodyColor = BODY_COLOR_YELLOW,
+        .speciesName = _("Amogus"),
+        .cryId = CRY_AMPHAROS,
+        .natDexNum = NATIONAL_DEX_AMPHAROS,
+        .categoryName = _("Light"),
+        .height = 14,
+        .weight = 615,
+        .description = COMPOUND_STRING(
+            "amogus"),
+        .pokemonScale = 256,
+        .pokemonOffset = 4,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_AmpharosAmogus,
+        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 56) : MON_COORDS_SIZE(56, 64),
+        .frontPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 5 : 2,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 50),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_FLASH_YELLOW,
+        .frontAnimDelay = 10,
+        .backPic = gMonBackPic_AmpharosAmogus,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(64, 64) : MON_COORDS_SIZE(56, 64),
+        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 1 : 3,
+        .backAnimId = BACK_ANIM_SHAKE_FLASH_YELLOW,
+        .palette = gMonPalette_AmpharosAmogus,
+        .shinyPalette = gMonShinyPalette_AmpharosAmogus,
+        .iconSprite = gMonIcon_AmpharosAmogus,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(3, 11, SHADOW_SIZE_M)
+        FOOTPRINT(AmpharosAmogus)
+        /*OVERWORLD(
+            sPicTable_Ampharos,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Ampharos,
+            gShinyOverworldPalette_Ampharos
+        )*/
+        .levelUpLearnset = sAmpharosLevelUpLearnset,
+        .teachableLearnset = sAmpharosTeachableLearnset,
+        .formSpeciesIdTable = sAmpharosFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_MAREEP
 
 
 #ifdef __INTELLISENSE__

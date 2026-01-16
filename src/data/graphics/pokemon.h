@@ -26894,7 +26894,25 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u16 gShinyOverworldPalette_TogeticAmogus[] = INCBIN_U16("graphics/pokemon/togetic/amogus/overworld_shiny.gbapal");
 #endif //OW_PKMN_OBJECTS_SHARE_PALETTES
 #endif //OW_POKEMON_OBJECT_EVENTS
-#endif //P_FAMILY_CHINCHOU
+#endif //P_FAMILY_TOGEPI
+
+#if P_FAMILY_MAREEP
+    const u32 gMonFrontPic_AmpharosAmogus[] = INCBIN_U32("graphics/pokemon/ampharos/amogus/anim_front.4bpp.smol");
+    const u16 gMonPalette_AmpharosAmogus[] = INCBIN_U16("graphics/pokemon/ampharos/amogus/normal.gbapal");
+    const u32 gMonBackPic_AmpharosAmogus[] = INCBIN_U32("graphics/pokemon/ampharos/amogus/back.4bpp.smol");
+    const u16 gMonShinyPalette_AmpharosAmogus[] = INCBIN_U16("graphics/pokemon/ampharos/amogus/shiny.gbapal");
+    const u8 gMonIcon_AmpharosAmogus[] = INCBIN_U8("graphics/pokemon/ampharos/amogus/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_AmpharosAmogus[] = INCBIN_U8("graphics/pokemon/ampharos/amogus/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_AmpharosAmogus[] = INCBIN_COMP("graphics/pokemon/ampharos/amogus/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_AmpharosAmogus[] = INCBIN_U16("graphics/pokemon/ampharos/amogus/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_AmpharosAmogus[] = INCBIN_U16("graphics/pokemon/ampharos/amogus/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_MAREEP
 
 // Extra Pokémon - End
 
