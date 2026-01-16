@@ -287,6 +287,79 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 	
 #endif //P_FAMILY_GRINDON
 
+// PokéSus
+
+#if P_FAMILY_MAGMAR
+
+	    [SPECIES_MAGMAR_AMOGUS] =
+    {
+        .baseHP        = 65,
+        .baseAttack    = 95,
+        .baseDefense   = 57,
+        .baseSpeed     = 93,
+        .baseSpAttack  = P_UPDATED_STATS >= GEN_2 ? 100 : 85,
+        .baseSpDefense = 85,
+        .types = MON_TYPES(TYPE_FIRE),
+        .catchRate = 45,
+        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 173 : 167,
+        .evYield_SpAttack = 2,
+        .itemRare = ITEM_MAGMARIZER,
+        .genderRatio = PERCENT_FEMALE(25),
+        .eggCycles = 25,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE),
+        .abilities = { ABILITY_FLAME_BODY, ABILITY_NONE, ABILITY_VITAL_SPIRIT },
+        .bodyColor = BODY_COLOR_RED,
+        .speciesName = _("Amogus"),
+        .cryId = CRY_MAGMAR,
+        .natDexNum = NATIONAL_DEX_MAGMAR,
+        .categoryName = _("Spitfire"),
+        .height = 13,
+        .weight = 445,
+        .description = COMPOUND_STRING(
+            "amogus"),
+        .pokemonScale = 277,
+        .pokemonOffset = 5,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_MagmarAmogus,
+        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 56) : MON_COORDS_SIZE(64, 56),
+        .frontPicYOffset = 4,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 40),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_H_SHAKE,
+        .backPic = gMonBackPic_MagmarAmogus,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(48, 48) : MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 8 : 3,
+        .backAnimId = BACK_ANIM_SHAKE_GLOW_RED,
+        .palette = gMonPalette_MagmarAmogus,
+        .shinyPalette = gMonShinyPalette_MagmarAmogus,
+        .iconSprite = gMonIcon_MagmarAmogus,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(3, 8, SHADOW_SIZE_L)
+        FOOTPRINT(Magmar)
+        /*OVERWORLD(
+            sPicTable_Magmar,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Magmar,
+            gShinyOverworldPalette_Magmar
+        )*/
+        .levelUpLearnset = sMagmarLevelUpLearnset,
+        .teachableLearnset = sMagmarTeachableLearnset,
+        .formSpeciesIdTable = sMagmarFormSpeciesIdTable,
+    },
+
+#endif //P_FAMILY_MAGMAR
+
+
+
 #ifdef __INTELLISENSE__
 };
 #endif

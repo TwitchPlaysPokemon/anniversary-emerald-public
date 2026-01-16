@@ -1671,7 +1671,10 @@
 #define SPECIES_SNALO                                   1552
 #define SPECIES_SCIMITOOTH                              1553
 
-#define SPECIES_EGG                                     (SPECIES_SCIMITOOTH + 1)
+// Extra - PokéSus
+#define SPECIES_MAGMAR_AMOGUS                           1554
+
+#define SPECIES_EGG                                     (SPECIES_MAGMAR_AMOGUS + 1)
 
 #define NUM_SPECIES SPECIES_EGG
 

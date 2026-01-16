@@ -611,4 +611,6 @@
 #define P_FAMILY_SNALO                   P_EXTRA_POKEMON
 #define P_FAMILY_GRINDON                 P_EXTRA_POKEMON
 
+#define P_EXTRA_FORMS                    TRUE
+
 #endif // GUARD_CONFIG_SPECIES_ENABLED_H

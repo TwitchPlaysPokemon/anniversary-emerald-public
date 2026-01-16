@@ -2432,3 +2432,15 @@ static const u16 sTerapagosFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_TERAPAGOS
+
+// Extra forms - PokéSus
+
+#if P_FAMILY_MAGMAR
+static const u16 sMagmarFormSpeciesIdTable[] = {
+    SPECIES_MAGMAR,
+#if P_EXTRA_FORMS
+    SPECIES_MAGMAR_AMOGUS,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_MAGMAR
