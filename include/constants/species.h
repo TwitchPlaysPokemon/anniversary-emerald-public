@@ -1673,8 +1673,10 @@
 
 // Extra - PokéSus
 #define SPECIES_MAGMAR_AMOGUS                           1554
+#define SPECIES_CHIKORITA_AMOGUS                        1555
+#define SPECIES_MEGANIUM_AMOGUS                         1556
 
-#define SPECIES_EGG                                     (SPECIES_MAGMAR_AMOGUS + 1)
+#define SPECIES_EGG                                     (SPECIES_MEGANIUM_AMOGUS + 1)
 
 #define NUM_SPECIES SPECIES_EGG
 

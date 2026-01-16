@@ -627,6 +627,9 @@ static const u16 sMeganiumFormSpeciesIdTable[] = {
 #if P_GEN_9_MEGA_EVOLUTIONS
     SPECIES_MEGANIUM_MEGA,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_MEGANIUM_AMOGUS,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_CHIKORITA
@@ -2444,3 +2447,16 @@ static const u16 sMagmarFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_MAGMAR
+
+#if P_FAMILY_CHIKORITA
+static const u16 sChikoritaFormSpeciesIdTable[] = {
+    SPECIES_CHIKORITA,
+#if P_EXTRA_FORMS
+    SPECIES_CHIKORITA_AMOGUS,
+#endif
+    FORM_SPECIES_END,
+};
+//
+// SPECIES_MEGANIUM_AMOGUS is defined in the already existing Meganium table.
+//
+#endif //P_FAMILY_CHIKORITA

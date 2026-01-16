@@ -26826,6 +26826,40 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_MAGMAR
 
+#if P_FAMILY_CHIKORITA
+    const u32 gMonFrontPic_ChikoritaAmogus[] = INCBIN_U32("graphics/pokemon/chikorita/amogus/anim_front.4bpp.smol");
+    const u16 gMonPalette_ChikoritaAmogus[] = INCBIN_U16("graphics/pokemon/chikorita/amogus/normal.gbapal");
+    const u32 gMonBackPic_ChikoritaAmogus[] = INCBIN_U32("graphics/pokemon/chikorita/amogus/back.4bpp.smol");
+    const u16 gMonShinyPalette_ChikoritaAmogus[] = INCBIN_U16("graphics/pokemon/chikorita/amogus/shiny.gbapal");
+    const u8 gMonIcon_ChikoritaAmogus[] = INCBIN_U8("graphics/pokemon/chikorita/amogus/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_ChikoritaAmogus[] = INCBIN_U8("graphics/pokemon/chikorita/amogus/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_ChikoritaAmogus[] = INCBIN_COMP("graphics/pokemon/chikorita/amogus/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_ChikoritaAmogus[] = INCBIN_U16("graphics/pokemon/chikorita/amogus/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_ChikoritaAmogus[] = INCBIN_U16("graphics/pokemon/chikorita/amogus/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+
+    const u32 gMonFrontPic_MeganiumAmogus[] = INCBIN_U32("graphics/pokemon/meganium/amogus/anim_front.4bpp.smol");
+    const u16 gMonPalette_MeganiumAmogus[] = INCBIN_U16("graphics/pokemon/meganium/amogus/normal.gbapal");
+    const u32 gMonBackPic_MeganiumAmogus[] = INCBIN_U32("graphics/pokemon/meganium/amogus/back.4bpp.smol");
+    const u16 gMonShinyPalette_MeganiumAmogus[] = INCBIN_U16("graphics/pokemon/meganium/amogus/shiny.gbapal");
+    const u8 gMonIcon_MeganiumAmogus[] = INCBIN_U8("graphics/pokemon/meganium/amogus/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_MeganiumAmogus[] = INCBIN_U8("graphics/pokemon/meganium/amogus/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_MeganiumAmogus[] = INCBIN_COMP("graphics/pokemon/meganium/amogus/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_MeganiumAmogus[] = INCBIN_U16("graphics/pokemon/meganium/amogus/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_MeganiumAmogus[] = INCBIN_U16("graphics/pokemon/meganium/amogus/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_CHIKORITA
+
 // Extra Pokémon - End
 
     const u32 gMonFrontPic_Egg[] = INCBIN_U32("graphics/pokemon/egg/anim_front.4bpp.smol");
