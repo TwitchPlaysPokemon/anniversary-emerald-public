@@ -26860,6 +26860,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_CHIKORITA
 
+#if P_FAMILY_CHINCHOU
+    const u32 gMonFrontPic_LanturnAmogus[] = INCBIN_U32("graphics/pokemon/lanturn/amogus/anim_front.4bpp.smol");
+    const u16 gMonPalette_LanturnAmogus[] = INCBIN_U16("graphics/pokemon/lanturn/amogus/normal.gbapal");
+    const u32 gMonBackPic_LanturnAmogus[] = INCBIN_U32("graphics/pokemon/lanturn/amogus/back.4bpp.smol");
+    const u16 gMonShinyPalette_LanturnAmogus[] = INCBIN_U16("graphics/pokemon/lanturn/amogus/shiny.gbapal");
+    const u8 gMonIcon_LanturnAmogus[] = INCBIN_U8("graphics/pokemon/lanturn/amogus/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_LanturnAmogus[] = INCBIN_U8("graphics/pokemon/lanturn/amogus/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_LanturnAmogus[] = INCBIN_COMP("graphics/pokemon/lanturn/amogus/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_LanturnAmogus[] = INCBIN_U16("graphics/pokemon/lanturn/amogus/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_LanturnAmogus[] = INCBIN_U16("graphics/pokemon/lanturn/amogus/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_CHINCHOU
+
 // Extra Pokémon - End
 
     const u32 gMonFrontPic_Egg[] = INCBIN_U32("graphics/pokemon/egg/anim_front.4bpp.smol");

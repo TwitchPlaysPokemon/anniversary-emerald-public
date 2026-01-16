@@ -1675,8 +1675,13 @@
 #define SPECIES_MAGMAR_AMOGUS                           1554
 #define SPECIES_CHIKORITA_AMOGUS                        1555
 #define SPECIES_MEGANIUM_AMOGUS                         1556
+#define SPECIES_LANTURN_AMOGUS                          1557
+#define SPECIES_TOGETIC_AMOGUS                          1558
+#define SPECIES_AMPHAROS_AMOGUS                         1559
+#define SPECIES_SUDOWOODO_AMOGUS                        1560
+#define SPECIES_SKARMORY_AMOGUS                         1561
 
-#define SPECIES_EGG                                     (SPECIES_MEGANIUM_AMOGUS + 1)
+#define SPECIES_EGG                                     (SPECIES_SKARMORY_AMOGUS + 1)
 
 #define NUM_SPECIES SPECIES_EGG
 

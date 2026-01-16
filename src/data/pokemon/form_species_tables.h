@@ -2460,3 +2460,13 @@ static const u16 sChikoritaFormSpeciesIdTable[] = {
 // SPECIES_MEGANIUM_AMOGUS is defined in the already existing Meganium table.
 //
 #endif //P_FAMILY_CHIKORITA
+
+#if P_FAMILY_CHINCHOU
+static const u16 sLanturnFormSpeciesIdTable[] = {
+    SPECIES_LANTURN,
+#if P_EXTRA_FORMS
+    SPECIES_LANTURN_AMOGUS,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_CHINCHOU
