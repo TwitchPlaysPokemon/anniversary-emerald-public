@@ -2470,3 +2470,13 @@ static const u16 sLanturnFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_CHINCHOU
+
+#if P_FAMILY_TOGEPI
+static const u16 sTogeticFormSpeciesIdTable[] = {
+    SPECIES_TOGETIC,
+#if P_EXTRA_FORMS
+    SPECIES_TOGETIC_AMOGUS,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_TOGEPI
