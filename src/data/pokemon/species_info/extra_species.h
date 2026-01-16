@@ -145,6 +145,78 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 	
 #endif //P_FAMILY_PSYCOLT
 
+#if P_FAMILY_SNALO
+    [SPECIES_SNALO] =
+    {
+        .baseHP        = 45,
+        .baseAttack    = 20,
+        .baseDefense   = 85,
+        .baseSpeed     = 55,
+        .baseSpAttack  = 50,
+        .baseSpDefense = 70,
+        .types = MON_TYPES(TYPE_GRASS, TYPE_WATER),
+        .catchRate = 190,
+        .expYield = 118,
+        .evYield_Defense = 1,
+        .itemRare = ITEM_MYSTIC_WATER,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 25,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_GRASS),
+        .abilities = { ABILITY_WATER_ABSORB, ABILITY_STURDY, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Snalo"),
+        .cryId = CRY_SNALO,
+        .natDexNum = NATIONAL_DEX_SNALO,
+        .categoryName = _("Aloe"),
+        .height = 7,
+        .weight = 198,
+        .description = COMPOUND_STRING(
+            "It is a popular choice of Pokémon\n"
+			"amongst office workers due to its\n"
+			"power to quickly and efficiently\n"
+			"relieve stress."),
+        .pokemonScale = 369,
+        .pokemonOffset = 20,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Snalo,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 7,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 40),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_SWING_CONCAVE,
+        .enemyMonElevation = 1,
+        .backPic = gMonBackPic_Snalo,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 8,
+        .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
+        .palette = gMonPalette_Snalo,
+        .shinyPalette = gMonShinyPalette_Snalo,
+        .iconSprite = gMonIcon_Snalo,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-1, 7, SHADOW_SIZE_M)
+        FOOTPRINT(Snalo)
+        /*OVERWORLD(
+            sPicTable_Machu,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Machu,
+            gShinyOverworldPalette_Machu
+        )*/
+        .levelUpLearnset = sSnaloLevelUpLearnset,
+        .teachableLearnset = sSnaloTeachableLearnset,
+    },
+	
+#endif //P_FAMILY_SNALO
+
 #if P_FAMILY_GRINDON
     [SPECIES_SCIMITOOTH] =
     {

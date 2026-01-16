@@ -6167,6 +6167,12 @@ Cry_Kinegasus::
 	.incbin "sound/direct_sound_samples/cries/kinegasus.bin"
 .endif @ P_FAMILY_PSYCOLT
 
+.if P_FAMILY_SNALO == TRUE
+	.align 2
+Cry_Snalo::
+	.incbin "sound/direct_sound_samples/cries/snalo.bin"
+.endif @ P_FAMILY_SNALO
+
 .if P_FAMILY_GRINDON == TRUE
 	.align 2
 Cry_Scimitooth::

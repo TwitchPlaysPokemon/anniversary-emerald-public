@@ -2431,6 +2431,9 @@ gCryTable::
 .if P_FAMILY_PSYCOLT == TRUE
 	cry Cry_Kinegasus
 .endif @ P_FAMILY_PSYCOLT
+.if P_FAMILY_SNALO == TRUE
+	cry Cry_Snalo
+.endif @ P_FAMILY_SNALO
 .if P_FAMILY_GRINDON == TRUE
 	cry Cry_Scimitooth
 .endif @ P_FAMILY_GRINDON
@@ -4870,6 +4873,9 @@ gCryTable_Reverse::
 .if P_FAMILY_PSYCOLT == TRUE
 	cry_reverse Cry_Kinegasus
 .endif @ P_FAMILY_PSYCOLT
+.if P_FAMILY_SNALO == TRUE
+	cry_reverse Cry_Snalo
+.endif @ P_FAMILY_SNALO
 .if P_FAMILY_GRINDON == TRUE
 	cry_reverse Cry_Scimitooth
 .endif @ P_FAMILY_GRINDON

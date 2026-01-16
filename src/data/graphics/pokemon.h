@@ -26768,6 +26768,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_PSYCOLT
 
+#if P_FAMILY_SNALO
+    const u32 gMonFrontPic_Snalo[] = INCBIN_U32("graphics/pokemon/snalo/anim_front.4bpp.smol");
+    const u16 gMonPalette_Snalo[] = INCBIN_U16("graphics/pokemon/snalo/normal.gbapal");
+    const u32 gMonBackPic_Snalo[] = INCBIN_U32("graphics/pokemon/snalo/back.4bpp.smol");
+    const u16 gMonShinyPalette_Snalo[] = INCBIN_U16("graphics/pokemon/snalo/shiny.gbapal");
+    const u8 gMonIcon_Snalo[] = INCBIN_U8("graphics/pokemon/snalo/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Snalo[] = INCBIN_U8("graphics/pokemon/snalo/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Snalo[] = INCBIN_COMP("graphics/pokemon/snalo/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Snalo[] = INCBIN_U16("graphics/pokemon/snalo/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Snalo[] = INCBIN_U16("graphics/pokemon/snalo/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_SNALO
+
 #if P_FAMILY_GRINDON
     const u32 gMonFrontPic_Scimitooth[] = INCBIN_U32("graphics/pokemon/scimitooth/anim_front.4bpp.smol");
     const u16 gMonPalette_Scimitooth[] = INCBIN_U16("graphics/pokemon/scimitooth/normal.gbapal");

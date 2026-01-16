@@ -1668,7 +1668,8 @@
 // Extra - Vega
 #define SPECIES_MACHU                                   1550
 #define SPECIES_KINEGASUS                               1551
-#define SPECIES_SCIMITOOTH                              1552
+#define SPECIES_SNALO                                   1552
+#define SPECIES_SCIMITOOTH                              1553
 
 #define SPECIES_EGG                                     (SPECIES_SCIMITOOTH + 1)
 
