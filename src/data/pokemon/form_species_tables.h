@@ -2489,3 +2489,13 @@ static const u16 sTogeticFormSpeciesIdTable[] = {
 // SPECIES_AMPHAROS_AMOGUS is defined in the already existing Ampharos table.
 //
 #endif //P_FAMILY_MAREEP
+
+#if P_FAMILY_SUDOWOODO
+static const u16 sSudowoodoFormSpeciesIdTable[] = {
+    SPECIES_SUDOWOODO,
+#if P_EXTRA_FORMS
+    SPECIES_SUDOWOODO_AMOGUS,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_SUDOWOODO

@@ -26914,6 +26914,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_MAREEP
 
+#if P_FAMILY_SUDOWOODO
+    const u32 gMonFrontPic_SudowoodoAmogus[] = INCBIN_U32("graphics/pokemon/sudowoodo/amogus/anim_front.4bpp.smol");
+    const u16 gMonPalette_SudowoodoAmogus[] = INCBIN_U16("graphics/pokemon/sudowoodo/amogus/normal.gbapal");
+    const u32 gMonBackPic_SudowoodoAmogus[] = INCBIN_U32("graphics/pokemon/sudowoodo/amogus/back.4bpp.smol");
+    const u16 gMonShinyPalette_SudowoodoAmogus[] = INCBIN_U16("graphics/pokemon/sudowoodo/amogus/shiny.gbapal");
+    const u8 gMonIcon_SudowoodoAmogus[] = INCBIN_U8("graphics/pokemon/sudowoodo/amogus/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_SudowoodoAmogus[] = INCBIN_U8("graphics/pokemon/sudowoodo/amogus/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_SudowoodoAmogus[] = INCBIN_COMP("graphics/pokemon/sudowoodo/amogus/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_SudowoodoAmogus[] = INCBIN_U16("graphics/pokemon/sudowoodo/amogus/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_SudowoodoAmogus[] = INCBIN_U16("graphics/pokemon/sudowoodo/amogus/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_SUDOWOODO
+
 // Extra Pokémon - End
 
     const u32 gMonFrontPic_Egg[] = INCBIN_U32("graphics/pokemon/egg/anim_front.4bpp.smol");
