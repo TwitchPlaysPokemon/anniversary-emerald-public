@@ -774,6 +774,9 @@ static const u16 sSkarmoryFormSpeciesIdTable[] = {
     SPECIES_SKARMORY_MEGA,
 #endif
     FORM_SPECIES_END,
+#if P_EXTRA_FORMS
+    SPECIES_SKARMORY_AMOGUS,
+#endif
 };
 #endif //P_FAMILY_SKARMORY
 
@@ -2499,3 +2502,9 @@ static const u16 sSudowoodoFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_SUDOWOODO
+
+#if P_FAMILY_SKARMORY
+//
+// SPECIES_SKARMORY_AMOGUS is defined in the already existing Skarmory table.
+//
+#endif //P_FAMILY_SKARMORY

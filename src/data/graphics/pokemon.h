@@ -26932,6 +26932,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_SUDOWOODO
 
+#if P_FAMILY_SKARMORY
+    const u32 gMonFrontPic_SkarmoryAmogus[] = INCBIN_U32("graphics/pokemon/skarmory/amogus/anim_front.4bpp.smol");
+    const u16 gMonPalette_SkarmoryAmogus[] = INCBIN_U16("graphics/pokemon/skarmory/amogus/normal.gbapal");
+    const u32 gMonBackPic_SkarmoryAmogus[] = INCBIN_U32("graphics/pokemon/skarmory/amogus/back.4bpp.smol");
+    const u16 gMonShinyPalette_SkarmoryAmogus[] = INCBIN_U16("graphics/pokemon/skarmory/amogus/shiny.gbapal");
+    const u8 gMonIcon_SkarmoryAmogus[] = INCBIN_U8("graphics/pokemon/skarmory/amogus/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_SkarmoryAmogus[] = INCBIN_U8("graphics/pokemon/skarmory/amogus/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_SkarmoryAmogus[] = INCBIN_COMP("graphics/pokemon/skarmory/amogus/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_SkarmoryAmogus[] = INCBIN_U16("graphics/pokemon/skarmory/amogus/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_SkarmoryAmogus[] = INCBIN_U16("graphics/pokemon/skarmory/amogus/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_SKARMORY
+
 // Extra Pokémon - End
 
     const u32 gMonFrontPic_Egg[] = INCBIN_U32("graphics/pokemon/egg/anim_front.4bpp.smol");
