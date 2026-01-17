@@ -1680,8 +1680,13 @@
 #define SPECIES_AMPHAROS_AMOGUS                         1559
 #define SPECIES_SUDOWOODO_AMOGUS                        1560
 #define SPECIES_SKARMORY_AMOGUS                         1561
+#define SPECIES_SCEPTILE_AMOGUS                         1562
+#define SPECIES_SHEDINJA_AMOGUS                         1563
+#define SPECIES_SHARPEDO_AMOGUS                         1564
+#define SPECIES_CAMERUPT_AMOGUS                         1565
+#define SPECIES_RELICANTH_AMOGUS                        1566
 
-#define SPECIES_EGG                                     (SPECIES_SKARMORY_AMOGUS + 1)
+#define SPECIES_EGG                                     (SPECIES_RELICANTH_AMOGUS + 1)
 
 #define NUM_SPECIES SPECIES_EGG
 

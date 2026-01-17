@@ -773,10 +773,10 @@ static const u16 sSkarmoryFormSpeciesIdTable[] = {
 #if P_GEN_9_MEGA_EVOLUTIONS
     SPECIES_SKARMORY_MEGA,
 #endif
-    FORM_SPECIES_END,
 #if P_EXTRA_FORMS
     SPECIES_SKARMORY_AMOGUS,
 #endif
+    FORM_SPECIES_END,
 };
 #endif //P_FAMILY_SKARMORY
 
@@ -805,6 +805,9 @@ static const u16 sSceptileFormSpeciesIdTable[] = {
     SPECIES_SCEPTILE,
 #if P_MEGA_EVOLUTIONS
     SPECIES_SCEPTILE_MEGA,
+#endif
+#if P_EXTRA_FORMS
+    SPECIES_SCEPTILE_AMOGUS,
 #endif
     FORM_SPECIES_END,
 };
@@ -2508,3 +2511,9 @@ static const u16 sSudowoodoFormSpeciesIdTable[] = {
 // SPECIES_SKARMORY_AMOGUS is defined in the already existing Skarmory table.
 //
 #endif //P_FAMILY_SKARMORY
+
+#if P_FAMILY_TREECKO
+//
+// SPECIES_SCEPTILE_AMOGUS is defined in the already existing Sceptile table.
+//
+#endif //P_FAMILY_TREECKO
