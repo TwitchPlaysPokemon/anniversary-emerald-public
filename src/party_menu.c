@@ -5263,7 +5263,8 @@ static u16 ItemEffectToMonEv(struct Pokemon *mon, u8 effectType)
     switch (effectType)
     {
     case ITEM_EFFECT_HP_EV:
-        if (GetMonData(mon, MON_DATA_SPECIES) != SPECIES_SHEDINJA)
+        if (GetMonData(mon, MON_DATA_SPECIES) != SPECIES_SHEDINJA || 
+			GetMonData(mon, MON_DATA_SPECIES) != SPECIES_SHEDINJA_AMOGUS)
             return GetMonData(mon, MON_DATA_HP_EV);
         break;
     case ITEM_EFFECT_ATK_EV:

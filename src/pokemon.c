@@ -1743,7 +1743,7 @@ void CalculateMonStats(struct Pokemon *mon)
         return;
 #endif
 
-    if (species == SPECIES_SHEDINJA)
+    if (species == SPECIES_SHEDINJA || species == SPECIES_SHEDINJA_AMOGUS)
     {
         newMaxHP = 1;
     }

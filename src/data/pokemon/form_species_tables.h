@@ -2517,3 +2517,13 @@ static const u16 sSudowoodoFormSpeciesIdTable[] = {
 // SPECIES_SCEPTILE_AMOGUS is defined in the already existing Sceptile table.
 //
 #endif //P_FAMILY_TREECKO
+
+#if P_FAMILY_NINCADA
+static const u16 sShedinjaFormSpeciesIdTable[] = {
+    SPECIES_SHEDINJA,
+#if P_EXTRA_FORMS
+    SPECIES_SHEDINJA_AMOGUS,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_NINCADA
