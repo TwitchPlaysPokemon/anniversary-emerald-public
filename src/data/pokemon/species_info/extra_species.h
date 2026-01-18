@@ -1145,6 +1145,78 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_NUMEL
 
+#if P_FAMILY_RELICANTH
+    [SPECIES_RELICANTH_AMOGUS] =
+    {
+        .baseHP        = 100,
+        .baseAttack    = 90,
+        .baseDefense   = 130,
+        .baseSpeed     = 55,
+        .baseSpAttack  = 45,
+        .baseSpDefense = 65,
+        .types = MON_TYPES(TYPE_WATER, TYPE_ROCK),
+        .catchRate = 25,
+        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 170 : 198,
+        .evYield_HP = 1,
+        .evYield_Defense = 1,
+        .itemRare = ITEM_DEEP_SEA_SCALE,
+        .genderRatio = PERCENT_FEMALE(12.5),
+        .eggCycles = 40,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1, EGG_GROUP_WATER_2),
+        .abilities = { ABILITY_SWIFT_SWIM, ABILITY_ROCK_HEAD, ABILITY_STURDY },
+        .bodyColor = BODY_COLOR_GRAY,
+        .speciesName = _("Amogus"),
+        .cryId = CRY_RELICANTH,
+        .natDexNum = NATIONAL_DEX_RELICANTH,
+        .categoryName = _("Longevity"),
+        .height = 10,
+        .weight = 234,
+        .description = COMPOUND_STRING(
+            "amogus"),
+        .pokemonScale = 316,
+        .pokemonOffset = 7,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_RelicanthAmogus,
+        .frontPicSize = MON_COORDS_SIZE(56, 56),
+        .frontPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 11 : 8,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_TIP_MOVE_FORWARD,
+        .backPic = gMonBackPic_RelicanthAmogus,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(64, 48) : MON_COORDS_SIZE(64, 40),
+        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 10 : 12,
+        .backAnimId = BACK_ANIM_H_SLIDE,
+        .palette = gMonPalette_RelicanthAmogus,
+        .shinyPalette = gMonShinyPalette_RelicanthAmogus,
+        .iconSprite = gMonIcon_RelicanthAmogus,
+        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 1 : 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 3, SHADOW_SIZE_M)
+        FOOTPRINT(RelicanthAmogus)
+        /*OVERWORLD(
+            sPicTable_Relicanth,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+            gOverworldPalette_Relicanth,
+            gShinyOverworldPalette_Relicanth
+        )*/
+        .levelUpLearnset = sRelicanthLevelUpLearnset,
+        .teachableLearnset = sRelicanthTeachableLearnset,
+        .eggMoveLearnset = sRelicanthEggMoveLearnset,
+        .formSpeciesIdTable = sRelicanthFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_RELICANTH
+
 #ifdef __INTELLISENSE__
 };
 #endif

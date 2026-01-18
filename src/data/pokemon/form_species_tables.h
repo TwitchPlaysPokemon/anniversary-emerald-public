@@ -2545,3 +2545,13 @@ static const u16 sShedinjaFormSpeciesIdTable[] = {
 // SPECIES_CAMERUPT_AMOGUS is defined in the already existing Camerupt table.
 //
 #endif //P_FAMILY_NUMEL
+
+#if P_FAMILY_RELICANTH
+static const u16 sRelicanthFormSpeciesIdTable[] = {
+    SPECIES_RELICANTH,
+#if P_EXTRA_FORMS
+    SPECIES_RELICANTH_AMOGUS,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_RELICANTH
