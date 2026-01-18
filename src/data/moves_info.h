@@ -22820,7 +22820,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestCategory = CONTEST_CATEGORY_COOL,
         .contestComboStarterId = 0,
         .contestComboMoves = {0},
-        .battleAnimScript = gBattleAnimMove_HyperVoice, // Placeholder
+        .battleAnimScript = gBattleAnimMove_PowerBallad, // Placeholder
     },
 	
     [MOVE_PALEOBREATH] =
