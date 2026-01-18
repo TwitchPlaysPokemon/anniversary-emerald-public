@@ -22795,6 +22795,33 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
 	
 	// Extra moves
 	
+    [MOVE_POWER_BALLAD] =
+    {
+        .name = COMPOUND_STRING("Power Ballad"),
+        .description = COMPOUND_STRING(
+            "A loud chant that raises\n"
+            "the user's Attack."),
+        .effect = EFFECT_HIT,
+        .power = 60,
+        .type = TYPE_SOUND,
+        .accuracy = 100,
+        .pp = 20,
+        .target = MOVE_TARGET_BOTH,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_ATK_PLUS_1,
+            .self = TRUE,
+            .chance = 100,
+        }),
+        .soundMove = TRUE,
+        .ignoresSubstitute = B_UPDATED_MOVE_FLAGS >= GEN_6,
+        .contestEffect = C_UPDATED_MOVE_EFFECTS >= GEN_6 ? CONTEST_EFFECT_STARTLE_PREV_MONS : CONTEST_EFFECT_BADLY_STARTLE_PREV_MONS,
+        .contestCategory = CONTEST_CATEGORY_COOL,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_HyperVoice, // Placeholder
+    },
 	
     [MOVE_PALEOBREATH] =
     {
@@ -22819,7 +22846,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestCategory = CONTEST_CATEGORY_TOUGH,
         .contestComboStarterId = 0,
         .contestComboMoves = {0},
-        .battleAnimScript = gBattleAnimMove_Paleobreath, // Placeholder
+        .battleAnimScript = gBattleAnimMove_Paleobreath,
     },
 	
 };
