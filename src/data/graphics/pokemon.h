@@ -26986,6 +26986,42 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_NINCADA
 
+#if P_FAMILY_CARVANHA
+    const u32 gMonFrontPic_SharpedoAmogus[] = INCBIN_U32("graphics/pokemon/sharpedo/amogus/anim_front.4bpp.smol");
+    const u16 gMonPalette_SharpedoAmogus[] = INCBIN_U16("graphics/pokemon/sharpedo/amogus/normal.gbapal");
+    const u32 gMonBackPic_SharpedoAmogus[] = INCBIN_U32("graphics/pokemon/sharpedo/amogus/back.4bpp.smol");
+    const u16 gMonShinyPalette_SharpedoAmogus[] = INCBIN_U16("graphics/pokemon/sharpedo/amogus/shiny.gbapal");
+    const u8 gMonIcon_SharpedoAmogus[] = INCBIN_U8("graphics/pokemon/sharpedo/amogus/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_SharpedoAmogus[] = INCBIN_U8("graphics/pokemon/sharpedo/amogus/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_SharpedoAmogus[] = INCBIN_COMP("graphics/pokemon/sharpedo/amogus/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_SharpedoAmogus[] = INCBIN_U16("graphics/pokemon/sharpedo/amogus/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_SharpedoAmogus[] = INCBIN_U16("graphics/pokemon/sharpedo/amogus/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_CARVANHA
+
+#if P_FAMILY_NUMEL
+    const u32 gMonFrontPic_CameruptAmogus[] = INCBIN_U32("graphics/pokemon/camerupt/amogus/anim_front.4bpp.smol");
+    const u16 gMonPalette_CameruptAmogus[] = INCBIN_U16("graphics/pokemon/camerupt/amogus/normal.gbapal");
+    const u32 gMonBackPic_CameruptAmogus[] = INCBIN_U32("graphics/pokemon/camerupt/amogus/back.4bpp.smol");
+    const u16 gMonShinyPalette_CameruptAmogus[] = INCBIN_U16("graphics/pokemon/camerupt/amogus/shiny.gbapal");
+    const u8 gMonIcon_CameruptAmogus[] = INCBIN_U8("graphics/pokemon/camerupt/amogus/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_CameruptAmogus[] = INCBIN_U8("graphics/pokemon/camerupt/amogus/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_CameruptAmogus[] = INCBIN_COMP("graphics/pokemon/camerupt/amogus/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_CameruptAmogus[] = INCBIN_U16("graphics/pokemon/camerupt/amogus/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_CameruptAmogus[] = INCBIN_U16("graphics/pokemon/camerupt/amogus/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_NUMEL
+
 // Extra Pokémon - End
 
     const u32 gMonFrontPic_Egg[] = INCBIN_U32("graphics/pokemon/egg/anim_front.4bpp.smol");

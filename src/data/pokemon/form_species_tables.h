@@ -927,6 +927,9 @@ static const u16 sSharpedoFormSpeciesIdTable[] = {
 #if P_MEGA_EVOLUTIONS
     SPECIES_SHARPEDO_MEGA,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_SHARPEDO_AMOGUS,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_CARVANHA
@@ -936,6 +939,9 @@ static const u16 sCameruptFormSpeciesIdTable[] = {
     SPECIES_CAMERUPT,
 #if P_MEGA_EVOLUTIONS
     SPECIES_CAMERUPT_MEGA,
+#endif
+#if P_EXTRA_FORMS
+    SPECIES_CAMERUPT_AMOGUS,
 #endif
     FORM_SPECIES_END,
 };
@@ -2527,3 +2533,15 @@ static const u16 sShedinjaFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_NINCADA
+
+#if P_FAMILY_CARVANHA
+//
+// SPECIES_SHARPEDO_AMOGUS is defined in the already existing Sharpedo table.
+//
+#endif //P_FAMILY_CARVANHA
+
+#if P_FAMILY_NUMEL
+//
+// SPECIES_CAMERUPT_AMOGUS is defined in the already existing Camerupt table.
+//
+#endif //P_FAMILY_NUMEL
