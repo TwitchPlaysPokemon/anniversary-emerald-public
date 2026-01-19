@@ -7587,3 +7587,34 @@ static void AnimAcrobaticsSlashes(struct Sprite *sprite)
     StoreSpriteCallbackInData6(sprite, DestroySpriteAndMatrix);
     sprite->callback = RunStoredCallbackWhenAnimEnds;
 }
+
+// Extra
+
+static const union AnimCmd sAnim_LargeFlame[] =
+{
+    ANIMCMD_FRAME(0, 3),
+    ANIMCMD_FRAME(16, 3),
+    ANIMCMD_FRAME(32, 3),
+    ANIMCMD_FRAME(48, 3),
+    ANIMCMD_FRAME(64, 3),
+    ANIMCMD_FRAME(80, 3),
+    ANIMCMD_FRAME(96, 3),
+    ANIMCMD_FRAME(112, 3),
+    ANIMCMD_JUMP(0),
+};
+
+static const union AnimCmd *const sAnims_LargeFlame[] =
+{
+    sAnim_LargeFlame,
+};
+
+const struct SpriteTemplate gSwiftFlameSpriteTemplate =
+{
+    .tileTag = ANIM_TAG_SMALL_EMBER,
+    .paletteTag = ANIM_TAG_SMALL_EMBER,
+    .oam = &gOamData_AffineNormal_ObjNormal_32x32,
+    .anims = sAnims_LargeFlame,
+    .images = NULL,
+    .affineAnims = gSwiftStarAffineAnimTable,
+    .callback = AnimTranslateLinearSingleSineWave,
+};

@@ -22820,7 +22820,34 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestCategory = CONTEST_CATEGORY_COOL,
         .contestComboStarterId = 0,
         .contestComboMoves = {0},
-        .battleAnimScript = gBattleAnimMove_PowerBallad, // Placeholder
+        .battleAnimScript = gBattleAnimMove_PowerBallad,
+    },
+	
+		
+    [MOVE_FLAME_OF_RAGE] =
+    {
+        .name = COMPOUND_STRING("Flame of Rage"),
+        .description = COMPOUND_STRING(
+            "Sprays fire-shaped rays.\n"
+            "High chance of burn."),
+        .effect = EFFECT_HIT,
+        .power = 65,
+        .type = TYPE_FIRE,
+        .accuracy = 100,
+        .pp = 20,
+        .target = MOVE_TARGET_BOTH,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_BURN,
+            .chance = 40,
+        }),
+        .ignoresSubstitute = B_UPDATED_MOVE_FLAGS >= GEN_6,
+        .contestEffect = CONTEST_EFFECT_BADLY_STARTLE_FRONT_MON,
+        .contestCategory = CONTEST_CATEGORY_BEAUTY,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {COMBO_STARTER_SUNNY_DAY},
+        .battleAnimScript = gBattleAnimMove_FlameOfRage,
     },
 	
     [MOVE_PALEOBREATH] =
