@@ -640,6 +640,9 @@ static const u16 sTyphlosionFormSpeciesIdTable[] = {
 #if P_HISUIAN_FORMS
     SPECIES_TYPHLOSION_HISUI,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_TYPHLOSION_GROUND,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_CYNDAQUIL
@@ -2459,6 +2462,10 @@ static const u16 sTerapagosFormSpeciesIdTable[] = {
 //
 
 // Extra forms - Grand Colosseum
+
+//
+// SPECIES_TYPHLOSION_GROUND is defined in the already existing Typhlosion table.
+//
 
 #if P_FAMILY_PLUSLE
 static const u16 sPlusleFormSpeciesIdTable[] = {
