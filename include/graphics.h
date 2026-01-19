@@ -65,6 +65,10 @@ extern const u32 gBallGfx_Cherish[];
 extern const u16 gBallPal_Cherish[];
 extern const u32 gOpenPokeballGfx[];
 
+//Extra balls
+extern const u32 gBallGfx_Park_GS[];
+extern const u16 gBallPal_Park_GS[];
+
 // Pokémon gfx
 extern const u16 gMonIconPalettes[][16];
 
@@ -1742,6 +1746,10 @@ extern const u16 gItemIconPalette_TwiceSpicedRadish[];
 
 extern const u32 gItemIcon_ReturnToFieldArrow[];
 extern const u16 gItemIconPalette_ReturnToFieldArrow[];
+
+//Extra items
+extern const u32 gItemIcon_ParkBallGS[];
+extern const u16 gItemIconPalette_ParkBallGS[];
 
 //menu graphics
 extern const u16 gMenuInfoElements1_Pal[16];

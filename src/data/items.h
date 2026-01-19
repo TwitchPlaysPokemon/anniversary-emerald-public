@@ -15057,7 +15057,27 @@ const struct Item gItemsInfo[] =
         .iconPic = gItemIcon_PokeshiDoll,
         .iconPalette = gItemIconPalette_PokeshiDoll,
     },
+	
+// Extra items
+
+    [ITEM_PARK_BALL_GS] =
+    {
+        .name = ITEM_NAME("Park Ball"),
+        .price = 300,
+        .description = COMPOUND_STRING(
+            "A discontinued Ball\n"
+            "once used in Bug-\n"
+            "Catching Contests."),
+        .pocket = POCKET_POKE_BALLS,
+        .type = ITEM_USE_BAG_MENU,
+        .battleUsage = EFFECT_ITEM_THROW_BALL,
+        .secondaryId = BALL_PARK_GS,
+        .iconPic = gItemIcon_ParkBallGS,
+        .iconPalette = gItemIconPalette_ParkBallGS,
+    },
+	
 };
+
 
 #undef ITEM_NAME
 #undef ITEM_PLURAL_NAME

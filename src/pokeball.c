@@ -77,6 +77,7 @@ static u16 GetBattlerPokeballItemId(u8 battler);
 #define GFX_TAG_PARK_BALL    55025
 #define GFX_TAG_BEAST_BALL   55026
 #define GFX_TAG_CHERISH_BALL 55027
+#define GFX_TAG_PARK_BALL_GS 55028
 
 const struct CompressedSpriteSheet gBallSpriteSheets[POKEBALL_COUNT] =
 {
@@ -108,6 +109,7 @@ const struct CompressedSpriteSheet gBallSpriteSheets[POKEBALL_COUNT] =
     [BALL_PARK]    = {gBallGfx_Park,    384, GFX_TAG_PARK_BALL},
     [BALL_BEAST]   = {gBallGfx_Beast,   384, GFX_TAG_BEAST_BALL},
     [BALL_CHERISH] = {gBallGfx_Cherish, 384, GFX_TAG_CHERISH_BALL},
+    [BALL_PARK_GS] = {gBallGfx_Park_GS, 384, GFX_TAG_PARK_BALL_GS},
 };
 
 const struct SpritePalette gBallSpritePalettes[POKEBALL_COUNT] =
@@ -140,6 +142,7 @@ const struct SpritePalette gBallSpritePalettes[POKEBALL_COUNT] =
     [BALL_PARK]    = {gBallPal_Park,    GFX_TAG_PARK_BALL},
     [BALL_BEAST]   = {gBallPal_Beast,   GFX_TAG_BEAST_BALL},
     [BALL_CHERISH] = {gBallPal_Cherish, GFX_TAG_CHERISH_BALL},
+    [BALL_PARK_GS] = {gBallPal_Park_GS, GFX_TAG_PARK_BALL_GS},
 };
 
 static const struct OamData sBallOamData =
@@ -537,6 +540,17 @@ const struct SpriteTemplate gBallSpriteTemplates[POKEBALL_COUNT] =
         .affineAnims = sAffineAnim_BallRotate,
         .callback = SpriteCB_BallThrow,
     },
+	// Extra Balls
+    [BALL_PARK_GS] =
+    {
+        .tileTag = GFX_TAG_PARK_BALL_GS,
+        .paletteTag = GFX_TAG_PARK_BALL_GS,
+        .oam = &sBallOamData,
+        .anims = sBallAnimSequences,
+        .images = NULL,
+        .affineAnims = sAffineAnim_BallRotate,
+        .callback = SpriteCB_BallThrow,
+    },
 };
 
 #define tFrames          data[0]
@@ -575,6 +589,7 @@ const u16 gBallItemIds[POKEBALL_COUNT] =
     [BALL_PARK]    = ITEM_PARK_BALL,
     [BALL_BEAST]   = ITEM_BEAST_BALL,
     [BALL_CHERISH] = ITEM_CHERISH_BALL,
+    [BALL_PARK_GS] = ITEM_PARK_BALL_GS,
 };
 
 u8 DoPokeballSendOutAnimation(u32 battler, s16 pan, u8 kindOfThrow)
