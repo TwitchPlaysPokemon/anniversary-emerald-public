@@ -2458,6 +2458,18 @@ static const u16 sTerapagosFormSpeciesIdTable[] = {
 // SPECIES_SCEPTILE_DRAGON is defined in the already existing Sceptile table.
 //
 
+// Extra forms - Grand Colosseum
+
+#if P_FAMILY_PLUSLE
+static const u16 sPlusleFormSpeciesIdTable[] = {
+    SPECIES_PLUSLE,
+#if P_EXTRA_FORMS
+    SPECIES_PLUSLE_FAIRY,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_PLUSLE
+
 // Extra forms - PokéSus
 
 #if P_FAMILY_MAGMAR

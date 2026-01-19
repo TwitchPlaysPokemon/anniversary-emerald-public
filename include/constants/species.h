@@ -1674,20 +1674,38 @@
 #define SPECIES_SNALO                                   1553
 #define SPECIES_SCIMITOOTH                              1554
 
+// Extra - Blazing Emerald
+#define SPECIES_TENTACRUEL_HOENN                        1555
+#define SPECIES_DUNSPARCE_HOENN                         1556
+#define SPECIES_DRASPARATH                              1557
+#define SPECIES_MALLARKI                                1558
+#define SPECIES_SILVIPER                                1559
+#define SPECIES_ZANGARO                                 1560
+
+// Extra - Grand Colosseum
+#define SPECIES_TYPHLOSION_GROUND                       1561
+#define SPECIES_AMPHAROS_DRAGON                         1562
+#define SPECIES_PLUSLE_FAIRY                            1563
+
+// Extra - Volt White 2 Redux
+#define SPECIES_VOLBEAT_ELECTRIC                        1564
+#define SPECIES_SERPERIOR_DRAGON                        1565
+#define SPECIES_VANILLUXE_FAIRY                         1566
+
 // Extra - PokéSus
-#define SPECIES_MAGMAR_AMOGUS                           1555
-#define SPECIES_CHIKORITA_AMOGUS                        1556
-#define SPECIES_MEGANIUM_AMOGUS                         1557
-#define SPECIES_LANTURN_AMOGUS                          1558
-#define SPECIES_TOGETIC_AMOGUS                          1559
-#define SPECIES_AMPHAROS_AMOGUS                         1560
-#define SPECIES_SUDOWOODO_AMOGUS                        1561
-#define SPECIES_SKARMORY_AMOGUS                         1562
-#define SPECIES_SCEPTILE_AMOGUS                         1563
-#define SPECIES_SHEDINJA_AMOGUS                         1564
-#define SPECIES_SHARPEDO_AMOGUS                         1565
-#define SPECIES_CAMERUPT_AMOGUS                         1566
-#define SPECIES_RELICANTH_AMOGUS                        1567
+#define SPECIES_MAGMAR_AMOGUS                           1567
+#define SPECIES_CHIKORITA_AMOGUS                        1568
+#define SPECIES_MEGANIUM_AMOGUS                         1569
+#define SPECIES_LANTURN_AMOGUS                          1570
+#define SPECIES_TOGETIC_AMOGUS                          1571
+#define SPECIES_AMPHAROS_AMOGUS                         1572
+#define SPECIES_SUDOWOODO_AMOGUS                        1573
+#define SPECIES_SKARMORY_AMOGUS                         1574
+#define SPECIES_SCEPTILE_AMOGUS                         1575
+#define SPECIES_SHEDINJA_AMOGUS                         1576
+#define SPECIES_SHARPEDO_AMOGUS                         1577
+#define SPECIES_CAMERUPT_AMOGUS                         1578
+#define SPECIES_RELICANTH_AMOGUS                        1579
 
 #define SPECIES_EGG                                     (SPECIES_RELICANTH_AMOGUS + 1)
 
