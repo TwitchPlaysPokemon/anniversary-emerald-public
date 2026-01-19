@@ -807,6 +807,7 @@ static const u16 sSceptileFormSpeciesIdTable[] = {
     SPECIES_SCEPTILE_MEGA,
 #endif
 #if P_EXTRA_FORMS
+    SPECIES_SCEPTILE_DRAGON,
     SPECIES_SCEPTILE_AMOGUS,
 #endif
     FORM_SPECIES_END,
@@ -2451,6 +2452,12 @@ static const u16 sTerapagosFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_TERAPAGOS
 
+// Extra forms - XG
+
+//
+// SPECIES_SCEPTILE_DRAGON is defined in the already existing Sceptile table.
+//
+
 // Extra forms - PokéSus
 
 #if P_FAMILY_MAGMAR
@@ -2496,11 +2503,9 @@ static const u16 sTogeticFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_TOGEPI
 
-#if P_FAMILY_MAREEP
 //
 // SPECIES_AMPHAROS_AMOGUS is defined in the already existing Ampharos table.
 //
-#endif //P_FAMILY_MAREEP
 
 #if P_FAMILY_SUDOWOODO
 static const u16 sSudowoodoFormSpeciesIdTable[] = {
@@ -2512,17 +2517,13 @@ static const u16 sSudowoodoFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_SUDOWOODO
 
-#if P_FAMILY_SKARMORY
 //
 // SPECIES_SKARMORY_AMOGUS is defined in the already existing Skarmory table.
 //
-#endif //P_FAMILY_SKARMORY
 
-#if P_FAMILY_TREECKO
 //
 // SPECIES_SCEPTILE_AMOGUS is defined in the already existing Sceptile table.
 //
-#endif //P_FAMILY_TREECKO
 
 #if P_FAMILY_NINCADA
 static const u16 sShedinjaFormSpeciesIdTable[] = {
@@ -2534,17 +2535,13 @@ static const u16 sShedinjaFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_NINCADA
 
-#if P_FAMILY_CARVANHA
 //
 // SPECIES_SHARPEDO_AMOGUS is defined in the already existing Sharpedo table.
 //
-#endif //P_FAMILY_CARVANHA
 
-#if P_FAMILY_NUMEL
 //
 // SPECIES_CAMERUPT_AMOGUS is defined in the already existing Camerupt table.
 //
-#endif //P_FAMILY_NUMEL
 
 #if P_FAMILY_RELICANTH
 static const u16 sRelicanthFormSpeciesIdTable[] = {

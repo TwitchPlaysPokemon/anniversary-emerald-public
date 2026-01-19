@@ -1547,5 +1547,18 @@ static const struct FormChange sTerapagosFormChangeTable[] = {
 };
 #endif //P_FAMILY_TERAPAGOS
 
+// Extra forms
+
+#if P_FAMILY_TREECKO
+static const struct FormChange sSceptileDragonFormChangeTable[] = {
+#if P_MEGA_EVOLUTIONS
+    {FORM_CHANGE_BATTLE_MEGA_EVOLUTION_ITEM,    SPECIES_SCEPTILE_MEGA, ITEM_SCEPTILITE},
+#endif
+    {FORM_CHANGE_TERMINATOR},
+};
+#endif //P_FAMILY_TREECKO
+
+
+
 #undef WHEN_LEARNED
 #undef WHEN_FORGOTTEN
