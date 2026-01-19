@@ -38090,6 +38090,24 @@ gBattleAnimMove_FlameOfRage::
 	clearmonbg ANIM_DEF_PARTNER
 	blendoff
 	end
+	
+gBattleAnimMove_ShadowFlame::
+	loadspritegfx ANIM_TAG_PURPLE_FLAME
+	monbg ANIM_ATTACKER
+	splitbgprio_all
+	fadetobg BG_NIGHTMARE
+	playsewithpan SE_M_PSYBEAM, SOUND_PAN_ATTACKER
+	waitbgfadein
+	createvisualtask AnimTask_GrudgeFlames, 3
+	loopsewithpan SE_M_EMBER, SOUND_PAN_ATTACKER, 16, 4
+	delay 10
+	delay 80
+	playsewithpan SE_M_NIGHTMARE, SOUND_PAN_TARGET
+	waitforvisualfinish
+	restorebg
+	waitbgfadein
+	clearmonbg ANIM_ATTACKER
+	end
 
 gBattleAnimMove_Paleobreath::
 	loadspritegfx ANIM_TAG_ROCKS
