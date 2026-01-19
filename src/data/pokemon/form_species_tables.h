@@ -664,6 +664,7 @@ static const u16 sAmpharosFormSpeciesIdTable[] = {
     SPECIES_AMPHAROS_MEGA,
 #endif
 #if P_EXTRA_FORMS
+    SPECIES_AMPHAROS_DRAGON,
     SPECIES_AMPHAROS_AMOGUS,
 #endif
     FORM_SPECIES_END,
@@ -2457,15 +2458,13 @@ static const u16 sTerapagosFormSpeciesIdTable[] = {
 
 // Extra forms - XG
 
-//
-// SPECIES_SCEPTILE_DRAGON is defined in the already existing Sceptile table.
-//
+//// SPECIES_SCEPTILE_DRAGON is defined in the already existing Sceptile table.
 
 // Extra forms - Grand Colosseum
 
-//
-// SPECIES_TYPHLOSION_GROUND is defined in the already existing Typhlosion table.
-//
+//// SPECIES_TYPHLOSION_GROUND is defined in the already existing Typhlosion table.
+
+//// SPECIES_AMPHAROS_DRAGON is defined in the already existing Ampharos table.
 
 #if P_FAMILY_PLUSLE
 static const u16 sPlusleFormSpeciesIdTable[] = {
@@ -2497,9 +2496,9 @@ static const u16 sChikoritaFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-//
-// SPECIES_MEGANIUM_AMOGUS is defined in the already existing Meganium table.
-//
+
+//// SPECIES_MEGANIUM_AMOGUS is defined in the already existing Meganium table.
+
 #endif //P_FAMILY_CHIKORITA
 
 #if P_FAMILY_CHINCHOU
@@ -2522,9 +2521,7 @@ static const u16 sTogeticFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_TOGEPI
 
-//
-// SPECIES_AMPHAROS_AMOGUS is defined in the already existing Ampharos table.
-//
+//// SPECIES_AMPHAROS_AMOGUS is defined in the already existing Ampharos table.
 
 #if P_FAMILY_SUDOWOODO
 static const u16 sSudowoodoFormSpeciesIdTable[] = {
@@ -2536,13 +2533,9 @@ static const u16 sSudowoodoFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_SUDOWOODO
 
-//
-// SPECIES_SKARMORY_AMOGUS is defined in the already existing Skarmory table.
-//
+//// SPECIES_SKARMORY_AMOGUS is defined in the already existing Skarmory table.
 
-//
-// SPECIES_SCEPTILE_AMOGUS is defined in the already existing Sceptile table.
-//
+//// SPECIES_SCEPTILE_AMOGUS is defined in the already existing Sceptile table.
 
 #if P_FAMILY_NINCADA
 static const u16 sShedinjaFormSpeciesIdTable[] = {
@@ -2554,13 +2547,9 @@ static const u16 sShedinjaFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_NINCADA
 
-//
-// SPECIES_SHARPEDO_AMOGUS is defined in the already existing Sharpedo table.
-//
+//// SPECIES_SHARPEDO_AMOGUS is defined in the already existing Sharpedo table.
 
-//
-// SPECIES_CAMERUPT_AMOGUS is defined in the already existing Camerupt table.
-//
+//// SPECIES_CAMERUPT_AMOGUS is defined in the already existing Camerupt table.
 
 #if P_FAMILY_RELICANTH
 static const u16 sRelicanthFormSpeciesIdTable[] = {

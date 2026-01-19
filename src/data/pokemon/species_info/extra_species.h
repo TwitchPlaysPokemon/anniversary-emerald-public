@@ -5,6 +5,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 
 // XG
 
+#if P_FAMILY_TREECKO
     [SPECIES_SCEPTILE_DRAGON] =
     {
         .baseHP        = 70,
@@ -77,9 +78,8 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .levelUpLearnset = sSceptileLevelUpLearnset,
         .teachableLearnset = sSceptileTeachableLearnset,
         .formSpeciesIdTable = sSceptileFormSpeciesIdTable,
-        .formChangeTable = sSceptileDragonFormChangeTable,
     },
-
+#endif //P_FAMILY_TREECKO
 
 // Vega
 
@@ -151,7 +151,6 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .levelUpLearnset = sMachuLevelUpLearnset,
         .teachableLearnset = sMachuTeachableLearnset,
     },
-	
 #endif //P_FAMILY_PIKACHU
 
 #if P_FAMILY_PSYCOLT
@@ -220,7 +219,6 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .levelUpLearnset = sKinegasusLevelUpLearnset,
         .teachableLearnset = sKinegasusTeachableLearnset,
     },
-	
 #endif //P_FAMILY_PSYCOLT
 
 #if P_FAMILY_SNALO
@@ -292,7 +290,6 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .levelUpLearnset = sSnaloLevelUpLearnset,
         .teachableLearnset = sSnaloTeachableLearnset,
     },
-	
 #endif //P_FAMILY_SNALO
 
 #if P_FAMILY_GRINDON
@@ -362,7 +359,6 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .levelUpLearnset = sScimitoothLevelUpLearnset,
         .teachableLearnset = sScimitoothTeachableLearnset,
     },
-	
 #endif //P_FAMILY_GRINDON
 
 // Grand Colosseum
@@ -436,6 +432,86 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .formSpeciesIdTable = sTyphlosionFormSpeciesIdTable,
     },
 #endif //P_FAMILY_CYNDAQUIL
+
+#if P_FAMILY_MAREEP
+#define AMPHAROS_DEFENSE (P_UPDATED_STATS >= GEN_6 ? 85 : 75)
+    [SPECIES_AMPHAROS_DRAGON] =
+    {
+        .baseHP        = 90,
+        .baseAttack    = 75,
+        .baseDefense   = AMPHAROS_DEFENSE,
+        .baseSpeed     = 55,
+        .baseSpAttack  = 115,
+        .baseSpDefense = 90,
+        .types = MON_TYPES(TYPE_ELECTRIC, TYPE_DRAGON),
+        .catchRate = 45,
+    #if P_UPDATED_EXP_YIELDS >= GEN_8
+        .expYield = 255,
+    #elif P_UPDATED_EXP_YIELDS >= GEN_7
+        .expYield = 230,
+    #elif P_UPDATED_EXP_YIELDS >= GEN_5
+        .expYield = 225,
+    #else
+        .expYield = 194,
+    #endif
+        .evYield_SpAttack = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_FIELD),
+        .abilities = { ABILITY_PLUS, ABILITY_NONE, ABILITY_PLUS },
+        .bodyColor = BODY_COLOR_YELLOW,
+        .speciesName = _("Ampharos"),
+        .cryId = CRY_AMPHAROS,
+        .natDexNum = NATIONAL_DEX_AMPHAROS,
+        .categoryName = _("Light"),
+        .height = 14,
+        .weight = 615,
+        .description = COMPOUND_STRING(
+            "It gives off so much light that it can be\n"
+            "seen even from space. People in the old\n"
+            "days used its light to send signals back\n"
+            "and forth with others far away."),
+        .pokemonScale = 256,
+        .pokemonOffset = 4,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Ampharos,
+        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 56) : MON_COORDS_SIZE(56, 64),
+        .frontPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 5 : 2,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 50),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_FLASH_YELLOW,
+        .frontAnimDelay = 10,
+        .backPic = gMonBackPic_Ampharos,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(64, 64) : MON_COORDS_SIZE(56, 64),
+        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 1 : 3,
+        .backAnimId = BACK_ANIM_SHAKE_FLASH_YELLOW,
+        .palette = gMonPalette_Ampharos,
+        .shinyPalette = gMonShinyPalette_Ampharos,
+        .iconSprite = gMonIcon_Ampharos,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(3, 11, SHADOW_SIZE_M)
+        FOOTPRINT(Ampharos)
+        OVERWORLD(
+            sPicTable_Ampharos,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Ampharos,
+            gShinyOverworldPalette_Ampharos
+        )
+        .levelUpLearnset = sAmpharosLevelUpLearnset,
+        .teachableLearnset = sAmpharosTeachableLearnset,
+        .formSpeciesIdTable = sAmpharosFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_MAREEP
 
 #if P_FAMILY_PLUSLE
     [SPECIES_PLUSLE_FAIRY] =
@@ -583,7 +659,6 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .teachableLearnset = sMagmarTeachableLearnset,
         .formSpeciesIdTable = sMagmarFormSpeciesIdTable,
     },
-
 #endif //P_FAMILY_MAGMAR
 
 #if P_FAMILY_CHIKORITA
@@ -724,7 +799,6 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .teachableLearnset = sMeganiumTeachableLearnset,
         .formSpeciesIdTable = sMeganiumFormSpeciesIdTable,
     },
-
 #endif //P_FAMILY_CHIKORITA
 
 #if P_FAMILY_CHINCHOU
