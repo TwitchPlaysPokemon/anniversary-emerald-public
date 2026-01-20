@@ -2498,6 +2498,16 @@ static const u16 sSerperiorFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_SNIVY
 
+#if P_FAMILY_VANILLITE
+static const u16 sVanilluxeFormSpeciesIdTable[] = {
+    SPECIES_VANILLUXE,
+#if P_EXTRA_FORMS
+    SPECIES_VANILLUXE_FAIRY,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_VANILLITE
+
 // Extra forms - PokéSus
 
 #if P_FAMILY_MAGMAR

@@ -675,7 +675,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 #endif //P_FAMILY_VOLBEAT_ILLUMISE
 
 #if P_FAMILY_SNIVY
-   [SPECIES_SERPERIOR_DRAGON] =
+   [SPECIES_SERPERIOR_DRAGON] = // Moveset is not accurate
     {
         .baseHP        = 80,
         .baseAttack    = 75,
@@ -745,6 +745,81 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .formSpeciesIdTable = sSerperiorFormSpeciesIdTable,
     },
 #endif //P_FAMILY_SNIVY
+
+#if P_FAMILY_VANILLITE
+    [SPECIES_VANILLUXE_FAIRY] = // Moveset is not accurate
+    {
+        .baseHP        = 71,
+        .baseAttack    = 95,
+        .baseDefense   = 85,
+        .baseSpeed     = 79,
+        .baseSpAttack  = 110,
+        .baseSpDefense = 95,
+        .types = MON_TYPES(TYPE_ICE, TYPE_FAIRY),
+        .catchRate = 45,
+        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_8) ? 268 : 241,
+        .evYield_SpAttack = 3,
+        .itemCommon = ITEM_NEVER_MELT_ICE,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
+    #if P_UPDATED_ABILITIES >= GEN_7
+        .abilities = { ABILITY_SNOW_WARNING, ABILITY_ICE_BODY, ABILITY_WEAK_ARMOR },
+    #else
+        .abilities = { ABILITY_ICE_BODY, ABILITY_NONE, ABILITY_WEAK_ARMOR },
+    #endif
+        .bodyColor = BODY_COLOR_WHITE,
+        .speciesName = _("Vanilluxe"),
+        .cryId = CRY_VANILLUXE,
+        .natDexNum = NATIONAL_DEX_VANILLUXE,
+        .categoryName = _("Snowstorm"),
+        .height = 13,
+        .weight = 575,
+        .description = COMPOUND_STRING(
+            "Each of its two heads has a brain, and\n"
+            "when they are in agreement, it attacks\n"
+            "its enemies by exhaling a violent blizzard.\n"
+            "It makes snow clouds inside its body."),
+        .pokemonScale = 272,
+        .pokemonOffset = 3,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Vanilluxe,
+        .frontPicSize = MON_COORDS_SIZE(56, 56),
+        .frontPicYOffset = 4,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 12),
+            ANIMCMD_FRAME(1, 45),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_GROW_VIBRATE,
+        .backPic = gMonBackPic_Vanilluxe,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 6,
+        .backAnimId = BACK_ANIM_H_SHAKE,
+        .palette = gMonPalette_Vanilluxe,
+        .shinyPalette = gMonShinyPalette_Vanilluxe,
+        .iconSprite = gMonIcon_Vanilluxe,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-2, 10, SHADOW_SIZE_M)
+        FOOTPRINT(Vanilluxe)
+        OVERWORLD(
+            sPicTable_Vanilluxe,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Vanilluxe,
+            gShinyOverworldPalette_Vanilluxe
+        )
+        .levelUpLearnset = sVanilluxeLevelUpLearnset,
+        .teachableLearnset = sVanilluxeTeachableLearnset,
+        .formSpeciesIdTable = sVanilluxeFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_VANILLITE
 
 // PokéSus
 
