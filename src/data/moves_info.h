@@ -22927,6 +22927,30 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_SheerCold,
     },
 	
+    [MOVE_BOLT_BLITZ] =
+    {
+        .name = COMPOUND_STRING("Bolt Blitz"),
+        .description = COMPOUND_STRING(
+            "A high-voltage burst that\n"
+            "also hurts the user."),
+        .effect = EFFECT_RECOIL,
+        .power = 120,
+        .type = TYPE_ELECTRIC,
+        .accuracy = 100,
+        .pp = 15,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .argument = { .recoilPercentage = 25 },
+        .makesContact = TRUE,
+        .contestEffect = CONTEST_EFFECT_USER_MORE_EASILY_STARTLED,
+        .contestCategory = CONTEST_CATEGORY_COOL,
+        .contestComboStarterId = COMBO_STARTER_CHARGE,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_VoltTackle,
+    },
+
+	
     [MOVE_CUT_STEEL] =
     {
         .name = COMPOUND_STRING("Cut"),
