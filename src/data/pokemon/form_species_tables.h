@@ -2476,6 +2476,18 @@ static const u16 sPlusleFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_PLUSLE
 
+// Extra forms - Volt White 2 Redux
+
+#if P_FAMILY_VOLBEAT_ILLUMISE
+static const u16 sVolbeatFormSpeciesIdTable[] = {
+    SPECIES_VOLBEAT,
+#if P_EXTRA_FORMS
+    SPECIES_VOLBEAT_ELECTRIC,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_VOLBEAT_ILLUMISE
+
 // Extra forms - PokéSus
 
 #if P_FAMILY_MAGMAR

@@ -6,7 +6,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 // XG
 
 #if P_FAMILY_TREECKO
-    [SPECIES_SCEPTILE_DRAGON] =
+    [SPECIES_SCEPTILE_DRAGON] = // Moveset and stats are not accurate
     {
         .baseHP        = 70,
         .baseAttack    = 85,
@@ -364,7 +364,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 // Grand Colosseum
 
 #if P_FAMILY_CYNDAQUIL
-    [SPECIES_TYPHLOSION_GROUND] =
+    [SPECIES_TYPHLOSION_GROUND] = // Moveset and stats are not accurate
     {
         .baseHP        = 78,
         .baseAttack    = 84,
@@ -435,7 +435,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 
 #if P_FAMILY_MAREEP
 #define AMPHAROS_DEFENSE (P_UPDATED_STATS >= GEN_6 ? 85 : 75)
-    [SPECIES_AMPHAROS_DRAGON] =
+    [SPECIES_AMPHAROS_DRAGON] = // Moveset and stats are not accurate
     {
         .baseHP        = 90,
         .baseAttack    = 75,
@@ -514,7 +514,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 #endif //P_FAMILY_MAREEP
 
 #if P_FAMILY_PLUSLE
-    [SPECIES_PLUSLE_FAIRY] =
+    [SPECIES_PLUSLE_FAIRY] = // Moveset and stats are not accurate
     {
         .baseHP        = 60,
         .baseAttack    = 50,
@@ -590,6 +590,90 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .formSpeciesIdTable = sPlusleFormSpeciesIdTable,
     },
 #endif //P_FAMILY_PLUSLE
+
+// Volt White 2 Redux
+
+#if P_FAMILY_VOLBEAT_ILLUMISE
+    [SPECIES_VOLBEAT_ELECTRIC] = // Moveset is not accurate
+    {
+        .baseHP        = 65,
+        .baseAttack    = 33,
+        .baseDefense   = 65,
+        .baseSpeed     = 100,
+        .baseSpAttack  = 107,
+        .baseSpDefense = 85,
+        .types = MON_TYPES(TYPE_BUG, TYPE_ELECTRIC),
+        .catchRate = 150,
+    #if P_UPDATED_EXP_YIELDS >= GEN_7
+        .expYield = 151,
+    #elif P_UPDATED_EXP_YIELDS >= GEN_5
+        .expYield = 140,
+    #else
+        .expYield = 146,
+    #endif
+        .evYield_Speed = 1,
+        .itemRare = ITEM_BRIGHT_POWDER,
+        .genderRatio = MON_MALE,
+        .eggCycles = 15,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_ERRATIC,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG, EGG_GROUP_HUMAN_LIKE),
+        .abilities = { ABILITY_PRANKSTER, ABILITY_TINTED_LENS, ABILITY_ILLUMINATE },
+        .bodyColor = BODY_COLOR_GRAY,
+        .speciesName = _("Volbeat"),
+        .cryId = CRY_VOLBEAT,
+        .natDexNum = NATIONAL_DEX_VOLBEAT,
+        .categoryName = _("Firefly"),
+        .height = 7,
+        .weight = 177,
+        .description = COMPOUND_STRING(
+            "With their taillights lit, Volbeat fly in\n"
+            "a swarm, drawing geometric designs in the\n"
+            "night sky. They move their nests if their\n"
+            "pond water becomes dirty."),
+        .pokemonScale = 442,
+        .pokemonOffset = 16,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Volbeat,
+        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(48, 48) : MON_COORDS_SIZE(48, 56),
+        .frontPicYOffset = 8,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 11),
+            ANIMCMD_FRAME(1, 11),
+            ANIMCMD_FRAME(0, 11),
+            ANIMCMD_FRAME(1, 11),
+            ANIMCMD_FRAME(0, 11),
+            ANIMCMD_FRAME(1, 11),
+            ANIMCMD_FRAME(0, 5),
+        ),
+        .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_Volbeat,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 48) : MON_COORDS_SIZE(48, 64),
+        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 8 : 3,
+        .backAnimId = BACK_ANIM_CONVEX_DOUBLE_ARC,
+        .palette = gMonPalette_Volbeat,
+        .shinyPalette = gMonShinyPalette_Volbeat,
+        .iconSprite = gMonIcon_Volbeat,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
+        SHADOW(0, 5, SHADOW_SIZE_S)
+        FOOTPRINT(Volbeat)
+        OVERWORLD(
+            sPicTable_Volbeat,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+            gOverworldPalette_Volbeat,
+            gShinyOverworldPalette_Volbeat
+        )
+        .levelUpLearnset = sVolbeatLevelUpLearnset,
+        .teachableLearnset = sVolbeatTeachableLearnset,
+        .eggMoveLearnset = sVolbeatEggMoveLearnset,
+        .formSpeciesIdTable = sVolbeatFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_VOLBEAT_ILLUMISE
 
 // PokéSus
 
