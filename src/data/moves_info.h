@@ -22909,7 +22909,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Cut"),
         .description = COMPOUND_STRING(
-            "Cuts the foe with sharp limbs.\n"
+            "Cuts a foe with sharp limbs.\n"
             "High critical-hit ratio."),
         .effect = EFFECT_HIT,
         .power = 60,
@@ -22928,8 +22928,30 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboMoves = {COMBO_STARTER_SWORDS_DANCE},
         .battleAnimScript = gBattleAnimMove_Cut,
     },
-
 	
+    [MOVE_CUT_BUG] =
+    {
+        .name = COMPOUND_STRING("Cut"),
+        .description = COMPOUND_STRING(
+            "Attacks the foe with sharp\n"
+            "blades or claws."),
+        .effect = EFFECT_HIT,
+        .power = 65,
+        .type = TYPE_BUG,
+        .accuracy = 100,
+        .pp = 30,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .makesContact = TRUE,
+        .slicingMove = TRUE,
+        .contestEffect = C_UPDATED_MOVE_EFFECTS >= GEN_6 ? CONTEST_EFFECT_HIGHLY_APPEALING : CONTEST_EFFECT_BADLY_STARTLE_MONS_WITH_GOOD_APPEALS,
+        .contestCategory = CONTEST_CATEGORY_COOL,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {COMBO_STARTER_SWORDS_DANCE},
+        .battleAnimScript = gBattleAnimMove_Cut,
+    },
+
     [MOVE_PALEOBREATH] =
     {
         .name = COMPOUND_STRING("Paleobreath"),
