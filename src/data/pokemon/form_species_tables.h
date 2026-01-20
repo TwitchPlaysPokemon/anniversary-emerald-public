@@ -2488,6 +2488,16 @@ static const u16 sVolbeatFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_VOLBEAT_ILLUMISE
 
+#if P_FAMILY_SNIVY
+static const u16 sSerperiorFormSpeciesIdTable[] = {
+    SPECIES_SERPERIOR,
+#if P_EXTRA_FORMS
+    SPECIES_SERPERIOR_DRAGON,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_SNIVY
+
 // Extra forms - PokéSus
 
 #if P_FAMILY_MAGMAR
