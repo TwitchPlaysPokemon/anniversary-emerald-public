@@ -364,13 +364,13 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 // Grand Colosseum
 
 #if P_FAMILY_CYNDAQUIL
-    [SPECIES_TYPHLOSION_GROUND] = // Moveset and stats are not accurate
+    [SPECIES_TYPHLOSION_GROUND] = // Moveset is not accurate
     {
         .baseHP        = 78,
-        .baseAttack    = 84,
+        .baseAttack    = 80,
         .baseDefense   = 78,
         .baseSpeed     = 100,
-        .baseSpAttack  = 109,
+        .baseSpAttack  = 113,
         .baseSpDefense = 85,
         .types = MON_TYPES(TYPE_FIRE, TYPE_GROUND),
         .catchRate = 45,
@@ -434,14 +434,13 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 #endif //P_FAMILY_CYNDAQUIL
 
 #if P_FAMILY_MAREEP
-#define AMPHAROS_DEFENSE (P_UPDATED_STATS >= GEN_6 ? 85 : 75)
-    [SPECIES_AMPHAROS_DRAGON] = // Moveset and stats are not accurate
+    [SPECIES_AMPHAROS_DRAGON] = // Moveset is not accurate
     {
         .baseHP        = 90,
         .baseAttack    = 75,
-        .baseDefense   = AMPHAROS_DEFENSE,
+        .baseDefense   = 75,
         .baseSpeed     = 55,
-        .baseSpAttack  = 115,
+        .baseSpAttack  = 135,
         .baseSpDefense = 90,
         .types = MON_TYPES(TYPE_ELECTRIC, TYPE_DRAGON),
         .catchRate = 45,
@@ -460,7 +459,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_FIELD),
-        .abilities = { ABILITY_PLUS, ABILITY_NONE, ABILITY_PLUS },
+        .abilities = { ABILITY_STATIC, ABILITY_MINUS, ABILITY_PLUS },
         .bodyColor = BODY_COLOR_YELLOW,
         .speciesName = _("Ampharos"),
         .cryId = CRY_AMPHAROS,
@@ -514,13 +513,13 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 #endif //P_FAMILY_MAREEP
 
 #if P_FAMILY_PLUSLE
-    [SPECIES_PLUSLE_FAIRY] = // Moveset and stats are not accurate
+    [SPECIES_PLUSLE_FAIRY] = // Moveset is not accurate
     {
         .baseHP        = 60,
-        .baseAttack    = 50,
-        .baseDefense   = 40,
-        .baseSpeed     = 95,
-        .baseSpAttack  = 85,
+        .baseAttack    = 40,
+        .baseDefense   = 50,
+        .baseSpeed     = 115,
+        .baseSpAttack  = 100,
         .baseSpDefense = 75,
         .types = MON_TYPES(TYPE_ELECTRIC, TYPE_FAIRY),
         .catchRate = 200,
