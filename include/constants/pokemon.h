@@ -26,6 +26,7 @@ enum __attribute__((packed)) Type
     TYPE_FAIRY = 19,
     TYPE_STELLAR = 20,
     TYPE_SOUND = 21,
+    TYPE_TRI = 22,
     NUMBER_OF_MON_TYPES
 };
 

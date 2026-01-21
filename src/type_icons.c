@@ -178,6 +178,7 @@ const union AnimCmd *const sSpriteAnimTable_TypeIcons[] =
     [TYPE_FAIRY] =      sSpriteAnim_TypeIcon_Fairy,
     [TYPE_STELLAR] =    sSpriteAnim_TypeIcon_Mystery,
     [TYPE_SOUND] =      sSpriteAnim_TypeIcon_Mystery,
+    [TYPE_TRI] =        sSpriteAnim_TypeIcon_Mystery,
 };
 
 const struct SpritePalette sTypeIconPal1 =
