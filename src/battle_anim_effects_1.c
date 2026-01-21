@@ -7618,3 +7618,14 @@ const struct SpriteTemplate gSwiftFlameSpriteTemplate =
     .affineAnims = gSwiftStarAffineAnimTable,
     .callback = AnimTranslateLinearSingleSineWave,
 };
+
+const struct SpriteTemplate gSwiftCloudSpriteTemplate =
+{
+    .tileTag = ANIM_TAG_PINK_CLOUD,
+    .paletteTag = ANIM_TAG_PINK_CLOUD,
+    .oam = &gOamData_AffineNormal_ObjNormal_32x32,
+    .anims = gDummySpriteAnimTable,
+    .images = NULL,
+    .affineAnims = gSwiftStarAffineAnimTable,
+    .callback = AnimTranslateLinearSingleSineWave,
+};

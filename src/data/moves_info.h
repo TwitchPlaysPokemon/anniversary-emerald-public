@@ -23003,6 +23003,28 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_Cut,
     },
 	
+    [MOVE_DAZZLE_DUST] =
+    {
+        .name = COMPOUND_STRING("Dazzle Dust"),
+        .description = COMPOUND_STRING(
+            "Attacks with mystic dust\n"
+            "that cuts half the foe's HP."),
+        .effect = EFFECT_FIXED_PERCENT_DAMAGE,
+        .power = 1,
+        .type = TYPE_FAIRY,
+        .accuracy = 95,
+        .pp = 10,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .argument = { .damagePercentage = 50 },
+        .contestEffect = CONTEST_EFFECT_STARTLE_PREV_MON,
+        .contestCategory = CONTEST_CATEGORY_CUTE,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_DazzleDust,
+    },
+	
     [MOVE_CUT_BUG] =
     {
         .name = COMPOUND_STRING("Cut"),
