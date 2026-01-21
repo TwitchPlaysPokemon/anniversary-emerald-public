@@ -1010,6 +1010,7 @@ extern const u8 gBattleAnimGeneral_PowerConstruct[];
 extern const u8 gBattleAnimMove_PowerBallad[];
 extern const u8 gBattleAnimMove_FlameOfRage[];
 extern const u8 gBattleAnimMove_ShadowFlame[];
+extern const u8 gBattleAnimMove_Vigurait[];
 extern const u8 gBattleAnimMove_Paleobreath[];
 
 // special animations
