@@ -2420,6 +2420,14 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .breakable = TRUE,
     },
 	
+    [ABILITY_LEVIN_SKIN] =
+    {
+        .name = _("Levin Skin"),
+        .description = COMPOUND_STRING("Saps Electric moves."),
+        .aiRating = 6,
+        .breakable = TRUE,
+    },
+	
     [ABILITY_NEFARIOUS] =
     {
         .name = _("Nefarious"),
