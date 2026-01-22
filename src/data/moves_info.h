@@ -22823,6 +22823,36 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_PowerBallad,
     },
 	
+    [MOVE_TRI_ATTACK_TRI] =
+    {
+        .name = COMPOUND_STRING("Tri Attack"),
+        .description = COMPOUND_STRING(
+            "Fires three types of beams.\n"
+        #if B_USE_FROSTBITE == TRUE
+            "May burn/para/frostbite."),
+        #else
+            "May burn/paralyze/freeze."),
+        #endif
+        .effect = EFFECT_HIT,
+        .power = 80,
+        .type = TYPE_TRI,
+        .accuracy = 100,
+        .pp = 10,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_TRI_ATTACK,
+            .chance = 20,
+        }),
+        .contestEffect = C_UPDATED_MOVE_EFFECTS >= GEN_6 ? CONTEST_EFFECT_QUALITY_DEPENDS_ON_TIMING : CONTEST_EFFECT_STARTLE_PREV_MONS,
+        .contestCategory = CONTEST_CATEGORY_BEAUTY,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {COMBO_STARTER_LOCK_ON},
+        .battleAnimScript = gBattleAnimMove_TriAttack,
+        .validApprenticeMove = TRUE,
+    },
+	
     [MOVE_DOUBLE_SLAP_FAIRY] =
     {
         .name = COMPOUND_STRING("Double Slap"),
