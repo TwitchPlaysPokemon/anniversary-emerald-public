@@ -2432,6 +2432,14 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .aiRating = 5,
     },
 	
+    [ABILITY_RESOLUTE] =
+    {
+        .name = _("Resolute"),
+        .description = COMPOUND_STRING("Can never be OHKO'd."),
+        .aiRating = 6,
+        .breakable = TRUE,
+    },
+	
     [ABILITY_TENACIOUS] =
     {
         .name = _("Tenacious"),
