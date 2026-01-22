@@ -2410,6 +2410,8 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .cantBeTraced = TRUE,
     },
 	
+	// Extra
+	
     [ABILITY_EARTH_RISE] =
     {
         .name = _("Earth Rise"),
@@ -2418,6 +2420,13 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .breakable = TRUE,
     },
 	
+    [ABILITY_NEFARIOUS] =
+    {
+        .name = _("Nefarious"),
+        .description = COMPOUND_STRING("Ups status moves priority."),
+        .aiRating = 8,
+    },
+
     [ABILITY_AIR_CONTROL] =
     {
         .name = _("Air Control"),
