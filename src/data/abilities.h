@@ -2424,5 +2424,13 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .description = COMPOUND_STRING("Converts Normal to Flying."),
         .aiRating = 8,
     },
+	
+    [ABILITY_TENACIOUS] =
+    {
+        .name = _("Tenacious"),
+        .description = COMPOUND_STRING("Ups Defense."),
+        .aiRating = 7,
+        .breakable = TRUE,
+    },
 
 };

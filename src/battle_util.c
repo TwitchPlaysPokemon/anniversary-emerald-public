@@ -7955,10 +7955,13 @@ static inline u32 CalcDefenseStat(struct DamageContext *ctx)
         }
         break;
     case ABILITY_FUR_COAT:
+    case ABILITY_TENACIOUS:
         if (usesDefStat)
         {
             modifier = uq4_12_multiply_half_down(modifier, UQ_4_12(2.0));
-            if (ctx->updateFlags)
+            if (ctx->updateFlags && ctx->abilityDef == ABILITY_FUR_COAT)
+                RecordAbilityBattle(battlerDef, ABILITY_FUR_COAT);
+			else if (ctx->updateFlags && ctx->abilityDef == ABILITY_TENACIOUS)
                 RecordAbilityBattle(battlerDef, ABILITY_FUR_COAT);
         }
         break;
