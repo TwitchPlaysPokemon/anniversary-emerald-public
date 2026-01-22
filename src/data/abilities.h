@@ -2425,6 +2425,13 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .aiRating = 8,
     },
 	
+    [ABILITY_LITHE] =
+    {
+        .name = _("Quick Feet"),
+        .description = COMPOUND_STRING("Ups Speed if suffering."),
+        .aiRating = 5,
+    },
+	
     [ABILITY_TENACIOUS] =
     {
         .name = _("Tenacious"),

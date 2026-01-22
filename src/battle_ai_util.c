@@ -3542,6 +3542,7 @@ static inline bool32 DoesBattlerBenefitFromAllVolatileStatus(u32 battler, enum A
     if (ability == ABILITY_MARVEL_SCALE
      || ability == ABILITY_QUICK_FEET
      || ability == ABILITY_MAGIC_GUARD
+     || ability == ABILITY_LITHE
      || (ability == ABILITY_GUTS && HasMoveWithCategory(battler, DAMAGE_CATEGORY_PHYSICAL))
      || HasMoveWithEffect(battler, EFFECT_FACADE)
      || HasMoveWithEffect(battler, EFFECT_PSYCHO_SHIFT))
