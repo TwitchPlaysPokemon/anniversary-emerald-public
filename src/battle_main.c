@@ -5850,6 +5850,7 @@ enum Type TrySetAteType(u32 move, u32 battlerAtk, enum Ability attackerAbility)
         ateType = TYPE_ICE;
         break;
     case ABILITY_AERILATE:
+    case ABILITY_AIR_CONTROL:
         ateType = TYPE_FLYING;
         break;
     case ABILITY_GALVANIZE:

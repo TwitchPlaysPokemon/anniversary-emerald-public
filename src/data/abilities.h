@@ -2417,5 +2417,12 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .aiRating = 7,
         .breakable = TRUE,
     },
+	
+    [ABILITY_AIR_CONTROL] =
+    {
+        .name = _("Air Control"),
+        .description = COMPOUND_STRING("Converts Normal to Flying."),
+        .aiRating = 8,
+    },
 
 };
