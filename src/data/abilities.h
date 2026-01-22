@@ -2409,4 +2409,13 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .cantBeSwapped = TRUE,
         .cantBeTraced = TRUE,
     },
+	
+    [ABILITY_EARTH_RISE] =
+    {
+        .name = _("Earth Rise"),
+        .description = COMPOUND_STRING("Raises above water."),
+        .aiRating = 7,
+        .breakable = TRUE,
+    },
+
 };

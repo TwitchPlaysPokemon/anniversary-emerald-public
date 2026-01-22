@@ -8746,6 +8746,19 @@ static inline uq4_12_t CalcTypeEffectivenessMultiplierInternal(struct DamageCont
     {
         modifier = UQ_4_12(0.0);
     }
+	
+    else if (ctx->moveType == TYPE_WATER && ctx->abilityDef == ABILITY_EARTH_RISE)
+    {
+        modifier = UQ_4_12(0.0);
+        if (ctx->updateFlags && ctx->abilityDef == ABILITY_EARTH_RISE)
+        {
+            gBattleStruct->moveResultFlags[ctx->battlerDef] |= (MOVE_RESULT_MISSED | MOVE_RESULT_DOESNT_AFFECT_FOE);
+            gLastUsedAbility = ABILITY_EARTH_RISE;
+            gLastLandedMoves[ctx->battlerDef] = 0;
+            gBattleStruct->missStringId[ctx->battlerDef] = B_MSG_WATER_MISS;
+            RecordAbilityBattle(ctx->battlerDef, ABILITY_EARTH_RISE);
+        }
+    }
 
     // Thousand Arrows ignores type modifiers for flying mons
     if (MoveIgnoresTypeIfFlyingAndUngrounded(ctx->move)
