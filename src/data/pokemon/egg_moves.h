@@ -6311,6 +6311,31 @@ static const u16 sFrigibaxEggMoveLearnset[] = {
 
 // Extra
 
+#if P_FAMILY_SNALO
+static const u16 sSnaloEggMoveLearnset[] = {
+      MOVE_ATTRACT,
+      MOVE_BLIZZARD,
+      MOVE_CROSS_POISON,
+      MOVE_ENCORE,
+      MOVE_GRASS_KNOT,
+      MOVE_GRASS_WHISTLE,
+      MOVE_GROWTH,
+      MOVE_ICE_BEAM,
+      MOVE_INGRAIN,
+      MOVE_LIGHT_SCREEN,
+      MOVE_MAGIC_COAT,
+      MOVE_MAGICAL_LEAF,
+      MOVE_MIRROR_COAT,
+      MOVE_NATURE_POWER,
+      MOVE_RAIN_DANCE,
+      MOVE_REFLECT,
+      MOVE_SAFEGUARD,
+      MOVE_SUNNY_DAY,
+      MOVE_VINE_WHIP,
+      MOVE_WATER_SPORT
+};
+#endif //P_FAMILY_SNALO
+
 #if P_FAMILY_DUNSPARCE
 static const u16 sDunsparceHoennEggMoveLearnset[] = {
     MOVE_SLEEP_TALK,

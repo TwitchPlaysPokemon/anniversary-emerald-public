@@ -289,6 +289,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         )*/
         .levelUpLearnset = sSnaloLevelUpLearnset,
         .teachableLearnset = sSnaloTeachableLearnset,
+        .eggMoveLearnset = sSnaloEggMoveLearnset,
     },
 #endif //P_FAMILY_SNALO
 
