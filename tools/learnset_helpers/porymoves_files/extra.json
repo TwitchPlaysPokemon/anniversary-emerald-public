@@ -543,5 +543,104 @@
       "MOVE_SLEEP_TALK",
       "MOVE_COSMIC_POWER"
 	  ]
+  },
+  "DRASPARATH": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_WRAP"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_GUST"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_YAWN"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_SPARK"
+      },
+      {
+        "Level": "6",
+        "Move": "MOVE_SCREECH"
+      },
+      {
+        "Level": "9",
+        "Move": "MOVE_WHIRLWIND"
+      },
+      {
+        "Level": "14",
+        "Move": "MOVE_TWISTER"
+      },
+      {
+        "Level": "17",
+        "Move": "MOVE_BODY_SLAM"
+      },
+      {
+        "Level": "23",
+        "Move": "MOVE_ROOST"
+      },
+      {
+        "Level": "26",
+        "Move": "MOVE_THUNDER_WAVE"
+      },
+      {
+        "Level": "31",
+        "Move": "MOVE_U_TURN"
+      },
+      {
+        "Level": "40",
+        "Move": "MOVE_DRAGON_PULSE"
+      },
+      {
+        "Level": "40",
+        "Move": "MOVE_ANCIENT_POWER"
+      },
+      {
+        "Level": "40",
+        "Move": "MOVE_THUNDER"
+      },
+      {
+        "Level": "44",
+        "Move": "MOVE_TRI_ATTACK"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+      "MOVE_ROAR",
+      "MOVE_TOXIC",
+      "MOVE_HIDDEN_POWER",
+      "MOVE_SUNNY_DAY",
+      "MOVE_HYPER_BEAM",
+      "MOVE_PROTECT",
+      "MOVE_SOLAR_BEAM",
+      "MOVE_IRON_TAIL",
+      "MOVE_THUNDERBOLT",
+      "MOVE_THUNDER",
+      "MOVE_RETURN",
+      "MOVE_DIG",
+      "MOVE_SHADOW_BALL",
+      "MOVE_SHOCK_WAVE",
+      "MOVE_FLAMETHROWER",
+      "MOVE_FIRE_BLAST",
+      "MOVE_GIGA_IMPACT",
+      "MOVE_FACADE",
+      "MOVE_SECRET_POWER",
+      "MOVE_REST",
+      "MOVE_ATTRACT",
+      "MOVE_FLY",
+      "MOVE_STRENGTH",
+      "MOVE_FLASH",
+      "MOVE_ROCK_SMASH"
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+      "MOVE_SLEEP_TALK",
+      "MOVE_COSMIC_POWER"
+	  ]
   }
 }

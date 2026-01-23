@@ -6183,6 +6183,10 @@ Cry_Scimitooth::
 	.align 2
 Cry_DunsparceHoenn::
 	.incbin "sound/direct_sound_samples/cries/dunsparce_hoenn.bin"
+	
+	.align 2
+Cry_Drasparath::
+	.incbin "sound/direct_sound_samples/cries/drasparath.bin"
 .endif @ P_FAMILY_DUNSPARCE
 
 .endif @ P_CRIES_ENABLED

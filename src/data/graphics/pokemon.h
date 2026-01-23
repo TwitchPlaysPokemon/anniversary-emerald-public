@@ -26824,6 +26824,22 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u16 gShinyOverworldPalette_DunsparceHoenn[] = INCBIN_U16("graphics/pokemon/dunsparce/hoenn/overworld_shiny.gbapal");
 #endif //OW_PKMN_OBJECTS_SHARE_PALETTES
 #endif //OW_POKEMON_OBJECT_EVENTS
+
+    const u32 gMonFrontPic_Drasparath[] = INCBIN_U32("graphics/pokemon/drasparath/anim_front.4bpp.smol");
+    const u16 gMonPalette_Drasparath[] = INCBIN_U16("graphics/pokemon/drasparath/normal.gbapal");
+    const u32 gMonBackPic_Drasparath[] = INCBIN_U32("graphics/pokemon/drasparath/back.4bpp.smol");
+    const u16 gMonShinyPalette_Drasparath[] = INCBIN_U16("graphics/pokemon/drasparath/shiny.gbapal");
+    const u8 gMonIcon_Drasparath[] = INCBIN_U8("graphics/pokemon/drasparath/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Drasparath[] = INCBIN_U8("graphics/pokemon/drasparath/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Drasparath[] = INCBIN_COMP("graphics/pokemon/drasparath/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Drasparath[] = INCBIN_U16("graphics/pokemon/drasparath/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Drasparath[] = INCBIN_U16("graphics/pokemon/drasparath/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_DUNSPARCE
 
 // Extra Pokémon - PokéSus

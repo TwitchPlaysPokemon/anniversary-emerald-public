@@ -419,7 +419,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .iconSprite = gMonIcon_DunsparceHoenn,
         .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
-        SHADOW(2, -4, SHADOW_SIZE_M)
+        SHADOW(4, -3, SHADOW_SIZE_M)
         FOOTPRINT(DunsparceHoenn)
         /*OVERWORLD(
             sPicTable_Dunsparce,
@@ -433,8 +433,74 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .levelUpLearnset = sDunsparceHoennLevelUpLearnset,
         .teachableLearnset = sDunsparceHoennTeachableLearnset,
         .eggMoveLearnset = sDunsparceHoennEggMoveLearnset,
-        .formSpeciesIdTable = sSceptileFormSpeciesIdTable,
+        .formSpeciesIdTable = sDunsparceFormSpeciesIdTable,
         .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_DRASPARATH}),
+    },
+	
+    [SPECIES_DRASPARATH] =
+    {
+        .baseHP        = 60,
+        .baseAttack    = 90,
+        .baseDefense   = 65,
+        .baseSpeed     = 142,
+        .baseSpAttack  = 100,
+        .baseSpDefense = 65,
+        .types = MON_TYPES(TYPE_DRAGON, TYPE_ELECTRIC),
+        .catchRate = 75,
+        .expYield = 182,
+        .evYield_Speed = 2,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_FLUCTUATING,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_DRAGON),
+        .abilities = { ABILITY_AIR_CONTROL, ABILITY_CLOUD_NINE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("Drasparath"),
+        .cryId = CRY_DRASPARATH,
+        .natDexNum = NATIONAL_DEX_DRASPARATH,
+        .categoryName = _("Tempest"),
+        .height = 49,
+        .weight = 780,
+        .description = COMPOUND_STRING(
+            "Its body is dotted with holes that loose\n"
+			"intense jets of air. When agitated, it will\n"
+			"send an electrical current through its air\n"
+			"streams to create violent thunderclouds."),
+        .pokemonScale = 256,
+        .pokemonOffset = 6,
+        .trainerScale = 345,
+        .trainerOffset = 3,
+        .frontPic = gMonFrontPic_Drasparath,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 34),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_SHRINK_GROW,
+        .backPic = gMonBackPic_Drasparath,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_SHRINK_GROW,
+        .palette = gMonPalette_Drasparath,
+        .shinyPalette = gMonShinyPalette_Drasparath,
+        .iconSprite = gMonIcon_Drasparath,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 15, SHADOW_SIZE_L)
+        FOOTPRINT(Drasparath)
+        /*OVERWORLD(
+            sPicTable_Dunsparce,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_SPOT,
+            sAnimTable_Following,
+            gOverworldPalette_Dunsparce,
+            gShinyOverworldPalette_Dunsparce
+        )*/
+        .levelUpLearnset = sDrasparathLevelUpLearnset,
+        .teachableLearnset = sDrasparathTeachableLearnset,
     },
 #endif //P_FAMILY_DUNSPARCE
 

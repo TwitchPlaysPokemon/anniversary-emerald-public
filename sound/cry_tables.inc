@@ -2440,6 +2440,7 @@ gCryTable::
 
 .if P_FAMILY_DUNSPARCE == TRUE
 	cry Cry_DunsparceHoenn
+	cry Cry_Drasparath
 .endif @ P_FAMILY_DUNSPARCE
 
 .endif @ P_CRIES_ENABLED
@@ -4886,6 +4887,7 @@ gCryTable_Reverse::
 
 .if P_FAMILY_DUNSPARCE == TRUE
 	cry_reverse Cry_DunsparceHoenn
+	cry_reverse Cry_Drasparath
 .endif @ P_FAMILY_DUNSPARCE
 
 .endif @ P_CRIES_ENABLED
