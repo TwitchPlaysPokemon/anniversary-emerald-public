@@ -6308,3 +6308,13 @@ static const u16 sFrigibaxEggMoveLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_FRIGIBAX
+
+// Extra
+
+#if P_FAMILY_DUNSPARCE
+static const u16 sDunsparceHoennEggMoveLearnset[] = {
+    MOVE_SLEEP_TALK,
+    MOVE_COSMIC_POWER,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_DUNSPARCE

@@ -2429,6 +2429,7 @@ enum PokemonCry
 #endif //P_FAMILY_PECHARUNT
 
 // Extra
+
 #if P_FAMILY_PIKACHU
     CRY_MACHU,
 #endif //P_FAMILY_PIKACHU
@@ -2441,6 +2442,10 @@ enum PokemonCry
 #if P_FAMILY_GRINDON
     CRY_SCIMITOOTH,
 #endif //P_FAMILY_GRINDON
+
+#if P_FAMILY_DUNSPARCE
+    CRY_DUNSPARCE_HOENN,
+#endif //P_FAMILY_DUNSPARCE
 
     CRY_COUNT,
 

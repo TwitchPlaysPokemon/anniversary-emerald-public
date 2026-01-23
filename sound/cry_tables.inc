@@ -2438,6 +2438,10 @@ gCryTable::
 	cry Cry_Scimitooth
 .endif @ P_FAMILY_GRINDON
 
+.if P_FAMILY_DUNSPARCE == TRUE
+	cry Cry_DunsparceHoenn
+.endif @ P_FAMILY_DUNSPARCE
+
 .endif @ P_CRIES_ENABLED
 
 	.align 2
@@ -4879,5 +4883,9 @@ gCryTable_Reverse::
 .if P_FAMILY_GRINDON == TRUE
 	cry_reverse Cry_Scimitooth
 .endif @ P_FAMILY_GRINDON
+
+.if P_FAMILY_DUNSPARCE == TRUE
+	cry_reverse Cry_DunsparceHoenn
+.endif @ P_FAMILY_DUNSPARCE
 
 .endif @ P_CRIES_ENABLED

@@ -361,6 +361,83 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_GRINDON
 
+// Blazing Emerald
+
+
+#if P_FAMILY_DUNSPARCE
+    [SPECIES_DUNSPARCE_HOENN] =
+    {
+        .baseHP        = 50,
+        .baseAttack    = 70,
+        .baseDefense   = 85,
+        .baseSpeed     = 65,
+        .baseSpAttack  = 65,
+        .baseSpDefense = 80,
+        .types = MON_TYPES(TYPE_NORMAL, TYPE_ELECTRIC),
+        .catchRate = 225,
+        .expYield = 75,
+        .evYield_Defense = 1,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_FLUCTUATING,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_DRAGON),
+        .abilities = { ABILITY_LIGHTNING_ROD, ABILITY_OBLIVIOUS, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("Dunsparce"),
+        .cryId = CRY_DUNSPARCE_HOENN,
+        .natDexNum = NATIONAL_DEX_DUNSPARCE,
+        .categoryName = _("Cave Snake"),
+        .height = 14,
+        .weight = 121,
+        .description = COMPOUND_STRING(
+            "This Pokémon's eyesight is so poor\n"
+			"that it can barely see objects directly\n"
+			"in front of it. It escapes predators by\n"
+			"shocking them with its electric tail."),
+        .pokemonScale = 316,
+        .pokemonOffset = 17,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_DunsparceHoenn,
+        .frontPicSize = MON_COORDS_SIZE(48, 48),
+        .frontPicYOffset = 10,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .frontAnimDelay = 10,
+        .backPic = gMonBackPic_DunsparceHoenn,
+        .backPicSize = MON_COORDS_SIZE(56, 32),
+        .backPicYOffset = 7,
+        .backAnimId = BACK_ANIM_SHRINK_GROW_VIBRATE,
+        .palette = gMonPalette_DunsparceHoenn,
+        .shinyPalette = gMonShinyPalette_DunsparceHoenn,
+        .iconSprite = gMonIcon_DunsparceHoenn,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(2, -4, SHADOW_SIZE_M)
+        FOOTPRINT(DunsparceHoenn)
+        /*OVERWORLD(
+            sPicTable_Dunsparce,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_SPOT,
+            sAnimTable_Following,
+            gOverworldPalette_Dunsparce,
+            gShinyOverworldPalette_Dunsparce
+        )*/
+        .levelUpLearnset = sDunsparceHoennLevelUpLearnset,
+        .teachableLearnset = sDunsparceHoennTeachableLearnset,
+        .eggMoveLearnset = sDunsparceHoennEggMoveLearnset,
+        .formSpeciesIdTable = sSceptileFormSpeciesIdTable,
+        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_DRASPARATH}),
+    },
+#endif //P_FAMILY_DUNSPARCE
+
 // Grand Colosseum
 
 #if P_FAMILY_CYNDAQUIL

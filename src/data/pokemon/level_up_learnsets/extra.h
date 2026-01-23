@@ -22393,3 +22393,20 @@ static const struct LevelUpMove sScimitoothLevelUpLearnset[] = {
 };
 #endif //P_FAMILY_GRINDON
 
+#if P_FAMILY_DUNSPARCE
+static const struct LevelUpMove sDunsparceHoennLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 1, MOVE_DEFENSE_CURL),
+    LEVEL_UP_MOVE( 1, MOVE_TACKLE),
+    LEVEL_UP_MOVE( 6, MOVE_YAWN),
+    LEVEL_UP_MOVE( 9, MOVE_SPARK),
+    LEVEL_UP_MOVE( 14, MOVE_THUNDER_WAVE),
+    LEVEL_UP_MOVE( 23, MOVE_BODY_SLAM),
+    LEVEL_UP_MOVE( 28, MOVE_DIG),
+    LEVEL_UP_MOVE( 33, MOVE_THUNDERBOLT),
+    LEVEL_UP_MOVE( 37, MOVE_SCREECH),
+    LEVEL_UP_MOVE( 42, MOVE_THUNDER),
+    LEVEL_UP_MOVE( 46, MOVE_ZAP_CANNON),
+    LEVEL_UP_END
+};
+#endif //P_FAMILY_DUNSPARCE
+

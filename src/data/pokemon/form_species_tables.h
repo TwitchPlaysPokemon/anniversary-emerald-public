@@ -2460,6 +2460,18 @@ static const u16 sTerapagosFormSpeciesIdTable[] = {
 
 //// SPECIES_SCEPTILE_DRAGON is defined in the already existing Sceptile table.
 
+// Extra forms - Blazing Emerald
+
+#if P_FAMILY_DUNSPARCE
+static const u16 sDunsparceFormSpeciesIdTable[] = {
+    SPECIES_DUNSPARCE,
+#if P_EXTRA_FORMS
+    SPECIES_DUNSPARCE_HOENN,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_DUNSPARCE
+
 // Extra forms - Grand Colosseum
 
 //// SPECIES_TYPHLOSION_GROUND is defined in the already existing Typhlosion table.

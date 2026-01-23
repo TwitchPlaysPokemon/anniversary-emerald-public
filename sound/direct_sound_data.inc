@@ -6179,6 +6179,12 @@ Cry_Scimitooth::
 	.incbin "sound/direct_sound_samples/cries/scimitooth.bin"
 .endif @ P_FAMILY_GRINDON
 
+.if P_FAMILY_DUNSPARCE == TRUE
+	.align 2
+Cry_DunsparceHoenn::
+	.incbin "sound/direct_sound_samples/cries/dunsparce_hoenn.bin"
+.endif @ P_FAMILY_DUNSPARCE
+
 .endif @ P_CRIES_ENABLED
 
 	.align 2
