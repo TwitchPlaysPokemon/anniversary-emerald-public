@@ -36029,6 +36029,35 @@ static const u16 sScimitoothTeachableLearnset[] = {
 };
 #endif //P_FAMILY_GRINDON
 
+#if P_FAMILY_TENTACOOL
+static const u16 sTentacruelHoennTeachableLearnset[] = {
+    MOVE_ATTRACT,
+    MOVE_BLIZZARD,
+    MOVE_CUT,
+    MOVE_DIVE,
+    MOVE_FACADE,
+    MOVE_FLASH,
+    MOVE_HAIL,
+    MOVE_HYPER_BEAM,
+    MOVE_ICE_BEAM,
+    MOVE_LIGHT_SCREEN,
+    MOVE_PROTECT,
+    MOVE_RAIN_DANCE,
+    MOVE_REFLECT,
+    MOVE_REST,
+    MOVE_SHOCK_WAVE,
+    MOVE_SLUDGE_BOMB,
+    MOVE_SURF,
+    MOVE_THIEF,
+    MOVE_THUNDER,
+    MOVE_THUNDERBOLT,
+    MOVE_THUNDER_WAVE,
+    MOVE_TOXIC,
+    MOVE_WATERFALL,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_TENTACOOL
+
 #if P_FAMILY_DUNSPARCE
 static const u16 sDunsparceHoennTeachableLearnset[] = {
     MOVE_ATTRACT,

@@ -464,6 +464,87 @@
       "MOVE_THUNDERBOLT"
 	  ]
   },
+  "TENTACRUEL_HOENN": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_WRAP"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_SPARK"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_AQUA_JET"
+      },
+      {
+        "Level": "6",
+        "Move": "MOVE_SUPERSONIC"
+      },
+      {
+        "Level": "12",
+        "Move": "MOVE_BUBBLE_BEAM"
+      },
+      {
+        "Level": "19",
+        "Move": "MOVE_ACID"
+      },
+      {
+        "Level": "25",
+        "Move": "MOVE_THUNDER_WAVE"
+      },
+      {
+        "Level": "30",
+        "Move": "MOVE_THUNDERCLAP"
+      },
+      {
+        "Level": "38",
+        "Move": "MOVE_LIQUIDATION"
+      },
+      {
+        "Level": "55",
+        "Move": "MOVE_POISON_JAB"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+      "MOVE_SCALD",
+      "MOVE_TOXIC",
+      "MOVE_HAIL",
+      "MOVE_HIDDEN_POWER",
+      "MOVE_ICE_BEAM",
+      "MOVE_BLIZZARD",
+      "MOVE_HYPER_BEAM",
+      "MOVE_LIGHT_SCREEN",
+      "MOVE_PROTECT",
+      "MOVE_RAIN_DANCE",
+      "MOVE_ENERGY_BALL",
+      "MOVE_THUNDERBOLT",
+      "MOVE_THUNDER",
+      "MOVE_RETURN",
+      "MOVE_REFLECT",
+      "MOVE_SHOCK_WAVE",
+      "MOVE_SLUDGE_BOMB",
+      "MOVE_GIGA_IMPACT",
+      "MOVE_FACADE",
+      "MOVE_SECRET_POWER",
+      "MOVE_REST",
+      "MOVE_ATTRACT",
+      "MOVE_THIEF",
+      "MOVE_CUT",
+      "MOVE_SURF",
+      "MOVE_FLASH",
+      "MOVE_WATERFALL",
+      "MOVE_DIVE"
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+      "MOVE_SMOKESCREEN"
+	  ]
+  },
   "DUNSPARCE_HOENN": {
     "LevelMoves": [
       {

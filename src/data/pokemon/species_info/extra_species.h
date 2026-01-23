@@ -363,6 +363,77 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 
 // Blazing Emerald
 
+#if P_FAMILY_TENTACOOL
+    [SPECIES_TENTACRUEL_HOENN] =
+    {
+        .baseHP        = 80,
+        .baseAttack    = 110,
+        .baseDefense   = 86,
+        .baseSpeed     = 102,
+        .baseSpAttack  = 65,
+        .baseSpDefense = 75,
+        .types = MON_TYPES(TYPE_WATER, TYPE_ELECTRIC),
+        .catchRate = 60,
+        .expYield = 205,
+        .evYield_Attack = 2,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_3),
+        .abilities = { ABILITY_LEVIN_SKIN, ABILITY_RAIN_DISH, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Tentacruel"),
+        .cryId = CRY_TENTACRUEL_HOENN,
+        .natDexNum = NATIONAL_DEX_TENTACRUEL,
+        .categoryName = _("Jellyfish"),
+        .height = 11,
+        .weight = 410,
+        .description = COMPOUND_STRING(
+            "Despite being smaller than Tentacruel\n"
+			"in other regions, this variant is far more\n"
+			"aggressive. It can administer deadly jolts\n"
+			"of electricity when aggravated."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 312,
+        .trainerOffset = 1,
+        .frontPic = gMonFrontPic_TentacruelHoenn,
+        .frontPicSize = MON_COORDS_SIZE(64, 56),
+        .frontPicYOffset = 3,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 19),
+            ANIMCMD_FRAME(1, 35),
+            ANIMCMD_FRAME(0, 19),
+            ANIMCMD_FRAME(1, 19),
+            ANIMCMD_FRAME(0, 8),
+        ),
+        .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_TentacruelHoenn,
+        .backPicSize = MON_COORDS_SIZE(64, 48),
+        .backPicYOffset = 15,
+        .backAnimId = BACK_ANIM_H_SLIDE,
+        .palette = gMonPalette_TentacruelHoenn,
+        .shinyPalette = gMonShinyPalette_TentacruelHoenn,
+        .iconSprite = gMonIcon_TentacruelHoenn,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(2, 8, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(TentacruelHoenn)
+        /*OVERWORLD(
+            sPicTable_Tentacruel,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_BUG,
+            sAnimTable_Following,
+            gOverworldPalette_Tentacruel,
+            gShinyOverworldPalette_Tentacruel
+        )*/
+        .levelUpLearnset = sTentacruelHoennLevelUpLearnset,
+        .teachableLearnset = sTentacruelHoennTeachableLearnset,
+        .formSpeciesIdTable = sTentacruelFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_TENTACOOL
 
 #if P_FAMILY_DUNSPARCE
     [SPECIES_DUNSPARCE_HOENN] =

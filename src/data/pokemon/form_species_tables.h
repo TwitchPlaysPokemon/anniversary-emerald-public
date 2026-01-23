@@ -2462,6 +2462,16 @@ static const u16 sTerapagosFormSpeciesIdTable[] = {
 
 // Extra forms - Blazing Emerald
 
+#if P_FAMILY_TENTACOOL
+static const u16 sTentacruelFormSpeciesIdTable[] = {
+    SPECIES_TENTACRUEL,
+#if P_EXTRA_FORMS
+    SPECIES_TENTACRUEL_HOENN,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_TENTACOOL
+
 #if P_FAMILY_DUNSPARCE
 static const u16 sDunsparceFormSpeciesIdTable[] = {
     SPECIES_DUNSPARCE,

@@ -1679,8 +1679,8 @@
 #define SPECIES_DUNSPARCE_HOENN                         1556
 #define SPECIES_DRASPARATH                              1557
 #define SPECIES_MALLARKI                                1558
-#define SPECIES_SILVIPER                                1559
-#define SPECIES_ZANGARO                                 1560
+#define SPECIES_ZANGARO                                 1559
+#define SPECIES_SILVIPER                                1560
 
 // Extra - Grand Colosseum
 #define SPECIES_TYPHLOSION_GROUND                       1561

@@ -26808,6 +26808,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 
 // Extra Pokémon - Blazing Emerald
 
+#if P_FAMILY_TENTACOOL
+    const u32 gMonFrontPic_TentacruelHoenn[] = INCBIN_U32("graphics/pokemon/tentacruel/hoenn/anim_front.4bpp.smol");
+    const u16 gMonPalette_TentacruelHoenn[] = INCBIN_U16("graphics/pokemon/tentacruel/hoenn/normal.gbapal");
+    const u32 gMonBackPic_TentacruelHoenn[] = INCBIN_U32("graphics/pokemon/tentacruel/hoenn/back.4bpp.smol");
+    const u16 gMonShinyPalette_TentacruelHoenn[] = INCBIN_U16("graphics/pokemon/tentacruel/hoenn/shiny.gbapal");
+    const u8 gMonIcon_TentacruelHoenn[] = INCBIN_U8("graphics/pokemon/tentacruel/hoenn/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_TentacruelHoenn[] = INCBIN_U8("graphics/pokemon/tentacruel/hoenn/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_TentacruelHoenn[] = INCBIN_COMP("graphics/pokemon/tentacruel/hoenn/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_TentacruelHoenn[] = INCBIN_U16("graphics/pokemon/tentacruel/hoenn/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_TentacruelHoenn[] = INCBIN_U16("graphics/pokemon/tentacruel/hoenn/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_TENTACOOL
+
 #if P_FAMILY_DUNSPARCE
     const u32 gMonFrontPic_DunsparceHoenn[] = INCBIN_U32("graphics/pokemon/dunsparce/hoenn/anim_front.4bpp.smol");
     const u16 gMonPalette_DunsparceHoenn[] = INCBIN_U16("graphics/pokemon/dunsparce/hoenn/normal.gbapal");
