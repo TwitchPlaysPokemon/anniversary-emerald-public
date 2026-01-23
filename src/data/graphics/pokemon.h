@@ -26860,6 +26860,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_DUNSPARCE
 
+#if P_FAMILY_FARFETCHD
+    const u32 gMonFrontPic_Mallarki[] = INCBIN_U32("graphics/pokemon/mallarki/anim_front.4bpp.smol");
+    const u16 gMonPalette_Mallarki[] = INCBIN_U16("graphics/pokemon/mallarki/normal.gbapal");
+    const u32 gMonBackPic_Mallarki[] = INCBIN_U32("graphics/pokemon/mallarki/back.4bpp.smol");
+    const u16 gMonShinyPalette_Mallarki[] = INCBIN_U16("graphics/pokemon/mallarki/shiny.gbapal");
+    const u8 gMonIcon_Mallarki[] = INCBIN_U8("graphics/pokemon/mallarki/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Mallarki[] = INCBIN_U8("graphics/pokemon/mallarki/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Mallarki[] = INCBIN_COMP("graphics/pokemon/mallarki/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Mallarki[] = INCBIN_U16("graphics/pokemon/mallarki/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Mallarki[] = INCBIN_U16("graphics/pokemon/mallarki/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_FARFETCHD
+
 // Extra Pokémon - PokéSus
 
 #if P_FAMILY_MAGMAR

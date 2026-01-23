@@ -6185,7 +6185,6 @@ Cry_TentacruelHoenn::
 	.incbin "sound/direct_sound_samples/cries/tentacruel_hoenn.bin"
 .endif @ P_FAMILY_DUNSPARCE
 	
-
 .if P_FAMILY_DUNSPARCE == TRUE
 	.align 2
 Cry_DunsparceHoenn::
@@ -6196,6 +6195,12 @@ Cry_Drasparath::
 	.incbin "sound/direct_sound_samples/cries/drasparath.bin"
 .endif @ P_FAMILY_DUNSPARCE
 
+.if P_FAMILY_FARFETCHD == TRUE
+	.align 2
+Cry_Mallarki::
+	.incbin "sound/direct_sound_samples/cries/tentacruel_hoenn.bin"
+.endif @ P_FAMILY_FARFETCHD
+	
 .endif @ P_CRIES_ENABLED
 
 	.align 2

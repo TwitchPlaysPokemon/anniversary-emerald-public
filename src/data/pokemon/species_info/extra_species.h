@@ -576,6 +576,75 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_DUNSPARCE
 
+#if P_FAMILY_FARFETCHD
+    [SPECIES_MALLARKI] =
+    {
+        .baseHP        = 60,
+        .baseAttack    = 110,
+        .baseDefense   = 65,
+        .baseSpeed     = 110,
+        .baseSpAttack  = 58,
+        .baseSpDefense = 70,
+        .types = MON_TYPES(TYPE_FIGHTING, TYPE_FLYING),
+        .catchRate = 45,
+        .expYield = 177,
+        .evYield_Attack = 1,
+		.evYield_Speed = 1,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING, EGG_GROUP_FIELD),
+        .abilities = { ABILITY_HYPER_CUTTER, ABILITY_RESOLUTE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Mallar'ki"),
+        .cryId = CRY_MALLARKI,
+        .natDexNum = NATIONAL_DEX_MALLARKI,
+        .categoryName = _("Lone Duck"),
+        .height = 12,
+        .weight = 260,
+        .description = COMPOUND_STRING(
+            "The sprig of green onion it holds with\n"
+			"its beak is its weapon of choice. It makes\n"
+			"short work of most foes with a single,\n"
+			"deft strike."),
+        .pokemonScale = 366,
+        .pokemonOffset = 7,
+        .trainerScale = 257,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Mallarki,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 1,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 34),
+            ANIMCMD_FRAME(0, 20),
+        ),
+        .frontAnimId = ANIM_SHRINK_GROW_VIBRATE,
+        .backPic = gMonBackPic_Mallarki,
+        .backPicSize = MON_COORDS_SIZE(64, 48),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_JOLT_RIGHT,
+        .palette = gMonPalette_Mallarki,
+        .shinyPalette = gMonShinyPalette_Mallarki,
+        .iconSprite = gMonIcon_Mallarki,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-3, 12, SHADOW_SIZE_L)
+        FOOTPRINT(Mallarki)
+        /*OVERWORLD(
+            sPicTable_Sirfetchd,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Sirfetchd,
+            gShinyOverworldPalette_Sirfetchd
+        )*/
+        .levelUpLearnset = sMallarkiLevelUpLearnset,
+        .teachableLearnset = sMallarkiTeachableLearnset,
+    },
+#endif //P_FAMILY_FARFETCHD
+
 // Grand Colosseum
 
 #if P_FAMILY_CYNDAQUIL

@@ -723,5 +723,97 @@
       "MOVE_SLEEP_TALK",
       "MOVE_COSMIC_POWER"
 	  ]
+  },
+  "MALLARKI": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_PECK"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_SAND_ATTACK"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_LEER"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_FURY_CUTTER"
+      },
+      {
+        "Level": "4",
+        "Move": "MOVE_WING_ATTACK"
+      },
+      {
+        "Level": "9",
+        "Move": "MOVE_SLASH"
+      },
+      {
+        "Level": "12",
+        "Move": "MOVE_AIR_SLASH"
+      },
+      {
+        "Level": "17",
+        "Move": "MOVE_NIGHT_SLASH"
+      },
+      {
+        "Level": "28",
+        "Move": "MOVE_LEAF_BLADE"
+      },
+      {
+        "Level": "31",
+        "Move": "MOVE_SWORDS_DANCE"
+      },
+      {
+        "Level": "34",
+        "Move": "MOVE_DRILL_PECK"
+      },
+      {
+        "Level": "38",
+        "Move": "MOVE_SKY_UPPERCUT"
+      },
+      {
+        "Level": "49",
+        "Move": "MOVE_BRAVE_BIRD"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+      "MOVE_TOXIC",
+      "MOVE_PURSUIT",
+      "MOVE_HIDDEN_POWER",
+      "MOVE_SUNNY_DAY",
+      "MOVE_HYPER_BEAM",
+      "MOVE_PROTECT",
+      "MOVE_RAIN_DANCE",
+      "MOVE_IRON_TAIL",
+      "MOVE_RETURN",
+      "MOVE_DIG",
+      "MOVE_BRICK_BREAK",
+      "MOVE_SANDSTORM",
+      "MOVE_BRAVE_BIRD",
+      "MOVE_GIGA_IMPACT",
+      "MOVE_FACADE",
+      "MOVE_SECRET_POWER",
+      "MOVE_REST",
+      "MOVE_ATTRACT",
+      "MOVE_THIEF",
+      "MOVE_STEEL_WING",
+      "MOVE_X_SCISSOR",
+      "MOVE_CUT",
+      "MOVE_FLY",
+      "MOVE_STRENGTH",
+      "MOVE_FLASH",
+      "MOVE_ROCK_SMASH"
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+      "MOVE_FAKE_OUT",
+      "MOVE_KNOCK_OFF"
+	  ]
   }
 }
