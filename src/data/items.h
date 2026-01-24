@@ -15076,6 +15076,54 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_ParkBallGS,
     },
 	
+    [ITEM_SUS_BALL] =
+    {
+        .name = ITEM_NAME("Sus Ball"),
+        .price = 200,
+        .description = COMPOUND_STRING(
+            "A tool used for\n"
+            "catching wild\n"
+            "Pokémon."),
+        .pocket = POCKET_POKE_BALLS,
+        .type = ITEM_USE_BAG_MENU,
+        .battleUsage = EFFECT_ITEM_THROW_BALL,
+        .secondaryId = BALL_SUS,
+        .iconPic = gItemIcon_SusBall,
+        .iconPalette = gItemIconPalette_SusBall,
+    },
+
+    [ITEM_GREAT_SUS_BALL] =
+    {
+        .name = ITEM_NAME("Great Ball"),
+        .price = 600,
+        .description = COMPOUND_STRING(
+            "A good Ball with a\n"
+            "higher catch rate\n"
+            "than a Sus Ball."),
+        .pocket = POCKET_POKE_BALLS,
+        .type = ITEM_USE_BAG_MENU,
+        .battleUsage = EFFECT_ITEM_THROW_BALL,
+        .secondaryId = BALL_GREAT_SUS,
+        .iconPic = gItemIcon_GreatSusBall,
+        .iconPalette = gItemIconPalette_GreatSusBall,
+    },
+
+    [ITEM_ULTRA_SUS_BALL] =
+    {
+        .name = ITEM_NAME("Ultra Ball"),
+        .price = (I_PRICE >= GEN_7) ? 800 : 1200,
+        .description = COMPOUND_STRING(
+            "A better Ball with\n"
+            "a higher catch rate\n"
+            "than a Great Ball."),
+        .pocket = POCKET_POKE_BALLS,
+        .type = ITEM_USE_BAG_MENU,
+        .battleUsage = EFFECT_ITEM_THROW_BALL,
+        .secondaryId = BALL_ULTRA_SUS,
+        .iconPic = gItemIcon_UltraSusBall,
+        .iconPalette = gItemIconPalette_UltraSusBall,
+    },
+
 };
 
 

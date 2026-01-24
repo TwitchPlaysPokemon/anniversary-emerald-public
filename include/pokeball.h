@@ -32,6 +32,9 @@ enum PokeBall
     BALL_BEAST = 26,
     BALL_CHERISH = 27,
     BALL_PARK_GS = 28,
+    BALL_SUS = 29,
+    BALL_GREAT_SUS = 30,
+    BALL_ULTRA_SUS = 31,
     POKEBALL_COUNT
 };
 
