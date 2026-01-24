@@ -26878,6 +26878,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_FARFETCHD
 
+#if P_FAMILY_SEVIPER
+    const u32 gMonFrontPic_Silviper[] = INCBIN_U32("graphics/pokemon/silviper/anim_front.4bpp.smol");
+    const u16 gMonPalette_Silviper[] = INCBIN_U16("graphics/pokemon/silviper/normal.gbapal");
+    const u32 gMonBackPic_Silviper[] = INCBIN_U32("graphics/pokemon/silviper/back.4bpp.smol");
+    const u16 gMonShinyPalette_Silviper[] = INCBIN_U16("graphics/pokemon/silviper/shiny.gbapal");
+    const u8 gMonIcon_Silviper[] = INCBIN_U8("graphics/pokemon/silviper/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Silviper[] = INCBIN_U8("graphics/pokemon/silviper/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Silviper[] = INCBIN_COMP("graphics/pokemon/silviper/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Silviper[] = INCBIN_U16("graphics/pokemon/silviper/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Silviper[] = INCBIN_U16("graphics/pokemon/silviper/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_SEVIPER
+
 // Extra Pokémon - PokéSus
 
 #if P_FAMILY_MAGMAR

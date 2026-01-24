@@ -595,7 +595,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING, EGG_GROUP_FIELD),
-        .abilities = { ABILITY_HYPER_CUTTER, ABILITY_RESOLUTE, ABILITY_NONE },
+        .abilities = { ABILITY_HYPER_CUTTER, ABILITY_RESOLUTE, ABILITY_DEFIANT },
         .bodyColor = BODY_COLOR_BROWN,
         .speciesName = _("Mallar'ki"),
         .cryId = CRY_MALLARKI,
@@ -644,6 +644,74 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .teachableLearnset = sMallarkiTeachableLearnset,
     },
 #endif //P_FAMILY_FARFETCHD
+
+#if P_FAMILY_SEVIPER
+    [SPECIES_SILVIPER] =
+    {
+        .baseHP        = 100,
+        .baseAttack    = 120,
+        .baseDefense   = 150,
+        .baseSpeed     = 55,
+        .baseSpAttack  = 35,
+        .baseSpDefense = 80,
+        .types = MON_TYPES(TYPE_POISON, TYPE_STEEL),
+        .catchRate = 3,
+        .expYield = 220,
+        .evYield_Defense = 3,
+        .genderRatio = PERCENT_FEMALE(25),
+        .eggCycles = 120,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_DRAGON),
+        .abilities = { ABILITY_STRONG_JAW, ABILITY_MULTISCALE, ABILITY_INFILTRATOR },
+        .bodyColor = BODY_COLOR_BLACK,
+        .speciesName = _("Silviper"),
+        .cryId = CRY_SILVIPER,
+        .natDexNum = NATIONAL_DEX_SILVIPER,
+        .categoryName = _("Corrosive"),
+        .height = 38,
+        .weight = 1990,
+        .description = COMPOUND_STRING(
+            "Silviper roamed the world as a ferocious\n"
+			"predator in ancient times. Its long body\n"
+			"is fortified with venom-infused, silver\n"
+			"scales."),
+        .pokemonScale = 275,
+        .pokemonOffset = 4,
+        .trainerScale = 610,
+        .trainerOffset = 17,
+        .frontPic = gMonFrontPic_Silviper,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 4,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 34),
+            ANIMCMD_FRAME(0, 20),
+        ),
+        .frontAnimId = ANIM_SHRINK_GROW_VIBRATE,
+        .backPic = gMonBackPic_Silviper,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_SHAKE_GLOW_RED,
+        .palette = gMonPalette_Silviper,
+        .shinyPalette = gMonShinyPalette_Silviper,
+        .iconSprite = gMonIcon_Silviper,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(7, 9, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Silviper)
+        /*OVERWORLD(
+            sPicTable_Seviper,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_BIKE_TIRE,
+            sAnimTable_Following,
+            gOverworldPalette_Seviper,
+            gShinyOverworldPalette_Seviper
+        )*/
+        .levelUpLearnset = sSilviperLevelUpLearnset,
+        .teachableLearnset = sSilviperTeachableLearnset,
+    },
+#endif //P_FAMILY_SEVIPER
 
 // Grand Colosseum
 

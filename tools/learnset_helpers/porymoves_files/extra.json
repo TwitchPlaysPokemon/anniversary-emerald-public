@@ -815,5 +815,86 @@
       "MOVE_FAKE_OUT",
       "MOVE_KNOCK_OFF"
 	  ]
+  },
+  "SILVIPER": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_SWORDS_DANCE"
+      },
+      {
+        "Level": "10",
+        "Move": "MOVE_LEECH_LIFE"
+      },
+      {
+        "Level": "20",
+        "Move": "MOVE_POISON_FANG"
+      },
+      {
+        "Level": "30",
+        "Move": "MOVE_CRUNCH"
+      },
+      {
+        "Level": "40",
+        "Move": "MOVE_IRON_TAIL"
+      },
+      {
+        "Level": "60",
+        "Move": "MOVE_POISON_TAIL"
+      },
+      {
+        "Level": "70",
+        "Move": "MOVE_VIGURAIT"
+      },
+      {
+        "Level": "80",
+        "Move": "MOVE_SPIKES"
+      },
+      {
+        "Level": "90",
+        "Move": "MOVE_HYPER_FANG"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+      "MOVE_TOXIC",
+      "MOVE_PURSUIT",
+      "MOVE_HIDDEN_POWER",
+      "MOVE_SUNNY_DAY",
+      "MOVE_ICE_BEAM",
+      "MOVE_BLIZZARD",
+      "MOVE_HYPER_BEAM",
+      "MOVE_LIGHT_SCREEN",
+      "MOVE_PROTECT",
+      "MOVE_RAIN_DANCE",
+      "MOVE_IRON_TAIL",
+      "MOVE_THUNDERBOLT",
+      "MOVE_THUNDER",
+      "MOVE_EARTHQUAKE",
+      "MOVE_RETURN",
+      "MOVE_DIG",
+      "MOVE_SHADOW_BALL",
+      "MOVE_REFLECT",
+      "MOVE_FLAMETHROWER",
+      "MOVE_SLUDGE_BOMB",
+      "MOVE_SANDSTORM",
+      "MOVE_FIRE_BLAST",
+      "MOVE_ROCK_TOMB",
+      "MOVE_GIGA_IMPACT",
+      "MOVE_FACADE",
+      "MOVE_SECRET_POWER",
+      "MOVE_REST",
+      "MOVE_ATTRACT",
+      "MOVE_X_SCISSOR",
+      "MOVE_CUT",
+      "MOVE_STRENGTH",
+      "MOVE_ROCK_SMASH"
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+      "MOVE_SHADOW_SNEAK"
+	]
   }
 }

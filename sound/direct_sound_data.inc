@@ -6198,8 +6198,14 @@ Cry_Drasparath::
 .if P_FAMILY_FARFETCHD == TRUE
 	.align 2
 Cry_Mallarki::
-	.incbin "sound/direct_sound_samples/cries/tentacruel_hoenn.bin"
+	.incbin "sound/direct_sound_samples/cries/mallarki.bin"
 .endif @ P_FAMILY_FARFETCHD
+
+.if P_FAMILY_SEVIPER == TRUE
+	.align 2
+Cry_Silviper::
+	.incbin "sound/direct_sound_samples/cries/silviper.bin"
+.endif @ P_FAMILY_SEVIPER
 	
 .endif @ P_CRIES_ENABLED
 
