@@ -23104,4 +23104,32 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_Paleobreath,
     },
 	
+    [MOVE_SUPER_GLITCH] =
+    {
+        .name = COMPOUND_STRING("Super Glitch"),
+        .description = COMPOUND_STRING(
+            "Induces glitches in the fabric\n"
+        #if B_USE_FROSTBITE == TRUE
+            "of reality. Often frostbites."),
+        #else
+            "of reality. Often freezes."),
+        #endif
+        .effect = EFFECT_HIT,
+        .power = 75,
+        .type = TYPE_MYSTERY,
+        .accuracy = 95,
+        .pp = 13,
+        .target = MOVE_TARGET_SELECTED,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_FREEZE_OR_FROSTBITE,
+            .chance = 50,
+        }),
+        .contestEffect = CONTEST_EFFECT_BADLY_STARTLE_PREV_MONS,
+        .contestCategory = CONTEST_CATEGORY_SMART,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_SuperGlitch,
+        .validApprenticeMove = TRUE,
+    },
 };

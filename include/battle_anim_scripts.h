@@ -1013,6 +1013,7 @@ extern const u8 gBattleAnimMove_ShadowFlame[];
 extern const u8 gBattleAnimMove_Vigurait[];
 extern const u8 gBattleAnimMove_DazzleDust[];
 extern const u8 gBattleAnimMove_Paleobreath[];
+extern const u8 gBattleAnimMove_SuperGlitch[];
 
 // special animations
 extern const u8 gBattleAnimSpecial_LevelUp[];

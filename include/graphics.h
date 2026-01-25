@@ -3229,6 +3229,11 @@ extern const u32 gBattleAnimBgImage_Swamp[];
 extern const u16 gBattleAnimBGPalette_Swamp[];
 extern const u32 gBattleAnimBgTilemap_Swamp[];
 
+// Super Glitch
+extern const u32 gBattleAnimBgImage_SuperGlitch[];
+extern const u16 gBattleAnimBgPalette_SuperGlitch[];
+extern const u32 gBattleAnimBgTilemap_SuperGlitch[];
+
 // Pokédex Area Screen
 extern const u32 gPokedexAreaScreenAreaUnknown_Gfx[];
 extern const u16 gPokedexAreaScreenAreaUnknown_Pal[];

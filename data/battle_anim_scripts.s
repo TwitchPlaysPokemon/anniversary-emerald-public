@@ -38195,3 +38195,53 @@ PaleobreathSwirlingRocks:
 	delay 5
 	createsprite gSwirlingRocksSpriteTemplate, ANIM_TARGET, 40, 0, -5, 0, -5, 72, 1
 	return
+
+
+gBattleAnimMove_SuperGlitch::
+	createvisualtask SoundTask_PlaySE2WithPanning, 5, SE_M_COSMIC_POWER, 0
+	playsewithpan SE_M_COSMIC_POWER, 0
+	fadetobg BG_SUPER_GLITCH
+	waitbgfadeout
+	createvisualtask AnimTask_StartSlidingBg, 0x5, 0x300, 0x0, 0x0, 0xffff
+	waitbgfadein
+	createvisualtask AnimTask_BlendColorCycle, 2, F_PAL_ATTACKER, 0, 2, 0, 10, RGB(18, 4, 1)
+	waitforvisualfinish
+	createvisualtask AnimTask_BlendColorCycle, 2, F_PAL_ATTACKER, 0, 2, 0, 10, RGB(18, 4, 1)
+	waitforvisualfinish
+	createvisualtask AnimTask_BlendColorCycle, 2, F_PAL_ATTACKER, 0, 2, 0, 10, RGB(18, 4, 1)
+	waitforvisualfinish
+	delay 15
+	createvisualtask AnimTask_TransparentCloneGrowAndShrink, 5, ANIM_ATTACKER
+	createvisualtask AnimTask_HorizontalShake, 3, (MAX_BATTLERS_COUNT + 1), 10, 50
+	createvisualtask AnimTask_HorizontalShake, 3, ANIM_TARGET, 10, 50
+	createvisualtask SoundTask_PlaySE1WithPanning, 5, SE_FAILURE, SOUND_PAN_ATTACKER
+	playsewithpan SE_FAILURE, 0
+	delay 10
+	createvisualtask SoundTask_PlaySE1WithPanning, 5, SE_FAILURE, SOUND_PAN_ATTACKER
+	playsewithpan SE_FAILURE, 0
+	delay 10
+	createvisualtask SoundTask_PlaySE1WithPanning, 5, SE_FAILURE, SOUND_PAN_ATTACKER
+	playsewithpan SE_FAILURE, 0
+	delay 10
+	createvisualtask SoundTask_PlaySE1WithPanning, 5, SE_FAILURE, SOUND_PAN_ATTACKER
+	playsewithpan SE_FAILURE, 0
+	delay 10
+	createvisualtask SoundTask_PlaySE1WithPanning, 5, SE_FAILURE, SOUND_PAN_ATTACKER
+	playsewithpan SE_FAILURE, 0
+	delay 10
+	createvisualtask SoundTask_PlaySE1WithPanning, 5, SE_FAILURE, SOUND_PAN_ATTACKER
+	playsewithpan SE_FAILURE, 0
+	delay 10
+	createvisualtask SoundTask_PlaySE1WithPanning, 5, SE_FAILURE, SOUND_PAN_ATTACKER
+	playsewithpan SE_FAILURE, 0
+	delay 10
+	createvisualtask SoundTask_PlaySE1WithPanning, 5, SE_FAILURE, SOUND_PAN_ATTACKER
+	playsewithpan SE_FAILURE, 0
+	delay 10
+	waitforvisualfinish
+	restorebg
+	waitbgfadeout
+	setarg 7, 0xFFFF
+	waitbgfadein
+	waitforvisualfinish
+	end
