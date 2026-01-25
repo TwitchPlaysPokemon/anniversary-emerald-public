@@ -15130,9 +15130,9 @@ const struct Item gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "Lets Mega-Lopunny\n"
-            "Extreme Evolve\n"
-            "during battle."),
+            "Allows Chronya's\n"
+            "Lopunny to Extreme\n"
+            "Evolve in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
