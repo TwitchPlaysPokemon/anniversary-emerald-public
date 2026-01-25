@@ -1140,6 +1140,9 @@ static const u16 sLopunnyFormSpeciesIdTable[] = {
     SPECIES_LOPUNNY,
 #if P_MEGA_EVOLUTIONS
     SPECIES_LOPUNNY_MEGA,
+#if P_EXTRA_FORMS
+    SPECIES_LOPUNNY_MEGA_EX,
+#endif
 #endif
     FORM_SPECIES_END,
 };

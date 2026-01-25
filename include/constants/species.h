@@ -1707,7 +1707,10 @@
 #define SPECIES_CAMERUPT_AMOGUS                         1578
 #define SPECIES_RELICANTH_AMOGUS                        1579
 
-#define SPECIES_EGG                                     (SPECIES_RELICANTH_AMOGUS + 1)
+// Extra - Nameless
+#define SPECIES_LOPUNNY_MEGA_EX                         1580
+
+#define SPECIES_EGG                                     (SPECIES_LOPUNNY_MEGA_EX + 1)
 
 #define NUM_SPECIES SPECIES_EGG
 
