@@ -2113,3 +2113,6 @@ const u16 gItemIconPalette_GreatSusBall[] = INCBIN_U16("graphics/items/icon_pale
 
 const u32 gItemIcon_UltraSusBall[] = INCBIN_U32("graphics/items/icons/ultra_sus_ball.4bpp.smol");
 const u16 gItemIconPalette_UltraSusBall[] = INCBIN_U16("graphics/items/icon_palettes/ultra_sus_ball.gbapal");
+
+const u32 gItemIcon_Extreminite[] = INCBIN_U32("graphics/items/icons/extreminite.4bpp.smol");
+const u16 gItemIconPalette_Extreminite[] = INCBIN_U16("graphics/items/icon_palettes/extreminite.gbapal");

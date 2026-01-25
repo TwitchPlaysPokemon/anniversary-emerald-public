@@ -15123,6 +15123,25 @@ const struct Item gItemsInfo[] =
         .iconPic = gItemIcon_UltraSusBall,
         .iconPalette = gItemIconPalette_UltraSusBall,
     },
+	
+    [ITEM_EXTREMINITE] =
+    {
+        .name = ITEM_NAME("Extreminite"),
+        .price = 0,
+        .holdEffect = HOLD_EFFECT_MEGA_STONE,
+        .description = COMPOUND_STRING(
+            "Lets Mega-Lopunny\n"
+            "Extreme Evolve\n"
+            "during battle."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_MEGA_STONE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 80,
+        .iconPic = gItemIcon_Extreminite,
+        .iconPalette = gItemIconPalette_Extreminite,
+    },
+
 
 };
 
