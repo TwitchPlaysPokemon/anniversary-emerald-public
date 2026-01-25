@@ -645,6 +645,78 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_FARFETCHD
 
+#if P_FAMILY_ZANGOOSE
+    [SPECIES_ZANGARO] =
+    {
+        .baseHP        = 75,
+        .baseAttack    = 150,
+        .baseDefense   = 65,
+        .baseSpeed     = 90,
+        .baseSpAttack  = 95,
+        .baseSpDefense = 65,
+        .types = MON_TYPES(TYPE_NORMAL, TYPE_DARK),
+        .catchRate = 45,
+        .expYield = 211,
+        .evYield_Attack = 3,
+        .itemRare = ITEM_QUICK_CLAW,
+        .genderRatio = PERCENT_FEMALE(25),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_AMBUSH, ABILITY_LITHE, ABILITY_TOXIC_BOOST },
+        .bodyColor = BODY_COLOR_BLACK,
+        .speciesName = _("Zangaro"),
+        .cryId = CRY_ZANGARO,
+        .natDexNum = NATIONAL_DEX_ZANGARO,
+        .categoryName = _("Edge"),
+        .height = 20,
+        .weight = 823,
+        .description = COMPOUND_STRING(
+            "Zangaro are often spoken of in stories\n"
+			"meant to frighten misbehaving children.\n"
+			"Its black fur cloaks it during the night\n"
+			"when it comes out to hunt prey."),
+        .pokemonScale = 256,
+        .pokemonOffset = 3,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Zangaro,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 2,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 25),
+            ANIMCMD_FRAME(0, 50),
+        ),
+        .frontAnimId = ANIM_H_SHAKE,
+        .backPic = gMonBackPic_Zangaro,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_H_VIBRATE,
+        .palette = gMonPalette_Zangaro,
+        .shinyPalette = gMonShinyPalette_Zangaro,
+        .iconSprite = gMonIcon_Zangaro,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(1, 11, SHADOW_SIZE_L)
+        FOOTPRINT(Zangaro)
+        /*OVERWORLD(
+            sPicTable_Zangoose,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Zangoose,
+            gShinyOverworldPalette_Zangoose
+        )*/
+        .levelUpLearnset = sZangaroLevelUpLearnset,
+        .teachableLearnset = sZangaroTeachableLearnset,
+    },
+#endif //P_FAMILY_ZANGOOSE
+
 #if P_FAMILY_SEVIPER
     [SPECIES_SILVIPER] =
     {

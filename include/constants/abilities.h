@@ -342,6 +342,7 @@ enum __attribute__((packed)) Ability
     ABILITY_LITHE = 315,
     ABILITY_RESOLUTE = 316,
     ABILITY_TENACIOUS = 317,
+    ABILITY_AMBUSH = 318, // Currently does nothing
 	ABILITIES_COUNT_EXTRA,
 	
     ABILITIES_COUNT = ABILITIES_COUNT_EXTRA,

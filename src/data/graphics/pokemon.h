@@ -26878,6 +26878,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_FARFETCHD
 
+#if P_FAMILY_ZANGOOSE
+    const u32 gMonFrontPic_Zangaro[] = INCBIN_U32("graphics/pokemon/zangaro/anim_front.4bpp.smol");
+    const u16 gMonPalette_Zangaro[] = INCBIN_U16("graphics/pokemon/zangaro/normal.gbapal");
+    const u32 gMonBackPic_Zangaro[] = INCBIN_U32("graphics/pokemon/zangaro/back.4bpp.smol");
+    const u16 gMonShinyPalette_Zangaro[] = INCBIN_U16("graphics/pokemon/zangaro/shiny.gbapal");
+    const u8 gMonIcon_Zangaro[] = INCBIN_U8("graphics/pokemon/zangaro/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Zangaro[] = INCBIN_U8("graphics/pokemon/zangaro/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Zangaro[] = INCBIN_COMP("graphics/pokemon/zangaro/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Zangaro[] = INCBIN_U16("graphics/pokemon/zangaro/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Zangaro[] = INCBIN_U16("graphics/pokemon/zangaro/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_ZANGOOSE
+
 #if P_FAMILY_SEVIPER
     const u32 gMonFrontPic_Silviper[] = INCBIN_U32("graphics/pokemon/silviper/anim_front.4bpp.smol");
     const u16 gMonPalette_Silviper[] = INCBIN_U16("graphics/pokemon/silviper/normal.gbapal");

@@ -6201,6 +6201,12 @@ Cry_Mallarki::
 	.incbin "sound/direct_sound_samples/cries/mallarki.bin"
 .endif @ P_FAMILY_FARFETCHD
 
+.if P_FAMILY_ZANGOOSE == TRUE
+	.align 2
+Cry_Zangaro::
+	.incbin "sound/direct_sound_samples/cries/zangaro.bin"
+.endif @ P_FAMILY_ZANGOOSE
+	
 .if P_FAMILY_SEVIPER == TRUE
 	.align 2
 Cry_Silviper::

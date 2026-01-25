@@ -2464,5 +2464,12 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .aiRating = 7,
         .breakable = TRUE,
     },
+	
+    [ABILITY_AMBUSH] =
+    {
+        .name = _("Ambush"),
+        .description = COMPOUND_STRING("Ups Accuracy in an eclipse."), // Currently does nothing
+        .aiRating = 3,
+    },
 
 };

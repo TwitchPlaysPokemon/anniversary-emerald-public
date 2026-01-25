@@ -22467,6 +22467,21 @@ static const struct LevelUpMove sMallarkiLevelUpLearnset[] = {
 };
 #endif //P_FAMILY_FARFETCHD
 
+#if P_FAMILY_ZANGOOSE
+static const struct LevelUpMove sZangaroLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 10, MOVE_GLARE),
+    LEVEL_UP_MOVE( 20, MOVE_METAL_CLAW),
+    LEVEL_UP_MOVE( 30, MOVE_CRUSH_CLAW),
+    LEVEL_UP_MOVE( 40, MOVE_NIGHT_SLASH),
+    LEVEL_UP_MOVE( 50, MOVE_EXTREME_SPEED),
+    LEVEL_UP_MOVE( 60, MOVE_BULK_UP),
+    LEVEL_UP_MOVE( 70, MOVE_SHADOW_SNEAK),
+    LEVEL_UP_MOVE( 80, MOVE_REVENGE),
+    LEVEL_UP_MOVE( 90, MOVE_SUPERPOWER),
+    LEVEL_UP_END
+};
+#endif //P_FAMILY_ZANGOOSE
+
 #if P_FAMILY_SEVIPER
 static const struct LevelUpMove sSilviperLevelUpLearnset[] = {
     LEVEL_UP_MOVE(  1, MOVE_SWORDS_DANCE),

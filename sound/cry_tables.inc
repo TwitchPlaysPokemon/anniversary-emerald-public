@@ -2448,6 +2448,9 @@ gCryTable::
 .if P_FAMILY_FARFETCHD == TRUE
 	cry Cry_Mallarki
 .endif @ P_FAMILY_FARFETCHD
+.if P_FAMILY_ZANGOOSE == TRUE
+	cry Cry_Zangaro
+.endif @ P_FAMILY_ZANGOOSE
 .if P_FAMILY_SEVIPER == TRUE
 	cry Cry_Silviper
 .endif @ P_FAMILY_SEVIPER
@@ -4904,6 +4907,9 @@ gCryTable_Reverse::
 .if P_FAMILY_FARFETCHD == TRUE
 	cry_reverse Cry_Mallarki
 .endif @ P_FAMILY_FARFETCHD
+.if P_FAMILY_ZANGOOSE == TRUE
+	cry_reverse Cry_Zangaro
+.endif @ P_FAMILY_ZANGOOSE
 .if P_FAMILY_SEVIPER == TRUE
 	cry_reverse Cry_Silviper
 .endif @ P_FAMILY_SEVIPER
