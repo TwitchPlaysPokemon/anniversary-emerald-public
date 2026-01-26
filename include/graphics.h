@@ -720,6 +720,9 @@ extern const u32 gItemIcon_FabMail[];
 extern const u16 gItemIconPalette_FabMail[];
 extern const u32 gItemIcon_RetroMail[];
 extern const u16 gItemIconPalette_RetroMail[];
+// Extra mail
+extern const u32 gItemIcon_FlowerMail[];
+extern const u16 gItemIconPalette_FlowerMail[];
 // Evolution Items
 extern const u32 gItemIcon_FireStone[];
 extern const u16 gItemIconPalette_FireStone[];
@@ -3421,6 +3424,10 @@ extern const u32 gMailTiles_Fab[];
 extern const u32 gMailTilemap_Fab[];
 extern const u32 gMailTiles_Retro[];
 extern const u32 gMailTilemap_Retro[];
+// Extra Mail
+extern const u16 gMailPalette_Flower[];
+extern const u32 gMailTiles_Flower[];
+extern const u32 gMailTilemap_Flower[];
 
 extern const u8 gMonMarkingsMenu_Gfx[];
 extern const u16 gMonMarkingsMenu_Pal[];

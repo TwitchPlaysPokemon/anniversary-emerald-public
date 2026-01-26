@@ -2116,3 +2116,6 @@ const u16 gItemIconPalette_UltraSusBall[] = INCBIN_U16("graphics/items/icon_pale
 
 const u32 gItemIcon_Extreminite[] = INCBIN_U32("graphics/items/icons/extreminite.4bpp.smol");
 const u16 gItemIconPalette_Extreminite[] = INCBIN_U16("graphics/items/icon_palettes/extreminite.gbapal");
+
+const u32 gItemIcon_FlowerMail[] = INCBIN_U32("graphics/items/icons/flower_mail.4bpp.smol");
+const u16 gItemIconPalette_FlowerMail[] = INCBIN_U16("graphics/items/icon_palettes/flower_mail.gbapal");

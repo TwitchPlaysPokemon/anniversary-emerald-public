@@ -15142,6 +15142,23 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_Extreminite,
     },
 
+    [ITEM_FLOWER_MAIL] =
+    {
+        .name = ITEM_NAME("Flower Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Flower Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "A Flower-print\n"
+            "Mail that sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_FlowerMail,
+        .iconPalette = gItemIconPalette_FlowerMail,
+    },
 
 };
 
