@@ -9447,80 +9447,83 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
 #endif //P_FAMILY_CASTFORM
 
 #if P_FAMILY_KECLEON
-    [SPECIES_KECLEON] =
-    {
-        .baseHP        = 60,
-        .baseAttack    = 90,
-        .baseDefense   = 70,
-        .baseSpeed     = 40,
-        .baseSpAttack  = 60,
-        .baseSpDefense = 120,
-        .types = MON_TYPES(TYPE_NORMAL),
-        .catchRate = 200,
-        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 154 : 132,
-        .evYield_SpDefense = 1,
-        .genderRatio = PERCENT_FEMALE(50),
-        .eggCycles = 20,
-        .friendship = STANDARD_FRIENDSHIP,
-        .growthRate = GROWTH_MEDIUM_SLOW,
-        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
-    #if P_UPDATED_ABILITIES >= GEN_6
-        .abilities = { ABILITY_COLOR_CHANGE, ABILITY_NONE, ABILITY_PROTEAN },
-    #else
-        .abilities = { ABILITY_COLOR_CHANGE, ABILITY_NONE, ABILITY_NONE },
-    #endif
-        .bodyColor = BODY_COLOR_GREEN,
-        .speciesName = _("Kecleon"),
-        .cryId = CRY_KECLEON,
-        .natDexNum = NATIONAL_DEX_KECLEON,
-        .categoryName = _("Color Swap"),
-        .height = 10,
-        .weight = 220,
-        .description = COMPOUND_STRING(
-            "A Pokémon that has the ability to alter its\n"
-            "body colors to match its surroundings.\n"
-            "A Kecleon reverts to its original colors if\n"
-            "it is startled."),
-        .pokemonScale = 316,
-        .pokemonOffset = 10,
-        .trainerScale = 256,
-        .trainerOffset = 0,
-        .frontPic = gMonFrontPic_Kecleon,
-        .frontPicSize = MON_COORDS_SIZE(48, 56),
-        .frontPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 7 : 5,
-        .frontAnimFrames = ANIM_FRAMES(
-            ANIMCMD_FRAME(0, 10),
-            ANIMCMD_FRAME(1, 18),
-            ANIMCMD_FRAME(0, 8),
-            ANIMCMD_FRAME(1, 8),
-            ANIMCMD_FRAME(0, 15),
-        ),
-        .frontAnimId = ANIM_FLICKER_INCREASING,
-        .frontAnimDelay = 30,
-        .backPic = gMonBackPic_Kecleon,
-        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(64, 56) : MON_COORDS_SIZE(56, 56),
-        .backPicYOffset = 6,
-        .backAnimId = BACK_ANIM_H_VIBRATE,
-        .palette = gMonPalette_Kecleon,
-        .shinyPalette = gMonShinyPalette_Kecleon,
-        .iconSprite = gMonIcon_Kecleon,
-        .iconPalIndex = 1,
-        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
-        SHADOW(2, 8, SHADOW_SIZE_S)
-        FOOTPRINT(Kecleon)
-        OVERWORLD(
-            sPicTable_Kecleon,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
-            TRACKS_FOOT,
-            sAnimTable_Following,
-            gOverworldPalette_Kecleon,
-            gShinyOverworldPalette_Kecleon
-        )
-        .levelUpLearnset = sKecleonLevelUpLearnset,
-        .teachableLearnset = sKecleonTeachableLearnset,
-        .eggMoveLearnset = sKecleonEggMoveLearnset,
-    },
+#define KECLEON_SPECIES_INFO(Form, color, iconPal) \
+    { \
+        .baseHP        = 60, \
+        .baseAttack    = 90, \
+        .baseDefense   = 70, \
+        .baseSpeed     = 40, \
+        .baseSpAttack  = 60, \
+        .baseSpDefense = 120, \
+        .types = MON_TYPES(TYPE_NORMAL), \
+        .catchRate = 200, \
+        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 154 : 132, \
+        .evYield_SpDefense = 1, \
+        .genderRatio = PERCENT_FEMALE(50), \
+        .eggCycles = 20, \
+        .friendship = STANDARD_FRIENDSHIP, \
+        .growthRate = GROWTH_MEDIUM_SLOW, \
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD), \
+        .abilities = { ABILITY_COLOR_CHANGE, ABILITY_NONE, ABILITY_PROTEAN }, \
+        .bodyColor = color, \
+        .speciesName = _("Kecleon"), \
+        .cryId = CRY_KECLEON, \
+        .natDexNum = NATIONAL_DEX_KECLEON, \
+        .categoryName = _("Color Swap"), \
+        .height = 10, \
+        .weight = 220, \
+        .description = gKecleonPokedexText, \
+        .pokemonScale = 316, \
+        .pokemonOffset = 10, \
+        .trainerScale = 256, \
+        .trainerOffset = 0, \
+        .frontPic = gMonFrontPic_Kecleon, \
+        .frontPicSize = MON_COORDS_SIZE(48, 56), \
+        .frontPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 7 : 5, \
+        .frontAnimFrames = ANIM_FRAMES( \
+            ANIMCMD_FRAME(0, 10), \
+            ANIMCMD_FRAME(1, 18), \
+            ANIMCMD_FRAME(0, 8), \
+            ANIMCMD_FRAME(1, 8), \
+            ANIMCMD_FRAME(0, 15), \
+        ), \
+        .frontAnimId = ANIM_FLICKER_INCREASING, \
+        .frontAnimDelay = 30, \
+        .backPic = gMonBackPic_Kecleon, \
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(64, 56) : MON_COORDS_SIZE(56, 56), \
+        .backPicYOffset = 6, \
+        .backAnimId = BACK_ANIM_H_VIBRATE, \
+        .palette = gMonPalette_Kecleon##Form, \
+        .shinyPalette = gMonShinyPalette_Kecleon##Form, \
+        .iconSprite = gMonIcon_Kecleon##Form, \
+        .iconPalIndex = iconPal, \
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE, \
+        SHADOW(2, 8, SHADOW_SIZE_S) \
+        FOOTPRINT(Kecleon) \
+        OVERWORLD( \
+            sPicTable_Kecleon, \
+            SIZE_32x32, \
+            SHADOW_SIZE_M, \
+            TRACKS_FOOT, \
+            sAnimTable_Following, \
+            gOverworldPalette_Kecleon, \
+            gShinyOverworldPalette_Kecleon \
+        ) \
+        .levelUpLearnset = sKecleonLevelUpLearnset, \
+        .teachableLearnset = sKecleonTeachableLearnset, \
+        .eggMoveLearnset = sKecleonEggMoveLearnset, \
+        .formSpeciesIdTable = sKecleonFormSpeciesIdTable \
+    }
+	
+    [SPECIES_KECLEON]         = KECLEON_SPECIES_INFO(Green,  BODY_COLOR_GREEN,  1),
+    [SPECIES_KECLEON_GREEN]   = KECLEON_SPECIES_INFO(Green,  BODY_COLOR_GREEN,  1),
+    [SPECIES_KECLEON_RED]     = KECLEON_SPECIES_INFO(Red,    BODY_COLOR_RED,    0),
+    [SPECIES_KECLEON_BROWN]   = KECLEON_SPECIES_INFO(Brown,  BODY_COLOR_BROWN,  0),
+    [SPECIES_KECLEON_ORANGE]  = KECLEON_SPECIES_INFO(Orange, BODY_COLOR_BROWN,  2),
+    [SPECIES_KECLEON_CYAN]    = KECLEON_SPECIES_INFO(Cyan,   BODY_COLOR_BLUE,   0),
+    [SPECIES_KECLEON_BLUE]    = KECLEON_SPECIES_INFO(Blue,   BODY_COLOR_BLUE,   0),
+    [SPECIES_KECLEON_PURPLE]  = KECLEON_SPECIES_INFO(Purple, BODY_COLOR_PURPLE, 2),
+	
 #endif //P_FAMILY_KECLEON
 
 #if P_FAMILY_SHUPPET

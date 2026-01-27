@@ -1713,7 +1713,16 @@
 // Extra - Rocket Edition
 #define SPECIES_MISSINGNO_ROCKET                        1581
 
-#define SPECIES_EGG                                     (SPECIES_MISSINGNO_ROCKET + 1)
+// Extra - Emerald Anniversary
+#define SPECIES_KECLEON_GREEN                           1582
+#define SPECIES_KECLEON_RED                             1583
+#define SPECIES_KECLEON_BROWN                           1584
+#define SPECIES_KECLEON_ORANGE                          1585
+#define SPECIES_KECLEON_CYAN                            1586
+#define SPECIES_KECLEON_BLUE                            1587
+#define SPECIES_KECLEON_PURPLE                          1588
+
+#define SPECIES_EGG                                     (SPECIES_KECLEON_PURPLE + 1)
 
 #define NUM_SPECIES SPECIES_EGG
 

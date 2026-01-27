@@ -2617,3 +2617,21 @@ static const u16 sRelicanthFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_RELICANTH
+
+// Extra forms - Emerald Anniversary
+
+#if P_FAMILY_KECLEON
+static const u16 sKecleonFormSpeciesIdTable[] = {
+    SPECIES_KECLEON,
+#if P_EXTRA_FORMS
+    SPECIES_KECLEON_GREEN,
+    SPECIES_KECLEON_RED,
+    SPECIES_KECLEON_BROWN,
+    SPECIES_KECLEON_ORANGE,
+    SPECIES_KECLEON_CYAN,
+    SPECIES_KECLEON_BLUE,
+    SPECIES_KECLEON_PURPLE,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_KECLEON

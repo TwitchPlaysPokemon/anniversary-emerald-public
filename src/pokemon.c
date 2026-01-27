@@ -2158,6 +2158,15 @@ u32 GetUnownSpeciesId(u32 personality)
     return unownLetter + SPECIES_UNOWN_B - 1;
 }
 
+u32 GetKecleonSpeciesId(u32 personality)
+{
+    u16 kecleonForm = GetKecleonFormByPersonality(personality);
+
+    if (kecleonForm == 0)
+        return SPECIES_KECLEON_GREEN;
+    return kecleonForm + SPECIES_KECLEON_RED - 1;
+}
+
 void SetMultiuseSpriteTemplateToPokemon(u16 speciesTag, u8 battlerPosition)
 {
     if (gMonSpritesGfxPtr != NULL)
@@ -6153,6 +6162,10 @@ const u16 *GetMonFrontSpritePal(struct Pokemon *mon)
 
 const u16 *GetMonSpritePalFromSpeciesAndPersonality(u16 species, bool32 isShiny, u32 personality)
 {
+	species = SanitizeSpeciesId(species);
+    if (species == SPECIES_KECLEON)
+        species = GetKecleonSpeciesId(personality);
+	
     return GetMonSpritePalFromSpecies(species, isShiny, IsPersonalityFemale(species, personality));
 }
 

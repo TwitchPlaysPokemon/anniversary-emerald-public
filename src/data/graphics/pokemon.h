@@ -27188,6 +27188,40 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_MISSINGNO
 
+// Extra Pokémon - Emerald Anniversary
+
+#if P_FAMILY_KECLEON
+
+    const u16 gMonPalette_KecleonGreen[] = INCBIN_U16("graphics/pokemon/kecleon/normal.gbapal");
+    const u16 gMonShinyPalette_KecleonGreen[] = INCBIN_U16("graphics/pokemon/kecleon/shiny.gbapal");
+    const u8 gMonIcon_KecleonGreen[] = INCBIN_U8("graphics/pokemon/kecleon/icon.4bpp");
+	
+    const u16 gMonPalette_KecleonRed[] = INCBIN_U16("graphics/pokemon/kecleon/red/normal.gbapal");
+    const u16 gMonShinyPalette_KecleonRed[] = INCBIN_U16("graphics/pokemon/kecleon/red/shiny.gbapal");
+    const u8 gMonIcon_KecleonRed[] = INCBIN_U8("graphics/pokemon/kecleon/red/icon.4bpp");
+	
+    const u16 gMonPalette_KecleonBrown[] = INCBIN_U16("graphics/pokemon/kecleon/brown/normal.gbapal");
+    const u16 gMonShinyPalette_KecleonBrown[] = INCBIN_U16("graphics/pokemon/kecleon/brown/shiny.gbapal");
+    const u8 gMonIcon_KecleonBrown[] = INCBIN_U8("graphics/pokemon/kecleon/brown/icon.4bpp");
+	
+    const u16 gMonPalette_KecleonOrange[] = INCBIN_U16("graphics/pokemon/kecleon/orange/normal.gbapal");
+    const u16 gMonShinyPalette_KecleonOrange[] = INCBIN_U16("graphics/pokemon/kecleon/orange/shiny.gbapal");
+    const u8 gMonIcon_KecleonOrange[] = INCBIN_U8("graphics/pokemon/kecleon/orange/icon.4bpp");
+	
+    const u16 gMonPalette_KecleonCyan[] = INCBIN_U16("graphics/pokemon/kecleon/cyan/normal.gbapal");
+    const u16 gMonShinyPalette_KecleonCyan[] = INCBIN_U16("graphics/pokemon/kecleon/cyan/shiny.gbapal");
+    const u8 gMonIcon_KecleonCyan[] = INCBIN_U8("graphics/pokemon/kecleon/cyan/icon.4bpp");
+	
+    const u16 gMonPalette_KecleonBlue[] = INCBIN_U16("graphics/pokemon/kecleon/blue/normal.gbapal");
+    const u16 gMonShinyPalette_KecleonBlue[] = INCBIN_U16("graphics/pokemon/kecleon/blue/shiny.gbapal");
+    const u8 gMonIcon_KecleonBlue[] = INCBIN_U8("graphics/pokemon/kecleon/blue/icon.4bpp");
+	
+    const u16 gMonPalette_KecleonPurple[] = INCBIN_U16("graphics/pokemon/kecleon/purple/normal.gbapal");
+    const u16 gMonShinyPalette_KecleonPurple[] = INCBIN_U16("graphics/pokemon/kecleon/purple/shiny.gbapal");
+    const u8 gMonIcon_KecleonPurple[] = INCBIN_U8("graphics/pokemon/kecleon/purple/icon.4bpp");
+
+#endif //P_FAMILY_KECLEON
+
 // Extra Pokémon - End
 
     const u32 gMonFrontPic_Egg[] = INCBIN_U32("graphics/pokemon/egg/anim_front.4bpp.smol");

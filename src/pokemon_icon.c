@@ -137,6 +137,11 @@ static const u16 sSpriteImageSizes[3][4] =
 u8 CreateMonIcon(u16 species, void (*callback)(struct Sprite *), s16 x, s16 y, u8 subpriority, u32 personality)
 {
     u8 spriteId;
+	
+	species = SanitizeSpeciesId(species);
+    if (species == SPECIES_KECLEON)
+        species = GetKecleonSpeciesId(personality);
+	
     struct MonIconSpriteTemplate iconTemplate =
     {
         .oam = &sMonIconOamData,
@@ -189,6 +194,8 @@ u16 GetIconSpecies(u16 species, u32 personality)
     species = SanitizeSpeciesId(species);
     if (species == SPECIES_UNOWN)
         species = GetUnownSpeciesId(personality);
+	if (species == SPECIES_KECLEON)
+        species = GetKecleonSpeciesId(personality);
     return species;
 }
 
@@ -198,6 +205,14 @@ u16 GetUnownLetterByPersonality(u32 personality)
         return 0;
     else
         return GET_UNOWN_LETTER(personality);
+}
+
+u16 GetKecleonFormByPersonality(u32 personality)
+{
+    if (!personality)
+        return 0;
+    else
+        return GET_KECLEON_FORM(personality);
 }
 
 u16 GetIconSpeciesNoPersonality(u16 species)
