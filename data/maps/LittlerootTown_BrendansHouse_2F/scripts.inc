@@ -267,7 +267,19 @@ PlayersHouse_2F_EventScript_Notebook::
 	end
 
 PlayersHouse_2F_EventScript_GameCube::
-	msgbox PlayersHouse_2F_Text_ItsAGameCube, MSGBOX_SIGN
+	random 3
+	goto_if_eq VAR_RESULT, 1, PlayersHouse_2F_EventScript_GameCube_Game1
+	goto_if_eq VAR_RESULT, 2, PlayersHouse_2F_EventScript_GameCube_Game2
+	msgbox PlayersHouse_2F_Text_GameCube_Game3, MSGBOX_SIGN
+	release
+	end
+
+PlayersHouse_2F_EventScript_GameCube_Game1::
+	msgbox PlayersHouse_2F_Text_GameCube_Game1, MSGBOX_SIGN
+	end
+	
+PlayersHouse_2F_EventScript_GameCube_Game2::
+	msgbox PlayersHouse_2F_Text_GameCube_Game2, MSGBOX_SIGN
 	end
 
 PlayersHouse_2F_Text_ClockIsStopped:
@@ -300,3 +312,21 @@ PlayersHouse_2F_Text_ItsAGameCube:
 	.string "It's a Nintendo GameCube.\p"
 	.string "A Game Boy Advance is connected to\n"
 	.string "serve as the Controller.$"
+
+PlayersHouse_2F_Text_GameCube_Game1:
+	.string "{PLAYER} played a game in which\n"
+	.string "someone moves to a village\l"
+	.string "popualted by animals…\p"
+	.string "Alright, time to go!$"
+
+PlayersHouse_2F_Text_GameCube_Game2:
+	.string "{PLAYER} played a game in which\n"
+	.string "a virtual family is trying to\l"
+	.string "provide for their needs…\p"
+	.string "Alright, time to go!$"
+
+PlayersHouse_2F_Text_GameCube_Game3:
+	.string "{PLAYER} played a game in which\n"
+	.string "a hero in green has to save\l"
+	.string "a kingdom…\p"
+	.string "Alright, time to go!$"
