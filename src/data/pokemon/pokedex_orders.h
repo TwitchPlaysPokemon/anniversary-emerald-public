@@ -591,6 +591,7 @@ const u16 gPokedexOrder_Alphabetical[] =
     NATIONAL_DEX_MIRAIDON,
     NATIONAL_DEX_MISDREAVUS,
     NATIONAL_DEX_MISMAGIUS,
+    NATIONAL_DEX_MISSINGNO,
     NATIONAL_DEX_MOLTRES,
     NATIONAL_DEX_MONFERNO,
     NATIONAL_DEX_MORELULL,
@@ -2951,6 +2952,8 @@ const u16 gPokedexOrder_Weight[] =
     // 2204.4 lbs / 999.9 kg
     NATIONAL_DEX_COSMOEM,
     NATIONAL_DEX_CELESTEELA,
+    // 3507.2 lbs / 1590.8 kg
+	NATIONAL_DEX_MISSINGNO,
 };
 
 const u16 gPokedexOrder_Height[] =
@@ -4247,6 +4250,7 @@ const u16 gPokedexOrder_Height[] =
     // 10'10" / 3.3m
     NATIONAL_DEX_SERPERIOR,
     //NATIONAL_DEX_KYUREM_BLACK,
+	NATIONAL_DEX_MISSINGNO,
     // 11'02" / 3.4m
     NATIONAL_DEX_SOLGALEO,
     // 11'06" / 3.5m

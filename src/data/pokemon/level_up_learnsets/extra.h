@@ -22498,3 +22498,18 @@ static const struct LevelUpMove sSilviperLevelUpLearnset[] = {
 };
 #endif //P_FAMILY_SEVIPER
 
+#if P_FAMILY_MISSINGNO
+static const struct LevelUpMove sMissingNoRocketLevelUpLearnset[] = {
+    LEVEL_UP_MOVE(  1, MOVE_SKY_ATTACK),
+    LEVEL_UP_MOVE(  5, MOVE_SUPER_GLITCH),
+    LEVEL_UP_MOVE( 10, MOVE_PSYCHIC),
+    LEVEL_UP_MOVE( 15, MOVE_CONFUSE_RAY),
+    LEVEL_UP_MOVE( 54, MOVE_AEROBLAST),
+    LEVEL_UP_MOVE( 63, MOVE_ROOST),
+    LEVEL_UP_MOVE( 70, MOVE_DARK_PULSE),
+    LEVEL_UP_MOVE( 82, MOVE_TRANSFORM),
+    LEVEL_UP_MOVE( 96, MOVE_DOOM_DESIRE),
+    LEVEL_UP_END
+};
+#endif //P_FAMILY_MISSINGNO
+

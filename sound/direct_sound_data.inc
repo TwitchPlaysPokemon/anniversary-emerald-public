@@ -6213,6 +6213,12 @@ Cry_Silviper::
 	.incbin "sound/direct_sound_samples/cries/silviper.bin"
 .endif @ P_FAMILY_SEVIPER
 	
+.if P_FAMILY_MISSINGNO == TRUE
+	.align 2
+Cry_MissingNo::
+	.incbin "sound/direct_sound_samples/cries/missingno.bin"
+.endif @ P_FAMILY_MISSINGNO
+	
 .endif @ P_CRIES_ENABLED
 
 	.align 2

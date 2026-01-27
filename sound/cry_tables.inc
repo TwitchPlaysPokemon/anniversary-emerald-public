@@ -2454,6 +2454,9 @@ gCryTable::
 .if P_FAMILY_SEVIPER == TRUE
 	cry Cry_Silviper
 .endif @ P_FAMILY_SEVIPER
+.if P_FAMILY_MISSINGNO == TRUE
+	cry Cry_MissingNo
+.endif @ P_FAMILY_MISSINGNO
 
 .endif @ P_CRIES_ENABLED
 
@@ -4913,5 +4916,8 @@ gCryTable_Reverse::
 .if P_FAMILY_SEVIPER == TRUE
 	cry_reverse Cry_Silviper
 .endif @ P_FAMILY_SEVIPER
+.if P_FAMILY_MISSINGNO == TRUE
+	cry_reverse Cry_MissingNo
+.endif @ P_FAMILY_MISSINGNO
 
 .endif @ P_CRIES_ENABLED

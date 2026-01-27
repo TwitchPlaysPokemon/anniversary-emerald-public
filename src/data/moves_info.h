@@ -23108,7 +23108,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Super Glitch"),
         .description = COMPOUND_STRING(
-            "Induces glitches in the fabric\n"
+            "Causes glitches in the fabric\n"
         #if B_USE_FROSTBITE == TRUE
             "of reality. Often frostbites."),
         #else

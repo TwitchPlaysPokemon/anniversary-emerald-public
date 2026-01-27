@@ -1710,7 +1710,10 @@
 // Extra - Nameless
 #define SPECIES_LOPUNNY_MEGA_EX                         1580
 
-#define SPECIES_EGG                                     (SPECIES_LOPUNNY_MEGA_EX + 1)
+// Extra - Rocket Edition
+#define SPECIES_MISSINGNO_ROCKET                        1581
+
+#define SPECIES_EGG                                     (SPECIES_MISSINGNO_ROCKET + 1)
 
 #define NUM_SPECIES SPECIES_EGG
 

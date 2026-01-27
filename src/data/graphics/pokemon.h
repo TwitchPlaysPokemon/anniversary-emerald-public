@@ -27168,6 +27168,26 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_BUNEARY
 
+// Extra Pokémon - Rocket Edition
+
+#if P_FAMILY_MISSINGNO
+    const u32 gMonFrontPic_MissingNo[] = INCBIN_U32("graphics/pokemon/missingno/anim_front.4bpp.smol");
+    const u16 gMonPalette_MissingNo[] = INCBIN_U16("graphics/pokemon/missingno/normal.gbapal");
+    const u32 gMonBackPic_MissingNo[] = INCBIN_U32("graphics/pokemon/missingno/back.4bpp.smol");
+    const u16 gMonShinyPalette_MissingNo[] = INCBIN_U16("graphics/pokemon/missingno/shiny.gbapal");
+    const u8 gMonIcon_MissingNo[] = INCBIN_U8("graphics/pokemon/missingno/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_MissingNo[] = INCBIN_U8("graphics/pokemon/missingno/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_MissingNo[] = INCBIN_COMP("graphics/pokemon/missingno/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_MissingNo[] = INCBIN_U16("graphics/pokemon/missingno/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_MissingNo[] = INCBIN_U16("graphics/pokemon/missingno/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_MISSINGNO
+
 // Extra Pokémon - End
 
     const u32 gMonFrontPic_Egg[] = INCBIN_U32("graphics/pokemon/egg/anim_front.4bpp.smol");
