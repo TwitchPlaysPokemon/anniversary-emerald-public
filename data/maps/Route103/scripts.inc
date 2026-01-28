@@ -19,9 +19,10 @@ Route103_EventScript_OpenAlteringCave::
 
 Route103_EventScript_Rival::
 	lockall
-	checkplayergender
-	goto_if_eq VAR_RESULT, MALE, Route103_EventScript_RivalMay
-	goto_if_eq VAR_RESULT, FEMALE, Route103_EventScript_RivalBrendan
+	@checkplayergender
+	@goto_if_eq VAR_RESULT, MALE, Route103_EventScript_RivalMay
+	@goto_if_eq VAR_RESULT, FEMALE, Route103_EventScript_RivalBrendan
+	goto Route103_EventScript_RivalMay
 	end
 
 Route103_EventScript_RivalMay::
@@ -35,10 +36,11 @@ Route103_EventScript_RivalMay::
 	applymovement LOCALID_ROUTE103_RIVAL, Common_Movement_Delay48
 	waitmovement 0
 	msgbox Route103_Text_MayLetsBattle, MSGBOX_DEFAULT
-	switch VAR_STARTER_MON
-	case 0, Route103_EventScript_StartMayBattleTreecko
-	case 1, Route103_EventScript_StartMayBattleTorchic
-	case 2, Route103_EventScript_StartMayBattleMudkip
+	@switch VAR_STARTER_MON
+	@case 0, Route103_EventScript_StartMayBattleTreecko
+	@case 1, Route103_EventScript_StartMayBattleTorchic
+	@case 2, Route103_EventScript_StartMayBattleMudkip
+	goto Route103_EventScript_StartMayBattleMudkip
 	end
 
 Route103_EventScript_RivalBrendan::

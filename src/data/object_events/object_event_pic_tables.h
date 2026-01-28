@@ -1360,3 +1360,9 @@ static const struct SpriteFrameImage sPicTable_RubySapphireMay[] = {
 static const struct SpriteFrameImage sPicTable_ApricornTree[] = {
     overworld_frame(gObjectEventPic_ApricornTree, 2, 2, 0),
 };
+
+// Hosts
+
+static const struct SpriteFrameImage sPicTable_MayFloraSky[] = {
+    overworld_ascending_frames(gObjectEventPic_MayFloraSky, 2, 4),
+};
