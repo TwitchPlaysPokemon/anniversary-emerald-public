@@ -9768,7 +9768,7 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Piplup @ Oran Berry
+Piplup (M) @ Oran Berry
 Level: 5
 Ability: Torrent
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -11080,21 +11080,65 @@ Level: 15
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_MAY_RUSTBORO_MUDKIP ===
-Name: MAY
+Name: ..hnv
 Class: Rival
-Pic: May
+Pic: May Flora Sky
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
-Wingull
+AAAGGGAAAA (Ralts) (F) @ Qualot Berry
 Level: 13
+Ability: Synchronize
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Confusion
+- Growl
+- Double Team
 
-Treecko
+AAGBBBBBBC (Patrat) (F)
+Level: 14
+Ability: Keen Eye
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Sand-Attack
+- Leer
+- Bite
+- Tackle
+
+,  $ (Mareep) (M)
+Level: 13
+Ability: Static
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Thunder Shock
+- Tackle
+- Growl
+
+BBBBVVWWZA (Staravia) (F)
 Level: 15
+Ability: Intimidate
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Tackle
+- Endeavor
+- Double Team
+- Quick Attack
+
+Prinplup (M) @ Orange Mail
+Level: 15
+Ability: Torrent
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Water Gun
+- Growl
+- Metal Claw
+- Pound
+
+   T (Zigzagoon) (F) @ Great Ball
+Level: 13
+Ability: Pickup
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Rock Smash
+- Growl
+- Tail Whip
+- Sand-Attack
 
 === TRAINER_MAXIE_MAGMA_HIDEOUT ===
 Name: MAXIE
