@@ -254,6 +254,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ApricornTre
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_MayFloraSky;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanTwilight;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Crewmate;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Rocket;
 
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
@@ -502,6 +503,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
 	// Extra
     [OBJ_EVENT_GFX_MAY_FLORA_SKY] =            &gObjectEventGraphicsInfo_MayFloraSky,
     [OBJ_EVENT_GFX_CREWMATE] =                 &gObjectEventGraphicsInfo_Crewmate,
+    [OBJ_EVENT_GFX_ROCKET] =                   &gObjectEventGraphicsInfo_Rocket,
 };
 
 const struct ObjectEventGraphicsInfo *const gMauvilleOldManGraphicsInfoPointers[] = {

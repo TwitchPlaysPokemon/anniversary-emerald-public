@@ -1370,3 +1370,7 @@ static const struct SpriteFrameImage sPicTable_MayFloraSky[] = {
 static const struct SpriteFrameImage sPicTable_Crewmate[] = {
     overworld_ascending_frames(gObjectEventPic_Crewmate, 2, 4),
 };
+
+static const struct SpriteFrameImage sPicTable_Rocket[] = {
+    overworld_ascending_frames(gObjectEventPic_Rocket, 2, 4),
+};

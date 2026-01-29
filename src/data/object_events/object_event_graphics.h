@@ -368,6 +368,8 @@ const u32 gObjectEventPic_Wally[] = INCBIN_U32("graphics/object_events/pics/peop
 const u16 gObjectEventPal_Wally[] = INCBIN_U16("graphics/object_events/palettes/brendan_twilight.gbapal");
 const u32 gObjectEventPic_Crewmate[] = INCBIN_U32("graphics/object_events/pics/people/hosts/crewmate.4bpp");
 const u16 gObjectEventPal_Crewmate[] = INCBIN_U16("graphics/object_events/palettes/crewmate.gbapal");
+const u32 gObjectEventPic_Rocket[] = INCBIN_U32("graphics/object_events/pics/people/hosts/rocket.4bpp");
+const u16 gObjectEventPal_Rocket[] = INCBIN_U16("graphics/object_events/palettes/rocket.gbapal");
 
 const u32 gObjectEventPic_DeoxysOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/deoxys.4bpp");
 const u32 gObjectEventPic_MewOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/mew.4bpp");

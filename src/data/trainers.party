@@ -319,17 +319,69 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_RUSTURF_TUNNEL ===
-Name: GRUNT
+Name: A
 Class: Team Aqua
-Pic: Aqua Grunt M
+Pic: Rocket
 Gender: Male
 Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Poochyena
-Level: 11
+JOE (Magikarp) (M)
+Ability: Swift Swim
+Level: 8
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ball: Poke Ball
+- Splash
+
+S IIvoocb (Flareon) (M)
+Ability: Guts
+Level: 18
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ball: Poke Ball
+- Bite
+- Tackle
+- Ember
+- Quick Attack
+
+ppppohbb, (Rattata) (M) @ Retro Mail
+Ability: Guts
+Level: 9
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ball: Poke Ball
+- Tackle
+- Tail Whip
+- Quick Attack
+- Focus Energy
+
+OXTU (Spearow) (F)
+Ability: Sniper
+Level: 3
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ball: Poke Ball
+- Peck
+- Growl
+- Fly
+
+AP ♂ (Poliwag) (M)
+Ability: Water Absorb
+Level: 13
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ball: Poke Ball
+- Bubble
+- Water Sport
+- Hypnosis
+- Water Gun
+
+BAKE (Zubat) (M)
+Ability: Infiltrator
+Level: 14
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ball: Poke Ball
+- Leech Life
+- Supersonic
+- Astonish
+- Bite
 
 === TRAINER_GRUNT_WEATHER_INST_1 ===
 Name: GRUNT
@@ -4853,7 +4905,7 @@ Ball: Poke Ball
 - Mud-Slap
 - Bite
 
-'BA'oansgsXx (Magnemite)
+/oansgsXx (Magnemite)
 Ability: Magnet Pull
 Level: 13
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
