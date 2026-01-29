@@ -12,48 +12,48 @@ TRAINER_XXXX is how the trainer is referred to within code.
 
 Fields with description and/or example of usage
 Required fields for trainers:
-    - Name
-    - Pic
+- Name
+- Pic
 Optional (but still recommended) fields for trainers:
-    - Class (if not specified, PkMn Trainer will be used)
-    - Gender (Male/Female, affects random gender weights of party if not specified)
-    - Music
-    - Items (Some Item / Another Item / Third Item)
-            (Can also be specified with ITEM_SOME_ITEM)
-    - Battle Type (Singles / Doubles, defaults to Singles)
-    - AI (Ai Flag / Another Flag / Third Flag / ...
-          see "constants/battle_ai.h" for all flags)
-    - Mugshot (enable Mugshots during battle transition
-               set to one of Purple, Green, Pink, Blue or Yellow)
-    - Starting Status (see include/constants/battle.h for values)
+- Class (if not specified, PkMn Trainer will be used)
+- Gender (Male/Female, affects random gender weights of party if not specified)
+- Music
+- Items (Some Item / Another Item / Third Item)
+(Can also be specified with ITEM_SOME_ITEM)
+- Battle Type (Singles / Doubles, defaults to Singles)
+- AI (Ai Flag / Another Flag / Third Flag / ...
+see "constants/battle_ai.h" for all flags)
+- Mugshot (enable Mugshots during battle transition
+ set to one of Purple, Green, Pink, Blue or Yellow)
+- Starting Status (see include/constants/battle.h for values)
 
 Pokemon are then specified using the Showdown Export format.
 If a field is not specified, it will use it's default value.
 
 Required fields for Pokemon:
-    - Species (Either as SPECIES_ABRA or Abra)
-      This line also specifies Gender, Nickname and Held item.
-      Alfred (Abra) (M) @ Eviolite
-      Roberta (SPECIES_ABRA) (F) @ ITEM_CHOICE_SPECS
-      Both lines are valid. Gender (M) or (F) must use a capital letter.
-      Nickname length is limited to 10 characters using standard letters.
-      With narrow font it's increased to 12. Longer strings will be silently shortened.
+- Species (Either as SPECIES_ABRA or Abra)
+This line also specifies Gender, Nickname and Held item.
+Alfred (Abra) (M) @ Eviolite
+Roberta (SPECIES_ABRA) (F) @ ITEM_CHOICE_SPECS
+Both lines are valid. Gender (M) or (F) must use a capital letter.
+Nickname length is limited to 10 characters using standard letters.
+With narrow font it's increased to 12. Longer strings will be silently shortened.
 
 Optional fields for Pokemon:
-    - Level (Number between 1 and 100, defaults to 100)
-    - Ability (Ability Name or ABILITY_ABILITY_NAME)
-    - IVs (0 HP / 1 Atk / 2 Def / 3 SpA / 4 SpD / 5 Spe, defaults to all 31)
-          (Order does not matter)
-    - EVs (252 HP / 128 Spe / 48 Def, defaults to all 0, is not capped at 512 total)
-          (Order does not matter)
-    - Ball (Poke Ball or ITEM_POKE_BALL, defaults to Poke Ball)
-    - Happiness (Number between 1 and 255)
-    - Nature (Rash or NATURE_RASH, defaults to Hardy)
-    - Shiny (Yes/No, defaults to No)
-    - Dynamax Level (Number between 0 and 10, default 10, also sets "shouldDynamax" to True)
-    - Gigantamax (Yes/No, sets to Gigantamax factor)
-                 (doesn't do anything to Pokemon without a Gigantamax form, also sets "shouldDynamax" to True)
-    - Tera Type (Set to a Type, either Fire or TYPE_FIRE, also sets "shouldTerastal" to True)
+- Level (Number between 1 and 100, defaults to 100)
+- Ability (Ability Name or ABILITY_ABILITY_NAME)
+- IVs (0 HP / 1 Atk / 2 Def / 3 SpA / 4 SpD / 5 Spe, defaults to all 31)
+(Order does not matter)
+- EVs (252 HP / 128 Spe / 48 Def, defaults to all 0, is not capped at 512 total)
+(Order does not matter)
+- Ball (Poke Ball or ITEM_POKE_BALL, defaults to Poke Ball)
+- Happiness (Number between 1 and 255)
+- Nature (Rash or NATURE_RASH, defaults to Hardy)
+- Shiny (Yes/No, defaults to No)
+- Dynamax Level (Number between 0 and 10, default 10, also sets "shouldDynamax" to True)
+- Gigantamax (Yes/No, sets to Gigantamax factor)
+ (doesn't do anything to Pokemon without a Gigantamax form, also sets "shouldDynamax" to True)
+- Tera Type (Set to a Type, either Fire or TYPE_FIRE, also sets "shouldTerastal" to True)
 Moves are defined with a - (dash) followed by a single space, then the move name.
 Either "- Tackle" or "- MOVE_TACKLE" works. One move per line.
 Moves have to be the last lines of a Pokemon.
@@ -233,7 +233,7 @@ AI: Check Bad Move
 
 SUS (SPECIES_CHIKORITA_AMOGUS) (M)
 Level: 10
-Ability: Leaf Guard  
+Ability: Leaf Guard
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Ball: Poke Ball
 - Tackle
@@ -4794,7 +4794,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Crunch
 
 === TRAINER_ROXANNE_1 ===
-Name: ROXANNE
+Name: Rrwq:
 Class: Leader
 Pic: Leader Roxanne
 Gender: Female
@@ -4803,29 +4803,65 @@ Items: Potion / Potion
 Double Battle: No
 AI: Basic Trainer
 
-Geodude
-Level: 12
+Rrzyyeeeyyts (Grimer-Alola) (M)
+Ability: Gluttony
+Level: 13
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Tackle
-- Defense Curl
-- Rock Throw
-- Rock Tomb
+Ball: Poke Ball
+- Disable
+- Poison Gas
+- Harden
+- Bite
 
-Geodude
-Level: 12
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Tackle
-- Defense Curl
-- Rock Throw
-- Rock Tomb
-
-Nosepass @ Oran Berry
+Popplio (M) @ Poke Ball
+Ability: Torrent
 Level: 15
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Block
-- Harden
-- Tackle
-- Rock Tomb
+Ball: Poke Ball
+- Aqua Jet
+- Pound
+- Growl
+- Disarming Voice
+
+Makuhita444 (Makuhita) (M)
+Ability: Thick Fat
+Level: 13
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ball: Poke Ball
+- Force Palm
+- Focus Energy
+- Sand Attack
+- Arm Thrust
+
+MeowthIIIIC (Meowth-Alola) (M) @ Escape Rope
+Ability: Pickup
+Level: 14
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ball: Poke Ball
+- Fury Swipes
+- Growl
+- Bite
+- Fake Out
+
+Grubbin (F)
+Ability: Swarm
+Level: 14
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ball: Poke Ball
+- String Shot
+- Vise Grip
+- Mud-Slap
+- Bite
+
+'BA'oansgsXx (Magnemite)
+Ability: Magnet Pull
+Level: 13
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ball: Premier Ball
+- Magnet Bomb
+- Supersonic
+- Thunder Shock
+- Thunder Wave
 
 === TRAINER_BRAWLY_1 ===
 Name: BRAWLY
