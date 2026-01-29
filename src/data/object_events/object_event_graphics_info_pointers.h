@@ -252,6 +252,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ApricornTre
 
 // Hosts
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_MayFloraSky;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanTwilight;
 
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,

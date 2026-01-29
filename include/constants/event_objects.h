@@ -385,6 +385,7 @@
 #define OBJ_EVENT_PAL_TAG_DYNAMIC                 0x1124
 // Hosts
 #define OBJ_EVENT_PAL_TAG_MAY_FLORA_SKY           0x1125
+#define OBJ_EVENT_PAL_TAG_BRENDAN_TWILIGHT        0x1126
 
 #if OW_FOLLOWERS_POKEBALLS
 // Vanilla
