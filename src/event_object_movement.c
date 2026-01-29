@@ -527,6 +527,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
 	// Hosts
     {gObjectEventPal_MayFloraSky,           OBJ_EVENT_PAL_TAG_MAY_FLORA_SKY},
     {gObjectEventPal_Wally,                 OBJ_EVENT_PAL_TAG_BRENDAN_TWILIGHT},
+    {gObjectEventPal_Crewmate,              OBJ_EVENT_PAL_TAG_CREWMATE},
 #if OW_FOLLOWERS_POKEBALLS
     {gObjectEventPal_MasterBall,            OBJ_EVENT_PAL_TAG_BALL_MASTER},
     {gObjectEventPal_UltraBall,             OBJ_EVENT_PAL_TAG_BALL_ULTRA},

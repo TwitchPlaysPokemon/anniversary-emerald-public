@@ -1366,3 +1366,7 @@ static const struct SpriteFrameImage sPicTable_ApricornTree[] = {
 static const struct SpriteFrameImage sPicTable_MayFloraSky[] = {
     overworld_ascending_frames(gObjectEventPic_MayFloraSky, 2, 4),
 };
+
+static const struct SpriteFrameImage sPicTable_Crewmate[] = {
+    overworld_ascending_frames(gObjectEventPic_Crewmate, 2, 4),
+};

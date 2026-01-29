@@ -85,7 +85,7 @@
 #define TRAINER_PIC_TWINS                 67
 #define TRAINER_PIC_SAILOR                68
 #define TRAINER_PIC_MAGMA_ADMIN           69
-#define TRAINER_PIC_WALLY                 70
+#define TRAINER_PIC_WALLY                 70 // Replaced by Twilight Brendan
 #define TRAINER_PIC_BRENDAN               71
 #define TRAINER_PIC_MAY                   72
 #define TRAINER_PIC_BUG_CATCHER           73
@@ -110,8 +110,9 @@
 #define TRAINER_PIC_RS_MAY                92
 // Hosts
 #define TRAINER_PIC_MAY_FLORA_SKY         93
+#define TRAINER_PIC_SUS                   94
 // End Hosts
-#define TRAINER_PIC_COUNT                 94
+#define TRAINER_PIC_COUNT                 95
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0
@@ -358,6 +359,7 @@ enum TrainerClassID
     TRAINER_CLASS_PIKE_QUEEN,
     TRAINER_CLASS_PYRAMID_KING,
     TRAINER_CLASS_RS_PROTAG,
+    TRAINER_CLASS_SUS,
     TRAINER_CLASS_COUNT,
 };
 
