@@ -1374,3 +1374,7 @@ static const struct SpriteFrameImage sPicTable_Crewmate[] = {
 static const struct SpriteFrameImage sPicTable_Rocket[] = {
     overworld_ascending_frames(gObjectEventPic_Rocket, 2, 4),
 };
+
+static const struct SpriteFrameImage sPicTable_Cyan[] = {
+    overworld_ascending_frames(gObjectEventPic_Cyan, 2, 4),
+};

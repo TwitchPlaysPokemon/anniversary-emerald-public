@@ -4916,38 +4916,68 @@ Ball: Premier Ball
 - Thunder Wave
 
 === TRAINER_BRAWLY_1 ===
-Name: BRAWLY
+Name: Cyan
 Class: Leader
-Pic: Leader Brawly
-Gender: Male
-Music: Male
+Pic: Cyan
+Gender: Female
+Music: Female
 Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer
 
-Machop
-Level: 16
+IMmMMLLIR (Kirlia) (M)
+Level: 20
+Ability: Synchronize
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Karate Chop
-- Low Kick
-- Seismic Toss
-- Bulk Up
+- Future Sight
+- Swift
+- Draining Kiss
+- Confusion
 
-Meditite
-Level: 16
+FFFEEEF (Vulpix) (F) @ Aspear Berry
+Level: 20
+Ability: Flash Fire
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Focus Punch
+- Tri Attack Tri
+- Feint Attack
+- Fire Spin
+- Swift
+
+YYYYXOOOOO (Azumarill) (F)
+Level: 21
+Ability: Huge Power
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Tackle
+- Double Slap Fairy
+- Tail Whip
+- Sing
+
+Flaaffy (M) @ Ether
+Level: 20
+Ability: Static
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Spark
+- Swift
 - Light Screen
-- Reflect
-- Bulk Up
+- Thunder Shock
 
-Makuhita @ Sitrus Berry
-Level: 19
+EEEE (Buneary) (M) @ Ether
+Level: 20
+Ability: Klutz
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Cut
+- Power Ballad
+- Charm
+- Swift
+
+Pupitar (F) @ Soft Sand
+Level: 22
+Ability: Shed Skin
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Arm Thrust
-- Vital Throw
-- Reversal
-- Bulk Up
+- Bite
+- Sandstorm
+- Rock Throw
+- Scratch
 
 === TRAINER_WATTSON_1 ===
 Name: WATTSON
