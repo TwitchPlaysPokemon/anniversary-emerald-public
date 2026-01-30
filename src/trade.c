@@ -156,6 +156,7 @@ struct InGameTrade {
     u8 conditions[CONTEST_CATEGORIES_COUNT];
     u32 personality;
     u16 heldItem;
+    u16 moves[MAX_MON_MOVES];
     u8 mailNum;
     u8 otName[TRAINER_NAME_LENGTH + 1];
     u8 otGender;
@@ -4551,6 +4552,10 @@ static void CreateInGameTradePokemonInternal(u8 whichPlayerMon, u8 whichInGameTr
     SetMonData(pokemon, MON_DATA_OT_NAME, inGameTrade->otName);
     SetMonData(pokemon, MON_DATA_OT_GENDER, &inGameTrade->otGender);
     SetMonData(pokemon, MON_DATA_ABILITY_NUM, &inGameTrade->abilityNum);
+    SetMonData(pokemon, MON_DATA_MOVE1, &inGameTrade->moves[1]);
+    SetMonData(pokemon, MON_DATA_MOVE2, &inGameTrade->moves[2]);
+    SetMonData(pokemon, MON_DATA_MOVE3, &inGameTrade->moves[3]);
+    SetMonData(pokemon, MON_DATA_MOVE4, &inGameTrade->moves[4]);
     SetMonData(pokemon, MON_DATA_BEAUTY, &inGameTrade->conditions[1]);
     SetMonData(pokemon, MON_DATA_CUTE, &inGameTrade->conditions[2]);
     SetMonData(pokemon, MON_DATA_COOL, &inGameTrade->conditions[0]);
