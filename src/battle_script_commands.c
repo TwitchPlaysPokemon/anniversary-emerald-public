@@ -1938,6 +1938,13 @@ static void Cmd_adjustdamage(void)
             gLastUsedAbility = ABILITY_STURDY;
             gBattleStruct->moveResultFlags[battlerDef] |= MOVE_RESULT_STURDIED;
         }
+        else if (GetBattlerAbility(battlerDef) == ABILITY_RESOLUTE && IsBattlerAtMaxHp(battlerDef))
+        {
+            enduredHit |= 1u << battlerDef;
+            RecordAbilityBattle(battlerDef, ABILITY_RESOLUTE);
+            gLastUsedAbility = ABILITY_RESOLUTE;
+            gBattleStruct->moveResultFlags[battlerDef] |= MOVE_RESULT_STURDIED;
+        }
         else if (holdEffect == HOLD_EFFECT_FOCUS_SASH && IsBattlerAtMaxHp(battlerDef))
         {
             enduredHit |= 1u << battlerDef;

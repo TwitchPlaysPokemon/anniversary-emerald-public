@@ -6154,6 +6154,71 @@ Cry_Terapagos::
 Cry_Pecharunt::
 	.incbin "sound/direct_sound_samples/cries/pecharunt.bin"
 .endif @ P_FAMILY_PECHARUNT
+
+.if P_FAMILY_PIKACHU == TRUE
+	.align 2
+Cry_Machu::
+	.incbin "sound/direct_sound_samples/cries/machu.bin"
+.endif @ P_FAMILY_PIKACHU
+
+.if P_FAMILY_PSYCOLT == TRUE
+	.align 2
+Cry_Kinegasus::
+	.incbin "sound/direct_sound_samples/cries/kinegasus.bin"
+.endif @ P_FAMILY_PSYCOLT
+
+.if P_FAMILY_SNALO == TRUE
+	.align 2
+Cry_Snalo::
+	.incbin "sound/direct_sound_samples/cries/snalo.bin"
+.endif @ P_FAMILY_SNALO
+
+.if P_FAMILY_GRINDON == TRUE
+	.align 2
+Cry_Scimitooth::
+	.incbin "sound/direct_sound_samples/cries/scimitooth.bin"
+.endif @ P_FAMILY_GRINDON
+
+.if P_FAMILY_TENTACOOL == TRUE
+	.align 2
+Cry_TentacruelHoenn::
+	.incbin "sound/direct_sound_samples/cries/tentacruel_hoenn.bin"
+.endif @ P_FAMILY_DUNSPARCE
+	
+.if P_FAMILY_DUNSPARCE == TRUE
+	.align 2
+Cry_DunsparceHoenn::
+	.incbin "sound/direct_sound_samples/cries/dunsparce_hoenn.bin"
+	
+	.align 2
+Cry_Drasparath::
+	.incbin "sound/direct_sound_samples/cries/drasparath.bin"
+.endif @ P_FAMILY_DUNSPARCE
+
+.if P_FAMILY_FARFETCHD == TRUE
+	.align 2
+Cry_Mallarki::
+	.incbin "sound/direct_sound_samples/cries/mallarki.bin"
+.endif @ P_FAMILY_FARFETCHD
+
+.if P_FAMILY_ZANGOOSE == TRUE
+	.align 2
+Cry_Zangaro::
+	.incbin "sound/direct_sound_samples/cries/zangaro.bin"
+.endif @ P_FAMILY_ZANGOOSE
+	
+.if P_FAMILY_SEVIPER == TRUE
+	.align 2
+Cry_Silviper::
+	.incbin "sound/direct_sound_samples/cries/silviper.bin"
+.endif @ P_FAMILY_SEVIPER
+	
+.if P_FAMILY_MISSINGNO == TRUE
+	.align 2
+Cry_MissingNo::
+	.incbin "sound/direct_sound_samples/cries/missingno.bin"
+.endif @ P_FAMILY_MISSINGNO
+	
 .endif @ P_CRIES_ENABLED
 
 	.align 2

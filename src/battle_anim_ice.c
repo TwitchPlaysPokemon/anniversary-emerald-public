@@ -1791,3 +1791,16 @@ static void AnimSnowflakes_Step(struct Sprite *sprite)
     if (sprite->animEnded)
         DestroySprite(sprite);
 }
+
+// Extra templates
+
+const struct SpriteTemplate gSwirlingRocksSpriteTemplate =
+{
+    .tileTag = ANIM_TAG_ROCKS,
+    .paletteTag = ANIM_TAG_ROCKS,
+    .oam = &gOamData_AffineNormal_ObjNormal_32x32,
+    .anims = gAnims_FlyingRock,
+    .images = NULL,
+    .affineAnims = gDummySpriteAffineAnimTable,
+    .callback = AnimSwirlingSnowball,
+};

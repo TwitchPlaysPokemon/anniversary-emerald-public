@@ -15057,7 +15057,111 @@ const struct Item gItemsInfo[] =
         .iconPic = gItemIcon_PokeshiDoll,
         .iconPalette = gItemIconPalette_PokeshiDoll,
     },
+	
+// Extra items
+
+    [ITEM_PARK_BALL_GS] =
+    {
+        .name = ITEM_NAME("Park Ball"),
+        .price = 300,
+        .description = COMPOUND_STRING(
+            "A discontinued Ball\n"
+            "once used in Bug-\n"
+            "Catching Contests."),
+        .pocket = POCKET_POKE_BALLS,
+        .type = ITEM_USE_BAG_MENU,
+        .battleUsage = EFFECT_ITEM_THROW_BALL,
+        .secondaryId = BALL_PARK_GS,
+        .iconPic = gItemIcon_ParkBallGS,
+        .iconPalette = gItemIconPalette_ParkBallGS,
+    },
+	
+    [ITEM_SUS_BALL] =
+    {
+        .name = ITEM_NAME("Sus Ball"),
+        .price = 200,
+        .description = COMPOUND_STRING(
+            "A tool used for\n"
+            "catching wild\n"
+            "Amogus."),
+        .pocket = POCKET_POKE_BALLS,
+        .type = ITEM_USE_BAG_MENU,
+        .battleUsage = EFFECT_ITEM_THROW_BALL,
+        .secondaryId = BALL_SUS,
+        .iconPic = gItemIcon_SusBall,
+        .iconPalette = gItemIconPalette_SusBall,
+    },
+
+    [ITEM_GREAT_SUS_BALL] =
+    {
+        .name = ITEM_NAME("Great Ball"),
+        .price = 600,
+        .description = COMPOUND_STRING(
+            "A good Ball with a\n"
+            "higher catch rate\n"
+            "than a Sus Ball."),
+        .pocket = POCKET_POKE_BALLS,
+        .type = ITEM_USE_BAG_MENU,
+        .battleUsage = EFFECT_ITEM_THROW_BALL,
+        .secondaryId = BALL_GREAT_SUS,
+        .iconPic = gItemIcon_GreatSusBall,
+        .iconPalette = gItemIconPalette_GreatSusBall,
+    },
+
+    [ITEM_ULTRA_SUS_BALL] =
+    {
+        .name = ITEM_NAME("Ultra Ball"),
+        .price = (I_PRICE >= GEN_7) ? 800 : 1200,
+        .description = COMPOUND_STRING(
+            "A better Ball with\n"
+            "a higher catch rate\n"
+            "than a Great Ball."),
+        .pocket = POCKET_POKE_BALLS,
+        .type = ITEM_USE_BAG_MENU,
+        .battleUsage = EFFECT_ITEM_THROW_BALL,
+        .secondaryId = BALL_ULTRA_SUS,
+        .iconPic = gItemIcon_UltraSusBall,
+        .iconPalette = gItemIconPalette_UltraSusBall,
+    },
+	
+    [ITEM_EXTREMINITE] =
+    {
+        .name = ITEM_NAME("Extreminite"),
+        .price = 0,
+        .holdEffect = HOLD_EFFECT_MEGA_STONE,
+        .description = COMPOUND_STRING(
+            "Allows Chronya's\n"
+            "Lopunny to Extreme\n"
+            "Evolve in battle."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_MEGA_STONE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 80,
+        .iconPic = gItemIcon_Extreminite,
+        .iconPalette = gItemIconPalette_Extreminite,
+    },
+
+    [ITEM_FLOWER_MAIL] =
+    {
+        .name = ITEM_NAME("Flower Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Flower Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "A Flower-print\n"
+            "Mail that sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_FlowerMail,
+        .iconPalette = gItemIconPalette_FlowerMail,
+    },
+
 };
+
 
 #undef ITEM_NAME
 #undef ITEM_PLURAL_NAME

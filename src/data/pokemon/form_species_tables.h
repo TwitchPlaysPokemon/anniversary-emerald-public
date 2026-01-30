@@ -627,6 +627,9 @@ static const u16 sMeganiumFormSpeciesIdTable[] = {
 #if P_GEN_9_MEGA_EVOLUTIONS
     SPECIES_MEGANIUM_MEGA,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_MEGANIUM_AMOGUS,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_CHIKORITA
@@ -636,6 +639,9 @@ static const u16 sTyphlosionFormSpeciesIdTable[] = {
     SPECIES_TYPHLOSION,
 #if P_HISUIAN_FORMS
     SPECIES_TYPHLOSION_HISUI,
+#endif
+#if P_EXTRA_FORMS
+    SPECIES_TYPHLOSION_GROUND,
 #endif
     FORM_SPECIES_END,
 };
@@ -656,6 +662,10 @@ static const u16 sAmpharosFormSpeciesIdTable[] = {
     SPECIES_AMPHAROS,
 #if P_MEGA_EVOLUTIONS
     SPECIES_AMPHAROS_MEGA,
+#endif
+#if P_EXTRA_FORMS
+    SPECIES_AMPHAROS_DRAGON,
+    SPECIES_AMPHAROS_AMOGUS,
 #endif
     FORM_SPECIES_END,
 };
@@ -767,6 +777,9 @@ static const u16 sSkarmoryFormSpeciesIdTable[] = {
 #if P_GEN_9_MEGA_EVOLUTIONS
     SPECIES_SKARMORY_MEGA,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_SKARMORY_AMOGUS,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_SKARMORY
@@ -796,6 +809,10 @@ static const u16 sSceptileFormSpeciesIdTable[] = {
     SPECIES_SCEPTILE,
 #if P_MEGA_EVOLUTIONS
     SPECIES_SCEPTILE_MEGA,
+#endif
+#if P_EXTRA_FORMS
+    SPECIES_SCEPTILE_DRAGON,
+    SPECIES_SCEPTILE_AMOGUS,
 #endif
     FORM_SPECIES_END,
 };
@@ -875,6 +892,10 @@ static const u16 sMawileFormSpeciesIdTable[] = {
 #if P_MEGA_EVOLUTIONS
     SPECIES_MAWILE_MEGA,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_MAWILE_MINUS,
+    SPECIES_MAWILE_MINUS_MEGA,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_MAWILE
@@ -915,6 +936,9 @@ static const u16 sSharpedoFormSpeciesIdTable[] = {
 #if P_MEGA_EVOLUTIONS
     SPECIES_SHARPEDO_MEGA,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_SHARPEDO_AMOGUS,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_CARVANHA
@@ -924,6 +948,9 @@ static const u16 sCameruptFormSpeciesIdTable[] = {
     SPECIES_CAMERUPT,
 #if P_MEGA_EVOLUTIONS
     SPECIES_CAMERUPT_MEGA,
+#endif
+#if P_EXTRA_FORMS
+    SPECIES_CAMERUPT_AMOGUS,
 #endif
     FORM_SPECIES_END,
 };
@@ -1117,6 +1144,9 @@ static const u16 sLopunnyFormSpeciesIdTable[] = {
     SPECIES_LOPUNNY,
 #if P_MEGA_EVOLUTIONS
     SPECIES_LOPUNNY_MEGA,
+#if P_EXTRA_FORMS
+    SPECIES_LOPUNNY_MEGA_EX,
+#endif
 #endif
     FORM_SPECIES_END,
 };
@@ -2432,3 +2462,180 @@ static const u16 sTerapagosFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_TERAPAGOS
+
+// Extra forms - XG
+
+//// SPECIES_SCEPTILE_DRAGON is defined in the already existing Sceptile table.
+
+// Extra forms - Blazing Emerald
+
+#if P_FAMILY_TENTACOOL
+static const u16 sTentacruelFormSpeciesIdTable[] = {
+    SPECIES_TENTACRUEL,
+#if P_EXTRA_FORMS
+    SPECIES_TENTACRUEL_HOENN,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_TENTACOOL
+
+#if P_FAMILY_DUNSPARCE
+static const u16 sDunsparceFormSpeciesIdTable[] = {
+    SPECIES_DUNSPARCE,
+#if P_EXTRA_FORMS
+    SPECIES_DUNSPARCE_HOENN,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_DUNSPARCE
+
+// Extra forms - Grand Colosseum
+
+//// SPECIES_TYPHLOSION_GROUND is defined in the already existing Typhlosion table.
+
+//// SPECIES_AMPHAROS_DRAGON is defined in the already existing Ampharos table.
+
+#if P_FAMILY_PLUSLE
+static const u16 sPlusleFormSpeciesIdTable[] = {
+    SPECIES_PLUSLE,
+#if P_EXTRA_FORMS
+    SPECIES_PLUSLE_FAIRY,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_PLUSLE
+
+// Extra forms - Volt White 2 Redux
+
+#if P_FAMILY_VOLBEAT_ILLUMISE
+static const u16 sVolbeatFormSpeciesIdTable[] = {
+    SPECIES_VOLBEAT,
+#if P_EXTRA_FORMS
+    SPECIES_VOLBEAT_ELECTRIC,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_VOLBEAT_ILLUMISE
+
+#if P_FAMILY_SNIVY
+static const u16 sSerperiorFormSpeciesIdTable[] = {
+    SPECIES_SERPERIOR,
+#if P_EXTRA_FORMS
+    SPECIES_SERPERIOR_DRAGON,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_SNIVY
+
+#if P_FAMILY_VANILLITE
+static const u16 sVanilluxeFormSpeciesIdTable[] = {
+    SPECIES_VANILLUXE,
+#if P_EXTRA_FORMS
+    SPECIES_VANILLUXE_FAIRY,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_VANILLITE
+
+// Extra forms - PokéSus
+
+#if P_FAMILY_MAGMAR
+static const u16 sMagmarFormSpeciesIdTable[] = {
+    SPECIES_MAGMAR,
+#if P_EXTRA_FORMS
+    SPECIES_MAGMAR_AMOGUS,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_MAGMAR
+
+#if P_FAMILY_CHIKORITA
+static const u16 sChikoritaFormSpeciesIdTable[] = {
+    SPECIES_CHIKORITA,
+#if P_EXTRA_FORMS
+    SPECIES_CHIKORITA_AMOGUS,
+#endif
+    FORM_SPECIES_END,
+};
+
+//// SPECIES_MEGANIUM_AMOGUS is defined in the already existing Meganium table.
+
+#endif //P_FAMILY_CHIKORITA
+
+#if P_FAMILY_CHINCHOU
+static const u16 sLanturnFormSpeciesIdTable[] = {
+    SPECIES_LANTURN,
+#if P_EXTRA_FORMS
+    SPECIES_LANTURN_AMOGUS,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_CHINCHOU
+
+#if P_FAMILY_TOGEPI
+static const u16 sTogeticFormSpeciesIdTable[] = {
+    SPECIES_TOGETIC,
+#if P_EXTRA_FORMS
+    SPECIES_TOGETIC_AMOGUS,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_TOGEPI
+
+//// SPECIES_AMPHAROS_AMOGUS is defined in the already existing Ampharos table.
+
+#if P_FAMILY_SUDOWOODO
+static const u16 sSudowoodoFormSpeciesIdTable[] = {
+    SPECIES_SUDOWOODO,
+#if P_EXTRA_FORMS
+    SPECIES_SUDOWOODO_AMOGUS,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_SUDOWOODO
+
+//// SPECIES_SKARMORY_AMOGUS is defined in the already existing Skarmory table.
+
+//// SPECIES_SCEPTILE_AMOGUS is defined in the already existing Sceptile table.
+
+#if P_FAMILY_NINCADA
+static const u16 sShedinjaFormSpeciesIdTable[] = {
+    SPECIES_SHEDINJA,
+#if P_EXTRA_FORMS
+    SPECIES_SHEDINJA_AMOGUS,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_NINCADA
+
+//// SPECIES_SHARPEDO_AMOGUS is defined in the already existing Sharpedo table.
+
+//// SPECIES_CAMERUPT_AMOGUS is defined in the already existing Camerupt table.
+
+#if P_FAMILY_RELICANTH
+static const u16 sRelicanthFormSpeciesIdTable[] = {
+    SPECIES_RELICANTH,
+#if P_EXTRA_FORMS
+    SPECIES_RELICANTH_AMOGUS,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_RELICANTH
+
+// Extra forms - Emerald Anniversary
+
+#if P_FAMILY_KECLEON
+static const u16 sKecleonFormSpeciesIdTable[] = {
+    SPECIES_KECLEON,
+#if P_EXTRA_FORMS
+    SPECIES_KECLEON_GREEN,
+    SPECIES_KECLEON_RED,
+    SPECIES_KECLEON_BROWN,
+    SPECIES_KECLEON_ORANGE,
+    SPECIES_KECLEON_CYAN,
+    SPECIES_KECLEON_BLUE,
+    SPECIES_KECLEON_PURPLE,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_KECLEON

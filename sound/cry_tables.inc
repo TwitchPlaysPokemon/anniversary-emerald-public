@@ -2424,6 +2424,40 @@ gCryTable::
 .if P_FAMILY_PECHARUNT == TRUE
 	cry Cry_Pecharunt
 .endif @ P_FAMILY_PECHARUNT
+
+.if P_FAMILY_PIKACHU == TRUE
+	cry Cry_Machu
+.endif @ P_FAMILY_PIKACHU
+.if P_FAMILY_PSYCOLT == TRUE
+	cry Cry_Kinegasus
+.endif @ P_FAMILY_PSYCOLT
+.if P_FAMILY_SNALO == TRUE
+	cry Cry_Snalo
+.endif @ P_FAMILY_SNALO
+.if P_FAMILY_GRINDON == TRUE
+	cry Cry_Scimitooth
+.endif @ P_FAMILY_GRINDON
+
+.if P_FAMILY_TENTACOOL == TRUE
+	cry Cry_TentacruelHoenn
+.endif @ P_FAMILY_TENTACOOL
+.if P_FAMILY_DUNSPARCE == TRUE
+	cry Cry_DunsparceHoenn
+	cry Cry_Drasparath
+.endif @ P_FAMILY_DUNSPARCE
+.if P_FAMILY_FARFETCHD == TRUE
+	cry Cry_Mallarki
+.endif @ P_FAMILY_FARFETCHD
+.if P_FAMILY_ZANGOOSE == TRUE
+	cry Cry_Zangaro
+.endif @ P_FAMILY_ZANGOOSE
+.if P_FAMILY_SEVIPER == TRUE
+	cry Cry_Silviper
+.endif @ P_FAMILY_SEVIPER
+.if P_FAMILY_MISSINGNO == TRUE
+	cry Cry_MissingNo
+.endif @ P_FAMILY_MISSINGNO
+
 .endif @ P_CRIES_ENABLED
 
 	.align 2
@@ -4852,4 +4886,38 @@ gCryTable_Reverse::
 .if P_FAMILY_PECHARUNT == TRUE
 	cry_reverse Cry_Pecharunt
 .endif @ P_FAMILY_PECHARUNT
+
+.if P_FAMILY_PIKACHU == TRUE
+	cry_reverse Cry_Machu
+.endif @ P_FAMILY_PIKACHU
+.if P_FAMILY_PSYCOLT == TRUE
+	cry_reverse Cry_Kinegasus
+.endif @ P_FAMILY_PSYCOLT
+.if P_FAMILY_SNALO == TRUE
+	cry_reverse Cry_Snalo
+.endif @ P_FAMILY_SNALO
+.if P_FAMILY_GRINDON == TRUE
+	cry_reverse Cry_Scimitooth
+.endif @ P_FAMILY_GRINDON
+
+.if P_FAMILY_TENTACOOL == TRUE
+	cry_reverse Cry_TentacruelHoenn
+.endif @ P_FAMILY_TENTACOOL
+.if P_FAMILY_DUNSPARCE == TRUE
+	cry_reverse Cry_DunsparceHoenn
+	cry_reverse Cry_Drasparath
+.endif @ P_FAMILY_DUNSPARCE
+.if P_FAMILY_FARFETCHD == TRUE
+	cry_reverse Cry_Mallarki
+.endif @ P_FAMILY_FARFETCHD
+.if P_FAMILY_ZANGOOSE == TRUE
+	cry_reverse Cry_Zangaro
+.endif @ P_FAMILY_ZANGOOSE
+.if P_FAMILY_SEVIPER == TRUE
+	cry_reverse Cry_Silviper
+.endif @ P_FAMILY_SEVIPER
+.if P_FAMILY_MISSINGNO == TRUE
+	cry_reverse Cry_MissingNo
+.endif @ P_FAMILY_MISSINGNO
+
 .endif @ P_CRIES_ENABLED

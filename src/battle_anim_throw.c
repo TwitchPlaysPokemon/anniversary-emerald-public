@@ -157,6 +157,10 @@ static const struct CaptureStar sCaptureStars[] =
 #define TAG_PARTICLES_PARKBALL    65055
 #define TAG_PARTICLES_BEASTBALL   65056
 #define TAG_PARTICLES_CHERISHBALL 65057
+#define TAG_PARTICLES_PARKBALLGS  65058
+#define TAG_PARTICLES_SUSBALL      65059
+#define TAG_PARTICLES_GREATSUSBALL 65060
+#define TAG_PARTICLES_ULTRASUSBALL 65061
 
 static const struct CompressedSpriteSheet sBallParticleSpriteSheets[] =
 {
@@ -188,6 +192,10 @@ static const struct CompressedSpriteSheet sBallParticleSpriteSheets[] =
     [BALL_PARK]     = {gBattleAnimSpriteGfx_Particles,      0x100, TAG_PARTICLES_PARKBALL},
     [BALL_BEAST]    = {gBattleAnimSpriteGfx_Particles,      0x100, TAG_PARTICLES_BEASTBALL},
     [BALL_CHERISH]  = {gBattleAnimSpriteGfx_Particles2,     0x100, TAG_PARTICLES_CHERISHBALL},
+    [BALL_PARK_GS]  = {gBattleAnimSpriteGfx_Particles2,     0x100, TAG_PARTICLES_PARKBALLGS},
+    [BALL_SUS]       = {gBattleAnimSpriteGfx_Particles,      0x100, TAG_PARTICLES_SUSBALL},
+    [BALL_GREAT_SUS] = {gBattleAnimSpriteGfx_Particles,      0x100, TAG_PARTICLES_GREATSUSBALL},
+    [BALL_ULTRA_SUS] = {gBattleAnimSpriteGfx_Particles,      0x100, TAG_PARTICLES_ULTRASUSBALL},
 };
 
 static const struct SpritePalette sBallParticlePalettes[] =
@@ -220,6 +228,10 @@ static const struct SpritePalette sBallParticlePalettes[] =
     [BALL_PARK]     = {gBattleAnimSpritePal_CircleImpact,   TAG_PARTICLES_PARKBALL},
     [BALL_BEAST]    = {gBattleAnimSpritePal_CircleImpact,   TAG_PARTICLES_BEASTBALL},
     [BALL_CHERISH]  = {gBattleAnimSpritePal_Particles2,     TAG_PARTICLES_CHERISHBALL},
+    [BALL_PARK_GS]  = {gBattleAnimSpritePal_Particles2,     TAG_PARTICLES_PARKBALLGS},
+    [BALL_SUS]       = {gBattleAnimSpritePal_CircleImpact,  TAG_PARTICLES_SUSBALL},
+    [BALL_GREAT_SUS] = {gBattleAnimSpritePal_CircleImpact,  TAG_PARTICLES_GREATSUSBALL},
+    [BALL_ULTRA_SUS] = {gBattleAnimSpritePal_CircleImpact,  TAG_PARTICLES_ULTRASUSBALL},
 };
 
 static const union AnimCmd sAnim_RegularBall[] =
@@ -304,6 +316,10 @@ static const u8 sBallParticleAnimNums[POKEBALL_COUNT] =
     [BALL_PARK]    = 5,
     [BALL_BEAST]   = 5,
     [BALL_CHERISH] = 0,
+    [BALL_PARK_GS] = 2,
+    [BALL_SUS]       = 0,
+    [BALL_GREAT_SUS] = 0,
+    [BALL_ULTRA_SUS] = 5,
 };
 
 static const TaskFunc sBallParticleAnimationFuncs[POKEBALL_COUNT] =
@@ -337,6 +353,10 @@ static const TaskFunc sBallParticleAnimationFuncs[POKEBALL_COUNT] =
     [BALL_PARK]    = UltraBallOpenParticleAnimation,
     [BALL_BEAST]   = UltraBallOpenParticleAnimation,
     [BALL_CHERISH] = MasterBallOpenParticleAnimation,
+    [BALL_PARK_GS] = SafariBallOpenParticleAnimation,
+    [BALL_SUS]       = PokeBallOpenParticleAnimation,
+    [BALL_GREAT_SUS] = GreatBallOpenParticleAnimation,
+    [BALL_ULTRA_SUS] = UltraBallOpenParticleAnimation,
 };
 
 static const struct SpriteTemplate sBallParticleSpriteTemplates[POKEBALL_COUNT] =
@@ -593,6 +613,42 @@ static const struct SpriteTemplate sBallParticleSpriteTemplates[POKEBALL_COUNT] 
         .affineAnims = gDummySpriteAffineAnimTable,
         .callback = SpriteCallbackDummy,
     },
+    [BALL_PARK_GS] = {
+        .tileTag = TAG_PARTICLES_PARKBALLGS,
+        .paletteTag = TAG_PARTICLES_PARKBALLGS,
+        .oam = &gOamData_AffineOff_ObjNormal_8x8,
+        .anims = sAnims_BallParticles,
+        .images = NULL,
+        .affineAnims = gDummySpriteAffineAnimTable,
+        .callback = SpriteCallbackDummy,
+    },
+    [BALL_SUS] = {
+        .tileTag = TAG_PARTICLES_SUSBALL,
+        .paletteTag = TAG_PARTICLES_SUSBALL,
+        .oam = &gOamData_AffineOff_ObjNormal_8x8,
+        .anims = sAnims_BallParticles,
+        .images = NULL,
+        .affineAnims = gDummySpriteAffineAnimTable,
+        .callback = SpriteCallbackDummy,
+    },
+    [BALL_GREAT_SUS] = {
+        .tileTag = TAG_PARTICLES_GREATSUSBALL,
+        .paletteTag = TAG_PARTICLES_GREATSUSBALL,
+        .oam = &gOamData_AffineOff_ObjNormal_8x8,
+        .anims = sAnims_BallParticles,
+        .images = NULL,
+        .affineAnims = gDummySpriteAffineAnimTable,
+        .callback = SpriteCallbackDummy,
+    },
+    [BALL_ULTRA_SUS] = {
+        .tileTag = TAG_PARTICLES_ULTRASUSBALL,
+        .paletteTag = TAG_PARTICLES_ULTRASUSBALL,
+        .oam = &gOamData_AffineOff_ObjNormal_8x8,
+        .anims = sAnims_BallParticles,
+        .images = NULL,
+        .affineAnims = gDummySpriteAffineAnimTable,
+        .callback = SpriteCallbackDummy,
+    },
 };
 
 const u16 gBallOpenFadeColors[] =
@@ -626,6 +682,10 @@ const u16 gBallOpenFadeColors[] =
     [BALL_PARK] = RGB(31, 31, 15),
     [BALL_BEAST] = RGB(31, 31, 15),
     [BALL_CHERISH] = RGB(25, 4, 3),
+    [BALL_PARK_GS] = RGB(13, 30, 21),
+    [BALL_SUS] = RGB(31, 22, 30),
+    [BALL_GREAT_SUS] = RGB(16, 23, 30),
+    [BALL_ULTRA_SUS] = RGB(31, 31, 15),
 };
 
 const struct SpriteTemplate gPokeblockSpriteTemplate =

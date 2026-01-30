@@ -1006,6 +1006,15 @@ extern const u8 gBattleAnimGeneral_TeraActivate[];
 extern const u8 gBattleAnimGeneral_SimpleHeal[];
 extern const u8 gBattleAnimGeneral_PowerConstruct[];
 
+// extra animations
+extern const u8 gBattleAnimMove_PowerBallad[];
+extern const u8 gBattleAnimMove_FlameOfRage[];
+extern const u8 gBattleAnimMove_ShadowFlame[];
+extern const u8 gBattleAnimMove_Vigurait[];
+extern const u8 gBattleAnimMove_DazzleDust[];
+extern const u8 gBattleAnimMove_Paleobreath[];
+extern const u8 gBattleAnimMove_SuperGlitch[];
+
 // special animations
 extern const u8 gBattleAnimSpecial_LevelUp[];
 extern const u8 gBattleAnimSpecial_SwitchOutPlayerMon[];
@@ -1015,6 +1024,5 @@ extern const u8 gBattleAnimSpecial_BallThrowWithTrainer[];
 extern const u8 gBattleAnimSpecial_SubstituteToMon[];
 extern const u8 gBattleAnimSpecial_MonToSubstitute[];
 extern const u8 gBattleAnimSpecial_CriticalCaptureBallThrow[];
-
 
 #endif // GUARD_BATTLE_ANIM_SCRIPTS_H

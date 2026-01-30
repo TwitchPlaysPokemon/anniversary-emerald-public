@@ -1547,5 +1547,23 @@ static const struct FormChange sTerapagosFormChangeTable[] = {
 };
 #endif //P_FAMILY_TERAPAGOS
 
+#if P_FAMILY_BUNEARY
+static const struct FormChange sLopunnyMegaFormChangeTable[] = {
+#if P_MEGA_EVOLUTIONS
+    {FORM_CHANGE_BATTLE_MEGA_EVOLUTION_ITEM, SPECIES_LOPUNNY_MEGA_EX, ITEM_EXTREMINITE},
+#endif
+    {FORM_CHANGE_TERMINATOR},
+};
+#endif //P_FAMILY_BUNEARY
+
+#if P_FAMILY_MAWILE
+static const struct FormChange sMawileMinusFormChangeTable[] = {
+#if P_MEGA_EVOLUTIONS
+    {FORM_CHANGE_BATTLE_MEGA_EVOLUTION_ITEM,    SPECIES_MAWILE_MINUS_MEGA, ITEM_MAWILITE},
+#endif
+    {FORM_CHANGE_TERMINATOR},
+};
+#endif //P_FAMILY_MAWILE
+
 #undef WHEN_LEARNED
 #undef WHEN_FORGOTTEN
