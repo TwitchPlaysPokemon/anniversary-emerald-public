@@ -158,6 +158,7 @@ struct InGameTrade {
     u16 heldItem;
     u16 moves[MAX_MON_MOVES];
     u8 mailNum;
+    u8 traderName[TRAINER_NAME_LENGTH + 1];
     u8 otName[TRAINER_NAME_LENGTH + 1];
     u8 otGender;
     u8 sheen;
@@ -2969,16 +2970,18 @@ static void TradeAnimInit_LoadGfx(void)
 
 static void CB2_InitInGameTrade(void)
 {
-    u8 otName[11];
+    //u8 traderName[11];
+    const struct InGameTrade *ingameTrade;
 
     switch (gMain.state)
     {
     case 0:
+		ingameTrade = &sIngameTrades[gSpecialVar_0x8004];
         gSelectedTradeMonPositions[TRADE_PLAYER] = gSpecialVar_0x8005;
         gSelectedTradeMonPositions[TRADE_PARTNER] = PARTY_SIZE;
         StringCopy(gLinkPlayers[0].name, gSaveBlock2Ptr->playerName);
-        GetMonData(&gEnemyParty[0], MON_DATA_OT_NAME, otName);
-        StringCopy(gLinkPlayers[1].name, otName);
+        //GetMonData(&gEnemyParty[0], MON_DATA_OT_NAME, otName);
+        StringCopy(gLinkPlayers[1].name, ingameTrade->traderName);
         gLinkPlayers[0].language = GAME_LANGUAGE;
         gLinkPlayers[1].language = GetMonData(&gEnemyParty[0], MON_DATA_LANGUAGE);
         sTradeAnim = AllocZeroed(sizeof(*sTradeAnim));
@@ -3319,7 +3322,7 @@ static void BufferTradeSceneStrings(void)
     else
     {
         ingameTrade = &sIngameTrades[gSpecialVar_0x8004];
-        StringCopy(gStringVar1, ingameTrade->otName);
+        StringCopy(gStringVar1, ingameTrade->traderName);
         StringCopy_Nickname(gStringVar3, ingameTrade->nickname);
         GetMonData(&gPlayerParty[gSpecialVar_0x8005], MON_DATA_NICKNAME, name);
         StringCopy_Nickname(gStringVar2, name);
