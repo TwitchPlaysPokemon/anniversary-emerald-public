@@ -984,7 +984,7 @@ static const union AffineAnimCmd *const sAffineAnims_CrossingMonPics[] =
 
 static const struct InGameTrade sIngameTrades[] =
 {
-    [INGAME_TRADE_SEEDOT] =
+    /*[INGAME_TRADE_SEEDOT] =
     {
         .nickname = _("DOTS"),
         .species = SPECIES_SEEDOT,
@@ -996,8 +996,25 @@ static const struct InGameTrade sIngameTrades[] =
         .heldItem = ITEM_CHESTO_BERRY,
         .moves = {MOVE_NONE, MOVE_NONE, MOVE_NONE, MOVE_NONE},
         .mailNum = -1,
-        .traderName = _("KOBE"),
         .otName = _("KOBE"),
+        .otGender = MALE,
+        .sheen = 10,
+        .requestedSpecies = SPECIES_RALTS
+    },*/
+	[INGAME_TRADE_SEEDOT] =
+    {
+        .nickname = _("JLVWNNOOOO"),
+        .species = SPECIES_RATTATA,
+        .ivs = {5, 4, 5, 4, 4, 4},
+        .abilityNum = 2,
+        .otId = 20152,
+        .conditions = {30, 5, 5, 5, 5},
+        .personality = 0x6F,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_TACKLE, MOVE_TAIL_WHIP, MOVE_QUICK_ATTACK, MOVE_BUBBLE_BEAM},
+        .mailNum = -1,
+        .traderName = _("KOBE"),
+        .otName = _("RED"),
         .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_RALTS
