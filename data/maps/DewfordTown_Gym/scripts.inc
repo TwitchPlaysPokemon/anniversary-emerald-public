@@ -368,8 +368,9 @@ DewfordTown_Gym_Text_BrendenPostBattle:
 	.string "our GYM LEADER.$"
 
 DewfordTown_Gym_Text_CristianIntro:
-	.string "If you mean to pass, it has to be\n"
-	.string "through me!$"
+	.string "I discovered the secret of true\n"
+	.string "power by staring at a Helix Fossil\l"
+	.string "for days and days!$"
 
 DewfordTown_Gym_Text_CristianDefeat:
 	.string "Grrrrr!\n"
