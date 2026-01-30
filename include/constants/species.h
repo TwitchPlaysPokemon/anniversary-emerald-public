@@ -1687,40 +1687,44 @@
 #define SPECIES_AMPHAROS_DRAGON                         1562
 #define SPECIES_PLUSLE_FAIRY                            1563
 
+// Extra - Randomized TriHard Emerald
+#define SPECIES_MAWILE_MINUS                            1565
+#define SPECIES_MAWILE_MINUS_MEGA                       1566
+
 // Extra - Volt White 2 Redux
-#define SPECIES_VOLBEAT_ELECTRIC                        1564
-#define SPECIES_SERPERIOR_DRAGON                        1565
-#define SPECIES_VANILLUXE_FAIRY                         1566
+#define SPECIES_VOLBEAT_ELECTRIC                        1567
+#define SPECIES_SERPERIOR_DRAGON                        1568
+#define SPECIES_VANILLUXE_FAIRY                         1569
 
 // Extra - PokéSus
-#define SPECIES_MAGMAR_AMOGUS                           1567
-#define SPECIES_CHIKORITA_AMOGUS                        1568
-#define SPECIES_MEGANIUM_AMOGUS                         1569
-#define SPECIES_LANTURN_AMOGUS                          1570
-#define SPECIES_TOGETIC_AMOGUS                          1571
-#define SPECIES_AMPHAROS_AMOGUS                         1572
-#define SPECIES_SUDOWOODO_AMOGUS                        1573
-#define SPECIES_SKARMORY_AMOGUS                         1574
-#define SPECIES_SCEPTILE_AMOGUS                         1575
-#define SPECIES_SHEDINJA_AMOGUS                         1576
-#define SPECIES_SHARPEDO_AMOGUS                         1577
-#define SPECIES_CAMERUPT_AMOGUS                         1578
-#define SPECIES_RELICANTH_AMOGUS                        1579
+#define SPECIES_MAGMAR_AMOGUS                           1570
+#define SPECIES_CHIKORITA_AMOGUS                        1571
+#define SPECIES_MEGANIUM_AMOGUS                         1572
+#define SPECIES_LANTURN_AMOGUS                          1573
+#define SPECIES_TOGETIC_AMOGUS                          1574
+#define SPECIES_AMPHAROS_AMOGUS                         1575
+#define SPECIES_SUDOWOODO_AMOGUS                        1576
+#define SPECIES_SKARMORY_AMOGUS                         1577
+#define SPECIES_SCEPTILE_AMOGUS                         1578
+#define SPECIES_SHEDINJA_AMOGUS                         1579
+#define SPECIES_SHARPEDO_AMOGUS                         1580
+#define SPECIES_CAMERUPT_AMOGUS                         1581
+#define SPECIES_RELICANTH_AMOGUS                        1582
 
 // Extra - Nameless
-#define SPECIES_LOPUNNY_MEGA_EX                         1580
+#define SPECIES_LOPUNNY_MEGA_EX                         1583
 
 // Extra - Rocket Edition
-#define SPECIES_MISSINGNO_ROCKET                        1581
+#define SPECIES_MISSINGNO_ROCKET                        1584
 
 // Extra - Emerald Anniversary
-#define SPECIES_KECLEON_GREEN                           1582
-#define SPECIES_KECLEON_RED                             1583
-#define SPECIES_KECLEON_BROWN                           1584
-#define SPECIES_KECLEON_ORANGE                          1585
-#define SPECIES_KECLEON_CYAN                            1586
-#define SPECIES_KECLEON_BLUE                            1587
-#define SPECIES_KECLEON_PURPLE                          1588
+#define SPECIES_KECLEON_GREEN                           1585
+#define SPECIES_KECLEON_RED                             1586
+#define SPECIES_KECLEON_BROWN                           1587
+#define SPECIES_KECLEON_ORANGE                          1588
+#define SPECIES_KECLEON_CYAN                            1589
+#define SPECIES_KECLEON_BLUE                            1590
+#define SPECIES_KECLEON_PURPLE                          1591
 
 #define SPECIES_EGG                                     (SPECIES_KECLEON_PURPLE + 1)
 
