@@ -201,3 +201,8 @@
 .include "sound/voicegroups/rg_sevii_45.inc"
 .include "sound/voicegroups/rg_sevii_67.inc"
 .include "sound/voicegroups/drumsets/rg_credits.inc"
+
+@ ANNIVERSARY
+.include "sound/voicegroups/nemona.inc"
+.include "sound/voicegroups/swshtower.inc"
+.include "sound/voicegroups/susworld.inc"
