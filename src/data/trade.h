@@ -1005,7 +1005,7 @@ static const struct InGameTrade sIngameTrades[] =
     {
         .nickname = _("JLVWNNOOOO"),
         .species = SPECIES_RATTATA,
-        .ivs = {5, 4, 5, 4, 4, 4},
+        .ivs = {21, 9, 31, 31, 31, 31},
         .abilityNum = 2,
         .otId = 20152,
         .conditions = {30, 5, 5, 5, 5},
@@ -1072,6 +1072,24 @@ static const struct InGameTrade sIngameTrades[] =
         .otGender = FEMALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_SKITTY
+    },
+    [INGAME_TRADE_FEEBAS] =
+    {
+        .nickname = _("Feebas"),
+        .species = SPECIES_FEEBAS,
+        .ivs = {31, 31, 31, 31, 31, 31},
+        .abilityNum = 0,
+        .otId = 2448,
+        .conditions = {30, 30, 30, 30, 30},
+        .personality = 0x6F,
+        .heldItem = ITEM_PRISM_SCALE,
+        .moves = {MOVE_NONE, MOVE_NONE, MOVE_NONE, MOVE_NONE},
+        .mailNum = 2,
+        .traderName = _("Angela"),
+        .otName = _("Angela"),
+        .otGender = FEMALE,
+        .sheen = 50,
+        .requestedSpecies = SPECIES_TYPE_NULL
     }
 };
 
