@@ -585,3 +585,27 @@ LilycoveCity_Harbor_Text_SailorFerryAvailable:
 	.string "The folks at the SHIPYARD in SLATEPORT\n"
 	.string "must've worked extra hard.\p"
 	.string "Well, it's my turn to get busy now!$"
+
+LilycoveCity_Harbor_Text_GiveTicket::
+	.string "Just my luck! I won this rare\n"
+	.string "{STR_VAR_1}!\p"
+	.string "It'd be the trip of a lifetime,\n"
+	.string "and it turns out, I get deathly\l"
+	.string "seasick!\p"
+	.string "Even the short trip here on the\n"
+	.string "S.S. TIDAL was too much for me!\p"
+	.string "Say…\p"
+	.string "Why don't you take it and go\n"
+	.string "in my place?\p"
+	.string "Yes, that's a great idea.\n"
+	.string "Here you go!$"
+
+LilycoveCity_Harbor_Text_TicketGivenNotUsed::
+	.string "The boat leaves from the\n"
+	.string "LILYCOVE CITY port.\p"
+	.string "Have a good trip! Take plenty\n"
+	.string "of pictures for me!$"
+
+LilycoveCity_Harbor_Text_TicketGivenUsed::
+	.string "Did you have a good trip?\n"
+	.string "Tell me all about it!$"

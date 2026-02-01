@@ -45,6 +45,33 @@ BattleFrontier_Lounge6_EventScript_TradeCompleted::
 	release
 	end
 
+BattleFrontier_Lounge6_EventScript_GiveTicket::
+	goto_if_set FLAG_RECEIVED_AURORA_TICKET, BattleFrontier_Lounge6_EventScript_GivenTicket
+	bufferitemname STR_VAR_1, ITEM_AURORA_TICKET
+	msgbox LilycoveCity_Harbor_Text_GiveTicket, MSGBOX_DEFAULT
+	giveitem ITEM_AURORA_TICKET
+	goto_if_eq VAR_RESULT, FALSE, BattleFrontier_Lounge6_EventScript_BagFull
+	setflag FLAG_ENABLE_SHIP_BIRTH_ISLAND
+	setflag FLAG_RECEIVED_AURORA_TICKET
+	goto BattleFrontier_Lounge6_EventScript_GivenTicket
+	end
+
+BattleFrontier_Lounge6_EventScript_GivenTicket:
+	goto_if_set FLAG_MAP_SCRIPT_CHECKED_DEOXYS, BattleFrontier_Lounge6_EventScript_GivenTicketUsed
+	msgbox LilycoveCity_Harbor_Text_TicketGivenNotUsed, MSGBOX_DEFAULT
+	release
+	end
+
+BattleFrontier_Lounge6_EventScript_GivenTicketUsed:
+	msgbox LilycoveCity_Harbor_Text_TicketGivenUsed, MSGBOX_DEFAULT
+	release
+	end
+
+BattleFrontier_Lounge6_EventScript_BagFull:
+	msgbox gText_TheBagIsFull, MSGBOX_DEFAULT
+	release
+	end
+
 BattleFrontier_Lounge6_Text_WouldYouLikeToTrade:
 	.string "My POKéMON is a {STR_VAR_2}.\n"
 	.string "Do you know it?\l"
