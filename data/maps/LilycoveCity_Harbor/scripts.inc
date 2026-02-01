@@ -587,17 +587,17 @@ LilycoveCity_Harbor_Text_SailorFerryAvailable:
 	.string "Well, it's my turn to get busy now!$"
 
 LilycoveCity_Harbor_Text_GiveTicket::
-	.string "Just my luck! I won this rare\n"
-	.string "{STR_VAR_1}!\p"
-	.string "It'd be the trip of a lifetime,\n"
-	.string "and it turns out, I get deathly\l"
-	.string "seasick!\p"
+	.string "Oh, it's just my luck. I won this rare\n"
+	.string "{STR_VAR_1}, but I can't use it!\p"
+	.string "It'd be the trip of a lifetime, but as it\n"
+	.string "turns out, I get deathly seasick!\p"
 	.string "Even the short trip here on the\n"
 	.string "S.S. TIDAL was too much for me!\p"
+	.string "…\p"
 	.string "Say…\p"
-	.string "Why don't you take it and go\n"
-	.string "in my place?\p"
-	.string "Yes, that's a great idea.\n"
+	.string "Why don't you take it and\n"
+	.string "go in my place?\p"
+	.string "Yes, that's a great idea!\n"
 	.string "Here you go!$"
 
 LilycoveCity_Harbor_Text_TicketGivenNotUsed::
