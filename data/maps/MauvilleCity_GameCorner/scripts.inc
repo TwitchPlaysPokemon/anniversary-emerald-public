@@ -625,6 +625,10 @@ MauvilleCity_GameCorner_EventScript_NoCoinCase::
 	msgbox MauvilleCity_GameCorner_Text_CantPlayWithNoCoinCase, MSGBOX_DEFAULT
 	releaseall
 	end
+	
+MauvilleCity_GameCorner_EventScript_PBRMan::
+	msgbox MauvilleCity_GameCorner_Text_NPCPBR, MSGBOX_NPC
+	end
 
 MauvilleCity_GameCorner_Text_ThisIsMauvilleGameCorner:
 	.string "This is MAUVILLE GAME CORNER.$"
@@ -775,4 +779,12 @@ MauvilleCity_GameCorner_Text_HeresSomeSlotsInfo:
 MauvilleCity_GameCorner_Text_CantPlayWithNoCoinCase:
 	.string "You can't play if you don't have\n"
 	.string "a COIN CASE.$"
+
+MauvilleCity_GameCorner_Text_NPCPBR:
+	.string "I like the games they have here,\n"
+	.string "but I always wish they'd let me gamble\l"
+	.string "on the big League matches you see\l"
+	.string "on TV.\p"
+	.string "Backing a team, winning big…\p"
+	.string "It would be a revolution!$"
 
