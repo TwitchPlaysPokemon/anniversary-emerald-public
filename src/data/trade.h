@@ -1024,7 +1024,7 @@ static const struct InGameTrade sIngameTrades[] =
     {
         .nickname = _("..Wnne;{PK}"),
         .species = SPECIES_PIKACHU,
-        .ivs = {5, 4, 1, 2, 1, 1},
+        .ivs = {10, 8, 2, 4, 2, 2},
         .abilityNum = 2,
         .otId = 49922,
         .conditions = {5, 5, 30, 5, 5},
