@@ -1011,7 +1011,7 @@ static const struct InGameTrade sIngameTrades[] =
         .otId = 8460,
         .conditions = {5, 5, 30, 5, 5},
         .personality = 0x6F,
-        .heldItem = ITEM_NONE,
+        .heldItem = ITEM_QUICK_CLAW,
         .moves = {MOVE_DRILL_PECK, MOVE_SYNTHESIS, MOVE_DRAGON_DANCE, MOVE_SPORE},
         .mailNum = 0,
         .traderName = _("ROMAN"),
@@ -1022,21 +1022,21 @@ static const struct InGameTrade sIngameTrades[] =
     },
     [INGAME_TRADE_HORSEA] =
     {
-        .nickname = _("SEASOR"),
-        .species = SPECIES_HORSEA,
-        .ivs = {5, 4, 4, 4, 5, 4},
-        .abilityNum = 0,
-        .otId = 46285,
-        .conditions = {5, 5, 5, 5, 30},
-        .personality = 0x7F,
-        .heldItem = ITEM_WAVE_MAIL,
-        .moves = {MOVE_NONE, MOVE_NONE, MOVE_NONE, MOVE_NONE},
+        .nickname = _("..Wnne;{PK}"),
+        .species = SPECIES_PIKACHU,
+        .ivs = {5, 4, 1, 2, 1, 1},
+        .abilityNum = 2,
+        .otId = 49922,
+        .conditions = {5, 5, 30, 5, 5},
+        .personality = 0x6A,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_ZAP_CANNON, MOVE_MUD_SLAP, MOVE_SWEET_KISS, MOVE_THUNDER_WAVE},
         .mailNum = 1,
         .traderName = _("SKYLAR"),
-        .otName = _("SKYLAR"),
-        .otGender = MALE,
+        .otName = _("FEEFFr "),
+        .otGender = FEMALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_BAGON
+        .requestedSpecies = SPECIES_JIGGLYPUFF
     },
     [INGAME_TRADE_MEOWTH] =
     {
