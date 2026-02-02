@@ -993,7 +993,7 @@ static const struct InGameTrade sIngameTrades[] =
         .otId = 20152,
         .conditions = {30, 5, 5, 5, 5},
         .personality = 0x6F,
-        .heldItem = ITEM_NONE,
+        .heldItem = ITEM_ORAN_BERRY,
         .moves = {MOVE_TACKLE, MOVE_TAIL_WHIP, MOVE_QUICK_ATTACK, MOVE_BUBBLE_BEAM},
         .mailNum = -1,
         .traderName = _("KOBE"),
@@ -1040,21 +1040,21 @@ static const struct InGameTrade sIngameTrades[] =
     },
     [INGAME_TRADE_MEOWTH] =
     {
-        .nickname = _("MEOWOW"),
-        .species = SPECIES_MEOWTH,
-        .ivs = {4, 5, 4, 5, 4, 4},
+        .nickname = _("¥"),
+        .species = SPECIES_JIRACHI,
+        .ivs = {1, 31, 31, 12, 2, 31},
         .abilityNum = 0,
-        .otId = 91481,
-        .conditions = {5, 5, 5, 30, 5},
-        .personality = 0x8B,
-        .heldItem = ITEM_RETRO_MAIL,
-        .moves = {MOVE_NONE, MOVE_NONE, MOVE_NONE, MOVE_NONE},
+        .otId = 932487,
+        .conditions = {5, 30, 5, 5, 5},
+        .personality = 0x97,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_CONFUSION, MOVE_WISH, MOVE_PSYCHIC, MOVE_GRASS_KNOT},
         .mailNum = 2,
         .traderName = _("ISIS"),
-        .otName = _("ISIS"),
-        .otGender = FEMALE,
+        .otName = _("a;;;/))))(%"),
+        .otGender = MALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_SKITTY
+        .requestedSpecies = SPECIES_CHIMECHO
     },
     [INGAME_TRADE_FEEBAS] =
     {
