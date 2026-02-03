@@ -4,13 +4,17 @@
 
 enum {
 	// Normal Rank
+	CONTEST_OPPONENT_EMERALD_VILEPLUME,
+	CONTEST_OPPONENT_FLORA_GALLADE,
     CONTEST_OPPONENT_RISING_LILLIGANT_COOL,
     CONTEST_OPPONENT_RISING_LILLIGANT_BEAUTY,
+	CONTEST_OPPONENT_JPSAPPHIRE_LANTURN,
 	CONTEST_OPPONENT_SGSAPPHIRE_CHIMECHO,
 	CONTEST_OPPONENT_SGDIAMOND_GIRAFARIG_SET1,
 	CONTEST_OPPONENT_SGDIAMOND_GIRAFARIG_SET2,
 	CONTEST_OPPONENT_SHANE,
 	// Super Rank
+	CONTEST_OPPONENT_FLORA_GARCHOMP,
 	CONTEST_OPPONENT_INVPLATINUM_ROSERADE,
 	CONTEST_OPPONENT_MULTIWORLD_JIGGLYPUFF,
 	CONTEST_OPPONENT_CHAZ_SUPER,
@@ -148,6 +152,64 @@ const struct ContestPokemon gContestOpponents[] =
 	
 // Normal Rank
 
+    [CONTEST_OPPONENT_EMERALD_VILEPLUME] = {
+        .filter = CONTEST_FILTER_NONE,
+        .species = SPECIES_VILEPLUME,
+        .nickname = _("VILEPLUME"),
+        .trainerName = _("A"),
+        .trainerGfxId = OBJ_EVENT_GFX_MAY,
+        .aiFlags = CONTEST_AI_SET_9,
+        .whichRank = CONTEST_RANK_NORMAL,
+        .aiPool_Cool = TRUE,
+        .aiPool_Beauty = FALSE,
+        .aiPool_Cute = FALSE,
+        .aiPool_Smart = FALSE,
+        .aiPool_Tough = FALSE,
+        .moves =
+        {
+            MOVE_SLUDGE_BOMB,
+            MOVE_PETAL_DANCE,
+            MOVE_SLEEP_POWDER,
+            MOVE_GIGA_DRAIN
+        },
+        .cool = 0,
+        .beauty = 0,
+        .cute = 0,
+        .smart = 0,
+        .tough = 0,
+        .sheen = 0,
+        .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    }
+    [CONTEST_OPPONENT_FLORA_GALLADE] = {
+        .filter = CONTEST_FILTER_POSTGAME_ONLY,
+        .species = SPECIES_GALLADE,
+        .nickname = _("AAAGGGAAAA"),
+        .trainerName = _("..hnv"),
+        .trainerGfxId = OBJ_EVENT_GFX_MAY_FLORA_SKY,
+        .aiFlags = CONTEST_AI_SET_9,
+        .whichRank = CONTEST_RANK_NORMAL,
+        .aiPool_Cool = TRUE,
+        .aiPool_Beauty = FALSE,
+        .aiPool_Cute = FALSE,
+        .aiPool_Smart = FALSE,
+        .aiPool_Tough = FALSE,
+        .moves =
+        {
+            MOVE_HIDDEN_POWER,
+            MOVE_ROCK_TOMB,
+            MOVE_DOUBLE_TEAM,
+            MOVE_PSYCHIC
+        },
+        .cool = 40, // Nerfed from 69
+        .beauty = 0,
+        .cute = 69,
+        .smart = 0,
+        .tough = 0,
+        .sheen = 57,
+        .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    }
     [CONTEST_OPPONENT_RISING_LILLIGANT_COOL] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_LILLIGANT,
@@ -203,6 +265,35 @@ const struct ContestPokemon gContestOpponents[] =
         .smart = 0,
         .tough = 9,
         .sheen = 50, // Buffed from 0
+        .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    }
+	[CONTEST_OPPONENT_JPSAPPHIRE_LANTURN] = {
+        .filter = CONTEST_FILTER_NONE,
+        .species = SPECIES_LANTURN,
+        .nickname = _("イシスハマ"),
+        .trainerName = _("チvテテセ"),
+        .trainerGfxId = OBJ_EVENT_GFX_BRENDAN,
+        .aiFlags = CONTEST_AI_SET_9,
+        .whichRank = CONTEST_RANK_NORMAL,
+        .aiPool_Cool = FALSE,
+        .aiPool_Beauty = TRUE,
+        .aiPool_Cute = FALSE,
+        .aiPool_Smart = FALSE,
+        .aiPool_Tough = FALSE,
+        .moves =
+        {
+            MOVE_THUNDERBOLT,
+            MOVE_SURF,
+            MOVE_BLIZZARD,
+            MOVE_CONFUSE_RAY
+        },
+        .cool = 0,
+        .beauty = 0,
+        .cute = 0,
+        .smart = 0,
+        .tough = 0,
+        .sheen = 0,
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
     }
@@ -325,6 +416,35 @@ const struct ContestPokemon gContestOpponents[] =
 
 // Super Rank
 
+    [CONTEST_OPPONENT_FLORA_GARCHOMP] = {
+        .filter = CONTEST_FILTER_POSTGAME_ONLY,
+        .species = SPECIES_GARCHOMP,
+        .nickname = _("NODEEWe9"),
+        .trainerName = _("..hnv"),
+        .trainerGfxId = OBJ_EVENT_GFX_MAY_FLORA_SKY,
+        .aiFlags = CONTEST_AI_SET_9,
+        .whichRank = CONTEST_RANK_SUPER,
+        .aiPool_Cool = TRUE,
+        .aiPool_Beauty = FALSE,
+        .aiPool_Cute = FALSE,
+        .aiPool_Smart = FALSE,
+        .aiPool_Tough = FALSE,
+        .moves =
+        {
+            MOVE_ROCK_CLIMB,
+            MOVE_DRAGON_CLAW,
+            MOVE_EXPLOSION,
+            MOVE_EARTHQUAKE
+        },
+        .cool = 120, // Nerfed from 229
+        .beauty = 10,
+        .cute = 123,
+        .smart = 148,
+        .tough = 33,
+        .sheen = 170, // Nerfed from 255
+        .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    }
 	[CONTEST_OPPONENT_INVPLATINUM_ROSERADE] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_ROSERADE,
