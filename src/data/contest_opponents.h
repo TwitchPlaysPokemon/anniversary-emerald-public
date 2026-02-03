@@ -6,14 +6,19 @@ enum {
 	// Normal Rank
     CONTEST_OPPONENT_RISING_LILLIGANT_COOL,
     CONTEST_OPPONENT_RISING_LILLIGANT_BEAUTY,
+	CONTEST_OPPONENT_SGSAPPHIRE_CHIMECHO,
+	CONTEST_OPPONENT_SGDIAMOND_GIRAFARIG_SET1,
+	CONTEST_OPPONENT_SGDIAMOND_GIRAFARIG_SET2,
 	CONTEST_OPPONENT_SHANE,
 	// Super Rank
+	CONTEST_OPPONENT_INVPLATINUM_ROSERADE,
 	CONTEST_OPPONENT_CHAZ_SUPER,
 	// Hyper Rank
 	CONTEST_OPPONENT_CHAZ_HYPER,
 	// Master Rank
     CONTEST_OPPONENT_RISING_DELCATTY,
     CONTEST_OPPONENT_RISING_CRADILY,
+	CONTEST_OPPONENT_SGSAPPHIRE_CASTFORM,
     CONTEST_OPPONENT_LISIA_COOL,
     CONTEST_OPPONENT_LISIA_BEAUTY,
     CONTEST_OPPONENT_LISIA_CUTE,
@@ -200,6 +205,93 @@ const struct ContestPokemon gContestOpponents[] =
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
     }
+	[CONTEST_OPPONENT_SGSAPPHIRE_CHIMECHO] = {
+        .filter = CONTEST_FILTER_NONE,
+        .species = SPECIES_CHIMECHO,
+        .nickname = _("ALLlkkjjj8"),
+        .trainerName = _("aa"),
+        .trainerGfxId = OBJ_EVENT_GFX_MAY,
+        .aiFlags = CONTEST_AI_SET_9,
+        .whichRank = CONTEST_RANK_NORMAL,
+        .aiPool_Cool = FALSE,
+        .aiPool_Beauty = FALSE,
+        .aiPool_Cute = FALSE,
+        .aiPool_Smart = TRUE,
+        .aiPool_Tough = FALSE,
+        .moves =
+        {
+            MOVE_PSYCHIC,
+            MOVE_HIDDEN_POWER,
+            MOVE_YAWN,
+            MOVE_CALM_MIND
+        },
+        .cool = 0,
+        .beauty = 0,
+        .cute = 0,
+        .smart = 0,
+        .tough = 0,
+        .sheen = 0,
+        .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    }
+	[CONTEST_OPPONENT_SGDIAMOND_GIRAFARIG_SET1] = {
+        .filter = CONTEST_FILTER_NONE,
+        .species = SPECIES_GIRAFARIG,
+        .nickname = _("ANNA"),
+        .trainerName = _("p♀P"),
+        .trainerGfxId = OBJ_EVENT_GFX_LUCAS,
+        .aiFlags = CONTEST_AI_SET_9,
+        .whichRank = CONTEST_RANK_NORMAL,
+        .aiPool_Cool = TRUE,
+        .aiPool_Beauty = TRUE,
+        .aiPool_Cute = FALSE,
+        .aiPool_Smart = FALSE,
+        .aiPool_Tough = TRUE,
+        .moves =
+        {
+            MOVE_PSYCHIC,
+            MOVE_LIGHT_SCREEN,
+            MOVE_SUBSTITUTE,
+            MOVE_BATON_PASS
+        },
+        .cool = 40, // Nerfed from 60
+        .beauty = 30,
+        .cute = 27,
+        .smart = 33,
+        .tough = 30,
+        .sheen = 40,
+        .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    }
+	[CONTEST_OPPONENT_SGDIAMOND_GIRAFARIG_SET2] = {
+        .filter = CONTEST_FILTER_NONE,
+        .species = SPECIES_GIRAFARIG,
+        .nickname = _("ANNA"),
+        .trainerName = _("p♀P"),
+        .trainerGfxId = OBJ_EVENT_GFX_LUCAS,
+        .aiFlags = CONTEST_AI_SET_9,
+        .whichRank = CONTEST_RANK_NORMAL,
+        .aiPool_Cool = FALSE,
+        .aiPool_Beauty = FALSE,
+        .aiPool_Cute = TRUE,
+        .aiPool_Smart = TRUE,
+        .aiPool_Tough = FALSE,
+        .moves =
+        {
+            MOVE_PSYCHIC,
+            MOVE_RETURN,
+            MOVE_SUBSTITUTE,
+            MOVE_BATON_PASS
+        },
+        .cool = 60,
+        .beauty = 30,
+        .cute = 27,
+        .smart = 33,
+        .tough = 30,
+        .sheen = 40,
+        .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    }
     [CONTEST_OPPONENT_SHANE] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_BRONZOR,
@@ -232,6 +324,35 @@ const struct ContestPokemon gContestOpponents[] =
 
 // Super Rank
 
+	[CONTEST_OPPONENT_INVPLATINUM_ROSERADE] = {
+        .filter = CONTEST_FILTER_NONE,
+        .species = SPECIES_ROSERADE,
+        .nickname = _("O ºR0BAA4B"),
+        .trainerName = _(".      "),
+        .trainerGfxId = OBJ_EVENT_GFX_LUCAS,
+        .aiFlags = CONTEST_AI_SET_9,
+        .whichRank = CONTEST_RANK_SUPER,
+        .aiPool_Cool = TRUE,
+        .aiPool_Beauty = TRUE,
+        .aiPool_Cute = TRUE,
+        .aiPool_Smart = TRUE,
+        .aiPool_Tough = TRUE,
+        .moves =
+        {
+            MOVE_SLUDGE_BOMB,
+            MOVE_GIGA_DRAIN,
+            MOVE_MAGICAL_LEAF,
+            MOVE_GROWTH
+        },
+        .cool = 100, // Nerfed from 255
+        .beauty = 100, // Nerfed from 158
+        .cute = 100, // Nerfed from 255
+        .smart = 27,
+        .tough = 100, // Nerfed from 158 
+        .sheen = 255,
+        .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    }
     [CONTEST_OPPONENT_CHAZ_SUPER] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_MACHOKE,
@@ -352,6 +473,35 @@ const struct ContestPokemon gContestOpponents[] =
         .tough = 125,
         .sheen = 255,
         .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    }
+    [CONTEST_OPPONENT_SGSAPPHIRE_CASTFORM] = {
+        .filter = CONTEST_FILTER_NONE,
+        .species = SPECIES_CASTFORM,
+        .nickname = _("CASTFORM"),
+        .trainerName = _("aa"),
+        .trainerGfxId = OBJ_EVENT_GFX_MAY,
+        .aiFlags = CONTEST_AI_SET_9,
+        .whichRank = CONTEST_RANK_MASTER,
+        .aiPool_Cool = FALSE,
+        .aiPool_Beauty = TRUE,
+        .aiPool_Cute = FALSE,
+        .aiPool_Smart = FALSE,
+        .aiPool_Tough = FALSE,
+        .moves =
+        {
+            MOVE_POWDER_SNOW,
+            MOVE_BLIZZARD,
+            MOVE_SUNNY_DAY,
+            MOVE_FIRE_BLAST
+        },
+        .cool = 0,
+        .beauty = 255,
+        .cute = 19,
+        .smart = 0,
+        .tough = 0,
+        .sheen = 0,
+        .personality = 77,
         .otId = CONTEST_AI_TRAINER_ID,
     }
     [CONTEST_OPPONENT_LISIA_COOL] = {
