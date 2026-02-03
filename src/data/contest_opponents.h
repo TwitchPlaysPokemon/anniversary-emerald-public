@@ -12,6 +12,7 @@ enum {
 	CONTEST_OPPONENT_SHANE,
 	// Super Rank
 	CONTEST_OPPONENT_INVPLATINUM_ROSERADE,
+	CONTEST_OPPONENT_MULTIWORLD_JIGGLYPUFF,
 	CONTEST_OPPONENT_CHAZ_SUPER,
 	// Hyper Rank
 	CONTEST_OPPONENT_CHAZ_HYPER,
@@ -172,7 +173,7 @@ const struct ContestPokemon gContestOpponents[] =
         .cute = 34,
         .smart = 0,
         .tough = 9,
-        .sheen = 50,
+        .sheen = 50, // Buffed from 0
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
     }
@@ -201,7 +202,7 @@ const struct ContestPokemon gContestOpponents[] =
         .cute = 34,
         .smart = 0,
         .tough = 9,
-        .sheen = 50,
+        .sheen = 50, // Buffed from 0
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
     }
@@ -349,7 +350,36 @@ const struct ContestPokemon gContestOpponents[] =
         .cute = 100, // Nerfed from 255
         .smart = 27,
         .tough = 100, // Nerfed from 158 
-        .sheen = 255,
+        .sheen = 170, // Nerfed from 255
+        .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    }
+	[CONTEST_OPPONENT_MULTIWORLD_JIGGLYPUFF] = {
+        .filter = CONTEST_FILTER_NONE,
+        .species = SPECIES_JIGGLYPUFF,
+        .nickname = _("Pudding"),
+        .trainerName = _("C"),
+        .trainerGfxId = OBJ_EVENT_GFX_BRENDAN,
+        .aiFlags = CONTEST_AI_SET_9,
+        .whichRank = CONTEST_RANK_SUPER,
+        .aiPool_Cool = FALSE,
+        .aiPool_Beauty = TRUE,
+        .aiPool_Cute = FALSE,
+        .aiPool_Smart = FALSE,
+        .aiPool_Tough = FALSE,
+        .moves =
+        {
+            MOVE_SURF,
+            MOVE_DIVE,
+            MOVE_AURORA_BEAM,
+            MOVE_GROWTH
+        },
+        .cool = 0,
+        .beauty = 30, // Buffed from 0
+        .cute = 0, 
+        .smart = 0,
+        .tough = 0,
+        .sheen = 60, // Buffed from 0
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
     }
@@ -442,7 +472,7 @@ const struct ContestPokemon gContestOpponents[] =
         .cute = 195,
         .smart = 255,
         .tough = 255,
-        .sheen = 255,
+        .sheen = 255, // Buffed from 0
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
     }
@@ -471,7 +501,7 @@ const struct ContestPokemon gContestOpponents[] =
         .cute = 255,
         .smart = 232,
         .tough = 125,
-        .sheen = 255,
+        .sheen = 255,  // Buffed from 0
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
     }
@@ -499,9 +529,9 @@ const struct ContestPokemon gContestOpponents[] =
         .beauty = 255,
         .cute = 19,
         .smart = 0,
-        .tough = 0,
-        .sheen = 0,
-        .personality = 77,
+        .tough = 77,
+        .sheen = 255,
+        .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
     }
     [CONTEST_OPPONENT_LISIA_COOL] = {
