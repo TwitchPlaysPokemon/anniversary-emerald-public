@@ -148,7 +148,7 @@ EverGrandeCity_PokemonCenter_1F_Text_LookingToTrade:
 
 EverGrandeCity_PokemonCenter_1F_Text_IDontThinkThatsMon:
 	.string "Oh… Sorry, maybe there's some sun in\n"
-	.string "your eye, but I don't think that's\n"
+	.string "your eye, but I don't think that's\l"
 	.string "a {STR_VAR_1}.$"
 
 RustboroCity_House1_Text_NotAgain:
