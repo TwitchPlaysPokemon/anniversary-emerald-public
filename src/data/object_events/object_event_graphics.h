@@ -372,6 +372,11 @@ const u32 gObjectEventPic_Rocket[] = INCBIN_U32("graphics/object_events/pics/peo
 const u16 gObjectEventPal_Rocket[] = INCBIN_U16("graphics/object_events/palettes/rocket.gbapal");
 const u32 gObjectEventPic_Cyan[] = INCBIN_U32("graphics/object_events/pics/people/hosts/cyan.4bpp");
 const u16 gObjectEventPal_Cyan[] = INCBIN_U16("graphics/object_events/palettes/cyan.gbapal");
+const u32 gObjectEventPic_RedGreen[] = INCBIN_U32("graphics/object_events/pics/people/hosts/red_green.4bpp");
+const u16 gObjectEventPal_RedGreen[] = INCBIN_U16("graphics/object_events/palettes/red_green.gbapal");
+const u32 gObjectEventPic_TriHardF4[] = INCBIN_U32("graphics/object_events/pics/people/hosts/trihard_f4.4bpp");
+const u32 gObjectEventPic_TriHardF5[] = INCBIN_U32("graphics/object_events/pics/people/hosts/trihard_f5.4bpp");
+const u16 gObjectEventPal_TriHardF[] = INCBIN_U16("graphics/object_events/palettes/trihard_f.gbapal");
 
 const u32 gObjectEventPic_DeoxysOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/deoxys.4bpp");
 const u32 gObjectEventPic_MewOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/mew.4bpp");

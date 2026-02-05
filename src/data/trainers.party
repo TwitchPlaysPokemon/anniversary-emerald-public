@@ -439,34 +439,111 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MUSEUM_1 ===
-Name: GRUNT
+Name: LARRY
 Class: Team Aqua
-Pic: Aqua Grunt M
+Pic: Red Green
 Gender: Male
 Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Carvanha
-Level: 15
+WEEB (Vaporeon) (F)
+Ability: Hydration
+Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ball: Poke Ball
+- Tackle
+- Sand Attack
+- Ice Beam
+
+WEEB (Flareon) (M)
+Ability: Guts
+Level: 20
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ball: Poke Ball
+- Tackle
+- Sand Attack
+
+SUNRA (Jolteon) (M)
+Ability: Quick Feet
+Level: 20
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ball: Poke Ball
+- Tackle
+- Sand Attack
+
+BR (Abra) (M)
+Ability: Magic Guard
+Level: 6
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ball: Poke Ball
+- Teleport
+
+$ (SPECIES_ANEDEPAMI) (M)
+Ability: Solar Power
+Level: 1
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ball: Poke Ball
+- Struggle
 
 === TRAINER_GRUNT_MUSEUM_2 ===
-Name: GRUNT
+Name: GMMTMT
 Class: Team Aqua
-Pic: Aqua Grunt M
+Pic: Wooper
 Gender: Male
 Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Zubat
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Wooper (F) @ Sapphire
+Ability: Damp
+Level: 22
+IVs: 0 HP / 1 Atk / 0 Def / 1 SpA / 0 SpD / 1 Spe
+Ball: Poke Ball
+- Hidden Power
+- Amnesia
+- Earthquake
+- Rain Dance
 
-Carvanha
-Level: 14
+Diglett (F)
+Ability: Arena Trap
+Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ball: Poke Ball
+- Fury Swipes
+- Growl
+- Magnitude
+- Dig
+
+GGGHH (Diglett) (M)
+Ability: Arena Trap
+Level: 18
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ball: Poke Ball
+- Scratch
+- Growl
+- Magnitude
+- Dig
+
+Nidorino (M)
+Ability: Poison Point
+Level: 21
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ball: Poke Ball
+- Double Kick
+- Poison Sting
+- Horn Attack
+- Helping Hand
+
+Wooper (F)
+Ability: Damp
+Level: 20
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ball: Poke Ball
+- Water Gun
+- Tail Whip
+- Slam
+- Mud Shot
 
 === TRAINER_GRUNT_SPACE_CENTER_1 ===
 Name: GRUNT
