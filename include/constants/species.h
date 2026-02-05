@@ -1665,27 +1665,30 @@
 #define SPECIES_DRAMPA_MEGA                             1548
 #define SPECIES_FALINKS_MEGA                            1549
 
+// Extra - Green
+#define SPECIES_ANEDEPAMI                               1550
+
 // Extra - XG
-#define SPECIES_SCEPTILE_DRAGON                         1550
+#define SPECIES_SCEPTILE_DRAGON                         1551
 
 // Extra - Vega
-#define SPECIES_MACHU                                   1551
-#define SPECIES_KINEGASUS                               1552
-#define SPECIES_SNALO                                   1553
-#define SPECIES_SCIMITOOTH                              1554
+#define SPECIES_MACHU                                   1552
+#define SPECIES_KINEGASUS                               1553
+#define SPECIES_SNALO                                   1554
+#define SPECIES_SCIMITOOTH                              1555
 
 // Extra - Blazing Emerald
-#define SPECIES_TENTACRUEL_HOENN                        1555
-#define SPECIES_DUNSPARCE_HOENN                         1556
-#define SPECIES_DRASPARATH                              1557
-#define SPECIES_MALLARKI                                1558
-#define SPECIES_ZANGARO                                 1559
-#define SPECIES_SILVIPER                                1560
+#define SPECIES_TENTACRUEL_HOENN                        1556
+#define SPECIES_DUNSPARCE_HOENN                         1557
+#define SPECIES_DRASPARATH                              1558
+#define SPECIES_MALLARKI                                1559
+#define SPECIES_ZANGARO                                 1560
+#define SPECIES_SILVIPER                                1561
 
 // Extra - Grand Colosseum
-#define SPECIES_TYPHLOSION_GROUND                       1561
-#define SPECIES_AMPHAROS_DRAGON                         1562
-#define SPECIES_PLUSLE_FAIRY                            1563
+#define SPECIES_TYPHLOSION_GROUND                       1562
+#define SPECIES_AMPHAROS_DRAGON                         1563
+#define SPECIES_PLUSLE_FAIRY                            1564
 
 // Extra - Randomized TriHard Emerald
 #define SPECIES_MAWILE_MINUS                            1565

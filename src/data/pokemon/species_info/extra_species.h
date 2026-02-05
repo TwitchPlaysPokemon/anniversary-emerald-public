@@ -3,6 +3,82 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 {
 #endif
 
+// Green
+
+#if P_FAMILY_M
+    [SPECIES_ANEDEPAMI] =
+    {
+        .baseHP        = 78,
+        .baseAttack    = 84,
+        .baseDefense   = 78,
+        .baseSpeed     = 100,
+        .baseSpAttack  = 85,
+        .baseSpDefense = 85,
+        .types = MON_TYPES(TYPE_FIRE, TYPE_FLYING),
+        .catchRate = 0,
+        .expYield = 209,
+        .evYield_SpAttack = 3,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_BLAZE, ABILITY_NONE, ABILITY_SOLAR_POWER },
+        .bodyColor = BODY_COLOR_RED,
+        .speciesName = _("???’M ??"),
+        .cryId = CRY_CHARIZARD,
+        .natDexNum = NATIONAL_DEX_M,
+        .categoryName = _("¥L 'L ▶4K h"),
+        .height = 70,
+        .weight = 3994,
+        .description = COMPOUND_STRING(
+			""),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Anedepami,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 4,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 20),
+        ),
+        .frontAnimId = ANIM_H_VIBRATE,
+        .backPic = gMonBackPic_Anedepami,
+        .backPicSize = MON_COORDS_SIZE(64, 56),
+        .backPicYOffset = 1,
+        .backAnimId = BACK_ANIM_H_VIBRATE,
+        .palette = gMonPalette_Anedepami,
+        .shinyPalette = gMonShinyPalette_Anedepami,
+        .iconSprite = gMonIcon_Anedepami,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(2, 13, SHADOW_SIZE_L)
+        FOOTPRINT(Anedepami)
+        /*OVERWORLD(
+            sPicTable_Charizard,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Charizard,
+            gShinyOverworldPalette_Charizard
+        )*/
+        .levelUpLearnset = sAnedepamiLevelUpLearnset,
+        .teachableLearnset = sAnedepamiTeachableLearnset,
+    },
+#endif //P_FAMILY_M
+
 // XG
 
 #if P_FAMILY_TREECKO
@@ -2474,6 +2550,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .teachableLearnset = sMissingNoRocketTeachableLearnset,
     },
 #endif //P_FAMILY_MISSINGNO
+
 
 #ifdef __INTELLISENSE__
 };

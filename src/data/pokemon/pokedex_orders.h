@@ -1,6 +1,8 @@
 // Only list base species here.
 const u16 gPokedexOrder_Alphabetical[] =
 {
+    NATIONAL_DEX_M,
+	
     NATIONAL_DEX_ABOMASNOW,
     NATIONAL_DEX_ABRA,
     NATIONAL_DEX_ABSOL,
@@ -2886,6 +2888,8 @@ const u16 gPokedexOrder_Weight[] =
     //NATIONAL_DEX_AGGRON_MEGA,
     // 877.4 lbs / 398.0 kg
     NATIONAL_DEX_WAILORD,
+    // 880.6 lbs / 399.4 kg
+    NATIONAL_DEX_M,
     // 881.8 lbs / 400.0 kg
     NATIONAL_DEX_STEELIX,
     // 916.2 lbs / 415.6 kg
@@ -4312,6 +4316,7 @@ const u16 gPokedexOrder_Height[] =
     //NATIONAL_DEX_GIRATINA_ORIGIN,
     // 23'00" / 7.0m
     NATIONAL_DEX_RAYQUAZA,
+    NATIONAL_DEX_M,
     //NATIONAL_DEX_DIALGA_ORIGIN,
     // 24'07" / 7.5m
     //NATIONAL_DEX_NECROZMA_ULTRA,
