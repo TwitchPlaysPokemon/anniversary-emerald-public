@@ -980,6 +980,130 @@
       "MOVE_SHADOW_SNEAK"
 	]
   },
+  "ANEDEPAMI": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_SCRATCH"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_GROWL"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_EMBER"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_LEER"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_SAND_ATTACK"
+      },
+      {
+        "Level": "9",
+        "Move": "MOVE_SWORDS_DANCE"
+      },
+      {
+        "Level": "11",
+        "Move": "MOVE_SLAM"
+      },
+      {
+        "Level": "32",
+        "Move": "MOVE_AURORA_BEAM"
+      },
+      {
+        "Level": "40",
+        "Move": "MOVE_KARATE_CHOP"
+      },
+      {
+        "Level": "114",
+        "Move": "MOVE_FLY"
+      },
+      {
+        "Level": "126",
+        "Move": "MOVE_ABSORB"
+      },
+      {
+        "Level": "144",
+        "Move": "MOVE_ABSORB"
+      },
+      {
+        "Level": "167",
+        "Move": "MOVE_HORN_DRILL"
+      },
+      {
+        "Level": "204",
+        "Move": "MOVE_TACKLE"
+      },
+      {
+        "Level": "205",
+        "Move": "MOVE_SLAM"
+      },
+      {
+        "Level": "207",
+        "Move": "MOVE_SUPER_GLITCH"
+      },
+      {
+        "Level": "225",
+        "Move": "MOVE_POUND"
+      },
+      {
+        "Level": "229",
+        "Move": "MOVE_TACKLE"
+      },
+      {
+        "Level": "234",
+        "Move": "MOVE_LEECH_SEED"
+      },
+      {
+        "Level": "250",
+        "Move": "MOVE_FLASH"
+      },
+      {
+        "Level": "254",
+        "Move": "MOVE_DOUBLE_SLAP"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+      "MOVE_MEGA_PUNCH",
+      "MOVE_RAZOR_WIND",
+      "MOVE_SWORDS_DANCE",
+      "MOVE_MEGA_KICK",
+      "MOVE_TOXIC",
+      "MOVE_BODY_SLAM",
+      "MOVE_TAKE_DOWN",
+      "MOVE_DOUBLE_EDGE",
+      "MOVE_HYPER_BEAM",
+      "MOVE_SUBMISSION",
+      "MOVE_COUNTER",
+      "MOVE_SEISMIC_TOSS",
+      "MOVE_RAGE",
+      "MOVE_DRAGON_RAGE",
+      "MOVE_EARTHQUAKE",
+      "MOVE_FISSURE",
+      "MOVE_DIG",
+      "MOVE_MIMIC",
+      "MOVE_DOUBLE_TEAM",
+      "MOVE_REFLECT",
+      "MOVE_BIDE",
+      "MOVE_FIRE_BLAST",
+      "MOVE_SWIFT",
+      "MOVE_SKULL_BASH",
+      "MOVE_REST",
+      "MOVE_SUBSTITUTE",
+      "MOVE_CUT",
+      "MOVE_STRENGTH"
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
   "MISSING_NO_ROCKET": {
     "LevelMoves": [
       {

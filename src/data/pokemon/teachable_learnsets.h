@@ -36208,6 +36208,32 @@ static const u16 sSilviperTeachableLearnset[] = {
 };
 #endif //P_FAMILY_SEVIPER
 
+#if P_FAMILY_M
+static const u16 sAnedepamiTeachableLearnset[] = {
+    MOVE_BODY_SLAM,
+    MOVE_COUNTER,
+    MOVE_CUT,
+    MOVE_DIG,
+    MOVE_DOUBLE_EDGE,
+    MOVE_DOUBLE_TEAM,
+    MOVE_EARTHQUAKE,
+    MOVE_FIRE_BLAST,
+    MOVE_FLASH,
+    MOVE_FLY,
+    MOVE_HYPER_BEAM,
+    MOVE_MEGA_KICK,
+    MOVE_MEGA_PUNCH,
+    MOVE_REFLECT,
+    MOVE_REST,
+    MOVE_SEISMIC_TOSS,
+    MOVE_STRENGTH,
+    MOVE_SWIFT,
+    MOVE_SWORDS_DANCE,
+    MOVE_TOXIC,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_M
+
 #if P_FAMILY_MISSINGNO
 static const u16 sMissingNoRocketTeachableLearnset[] = {
     MOVE_AERIAL_ACE,

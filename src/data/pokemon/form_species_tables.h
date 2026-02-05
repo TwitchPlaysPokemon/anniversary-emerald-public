@@ -892,6 +892,10 @@ static const u16 sMawileFormSpeciesIdTable[] = {
 #if P_MEGA_EVOLUTIONS
     SPECIES_MAWILE_MEGA,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_MAWILE_MINUS,
+    SPECIES_MAWILE_MINUS_MEGA,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_MAWILE
