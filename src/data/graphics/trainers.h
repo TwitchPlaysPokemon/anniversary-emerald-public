@@ -302,6 +302,9 @@ const u16 gTrainerPalette_RedGreen[] = INCBIN_U16("graphics/trainers/front_pics/
 const u32 gTrainerFrontPic_Wooper[] = INCBIN_U32("graphics/trainers/front_pics/wooper.4bpp.smol");
 const u16 gTrainerPalette_Wooper[] = INCBIN_U16("graphics/trainers/front_pics/wooper.gbapal");
 
+const u32 gTrainerFrontPic_TriHardF3[] = INCBIN_U32("graphics/trainers/front_pics/trihard_f3.4bpp.smol");
+const u16 gTrainerPalette_TriHardF3[] = INCBIN_U16("graphics/trainers/front_pics/trihard_f3.gbapal");
+
 const u32 gTrainerFrontPic_TriHardF4[] = INCBIN_U32("graphics/trainers/front_pics/trihard_f4.4bpp.smol");
 const u16 gTrainerPalette_TriHardF4[] = INCBIN_U16("graphics/trainers/front_pics/trihard_f4.gbapal");
 
@@ -441,6 +444,7 @@ const struct TrainerSprite gTrainerSprites[] =
     TRAINER_SPRITE(TRAINER_PIC_CYAN, gTrainerFrontPic_Cyan, gTrainerPalette_Cyan),
     TRAINER_SPRITE(TRAINER_PIC_RED_GREEN, gTrainerFrontPic_RedGreen, gTrainerPalette_RedGreen),
     TRAINER_SPRITE(TRAINER_PIC_WOOPER, gTrainerFrontPic_Wooper, gTrainerPalette_Wooper),
+    TRAINER_SPRITE(TRAINER_PIC_TRIHARD_F3, gTrainerFrontPic_TriHardF3, gTrainerPalette_TriHardF3),
     TRAINER_SPRITE(TRAINER_PIC_TRIHARD_F4, gTrainerFrontPic_TriHardF4, gTrainerPalette_TriHardF4),
     TRAINER_SPRITE(TRAINER_PIC_TRIHARD_F5, gTrainerFrontPic_TriHardF5, gTrainerPalette_TriHardF5),
 };

@@ -374,6 +374,7 @@ const u32 gObjectEventPic_Cyan[] = INCBIN_U32("graphics/object_events/pics/peopl
 const u16 gObjectEventPal_Cyan[] = INCBIN_U16("graphics/object_events/palettes/cyan.gbapal");
 const u32 gObjectEventPic_RedGreen[] = INCBIN_U32("graphics/object_events/pics/people/hosts/red_green.4bpp");
 const u16 gObjectEventPal_RedGreen[] = INCBIN_U16("graphics/object_events/palettes/red_green.gbapal");
+const u32 gObjectEventPic_TriHardF3[] = INCBIN_U32("graphics/object_events/pics/people/hosts/trihard_f3.4bpp");
 const u32 gObjectEventPic_TriHardF4[] = INCBIN_U32("graphics/object_events/pics/people/hosts/trihard_f4.4bpp");
 const u32 gObjectEventPic_TriHardF5[] = INCBIN_U32("graphics/object_events/pics/people/hosts/trihard_f5.4bpp");
 const u16 gObjectEventPal_TriHardF[] = INCBIN_U16("graphics/object_events/palettes/trihard_f.gbapal");
