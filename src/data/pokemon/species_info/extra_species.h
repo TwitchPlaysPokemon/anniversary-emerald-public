@@ -2034,7 +2034,80 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .eggMoveLearnset = sSkarmoryEggMoveLearnset,
         .formSpeciesIdTable = sSkarmoryFormSpeciesIdTable,
     },
-#endif //P_FAMILY_SUDOWOODO
+#endif //P_FAMILY_SKARMORY
+
+#if P_FAMILY_MILTANK
+    [SPECIES_MILTANK_AMOGUS] =    
+	{
+        .baseHP        = 95,
+        .baseAttack    = 80,
+        .baseDefense   = 105,
+        .baseSpeed     = 100,
+        .baseSpAttack  = 40,
+        .baseSpDefense = 70,
+        .types = MON_TYPES(TYPE_NORMAL),
+        .catchRate = 45,
+        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 172 : 200,
+        .evYield_Defense = 2,
+        .itemCommon = ITEM_MOOMOO_MILK,
+        .itemRare = ITEM_MOOMOO_MILK,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+    #if P_UPDATED_ABILITIES >= GEN_4
+        .abilities = { ABILITY_THICK_FAT, ABILITY_SCRAPPY, ABILITY_SAP_SIPPER },
+    #else
+        .abilities = { ABILITY_THICK_FAT, ABILITY_NONE, ABILITY_SAP_SIPPER },
+    #endif
+        .bodyColor = BODY_COLOR_PINK,
+        .speciesName = _("Amogus"),
+        .cryId = CRY_MILTANK,
+        .natDexNum = NATIONAL_DEX_MILTANK,
+        .categoryName = _("Milk Cow"),
+        .height = 12,
+        .weight = 755,
+        .description = COMPOUND_STRING(
+            "amogus"),
+        .pokemonScale = 280,
+        .pokemonOffset = 5,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_MiltankAmogus,
+        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 56) : MON_COORDS_SIZE(64, 48),
+        .frontPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 4 : 8,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 30),
+            ANIMCMD_FRAME(0, 30),
+        ),
+        .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE_SLOW,
+        .backPic = gMonBackPic_MiltankAmogus,
+        .backPicSize = MON_COORDS_SIZE(64, 56),
+        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 7 : 6,
+        .backAnimId = BACK_ANIM_H_SLIDE,
+        .palette = gMonPalette_MiltankAmogus,
+        .shinyPalette = gMonShinyPalette_MiltankAmogus,
+        .iconSprite = gMonIcon_MiltankAmogus,
+        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 1 : 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-3, 4, SHADOW_SIZE_M)
+        FOOTPRINT(MiltankAmogus)
+        /*OVERWORLD(
+            sPicTable_Miltank,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Miltank,
+            gShinyOverworldPalette_Miltank
+        )*/
+        .levelUpLearnset = sMiltankLevelUpLearnset,
+        .teachableLearnset = sMiltankTeachableLearnset,
+        .eggMoveLearnset = sMiltankEggMoveLearnset,
+        .formSpeciesIdTable = sMiltankFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_SKARMORY
 
 #if P_FAMILY_TREECKO
     [SPECIES_SCEPTILE_AMOGUS] =
@@ -2164,15 +2237,15 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-2, 9, SHADOW_SIZE_S)
         FOOTPRINT(ShedinjaAmogus)
-        /*OVERWORLD(
-            sPicTable_Shedinja,
+        OVERWORLD(
+            sPicTable_ShedinjaAmogus,
             SIZE_32x32,
             SHADOW_SIZE_M,
             TRACKS_NONE,
             sAnimTable_Following,
-            gOverworldPalette_Shedinja,
-            gShinyOverworldPalette_Shedinja
-        )*/
+            gOverworldPalette_ShedinjaAmogus,
+            gShinyOverworldPalette_ShedinjaAmogus
+        )
         .levelUpLearnset = sShedinjaLevelUpLearnset,
         .teachableLearnset = sShedinjaTeachableLearnset,
         .formSpeciesIdTable = sShedinjaFormSpeciesIdTable,

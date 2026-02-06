@@ -794,6 +794,16 @@ static const u16 sHoundoomFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_HOUNDOUR
 
+#if P_FAMILY_MILTANK
+static const u16 sMiltankFormSpeciesIdTable[] = {
+    SPECIES_MILTANK,
+#if P_EXTRA_FORMS
+    SPECIES_MILTANK_AMOGUS,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_MILTANK
+
 #if P_FAMILY_LARVITAR
 static const u16 sTyranitarFormSpeciesIdTable[] = {
     SPECIES_TYRANITAR,
