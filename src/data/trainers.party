@@ -11198,29 +11198,68 @@ Level: 27
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TABITHA_MT_CHIMNEY ===
-Name: TABITHA
-Class: Magma Admin
-Pic: Magma Admin
+Name: IJB
+Class: Sus
+Pic: Sus
 Gender: Male
 Music: Magma
 Double Battle: No
 AI: Basic Trainer
 
-Numel
-Level: 18
+SusCream (Miltank) (F) @ Kings Rock
+Level: 30
+Ability: Sap Sipper
+Ball: Great Ball
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Stomp
+- Iron Tail
+- Defense Curl
+- Milk Drink
 
-Poochyena
-Level: 20
+Jestah (Sudowoodo Amogus) (F) @ Quick Claw
+Level: 31
+Ability: Rattled
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Rock Slide
+- Dig
+- Low Kick
+- Mimic
 
-Numel
-Level: 22
+OMELETTE (Togetic Amogus) (M) @ Sharp Beak
+Level: 30
+Ability: Super Luck
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Fly
+- Rock Smash
+- Shadow Ball
+- Metronome
 
-Zubat
-Level: 22
+LEON (Magmar Amogus) (M) @ Charcoal
+Level: 30
+Ability: Vital Spirit
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Fire Punch
+- Strength
+- Thunder Punch
+- Dynamic Punch
+
+NEON (Lanturn Amogus) (M) @ Mystic Water
+Level: 30
+Ability: Water Absorb
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Surf
+- Spark
+- Swagger
+- Thunder Wave
+
+SUS (Meganium Amogus) (M) @ Miracle Seed
+Level: 30
+Ability: Leaf Guard
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Razor Leaf
+- Body Slam
+- Reflect
+- Synthesis
 
 === TRAINER_JONATHAN ===
 Name: JONATHAN
