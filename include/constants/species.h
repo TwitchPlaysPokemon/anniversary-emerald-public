@@ -1708,26 +1708,27 @@
 #define SPECIES_AMPHAROS_AMOGUS                         1575
 #define SPECIES_SUDOWOODO_AMOGUS                        1576
 #define SPECIES_SKARMORY_AMOGUS                         1577
-#define SPECIES_SCEPTILE_AMOGUS                         1578
-#define SPECIES_SHEDINJA_AMOGUS                         1579
-#define SPECIES_SHARPEDO_AMOGUS                         1580
-#define SPECIES_CAMERUPT_AMOGUS                         1581
-#define SPECIES_RELICANTH_AMOGUS                        1582
+#define SPECIES_MILTANK_AMOGUS                          1578
+#define SPECIES_SCEPTILE_AMOGUS                         1579
+#define SPECIES_SHEDINJA_AMOGUS                         1580
+#define SPECIES_SHARPEDO_AMOGUS                         1581
+#define SPECIES_CAMERUPT_AMOGUS                         1582
+#define SPECIES_RELICANTH_AMOGUS                        1583
 
 // Extra - Nameless
-#define SPECIES_LOPUNNY_MEGA_EX                         1583
+#define SPECIES_LOPUNNY_MEGA_EX                         1584
 
 // Extra - Rocket Edition
-#define SPECIES_MISSINGNO_ROCKET                        1584
+#define SPECIES_MISSINGNO_ROCKET                        1585
 
 // Extra - Emerald Anniversary
-#define SPECIES_KECLEON_GREEN                           1585
-#define SPECIES_KECLEON_RED                             1586
-#define SPECIES_KECLEON_BROWN                           1587
-#define SPECIES_KECLEON_ORANGE                          1588
-#define SPECIES_KECLEON_CYAN                            1589
-#define SPECIES_KECLEON_BLUE                            1590
-#define SPECIES_KECLEON_PURPLE                          1591
+#define SPECIES_KECLEON_GREEN                           1586
+#define SPECIES_KECLEON_RED                             1587
+#define SPECIES_KECLEON_BROWN                           1588
+#define SPECIES_KECLEON_ORANGE                          1589
+#define SPECIES_KECLEON_CYAN                            1590
+#define SPECIES_KECLEON_BLUE                            1591
+#define SPECIES_KECLEON_PURPLE                          1592
 
 #define SPECIES_EGG                                     (SPECIES_KECLEON_PURPLE + 1)
 
