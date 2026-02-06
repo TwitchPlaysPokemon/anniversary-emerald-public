@@ -2237,15 +2237,15 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-2, 9, SHADOW_SIZE_S)
         FOOTPRINT(ShedinjaAmogus)
-        /*OVERWORLD(
-            sPicTable_Shedinja,
+        OVERWORLD(
+            sPicTable_ShedinjaAmogus,
             SIZE_32x32,
             SHADOW_SIZE_M,
             TRACKS_NONE,
             sAnimTable_Following,
-            gOverworldPalette_Shedinja,
-            gShinyOverworldPalette_Shedinja
-        )*/
+            gOverworldPalette_ShedinjaAmogus,
+            gShinyOverworldPalette_ShedinjaAmogus
+        )
         .levelUpLearnset = sShedinjaLevelUpLearnset,
         .teachableLearnset = sShedinjaTeachableLearnset,
         .formSpeciesIdTable = sShedinjaFormSpeciesIdTable,
