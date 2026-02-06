@@ -314,6 +314,18 @@ const u16 gTrainerPalette_TriHardF5[] = INCBIN_U16("graphics/trainers/front_pics
 const u32 gTrainerFrontPic_Hilbert[] = INCBIN_U32("graphics/trainers/front_pics/hilbert.4bpp.smol");
 const u16 gTrainerPalette_Hilbert[] = INCBIN_U16("graphics/trainers/front_pics/hilbert.gbapal");
 
+const u32 gTrainerFrontPic_Neil[] = INCBIN_U32("graphics/trainers/front_pics/neil.4bpp.smol");
+const u16 gTrainerPalette_Neil[] = INCBIN_U16("graphics/trainers/front_pics/neil.gbapal");
+
+const u32 gTrainerFrontPic_Tyra[] = INCBIN_U32("graphics/trainers/front_pics/tyra.4bpp.smol");
+const u16 gTrainerPalette_Tyra[] = INCBIN_U16("graphics/trainers/front_pics/tyra.gbapal");
+
+const u32 gTrainerFrontPic_BrendanSeafoam[] = INCBIN_U32("graphics/trainers/front_pics/brendan_seafoam.4bpp.smol");
+const u16 gTrainerPalette_BrendanSeafoam[] = INCBIN_U16("graphics/trainers/front_pics/brendan_seafoam.gbapal");
+
+const u32 gTrainerFrontPic_Wes[] = INCBIN_U32("graphics/trainers/front_pics/wes.4bpp.smol");
+const u16 gTrainerPalette_Wes[] = INCBIN_U16("graphics/trainers/front_pics/wes.gbapal");
+
 // End Hosts
 
 const u8 gTrainerBackPic_Brendan[] = INCBIN_U8("graphics/trainers/back_pics/brendan.4bpp");
@@ -451,6 +463,10 @@ const struct TrainerSprite gTrainerSprites[] =
     TRAINER_SPRITE(TRAINER_PIC_TRIHARD_F4, gTrainerFrontPic_TriHardF4, gTrainerPalette_TriHardF4),
     TRAINER_SPRITE(TRAINER_PIC_TRIHARD_F5, gTrainerFrontPic_TriHardF5, gTrainerPalette_TriHardF5),
     TRAINER_SPRITE(TRAINER_PIC_HILBERT, gTrainerFrontPic_Hilbert, gTrainerPalette_Hilbert),
+    TRAINER_SPRITE(TRAINER_PIC_NEIL, gTrainerFrontPic_Neil, gTrainerPalette_Neil),
+    TRAINER_SPRITE(TRAINER_PIC_TYRA, gTrainerFrontPic_Tyra, gTrainerPalette_Tyra),
+    TRAINER_SPRITE(TRAINER_PIC_BRENDAN_SEAFOAM, gTrainerFrontPic_BrendanSeafoam, gTrainerPalette_BrendanSeafoam),
+    TRAINER_SPRITE(TRAINER_PIC_WES, gTrainerFrontPic_Wes, gTrainerPalette_Wes),
 };
 
 static const union AnimCmd sAnimCmd_Hoenn[] =

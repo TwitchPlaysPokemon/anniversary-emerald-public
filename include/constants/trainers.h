@@ -119,8 +119,12 @@
 #define TRAINER_PIC_TRIHARD_F4           100
 #define TRAINER_PIC_TRIHARD_F5           101
 #define TRAINER_PIC_HILBERT              102
+#define TRAINER_PIC_NEIL                 103
+#define TRAINER_PIC_TYRA                 104
+#define TRAINER_PIC_BRENDAN_SEAFOAM      105
+#define TRAINER_PIC_WES                  106
 // End Hosts
-#define TRAINER_PIC_COUNT                103
+#define TRAINER_PIC_COUNT                107
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0

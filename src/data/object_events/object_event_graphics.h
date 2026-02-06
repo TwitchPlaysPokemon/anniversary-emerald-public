@@ -380,6 +380,15 @@ const u32 gObjectEventPic_TriHardF5[] = INCBIN_U32("graphics/object_events/pics/
 const u16 gObjectEventPal_TriHardF[] = INCBIN_U16("graphics/object_events/palettes/trihard_f.gbapal");
 const u32 gObjectEventPic_Hilbert[] = INCBIN_U32("graphics/object_events/pics/people/hosts/hilbert.4bpp");
 const u16 gObjectEventPal_Hilbert[] = INCBIN_U16("graphics/object_events/palettes/hilbert.gbapal");
+const u32 gObjectEventPic_Neil[] = INCBIN_U32("graphics/object_events/pics/people/hosts/neil.4bpp");
+const u32 gObjectEventPic_Tyra[] = INCBIN_U32("graphics/object_events/pics/people/hosts/tyra.4bpp");
+const u16 gObjectEventPal_NeilTyra[] = INCBIN_U16("graphics/object_events/palettes/neil_tyra.gbapal");
+const u32 gObjectEventPic_BrendanSeafoam[] = INCBIN_U32("graphics/object_events/pics/people/hosts/brendan_seafoam.4bpp");
+const u16 gObjectEventPal_BrendanSeafoam[] = INCBIN_U16("graphics/object_events/palettes/brendan_seafoam.gbapal");
+const u32 gObjectEventPic_Wes[] = INCBIN_U32("graphics/object_events/pics/people/hosts/wes.4bpp");
+const u16 gObjectEventPal_Wes[] = INCBIN_U16("graphics/object_events/palettes/wes.gbapal");
+const u32 gObjectEventPic_Impostor[] = INCBIN_U32("graphics/object_events/pics/people/hosts/impostor.4bpp");
+const u16 gObjectEventPal_Impostor[] = INCBIN_U16("graphics/object_events/palettes/impostor.gbapal");
 
 const u32 gObjectEventPic_DeoxysOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/deoxys.4bpp");
 const u32 gObjectEventPic_MewOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/mew.4bpp");

@@ -1398,3 +1398,23 @@ static const struct SpriteFrameImage sPicTable_TriHardF5[] = {
 static const struct SpriteFrameImage sPicTable_Hilbert[] = {
     overworld_ascending_frames(gObjectEventPic_Hilbert, 2, 4),
 };
+
+static const struct SpriteFrameImage sPicTable_Neil[] = {
+    overworld_ascending_frames(gObjectEventPic_Neil, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Tyra[] = {
+    overworld_ascending_frames(gObjectEventPic_Tyra, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_BrendanSeafoam[] = {
+    overworld_ascending_frames(gObjectEventPic_BrendanSeafoam, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Wes[] = {
+    overworld_ascending_frames(gObjectEventPic_Wes, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Impostor[] = {
+    overworld_ascending_frames(gObjectEventPic_Impostor, 2, 4),
+};
