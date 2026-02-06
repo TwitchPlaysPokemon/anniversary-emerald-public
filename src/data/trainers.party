@@ -12323,7 +12323,7 @@ Level: 27
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_WALLY_MAUVILLE ===
-Name: WALLY
+Name: Teru
 Class: Rival
 Pic: Wally
 Gender: Male
@@ -12331,9 +12331,65 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Ralts
-Level: 16
+Zooey (Dunsparce Hoenn) (F) @ Soft Sand
+Level: 25
+Ability: Lightning Rod
+Ball: Poke Ball
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Dig
+- Body Slam
+- Spark
+- Thunder Wave
+
+Hope (Clefairy) (M) @ Oran Berry
+Level: 25
+Ability: Cute Charm
+Ball: Poke Ball
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Dazzle Dust
+- Rollout
+- Draining Kiss
+- Metronome
+
+Artoria (Mallarki) (F)
+Level: 25
+Ability: Hyper Cutter
+Ball: Great Ball
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Leaf Blade
+- Quick Attack
+- Swords Dance
+- Knock Off
+
+Beautox (Beautifly) (F)
+Level: 25
+Ability: Swarm
+Ball: Poke Ball
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Mega Drain
+- Signal Beam
+- Poison Sting
+- Stun Spore
+
+Eustace (Mightyena) (M) @ Oran Berry
+Level: 25
+Ability: Strong Jaw
+Ball: Poke Ball
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Swagger
+- Howl
+- Take Down
+- Bite
+
+BL (Ponyta) (F)
+Level: 25
+Ability: Flame Body
+Ball: Poke Ball
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Tackle
+- Double Kick
+- Fire Spin
+- Ember
 
 === TRAINER_WALLY_VR_2 ===
 Name: WALLY
