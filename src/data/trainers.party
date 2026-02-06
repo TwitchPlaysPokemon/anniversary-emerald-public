@@ -11380,26 +11380,74 @@ Level: 39
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_MAXIE_MT_CHIMNEY ===
-Name: MAXIE
+Name: iii22MT
 Class: Magma Leader
-Pic: Magma Leader Maxie
+Pic: Neil
 Gender: Male
 Music: Magma
 Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer
 
-Mightyena
-Level: 24
+Spout (Simipour) (F)
+Level: 33
+Ability: Torrent
+Ball: Poke Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Low Kick
+- Air Cutter
+- Water Pulse
+- Bite
 
-Zubat
-Level: 24
+JJJNNNNNNV (Sableye) (F)
+Level: 31
+Ability: Keen Eye
+Ball: Ultra Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Foresight
+- Dark Pulse
+- Night Shade
+- Astonish
 
-Camerupt
-Level: 25
+AA,SYwwjx (Pyroar) (M)
+Level: 32
+Ability: Flash Fire
+Ball: Poke Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Tackle
+- Take Down
+- Flamethrower
+- Headbutt
+
+Joe (Snover) (F) @ Never Melt Ice
+Level: 31
+Ability: Soundproof
+Ball: Ultra Ball
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Grass Whistle
+- Powder Snow
+- Razor Leaf
+- Icy Wind
+
+DOTS (Tsareena) (F) @ Miracle Seed
+Level: 31
+Ability: Pressure
+Ball: Poke Ball
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Razor Leaf
+- Cut Bug
+- Leaf Blade
+- Stomp
+
+.  $ (Audino) (M)
+Level: 32
+Ability: Natural Cure
+Ball: Ultra Ball
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Secret Power
+- Wish
+- Double-Slap
+- Attract
 
 === TRAINER_TIANA ===
 Name: TIANA
