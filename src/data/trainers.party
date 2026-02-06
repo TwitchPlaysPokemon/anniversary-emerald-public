@@ -5127,46 +5127,74 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Work Up
 
 === TRAINER_FLANNERY_1 ===
-Name: FLANNERY
+Name: AAGMt
 Class: Leader
-Pic: Leader Flannery
+Pic: April
 Gender: Female
 Music: Female
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
-Numel
-Level: 24
+AAAAAAAGGG (Scimitooth) (M) @ Kings Rock
+Level: 28
+Ability: Static
+Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Overheat
-- Take Down
-- Magnitude
-- Sunny Day
+- Razor Wind
+- Thunder Wave
+- Slash
+- Paleobreath
 
-Slugma
-Level: 24
+BBCVVIIKKL (Togetic) (M)
+Level: 28
+Ability: Serene Grace
+Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Overheat
-- Smog
-- Light Screen
-- Sunny Day
+- Ancient Power
+- Tri Attack
+- Metronome
+- Morning Sun
 
-Camerupt
-Level: 26
+A  Oxxwqw (Machu) (M) @ Choice Band
+Level: 28
+Ability: Static
+Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Overheat
-- Tackle
-- Sunny Day
-- Attract
+- Bullet Punch
+- Thunder Wave
+- Rock Smash
+- Thunder Punch
 
-Torkoal @ White Herb
-Level: 29
+ppeeffyz (Kinegasus) (F) @ Twisted Spoon
+Level: 28
+Ability: Run Away
+Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Overheat
-- Sunny Day
-- Body Slam
-- Attract
+- Aerial Ace
+- Recover
+- Confusion
+- Psychic
+
+Ballrus (Sealeo) (M)
+Level: 28
+Ability: Oblivious
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Surf
+- Strength
+- Powder Snow
+- Aurora Beam
+
+P,....ef (Snalo) (M) @ Exp Share
+Level: 28
+Ability: Water Absorb
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Surf
+- Leech Seed
+- Razor Leaf
+- Synthesis
 
 === TRAINER_NORMAN_1 ===
 Name: NORMAN

@@ -1418,3 +1418,7 @@ static const struct SpriteFrameImage sPicTable_Wes[] = {
 static const struct SpriteFrameImage sPicTable_Impostor[] = {
     overworld_ascending_frames(gObjectEventPic_Impostor, 2, 4),
 };
+
+static const struct SpriteFrameImage sPicTable_April[] = {
+    overworld_ascending_frames(gObjectEventPic_April, 2, 4),
+};
