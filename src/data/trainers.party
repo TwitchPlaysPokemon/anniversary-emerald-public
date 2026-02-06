@@ -5057,46 +5057,74 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Scratch
 
 === TRAINER_WATTSON_1 ===
-Name: WATTSON
+Name: QZO  $
 Class: Leader
-Pic: Leader Wattson
+Pic: Hilbert
 Gender: Male
 Music: Male
 Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer
 
-Voltorb
-Level: 20
+Trub (Trubbish) (F) @ Eviolite
+Level: 26
+Ability: Stench
+Ball: Quick Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Rollout
-- Spark
-- Self Destruct
-- Shock Wave
+- Sludge Bomb
+- Take Down
+- Double Slap
+- Sludge
 
-Electrike
-Level: 20
+Maraco (Maractus) (M) @ Miracle Seed
+Level: 27
+Ability: Water Absorb
+Ball: Heal Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Shock Wave
-- Leer
-- Quick Attack
-- Howl
+- Acupressure
+- Giga Drain
+- Needle Arm
+- Synthesis
 
-Magneton
-Level: 22
+º{ROUND_RIGHT_PAREN}‘WA86VXx (Pignite) (M) @ Black Belt
+Level: 27
+Ability: Blaze
+Ball: Poke Ball
 IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
-- Supersonic
-- Shock Wave
-- Thunder Wave
-- Sonic Boom
+- Defense Curl
+- Flame Charge
+- Arm Thrust
+- Rollout
 
-Manectric @ Sitrus Berry
-Level: 24
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Quick Attack
+Devyr (Tirtouga) (M) @ Exp Share
+Level: 27
+Ability: Solid Rock
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Scald
+- Smack Down
+- Crunch
+- Aqua Jet
+
+Cellmadioz (Solosis) (M) @ Rocky Helmet
+Level: 26
+Ability: Magic Guard
+Ball: Quick Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Light Screen
 - Thunder Wave
-- Shock Wave
-- Howl
+- Psyshock
+- Recover
+
+ufzbhh♀ddc (Stoutland) (M) @ Scope Lens
+Level: 28
+Ability: Intimidate
+Ball: Poke Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Return
+- Retaliate
+- Crunch
+- Work Up
 
 === TRAINER_FLANNERY_1 ===
 Name: FLANNERY

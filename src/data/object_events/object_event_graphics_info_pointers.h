@@ -260,6 +260,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RedGreen;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TriHardF3;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TriHardF4;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TriHardF5;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Hilbert;
 
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
@@ -514,6 +515,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_TRIHARD_F3] =               &gObjectEventGraphicsInfo_TriHardF3,
     [OBJ_EVENT_GFX_TRIHARD_F4] =               &gObjectEventGraphicsInfo_TriHardF4,
     [OBJ_EVENT_GFX_TRIHARD_F5] =               &gObjectEventGraphicsInfo_TriHardF5,
+    [OBJ_EVENT_GFX_HILBERT] =                  &gObjectEventGraphicsInfo_Hilbert,
 };
 
 const struct ObjectEventGraphicsInfo *const gMauvilleOldManGraphicsInfoPointers[] = {

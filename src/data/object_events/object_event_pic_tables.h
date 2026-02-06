@@ -1394,3 +1394,7 @@ static const struct SpriteFrameImage sPicTable_TriHardF4[] = {
 static const struct SpriteFrameImage sPicTable_TriHardF5[] = {
     overworld_ascending_frames(gObjectEventPic_TriHardF5, 2, 4),
 };
+
+static const struct SpriteFrameImage sPicTable_Hilbert[] = {
+    overworld_ascending_frames(gObjectEventPic_Hilbert, 2, 4),
+};

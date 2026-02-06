@@ -256,11 +256,12 @@
 #define OBJ_EVENT_GFX_TRIHARD_F3                 248
 #define OBJ_EVENT_GFX_TRIHARD_F4                 249
 #define OBJ_EVENT_GFX_TRIHARD_F5                 250
+#define OBJ_EVENT_GFX_HILBERT                    251
 
 // NOTE: The maximum amount of object events has been expanded from 255 to 65535.
 // Since dynamic graphics ids still require at least 16 free values, the actual limit
 // is 65519, but even considering follower Pokémon, this should be more than enough :)
-#define NUM_OBJ_EVENT_GFX                        251
+#define NUM_OBJ_EVENT_GFX                        252
 
 
 // These are dynamic object gfx ids.
@@ -398,6 +399,7 @@
 #define OBJ_EVENT_PAL_TAG_CYAN                    0x1129
 #define OBJ_EVENT_PAL_TAG_RED_GREEN               0x112A
 #define OBJ_EVENT_PAL_TAG_TRIHARD_F               0x112B
+#define OBJ_EVENT_PAL_TAG_HILBERT                 0x112C
 
 #if OW_FOLLOWERS_POKEBALLS
 // Vanilla
