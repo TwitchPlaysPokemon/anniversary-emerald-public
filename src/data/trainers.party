@@ -5197,46 +5197,74 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Synthesis
 
 === TRAINER_NORMAN_1 ===
-Name: NORMAN
+Name: Stars
 Class: Leader
-Pic: Leader Norman
+Pic: Wes
 Gender: Male
 Music: Male
 Items: Hyper Potion / Hyper Potion
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer
 
-Spinda
-Level: 27
+ABBBBBBBQ (Blaziken) (M)
+Level: 36
+Ability: Speed Boost
+Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Teeter Dance
-- Psybeam
-- Facade
-- Encore
+- Mach Punch
+- Aerial Ace
+- Blaze Kick
+- Low Sweep
 
-Vigoroth
-Level: 27
+CCC    / (Sceptile Dragon) (M) @ Great Ball
+Level: 36
+Ability: Lightning Rod
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 25 Def / 24 SpA / 25 SpD / 24 Spe
+- Dragon Breath
+- Giga Drain
+- Hidden Power
+- Stun Spore
+
+AB- (Swampert) (M)
+Level: 36
+Ability: Lightning Rod
+Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Slash
-- Facade
-- Encore
-- Feint Attack
+- Hammer Arm
+- Aqua Jet
+- Bulldoze
+- Water Pulse
 
-Linoone
-Level: 29
+BCCMMW   $ (Metang) @ Eviolite
+Level: 37
+Ability: Levitate
+Ball: Great Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Slash
-- Belly Drum
-- Facade
-- Headbutt
+- Psycho Cut
+- Bullet Punch
+- Extrasensory
+- Metal Claw
 
-Slaking @ Sitrus Berry
-Level: 31
+Vaporeon (M) @ Bright Powder
+Level: 38
+Ability: Storm Drain
+Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Counter
-- Yawn
-- Facade
-- Feint Attack
+- Liquidation
+- Surf
+- Bite
+- Scald
+
+Shelgon (M) @ Exp Share
+Level: 37
+Ability: Sheer Force
+Ball: Poke Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Bulldoze
+- Fire Fang
+- Dragon Breath
+- Crunch
 
 === TRAINER_WINONA_1 ===
 Name: WINONA
