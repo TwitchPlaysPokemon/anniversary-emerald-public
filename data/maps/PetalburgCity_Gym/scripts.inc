@@ -369,7 +369,12 @@ PetalburgCity_Gym_EventScript_GiveEnigmaBerry::
 
 PetalburgCity_Gym_EventScript_NormanBattle::
 	msgbox PetalburgCity_Gym_Text_NormanIntro, MSGBOX_DEFAULT
-	trainerbattle_no_intro TRAINER_NORMAN_1, PetalburgCity_Gym_Text_NormanDefeat
+	waitmessage
+	call PetalburgCity_Gym_EventScript_StarsStepsIn
+	trainerbattle_double TRAINER_NORMAN_1, PetalburgCity_Gym_Text_StarsIntro, PetalburgCity_Gym_Text_NormanDefeat, PetalburgCity_Gym_Text_NormanNeedTwoMons, PetalburgCity_Gym_EventScript_NormanDefeated, NO_MUSIC
+	end
+
+PetalburgCity_Gym_EventScript_NormanDefeated::
 	message PetalburgCity_Gym_Text_ReceivedBalanceBadge
 	waitmessage
 	call Common_EventScript_PlayGymBadgeFanfare
@@ -399,6 +404,35 @@ PetalburgCity_Gym_EventScript_NormanBattle::
 	case DIR_WEST, PetalburgCity_Gym_EventScript_WallysDadArrivesWest
 	case DIR_EAST, PetalburgCity_Gym_EventScript_WallysDadArrivesEast
 	end
+	
+PetalburgCity_Gym_EventScript_StarsIdle::
+	msgbox PetalburgCity_Gym_Text_StarsIdle, MSGBOX_NPC
+	end
+	
+PetalburgCity_Gym_EventScript_StarsStepsIn::
+	switch VAR_FACING
+	case DIR_NORTH, PetalburgCity_Gym_EventScript_StarsStepsInNorth
+	case DIR_WEST, PetalburgCity_Gym_EventScript_StarsStepsInWest
+	return
+	
+PetalburgCity_Gym_EventScript_StarsStepsInNorth::
+	applymovement LOCALID_PETALBURG_GYM_NORMAN, Common_Movement_WalkRight
+	waitmovement 0
+	applymovement LOCALID_PETALBURG_GYM_NORMAN, Common_Movement_FacePlayer
+	waitmovement 0
+	applymovement LOCALID_PETALBURG_GYM_STARS, Common_Movement_WalkRight
+	waitmovement 0
+	applymovement LOCALID_PETALBURG_GYM_STARS, Common_Movement_FacePlayer
+	waitmovement 0
+	return
+	
+PetalburgCity_Gym_EventScript_StarsStepsInWest::
+	applymovement LOCALID_PETALBURG_GYM_NORMAN, Common_Movement_WalkLeft
+	applymovement LOCALID_PETALBURG_GYM_STARS, Common_Movement_WalkRight
+	waitmovement 0
+	applymovement LOCALID_PETALBURG_GYM_NORMAN, Common_Movement_FacePlayer
+	waitmovement 0
+	return
 
 PetalburgCity_Gym_EventScript_GiveFacade::
 	giveitem ITEM_TM_FACADE
@@ -453,7 +487,7 @@ PetalburgCity_Gym_EventScript_WallysDadArrives::
 	end
 
 PetalburgCity_Gym_EventScript_WallysDadFaceNormanNorth::
-	applymovement LOCALID_PETALBURG_GYM_WALLYS_DAD, Common_Movement_WalkInPlaceFasterUp
+	applymovement LOCALID_PETALBURG_GYM_WALLYS_DAD, Common_Movement_WalkInPlaceFasterRight
 	waitmovement 0
 	return
 
@@ -472,6 +506,7 @@ PetalburgCity_Gym_EventScript_WallysDadApproachPlayerNorth::
 	waitmovement 0
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
 	applymovement LOCALID_PETALBURG_GYM_NORMAN, Common_Movement_WalkInPlaceFasterLeft
+	applymovement LOCALID_PETALBURG_GYM_STARS, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
 	return
 
@@ -480,6 +515,7 @@ PetalburgCity_Gym_EventScript_WallysDadApproachPlayerEast::
 	waitmovement 0
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterDown
 	applymovement LOCALID_PETALBURG_GYM_NORMAN, Common_Movement_WalkInPlaceFasterDown
+	applymovement LOCALID_PETALBURG_GYM_STARS, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
 	return
 
@@ -494,6 +530,7 @@ PetalburgCity_Gym_EventScript_WallysDadApproachPlayerWest::
 PetalburgCity_Gym_EventScript_ExitGymWithWallysDadNorth::
 	applymovement LOCALID_PETALBURG_GYM_WALLYS_DAD, PetalburgCity_Gym_Movement_WallysDadExitNorth
 	applymovement LOCALID_PETALBURG_GYM_NORMAN, Common_Movement_WalkInPlaceFasterDown
+	applymovement LOCALID_PETALBURG_GYM_STARS, Common_Movement_WalkInPlaceFasterDown
 	applymovement LOCALID_PLAYER, PetalburgCity_Gym_Movement_PlayerExitWithWallysDadNorth
 	waitmovement 0
 	return
@@ -1255,22 +1292,28 @@ PetalburgCity_Gym_Text_YouHaveGottenStronger:
 	.string "stronger.\p"
 	.string "I can tell by the number of BADGES\n"
 	.string "that you've earned.$"
-	
-@@ changes still needed in dialogues below
+
+PetalburgCity_Gym_Text_StarsIdle:
+	.string "Stars: ………$"
 
 PetalburgCity_Gym_Text_NormanIntro:
 	.string "DAD: Hm…\n"
 	.string "So, you did get four GYM BADGES.\p"
-	.string "Fine, as I promised, we will have\n"
-	.string "a POKéMON battle.\p"
+	.string "Fine, as I promised, you two will\n"
+	.string "have a POKéMON battle.\p"
 	.string "{PLAYER}…\p"
-	.string "I'm so happy that I can have\n"
-	.string "a real battle with my own child.\p"
+	.string "I'm so happy that I can witness a\n"
+	.string "real battle between my prized student\l"
+	.string "and my own child.\p"
 	.string "But, a battle is a battle!\p"
-	.string "I will do everything in my power as\n"
-	.string "a GYM LEADER to win.\p"
+	.string "Stars will do everything in his power\n"
+	.string "as a GYM LEADER to win.\p"
 	.string "{PLAYER}, you'd better give it your\n"
 	.string "best shot, too!$"
+	
+PetalburgCity_Gym_Text_StarsIntro:
+	.string "Stars: I hope I don't get haxed.\n"
+	.string "Good luck! Have fun!$"
 
 PetalburgCity_Gym_Text_NormanDefeat:
 	.string "…\p"
@@ -1282,7 +1325,7 @@ PetalburgCity_Gym_Text_NormanDefeat:
 
 PetalburgCity_Gym_Text_ReceivedBalanceBadge:
 	.string "{PLAYER} received the BALANCE BADGE\n"
-	.string "from DAD!$"
+	.string "from Stars!$"
 
 PetalburgCity_Gym_Text_ExplainBalanceBadgeTakeThis:
 	.string "DAD: With that BADGE, the DEFENSE\n"
@@ -1320,9 +1363,9 @@ PetalburgCity_Gym_Text_DadGoingToKeepTraining:
 	.string "DAD: {PLAYER}, you should go visit\n"
 	.string "your mother every so often.\p"
 	.string "I'm going to stay here and redouble\n"
-	.string "my training.\p"
-	.string "It would bother me as a TRAINER to\n"
-	.string "not avenge my loss to you, {PLAYER}!$"
+	.string "Stars' training.\p"
+	.string "It would bother me as his coach to\n"
+	.string "not avenge his loss to you, {PLAYER}!$"
 
 PetalburgCity_Gym_Text_DadNoAmountOfTrainingIsEnough:
 	.string "DAD: {PLAYER}, how are things going?\p"
@@ -1350,7 +1393,7 @@ PetalburgCity_Gym_Text_GymGuideAdvice:
 
 PetalburgCity_Gym_Text_GymGuidePostVictory:
 	.string "{PLAYER}! Whoa! You've overcome even\n"
-	.string "your own father!\p"
+	.string "your own father's apprentice!\p"
 	.string "Like, whoa!\n"
 	.string "What a stunning turn of events!$"
 
@@ -1408,7 +1451,7 @@ PetalburgCity_Gym_Text_GeorgeDefeat:
 
 PetalburgCity_Gym_Text_GeorgePostBattle:
 	.string "I should have expected no less from\n"
-	.string "our LEADER's kid.\p"
+	.string "NORMAN's kid.\p"
 	.string "No, wait! A TRAINER's abilities are\n"
 	.string "earned only through effort.\p"
 	.string "I lost because my own efforts\n"
@@ -1421,7 +1464,7 @@ PetalburgCity_Gym_Text_GeorgePostBadge:
 
 PetalburgCity_Gym_Text_BerkeIntro:
 	.string "I'm not going to take it easy just\n"
-	.string "because you're our LEADER's kid.\p"
+	.string "because you're NORMAN's kid.\p"
 	.string "I'll show you how horrid it is for\n"
 	.string "a POKéMON to take a critical hit!$"
 
@@ -1435,10 +1478,10 @@ PetalburgCity_Gym_Text_BerkePostBattle:
 	.string "And, I sense the same glow coming\n"
 	.string "from you as your father.\p"
 	.string "I hope that you'll stage a terrific\n"
-	.string "battle with your father!$"
+	.string "battle with the GYM LEADER!$"
 
 PetalburgCity_Gym_Text_BerkePostBadge:
-	.string "Since your dad became the LEADER,\n"
+	.string "Since your dad became the GYM COACH,\n"
 	.string "the TRAINERS of PETALBURG CITY have\l"
 	.string "become a lot tougher.$"
 
@@ -1489,7 +1532,7 @@ PetalburgCity_Gym_Text_JodyIntro:
 	.string "Our GYM LEADER told us to go all out\n"
 	.string "and beat you.\p"
 	.string "Even if you happen to be the\n"
-	.string "LEADER's kid!$"
+	.string "coach's kid!$"
 
 PetalburgCity_Gym_Text_JodyDefeat:
 	.string "But… I went all out!$"
@@ -1497,8 +1540,8 @@ PetalburgCity_Gym_Text_JodyDefeat:
 PetalburgCity_Gym_Text_JodyPostBattle:
 	.string "The way you use your POKéMON…\n"
 	.string "It's like your father's style.\p"
-	.string "Go on through! The GYM LEADER, your\n"
-	.string "father, is waiting!$"
+	.string "Go on through! The GYM LEADER is\n"
+	.string "waiting!$"
 
 PetalburgCity_Gym_Text_JodyPostBadge:
 	.string "Sure, it's fine to make your POKéMON\n"
@@ -1555,8 +1598,10 @@ PetalburgCity_Gym_Text_GymStatue:
 
 PetalburgCity_Gym_Text_GymStatueCertified:
 	.string "PETALBURG CITY POKéMON GYM\p"
-	.string "NORMAN'S CERTIFIED TRAINERS:\n"
+	.string "Stars' CERTIFIED TRAINERS:\n"
 	.string "{PLAYER}$"
+
+@@ changes still needed in dialogues below
 
 PetalburgCity_Gym_Text_NormanPreRematch:
 	.string "DAD: {PLAYER}…\n"
@@ -1580,6 +1625,13 @@ PetalburgCity_Gym_Text_NormanPostRematch:
 	.string "My dream…\n"
 	.string "Hahaha…\l"
 	.string "It has already come true, actually.$"
+
+PetalburgCity_Gym_Text_NormanNeedTwoMons:
+	.string "DAD: Hm? Wait a second, {PLAYER}.\p"
+	.string "Do you only have one POKéMON that is\n"
+	.string "capable of battle?\p"
+	.string "Sorry, but you'll have to come back\n"
+	.string "with at least two POKéMON.$"
 
 PetalburgCity_Gym_Text_NormanRematchNeedTwoMons:
 	.string "DAD: {PLAYER}…\n"
