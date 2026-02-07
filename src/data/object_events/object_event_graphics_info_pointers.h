@@ -267,6 +267,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanSeaf
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Wes;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Impostor;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_April;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Michael;
 
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
@@ -527,7 +528,8 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_BRENDAN_SEAFOAM] =          &gObjectEventGraphicsInfo_BrendanSeafoam,
     [OBJ_EVENT_GFX_WES] =                      &gObjectEventGraphicsInfo_Wes,
     [OBJ_EVENT_GFX_IMPOSTOR] =                 &gObjectEventGraphicsInfo_Impostor,
-    [OBJ_EVENT_GFX_APRIL] =                 &gObjectEventGraphicsInfo_April,
+    [OBJ_EVENT_GFX_APRIL] =                    &gObjectEventGraphicsInfo_April,
+    [OBJ_EVENT_GFX_MICHAEL] =                  &gObjectEventGraphicsInfo_Michael,
 };
 
 const struct ObjectEventGraphicsInfo *const gMauvilleOldManGraphicsInfoPointers[] = {
