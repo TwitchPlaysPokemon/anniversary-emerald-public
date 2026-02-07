@@ -344,7 +344,7 @@ Ball: Poke Ball
 - Ember
 - Quick Attack
 
-ppppohbb, (Rattata) (M) @ Retro Mail
+ ppppohbb, (Rattata) (M) @ Retro Mail
 Ability: Guts
 Level: 9
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -689,21 +689,73 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SHELLY_WEATHER_INSTITUTE ===
-Name: SHELLY
+Name: A
 Class: Aqua Admin
-Pic: Aqua Admin F
+Pic: Rocket
 Gender: Female
 Music: Aqua
 Double Battle: No
 AI: Basic Trainer
 
-Carvanha
-Level: 28
+Guhn?? (Magneton) @ Eviolite
+Ability: Analytic
+Level: 40
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Ball: Poke Ball
+- Shock Wave
+- Flash Cannon
+- Tri Attack
+- Thunder Wave
 
-Mightyena
-Level: 28
+JOE (Gyarados) (M) @ Mystic Water
+Ability: Intimidate
+Level: 41
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Ball: Poke Ball
+- Surf
+- Aqua Tail
+- Ice Fang
+- Dragon Dance
+
+S IIvoocb (Flareon) (M) @ Charcoal
+Ability: Guts
+Level: 39
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Ball: Poke Ball
+- Dig
+- Wish
+- Fire Fang
+- Quick Attack
+
+BAKE (Crobat) (M)
+Ability: Infiltrator
+Level: 40
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Ball: Poke Ball
+- Fly
+- Cross Poison
+- Acrobatics
+- Thief
+
+ ppppohbb, (Raticate) (M) @ Kings Rock
+Ability: Guts
+Level: 39
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Ball: Poke Ball
+- Strength
+- Crunch
+- Dig
+- Swords Dance
+
+MMMMMC, fA (Missingno Rocket) @ Quick Claw
+Ability: Trace
+Level: 41
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Ball: Master Ball
+- Sky Attack
+- Super Glitch
+- Psychic
+- Confuse Ray
 
 === TRAINER_SHELLY_SEAFLOOR_CAVERN ===
 Name: SHELLY
