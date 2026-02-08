@@ -59,8 +59,16 @@ JaggedPass_EventScript_OpenMagmaHideout::
 	delay 30
 	setvar VAR_JAGGED_PASS_STATE, 2
 	waitse
+	goto_if_unset FLAG_BEAT_MAGMA_GRUNT_JAGGED_PASS, JaggedPass_EventScript_GuardQuestionMark
 	releaseall
 	end
+
+JaggedPass_EventScript_GuardQuestionMark::
+	playse SE_PIN
+	applymovement LOCALID_MAGMA_HIDEOUT_GUARD, Common_Movement_QuestionMark
+	waitmovement 0
+	waitse
+	return
 
 JaggedPass_EventScript_MagmaHideoutGuard::
 	lockall
@@ -77,8 +85,9 @@ JaggedPass_EventScript_MagmaHideoutGuard::
 	closemessage
 	trainerbattle_no_intro TRAINER_GRUNT_JAGGED_PASS, JaggedPass_Text_GruntDefeat
 	setflag FLAG_BEAT_MAGMA_GRUNT_JAGGED_PASS
-	applymovement LOCALID_MAGMA_HIDEOUT_GUARD, Common_Movement_FaceOriginalDirection
-	waitmovement 0
+	@applymovement LOCALID_MAGMA_HIDEOUT_GUARD, Common_Movement_FaceOriginalDirection
+	@waitmovement 0
+	goto JaggedPass_EventScript_GuardDefeated
 	releaseall
 	end
 
@@ -87,10 +96,32 @@ JaggedPass_EventScript_GuardDefeated::
 	waitmovement 0
 	msgbox JaggedPass_Text_GoWhereverYouWant, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_MAGMA_HIDEOUT_GUARD, Common_Movement_FaceOriginalDirection
+	@applymovement LOCALID_MAGMA_HIDEOUT_GUARD, Common_Movement_FaceOriginalDirection
+	call_if_eq VAR_FACING, DIR_WEST, JaggedPass_EventScript_Movement_GruntStepsDown
+	applymovement LOCALID_MAGMA_HIDEOUT_GUARD, JaggedPass_EventScript_Movement_GruntLeaves
 	waitmovement 0
 	releaseall
 	end
+
+JaggedPass_EventScript_Movement_GruntStepsDown:
+	applymovement LOCALID_MAGMA_HIDEOUT_GUARD, Common_Movement_WalkDown
+	waitmovement 0
+	return
+
+JaggedPass_EventScript_Movement_GruntLeaves:
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	set_invisible
+	step_end
+
 
 JaggedPass_EventScript_Eric::
 	trainerbattle_single TRAINER_ERIC, JaggedPass_Text_EricIntro, JaggedPass_Text_EricDefeat
