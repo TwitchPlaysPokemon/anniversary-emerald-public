@@ -5278,7 +5278,7 @@ IVs: 24 HP / 24 Atk / 25 Def / 24 SpA / 25 SpD / 24 Spe
 - Hidden Power
 - Stun Spore
 
-AB- (Swampert) (M)
+AB- (Swampert XG) (M)
 Level: 36
 Ability: Lightning Rod
 Ball: Poke Ball
@@ -5288,7 +5288,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Bulldoze
 - Water Pulse
 
-BCCMMW   $ (Metang) @ Eviolite
+BCCMMW   $ (Metang XG) @ Eviolite
 Level: 37
 Ability: Levitate
 Ball: Great Ball
@@ -5298,7 +5298,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Extrasensory
 - Metal Claw
 
-Vaporeon (M) @ Bright Powder
+Vaporeon XG (M) @ Bright Powder
 Level: 38
 Ability: Storm Drain
 Ball: Poke Ball
@@ -5308,7 +5308,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Bite
 - Scald
 
-Shelgon (M) @ Exp Share
+Shelgon XG (M) @ Exp Share
 Level: 37
 Ability: Sheer Force
 Ball: Poke Ball
@@ -10092,7 +10092,7 @@ Double Battle: No
 AI: Basic Trainer
 
 Avvvv33333 (Shedinja) @ Spell Tag
-Level: 25
+Level: 45
 Ability: Wonder Guard
 Ball: Great Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -10102,7 +10102,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Air Cutter
 
 Acccddd (Shaymin) (F) @ Orange Mail
-Level: 25
+Level: 41
 Ability: Natural Cure
 Ball: Master Ball
 Shiny: Yes
@@ -10113,7 +10113,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Shock Wave
 
    T (Linoone) (F) @ Repel
-Level: 25
+Level: 40
 Ability: Pickup
 Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -10123,7 +10123,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Surf
 
 NODEEWe9 $ (Gabite) (M) @ Orange Mail
-Level: 25
+Level: 39
 Ability: Rough Skin
 Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -10133,7 +10133,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Slash
 
 xq” (Empoleon) (M) @ Orange Mail
-Level: 25
+Level: 42
 Ability: Torrent
 Ball: Poke Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
@@ -10142,8 +10142,8 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Dive
 - Drill Peck
 
-AAAGGGAAAA (Gallade) (M) @ Exp Share
-Level: 25
+AAAGGGAAAA (Gallade Alt) (M) @ Exp Share
+Level: 40
 Ability: Trace
 Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -11566,7 +11566,7 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Night Shade
 - Astonish
 
-AA,SYwwjx (Pyroar) (M)
+AA,SYwwjx (Pyroar Alt) (M)
 Level: 32
 Ability: Flash Fire
 Ball: Poke Ball
@@ -11586,7 +11586,7 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Razor Leaf
 - Icy Wind
 
-DOTS (Tsareena) (F) @ Miracle Seed
+DOTS (Tsareena Alt) (F) @ Miracle Seed
 Level: 31
 Ability: Pressure
 Ball: Poke Ball
@@ -11596,7 +11596,7 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Leaf Blade
 - Stomp
 
-.  $ (Audino) (M)
+.  $ (Audino Alt) (M)
 Level: 32
 Ability: Natural Cure
 Ball: Ultra Ball
@@ -12643,7 +12643,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - Poison Sting
 - Stun Spore
 
-Eustace (Mightyena) (M) @ Oran Berry
+Eustace (Mightyena Blazing) (M) @ Oran Berry
 Level: 25
 Ability: Strong Jaw
 Ball: Poke Ball
