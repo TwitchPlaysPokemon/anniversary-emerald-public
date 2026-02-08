@@ -10072,7 +10072,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 - Sand-Attack
 - Harden
 
-Shedinja
+Shedinja @ Orange Mail
 Level: 25
 Ability: Wonder Guard
 Ball: Great Ball
@@ -10083,25 +10083,74 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 - Mind Reader
 
 === TRAINER_MAY_ROUTE_119_MUDKIP ===
-Name: MAY
+Name: ..hnv
 Class: Rival
-Pic: May
+Pic: May Flora Sky
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Slugma
-Level: 29
+Avvvv33333 (Shedinja) @ Spell Tag
+Level: 25
+Ability: Wonder Guard
+Ball: Great Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Rest
+- Shadow Ball
+- Shadow Flame
+- Air Cutter
 
-Lombre
-Level: 29
+Acccddd (Shaymin) (F) @ Orange Mail
+Level: 25
+Ability: Natural Cure
+Ball: Master Ball
+Shiny: Yes
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Seed Flare
+- Morning Sun
+- Flame of Rage
+- Shock Wave
 
-Grovyle
-Level: 31
+   T (Linoone) (F) @ Repel
+Level: 25
+Ability: Pickup
+Ball: Poke Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Strength
+- Air Cutter
+- Rock Smash
+- Surf
+
+NODEEWe9 $ (Gabite) (M) @ Orange Mail
+Level: 25
+Ability: Rough Skin
+Ball: Poke Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Dragon Claw
+- Rollout
+- Explosion
+- Slash
+
+xq” (Empoleon) (M) @ Orange Mail
+Level: 25
+Ability: Torrent
+Ball: Poke Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Waterfall
+- Iceberg
+- Dive
+- Drill Peck
+
+AAAGGGAAAA (Gallade) (M) @ Exp Share
+Level: 25
+Ability: Trace
+Ball: Poke Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- False Swipe
+- Brick Break
+- Rock Tomb
+- Psychic
 
 === TRAINER_MAY_ROUTE_103_TREECKO ===
 Name: MAY
