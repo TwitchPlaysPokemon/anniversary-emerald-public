@@ -844,6 +844,9 @@ static const u16 sSwampertFormSpeciesIdTable[] = {
 #if P_MEGA_EVOLUTIONS
     SPECIES_SWAMPERT_MEGA,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_SWAMPERT_XG,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_MUDKIP
@@ -880,6 +883,9 @@ static const u16 sGalladeFormSpeciesIdTable[] = {
     SPECIES_GALLADE,
 #if P_MEGA_EVOLUTIONS
     SPECIES_GALLADE_MEGA,
+#endif
+#if P_EXTRA_FORMS
+    SPECIES_GALLADE_ALT,
 #endif
     FORM_SPECIES_END,
 };
@@ -1296,6 +1302,9 @@ static const u16 sAudinoFormSpeciesIdTable[] = {
 #if P_MEGA_EVOLUTIONS
     SPECIES_AUDINO_MEGA,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_AUDINO_ALT,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_AUDINO
@@ -1632,6 +1641,9 @@ static const u16 sPyroarFormSpeciesIdTable[] = {
     SPECIES_PYROAR,
 #if P_GEN_9_MEGA_EVOLUTIONS
     SPECIES_PYROAR_MEGA,
+#endif
+#if P_EXTRA_FORMS
+    SPECIES_PYROAR_ALT,
 #endif
     FORM_SPECIES_END,
 };
@@ -2473,11 +2485,75 @@ static const u16 sTerapagosFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_TERAPAGOS
 
+// Extra forms - Abilities
+
+#if P_FAMILY_WOOPER
+static const u16 sQuagsireFormSpeciesIdTable[] = {
+    SPECIES_QUAGSIRE,
+#if P_EXTRA_FORMS
+    SPECIES_QUAGSIRE_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_WOOPER
+
+#if P_FAMILY_BOUNSWEET
+static const u16 sTsareenaFormSpeciesIdTable[] = {
+    SPECIES_TSAREENA,
+#if P_EXTRA_FORMS
+    SPECIES_TSAREENA_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_BOUNSWEET
+
 // Extra forms - XG
+
+#if P_FAMILY_EEVEE
+static const u16 sVaporeonFormSpeciesIdTable[] = {
+    SPECIES_VAPOREON,
+#if P_EXTRA_FORMS
+    SPECIES_VAPOREON_XG,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_EEVEE
 
 //// SPECIES_SCEPTILE_DRAGON is defined in the already existing Sceptile table.
 
+//// SPECIES_SWAMPERT_XG is defined in the already existing Sceptile table.
+
+#if P_FAMILY_BAGON
+static const u16 sShelgonFormSpeciesIdTable[] = {
+    SPECIES_SHELGON,
+#if P_EXTRA_FORMS
+    SPECIES_SHELGON_XG,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_BAGON
+
+#if P_FAMILY_BELDUM
+static const u16 sMetangFormSpeciesIdTable[] = {
+    SPECIES_METANG,
+#if P_EXTRA_FORMS
+    SPECIES_METANG_XG,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_BELDUM
+
 // Extra forms - Blazing Emerald
+
+#if P_FAMILY_POOCHYENA
+static const u16 sMightyenaFormSpeciesIdTable[] = {
+    SPECIES_MIGHTYENA,
+#if P_EXTRA_FORMS
+    SPECIES_MIGHTYENA_BLAZING,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_POOCHYENA
 
 #if P_FAMILY_TENTACOOL
 static const u16 sTentacruelFormSpeciesIdTable[] = {
