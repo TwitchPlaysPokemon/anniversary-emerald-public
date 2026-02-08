@@ -85,6 +85,77 @@ const struct SpeciesInfo gSpeciesInfoAlt[] =
     },
 #endif //P_FAMILY_WOOPER
 
+#if P_FAMILY_HOUNDOUR
+#if P_MEGA_EVOLUTIONS
+    [SPECIES_HOUNDOOM_MEGA_ALT] =
+    {
+        .baseHP        = 75,
+        .baseAttack    = 90,
+        .baseDefense   = 90,
+        .baseSpeed     = 115,
+        .baseSpAttack  = 140,
+        .baseSpDefense = 90,
+        .types = MON_TYPES(TYPE_DARK, TYPE_FIRE),
+        .catchRate = 45,
+        .expYield = 210,
+        .evYield_SpAttack = 2,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = 35,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_DROUGHT, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLACK,
+        .speciesName = _("Houndoom"),
+        .cryId = CRY_HOUNDOOM_MEGA,
+        .natDexNum = NATIONAL_DEX_HOUNDOOM,
+        .categoryName = _("Dark"),
+        .height = 19,
+        .weight = 495,
+        .description = COMPOUND_STRING(
+            "Its red claws and the tips of its tail are\n"
+            "melting from high internal temperatures\n"
+            "that are painful to Houndoom itself.\n"),
+        .pokemonScale = 256,
+        .pokemonOffset = 4,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_HoundoomMega,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        //.frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_HoundoomMega,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_V_SHAKE,
+        .palette = gMonPalette_HoundoomMega,
+        .shinyPalette = gMonShinyPalette_HoundoomMega,
+        .iconSprite = gMonIcon_HoundoomMega,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-5, 13, SHADOW_SIZE_L)
+        FOOTPRINT(Houndoom)
+    #if OW_BATTLE_ONLY_FORMS
+        OVERWORLD(
+            sPicTable_HoundoomMega,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_HoundoomMega,
+            gShinyOverworldPalette_HoundoomMega
+        )
+    #endif //OW_BATTLE_ONLY_FORMS
+        .isMegaEvolution = TRUE,
+        .levelUpLearnset = sHoundoomLevelUpLearnset,
+        .teachableLearnset = sHoundoomTeachableLearnset,
+        .formSpeciesIdTable = sHoundoomFormSpeciesIdTable,
+        .formChangeTable = sHoundoomFormChangeTable,
+    },
+#endif //P_MEGA_EVOLUTIONS
+#endif //P_FAMILY_HOUNDOUR
+
 #if P_FAMILY_RALTS
 #if P_GEN_4_CROSS_EVOS
     [SPECIES_GALLADE_ALT] =
@@ -163,6 +234,155 @@ const struct SpeciesInfo gSpeciesInfoAlt[] =
 #endif //P_GEN_4_CROSS_EVOS
 #endif //P_FAMILY_RALTS
 
+#if P_FAMILY_GROUDON
+#if P_PRIMAL_REVERSIONS
+    [SPECIES_GROUDON_PRIMAL_ALT] =
+    {
+        .baseHP        = 100,
+        .baseAttack    = 180,
+        .baseDefense   = 160,
+        .baseSpeed     = 90,
+        .baseSpAttack  = 150,
+        .baseSpDefense = 90,
+        .types = MON_TYPES(TYPE_GROUND, TYPE_FIRE),
+        .catchRate = 3,
+        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_8) ? 385 : 347,
+        .evYield_Attack = 3,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 120,
+        .friendship = 0,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_WATER_ABSORB, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_RED,
+        .speciesName = _("Groudon"),
+        .cryId = CRY_GROUDON,
+        .natDexNum = NATIONAL_DEX_GROUDON,
+        .categoryName = _("Continent"),
+        .height = 50,
+        .weight = 9997,
+        .description = COMPOUND_STRING(
+            "When Groudon howled, the earth swelled and\n"
+            "the land grew wide. The sun blazed atop\n"
+            "and all the world around the creature\n"
+            "was enveloped in incandescent heat."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 515,
+        .trainerOffset = 14,
+        .frontPic = gMonFrontPic_GroudonPrimal,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        //.frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_GroudonPrimal,
+        .backPicSize = MON_COORDS_SIZE(64, 48),
+        .backPicYOffset = 8,
+        .backAnimId = BACK_ANIM_SHAKE_GLOW_RED,
+        .palette = gMonPalette_GroudonPrimal,
+        .shinyPalette = gMonShinyPalette_GroudonPrimal,
+        .iconSprite = gMonIcon_GroudonPrimal,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(2, 11, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Groudon)
+    #if OW_BATTLE_ONLY_FORMS
+        OVERWORLD(
+            sPicTable_GroudonPrimal,
+            SIZE_64x64,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_GroudonPrimal,
+            gShinyOverworldPalette_GroudonPrimal
+        )
+    #endif //OW_BATTLE_ONLY_FORMS
+        .isLegendary = TRUE,
+        .isPrimalReversion = TRUE,
+        .isFrontierBanned = TRUE,
+        .perfectIVCount = LEGENDARY_PERFECT_IV_COUNT,
+        .levelUpLearnset = sGroudonLevelUpLearnset,
+        .teachableLearnset = sGroudonTeachableLearnset,
+        .formSpeciesIdTable = sGroudonFormSpeciesIdTable,
+        .formChangeTable = sGroudonFormChangeTable,
+    },
+#endif //P_PRIMAL_REVERSIONS
+#endif //P_FAMILY_GROUDON
+
+#if P_FAMILY_AUDINO
+#if P_MEGA_EVOLUTIONS
+    [SPECIES_ABOMASNOW_MEGA_ALT] =
+    {
+        .baseHP        = 90,
+        .baseAttack    = 132,
+        .baseDefense   = 105,
+        .baseSpeed     = 30,
+        .baseSpAttack  = 132,
+        .baseSpDefense = 105,
+        .types = MON_TYPES(TYPE_GRASS, TYPE_ICE),
+        .catchRate = 60,
+        .expYield = 208,
+        .evYield_Attack = 1,
+        .evYield_SpAttack = 1,
+        .itemRare = ITEM_NEVER_MELT_ICE,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_GRASS),
+        .abilities = { ABILITY_THICK_FAT, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_WHITE,
+        .speciesName = _("Abomasnow"),
+        .cryId = CRY_ABOMASNOW_MEGA,
+        .natDexNum = NATIONAL_DEX_ABOMASNOW,
+        .categoryName = _("Frost Tree"),
+        .height = 27,
+        .weight = 1850,
+        .description = COMPOUND_STRING(
+            "The sprouts on Abomasnow's back grow into\n"
+            "great shafts of ice when it Mega Evolves.\n"
+            "Dislikes associating with others and\n"
+            "chooses to live quietly deep in mountains."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 348,
+        .trainerOffset = 6,
+        .frontPic = gMonFrontPic_AbomasnowMega,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 1,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        //.frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AbomasnowMega,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_V_SHAKE_LOW,
+        .palette = gMonPalette_AbomasnowMega,
+        .shinyPalette = gMonShinyPalette_AbomasnowMega,
+        .iconSprite = gMonIcon_AbomasnowMega,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 12, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Abomasnow)
+    #if OW_BATTLE_ONLY_FORMS
+        OVERWORLD(
+            sPicTable_AbomasnowMega,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_AbomasnowMega,
+            gShinyOverworldPalette_AbomasnowMega
+        )
+    #endif //OW_BATTLE_ONLY_FORMS
+        .isMegaEvolution = TRUE,
+        .levelUpLearnset = sAbomasnowLevelUpLearnset,
+        .teachableLearnset = sAbomasnowTeachableLearnset,
+        .formSpeciesIdTable = sAbomasnowFormSpeciesIdTable,
+        .formChangeTable = sAbomasnowFormChangeTable,
+    },
+#endif //P_MEGA_EVOLUTIONS
+#endif //P_FAMILY_SNOVER
+
 #if P_FAMILY_AUDINO
     [SPECIES_AUDINO_ALT] =
     {
@@ -236,6 +456,71 @@ const struct SpeciesInfo gSpeciesInfoAlt[] =
         .formChangeTable = sAudinoFormChangeTable,
     },
 #endif //P_FAMILY_AUDINO
+
+#if P_FAMILY_FLABEBE
+    [SPECIES_FLORGES_RED_ALT] =
+    {                                       
+        .baseHP        = 78,
+        .baseAttack    = 65,
+        .baseDefense   = 68,
+        .baseSpeed     = 75,
+        .baseSpAttack  = 112,
+        .baseSpDefense = 154,
+        .types = MON_TYPES(TYPE_FAIRY),
+        .catchRate = 45,
+        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_8) ? 276 : 248,
+        .evYield_SpDefense = 3,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FAIRY),
+        .abilities = { ABILITY_NATURAL_CURE, ABILITY_NONE, ABILITY_NONE }, 
+        .bodyColor = BODY_COLOR_WHITE,
+        .speciesName = _("Florges"),
+        .cryId = CRY_FLORGES,
+        .natDexNum = NATIONAL_DEX_FLORGES,
+        .categoryName = _("Garden"),
+        .height = 11,
+        .weight = 100,
+        .description = COMPOUND_STRING(
+            "This Pokémon creates an impressive\n"
+            "flower garden in its territory. It\n"
+            "draws forth the power of the red\n"
+            "flowers around its neck."),.pokemonScale = 320,                                                 
+        .pokemonOffset = 7,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Florges,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_Florges,
+        .frontAnimId = ANIM_V_SLIDE_SLOW,
+        .backPic = gMonBackPic_Florges,
+        .backPicSize = MON_COORDS_SIZE(64, 48),
+        .backPicYOffset = 9,
+        .backAnimId = BACK_ANIM_SHRINK_GROW_VIBRATE,
+        .palette = gMonPalette_FlorgesRed,
+        .shinyPalette = gMonShinyPalette_FlorgesRed,
+        .iconSprite = gMonIcon_FlorgesRed,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-5, 15, SHADOW_SIZE_M)
+        FOOTPRINT(Florges)
+        OVERWORLD(
+            sPicTable_FlorgesRed,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_FlorgesRed,
+            gShinyOverworldPalette_FlorgesRed
+        )
+        .levelUpLearnset = sFlorgesLevelUpLearnset,
+        .teachableLearnset = sFlorgesTeachableLearnset,
+        .formSpeciesIdTable = sFlorgesFormSpeciesIdTable
+    },
+#endif //P_FAMILY_FLABEBE
 
 #if P_FAMILY_LITLEO
     [SPECIES_PYROAR_ALT] =
@@ -389,6 +674,149 @@ const struct SpeciesInfo gSpeciesInfoAlt[] =
         .formSpeciesIdTable = sTsareenaFormSpeciesIdTable,
     },
 #endif //P_FAMILY_BOUNSWEET
+
+#if P_FAMILY_CELESTEELA
+    [SPECIES_CELESTEELA_ALT] =
+    {
+        .baseHP        = 97,
+        .baseAttack    = 101,
+        .baseDefense   = 103,
+        .baseSpeed     = 61,
+        .baseSpAttack  = 107,
+        .baseSpDefense = 101,
+        .types = MON_TYPES(TYPE_STEEL, TYPE_FLYING),
+        .catchRate = 45,
+        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_8) ? 285 : 257,
+        .evYield_Attack = 1,
+        .evYield_Defense = 1,
+        .evYield_SpAttack = 1,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 120,
+        .friendship = 0,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_INTIMIDATE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("Celesteela"),
+        .cryId = CRY_CELESTEELA,
+        .natDexNum = NATIONAL_DEX_CELESTEELA,
+        .categoryName = _("Launch"),
+        .height = 92,
+        .weight = 9999,
+        .description = COMPOUND_STRING(
+            "It appeared from the Ultra Wormhole.\n"
+            "One kind of Ultra Beast, witnesses saw\n"
+            "it flying across the sky by expelling gas\n"
+            "from its two arms."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 516,
+        .trainerOffset = 13,
+        .frontPic = gMonFrontPic_Celesteela,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .frontAnimId = ANIM_GROW_STUTTER_SLOW,
+        .backPic = gMonBackPic_Celesteela,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 0,
+        //.backAnimId = BACK_ANIM_NONE,
+        .palette = gMonPalette_Celesteela,
+        .shinyPalette = gMonShinyPalette_Celesteela,
+        .iconSprite = gMonIcon_Celesteela,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-1, 13, SHADOW_SIZE_M)
+        FOOTPRINT(Celesteela)
+        OVERWORLD(
+            sPicTable_Celesteela,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Celesteela,
+            gShinyOverworldPalette_Celesteela
+        )
+        .isUltraBeast = TRUE,
+        .perfectIVCount = LEGENDARY_PERFECT_IV_COUNT,
+        .levelUpLearnset = sCelesteelaLevelUpLearnset,
+        .teachableLearnset = sCelesteelaTeachableLearnset,
+        .formSpeciesIdTable = sCelesteelaFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_CELESTEELA
+
+#if P_FAMILY_TAPU_LELE
+    [SPECIES_TAPU_LELE_ALT] =
+    {
+        .baseHP        = 70,
+        .baseAttack    = 85,
+        .baseDefense   = 75,
+        .baseSpeed     = 95,
+        .baseSpAttack  = 130,
+        .baseSpDefense = 115,
+        .types = MON_TYPES(TYPE_PSYCHIC, TYPE_FAIRY),
+        .catchRate = 3,
+        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_8) ? 285 : 257,
+        .evYield_SpAttack = 3,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 15,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_LEVITATE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_PINK,
+        .speciesName = _("Tapu Lele"),
+        .cryId = CRY_TAPU_LELE,
+        .natDexNum = NATIONAL_DEX_TAPU_LELE,
+        .categoryName = _("Land Spirit"),
+        .height = 12,
+        .weight = 186,
+        .description = COMPOUND_STRING(
+            "A fragrant aroma of flowers follows it.\n"
+            "As it flutters about, it scatters its\n"
+            "strangely glowing scales. Touching them\n"
+            "is said to restore good health."),
+        .pokemonScale = 282,
+        .pokemonOffset = 4,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_TapuLele,
+        .frontPicSize = MON_COORDS_SIZE(48, 56),
+        .frontPicYOffset = 6,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 50),
+            ANIMCMD_FRAME(1, 50),
+            ANIMCMD_FRAME(0, 1),
+        ),
+        .frontAnimId = ANIM_V_SLIDE_WOBBLE_SMALL,
+        .enemyMonElevation = 8,
+        .backPic = gMonBackPic_TapuLele,
+        .backPicSize = MON_COORDS_SIZE(56, 56),
+        .backPicYOffset = 6,
+        //.backAnimId = BACK_ANIM_NONE,
+        .palette = gMonPalette_TapuLele,
+        .shinyPalette = gMonShinyPalette_TapuLele,
+        .iconSprite = gMonIcon_TapuLele,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 13, SHADOW_SIZE_S)
+        FOOTPRINT(TapuLele)
+        OVERWORLD(
+            sPicTable_TapuLele,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_TapuLele,
+            gShinyOverworldPalette_TapuLele
+        )
+        .isLegendary = TRUE,
+        .perfectIVCount = LEGENDARY_PERFECT_IV_COUNT,
+        .levelUpLearnset = sTapuLeleLevelUpLearnset,
+        .teachableLearnset = sTapuLeleTeachableLearnset,
+        .formSpeciesIdTable = sTapuLeleFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_TAPU_LELE
 
 #ifdef __INTELLISENSE__
 };
