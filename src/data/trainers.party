@@ -14167,29 +14167,73 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TABITHA_MAGMA_HIDEOUT ===
-Name: TABITHA
+Name: WES
 Class: Magma Admin
-Pic: Magma Admin
+Pic: Wes
 Gender: Male
 Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Numel
-Level: 26
+Uppy (Hitmontop) (M) @ Black Belt
+Level: 44
+Ability: Intimidate
+Ball: Ultra Ball
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+- Brick Break
+- Endeavor
+- Agility
+- Attract
 
-Mightyena
-Level: 28
+WQSShfffzz (Stantler) (M) @ Silk Scarf
+Level: 45
+Ability: Intimidate
+Ball: Great Ball
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+- Return
+- Thunder
+- Psychic
+- Calm Mind
 
-Zubat
-Level: 30
+LMCXXX  $ (Suicune) @ Mystic Water
+Level: 44
+Ability: Pressure
+Ball: Ultra Ball
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+- Surf
+- Aurora Beam
+- Gust
+- Rain Dance
 
-Camerupt
-Level: 33
+UK♂♂♂ (Altaria) (F) @ Quick Claw
+Level: 45
+Ability: Natural Cure
+Ball: Great Ball
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+- Fly
+- Dragon Breath
+- Sing
+- Dragon Dance
+
+C…rrpfffh. (Gligar) (M)
+Level: 46
+Ability: Sand Veil
+Ball: Great Ball
+IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+- Sand-Attack
+- Poison Sting
+- Slash
+- Guillotine
+
+opr ii (Mantine) (M)
+Level: 44
+Ability: Swift Swim
+Ball: Great Ball
+IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+- Take Down
+- Wing Attack
+- Water Pulse
+- Rain Dance
 
 === TRAINER_DARCY ===
 Name: DARCY
