@@ -539,6 +539,8 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Impostor,              OBJ_EVENT_PAL_TAG_IMPOSTOR},
     {gObjectEventPal_April,                 OBJ_EVENT_PAL_TAG_APRIL},
     {gObjectEventPal_Michael,               OBJ_EVENT_PAL_TAG_MICHAEL},
+    {gObjectEventPal_Elio,                  OBJ_EVENT_PAL_TAG_ELIO},
+    {gObjectEventPal_ElioBlonde,            OBJ_EVENT_PAL_TAG_ELIO_BLONDE},
 #if OW_FOLLOWERS_POKEBALLS
     {gObjectEventPal_MasterBall,            OBJ_EVENT_PAL_TAG_BALL_MASTER},
     {gObjectEventPal_UltraBall,             OBJ_EVENT_PAL_TAG_BALL_ULTRA},
