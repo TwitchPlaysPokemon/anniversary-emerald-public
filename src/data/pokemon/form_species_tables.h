@@ -790,6 +790,9 @@ static const u16 sHoundoomFormSpeciesIdTable[] = {
 #if P_MEGA_EVOLUTIONS
     SPECIES_HOUNDOOM_MEGA,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_HOUNDOOM_MEGA_ALT,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_HOUNDOUR
@@ -1086,6 +1089,9 @@ static const u16 sGroudonFormSpeciesIdTable[] = {
 #if P_PRIMAL_REVERSIONS
     SPECIES_GROUDON_PRIMAL,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_GROUDON_PRIMAL_ALT,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_GROUDON
@@ -1193,6 +1199,9 @@ static const u16 sAbomasnowFormSpeciesIdTable[] = {
     SPECIES_ABOMASNOW,
 #if P_MEGA_EVOLUTIONS
     SPECIES_ABOMASNOW_MEGA,
+#endif
+#if P_EXTRA_FORMS
+    SPECIES_ABOMASNOW_MEGA_ALT,
 #endif
     FORM_SPECIES_END,
 };
@@ -1678,6 +1687,9 @@ static const u16 sFlorgesFormSpeciesIdTable[] = {
     SPECIES_FLORGES_ORANGE,
     SPECIES_FLORGES_BLUE,
     SPECIES_FLORGES_WHITE,
+#if P_EXTRA_FORMS
+    SPECIES_FLORGES_RED_ALT,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_FLABEBE
@@ -2506,6 +2518,26 @@ static const u16 sTsareenaFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_BOUNSWEET
+
+#if P_FAMILY_CELESTEELA
+static const u16 sCelesteelaFormSpeciesIdTable[] = {
+    SPECIES_CELESTEELA,
+#if P_EXTRA_FORMS
+    SPECIES_CELESTEELA_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_CELESTEELA
+
+#if P_FAMILY_TAPU_LELE
+static const u16 sTapuLeleFormSpeciesIdTable[] = {
+    SPECIES_TAPU_LELE,
+#if P_EXTRA_FORMS
+    SPECIES_TAPU_LELE_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_TAPU_LELE
 
 // Extra forms - XG
 
