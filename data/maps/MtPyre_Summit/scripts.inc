@@ -498,7 +498,7 @@ MtPyre_Summit_Text_BothOrbsTakenMagmaLeftThis:
 	.string "the RED ORB has been taken…\p"
 	.string "The BLUE ORB and RED ORB must never\n"
 	.string "be separated. They belong together.\p"
-	.string "What are those men trying to do with\n"
+	.string "What are those ladies trying to do with\n"
 	.string "the two ORBS?\p"
 	.string "… … … … … …\n"
 	.string "… … … … … …\p"
@@ -513,7 +513,7 @@ MtPyre_Summit_Text_BothOrbsTakenMagmaLeftThis:
 
 MtPyre_Summit_Text_OrbsHaveBeenTaken:
 	.string "The BLUE ORB and RED ORB taken by\n"
-	.string "those sinister men…\p"
+	.string "those sinister people…\p"
 	.string "They must never be apart…\n"
 	.string "I fear something terrible will happen…$"
 
@@ -532,9 +532,9 @@ MtPyre_Summit_Text_GroudonKyogreAwakened:
 	.string "a POKéMON, but no one knows.$"
 
 MtPyre_Summit_Text_ThoseTwoMenReturnedOrbs:
-	.string "The two men who took the ORBS came\n"
+	.string "The two ladies who took the ORBS came\n"
 	.string "back to return them on their own.\p"
-	.string "Those men…\n"
+	.string "Those two…\n"
 	.string "Perhaps they are not so evil after all…$"
 
 MtPyre_Summit_Text_SuperAncientPokemonTaughtUs:
