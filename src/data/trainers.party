@@ -12959,29 +12959,74 @@ Level: 34
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_MAY_LILYCOVE_MUDKIP ===
-Name: MAY
+Name: ..hnv
 Class: Rival
-Pic: May
+Pic: May Flora Sky
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Tropius
-Level: 31
+Acccddd (Shaymin) (F) @ Orange Mail
+Level: 46
+Ability: Natural Cure
+Ball: Master Ball
+Shiny: Yes
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Seed Flare
+- Flame of Rage
+- Shock Wave
+- Morning Sun
 
-Slugma
-Level: 32
+AAAGGGAAAA (Gallade Alt) (M) @ Choice Band
+Level: 44
+Ability: Trace
+Ball: Poke Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Rock Tomb
+- Psychic
+- Brick Break
+- Protect
 
-Pelipper
-Level: 32
+NODEEWe9 $ (Garchomp) (M) @ Soft Sand
+Level: 45
+Ability: Rough Skin
+Ball: Poke Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Earthquake
+- Dragon Breath
+- Dragon Claw
+- Explosion
 
-Grovyle
-Level: 34
+Avvvv33333 (Shedinja) @ Exp Share
+Level: 48
+Ability: Wonder Guard
+Ball: Great Ball
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Shadow Flame
+- Shadow Ball
+- Air Cutter
+- Toxic
+
+xq” (Empoleon) (M) @ Orange Mail
+Level: 45
+Ability: Torrent
+Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Waterfall
+- Iceberg
+- Dive
+- Drill Peck
+
+   T (Linoone) (F) @ Kings Rock
+Level: 44
+Ability: Pickup
+Ball: Poke Ball
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Strength
+- Air Cutter
+- Rock Smash
+- Surf
 
 === TRAINER_MAY_LILYCOVE_TREECKO ===
 Name: MAY
