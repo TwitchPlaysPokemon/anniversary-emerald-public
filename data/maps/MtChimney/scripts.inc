@@ -428,7 +428,7 @@ MtChimney_EventScript_BusyMagmaGrunt3::
 	end
 
 MtChimney_EventScript_BusyMagmaGrunt4::
-	msgbox MtChimney_Text_AquasNameSimilar, MSGBOX_SIGN
+	msgbox MtChimney_Text_WhereEvenIsCourtney, MSGBOX_SIGN
 	end
 
 MtChimney_EventScript_BusyMagmaGrunt5::
@@ -648,6 +648,11 @@ MtChimney_Text_YouBetterNotMessWithUs:
 	.string "You'd better not mess with us!\p"
 	.string "We're trying to awaken that thing\n"
 	.string "for the benefit of everyone!$"
+
+MtChimney_Text_WhereEvenIsCourtney:
+	.string "I knew we should have hired more\n"
+	.string "ADMINS!\p"
+	.string "Where even is COURTNEY right now?$"
 
 MtChimney_Text_AquasNameSimilar:
 	.string "We're TEAM MAGMA!\p"
