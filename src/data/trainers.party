@@ -11535,26 +11535,74 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 - Sand-Attack
 
 === TRAINER_MAXIE_MAGMA_HIDEOUT ===
-Name: MAXIE
+Name: iii22MT
 Class: Magma Leader
-Pic: Magma Leader Maxie
+Pic: Neil
 Gender: Male
 Music: Magma
 Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer
 
-Mightyena
-Level: 37
+UUps vv (Groudon Primal Alt)
+Level: 44
+Ability: Water Absorb
+Ball: Poke Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Rock Tomb
+- Fire Punch
+- Earthquake
+- Bulk Up
 
-Crobat
-Level: 38
+ZT  $ (Celesteela Alt) @ Lucky Egg
+Level: 44
+Ability: Intimidate
+Ball: Poke Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Giga Drain
+- Meteor Mash
+- Air Cutter
+- Leech Seed
 
-Camerupt
-Level: 39
+Joe (Abomasnow Mega Alt) (F) @ Never Melt Ice
+Level: 44
+Ability: Thick Fat
+Ball: Ultra Ball
+IVs: 19 HP / 16 Atk / 19 Def / 18 SpA / 19 SpD / 16 Spe
+- Ice Beam
+- Icy Wind
+- Razor Leaf
+- Hidden Power
+
+Fyxekqqut (Tapu Lele Alt) @ Lucky Egg
+Level: 44
+Ability: Levitate
+Ball: Poke Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Moonblast
+- Psychic
+- Shadow Ball
+- Calm Mind
+
+AA,SYwwjx (Pyroar Alt) (M) @ Silk Scarf
+Level: 44
+Ability: Flash Fire
+Ball: Poke Ball
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Strength
+- Flamethrower
+- Hyper Voice
+- Crunch
+
+Spout (Simipour) (F)
+Level: 44
+Ability: Torrent
+Ball: Poke Ball
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Surf
+- Hydro Pump
+- Low Kick
+- Air Cutter
 
 === TRAINER_MAXIE_MT_CHIMNEY ===
 Name: iii22MT
