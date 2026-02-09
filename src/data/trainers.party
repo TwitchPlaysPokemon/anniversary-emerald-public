@@ -658,22 +658,74 @@ Level: 30
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_MATT ===
-Name: MATT
-Class: Aqua Admin
-Pic: Aqua Admin M
+Name: ZZZZZZZ
+Class: Sus
+Pic: Sus
 Gender: Male
 Music: Aqua
 Items: Super Potion
 Double Battle: No
 AI: Basic Trainer
 
-Mightyena
-Level: 34
+ef (Sceptile Amogus) (M) @ Miracle Seed
+Ability: Overgrow
+Level: 48
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Ball: Poke Ball
+- Leaf Blade
+- Dynamic Punch
+- Dragon Claw
+- Aerial Ace
 
-Golbat
-Level: 34
+SORD (Sharpedo Amogus) (F) @ Black Glasses
+Ability: Rough Skin
+Level: 46
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Ball: Ultra Ball
+- Crunch
+- Surf
+- Blizzard
+- Hyper Beam
+
+SUSHI (Relicanth Amogus) (M) @ Exp Share
+Ability: Rock Head
+Level: 47
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Ball: Poke Ball
+- Waterfall
+- Rock Tomb
+- Double-Edge
+- Earthquake
+
+JERMA (Camerupt Amogus) (M) @ Soft Sand
+Ability: Magma Armor
+Level: 46
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Ball: Poke Ball
+- Earthquake
+- Fire Blast
+- Rollout
+- Substitute
+
+tppHP (Shedinja Amogus) @ Focus Band
+Ability: Wonder Guard
+Level: 50
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Ball: Great Ball
+- Shadow Ball
+- Return
+- Swords Dance
+- Sunny Day
+
+SK (Skarmory Amogus) (M) @ Lax Incense
+Ability: Keen Eye
+Level: 47
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Ball: Poke Ball
+- Fly
+- Steel Wing
+- Spikes
+- Roar
 
 === TRAINER_ZANDER ===
 Name: ZANDER
