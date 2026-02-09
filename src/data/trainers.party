@@ -5482,6 +5482,87 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Psychic
 - Flamethrower
 
+=== TRAINER_TATE_1 ===
+Name: XYY
+Class: Leader
+Pic: Ethan
+Gender: Male
+Music: Male
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Basic Trainer
+
+GASTER (Marowak) (M) @ Thick Club
+Level: 52
+Ability: Battle Armor
+Ball: Ultra Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Bonemerang
+- Strength
+- Attract
+- Curse
+
+IIIAAAAA (Feraligatr) (M) @ Mystic Water
+Level: 50
+Ability: Sheer Force
+Ball: Poke Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Surf
+- Iron Tail
+- Dynamic Punch
+- Ice Punch
+
+hmluuu (Meganium) (F) @ Leftovers
+Level: 51
+Ability: Leaf Guard
+Ball: Poke Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Giga Drain
+- Body Slam
+- Light Screen
+- Synthesis
+
+=== TRAINER_LIZA_1 ===
+Name: AMANDA
+Class: Leader
+Pic: Kris
+Gender: Female
+Music: Female
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Basic Trainer
+
+BUS (Electabuzz) (M) @ Magnet
+Level: 52
+Ability: Vital Spirit
+Ball: Ultra Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Thunderbolt
+- Fire Punch
+- Ice Punch
+- Light Screen
+
+DD (Clefable) (F) @ Leftovers
+Level: 50
+Ability: Unaware
+Ball: Poke Ball
+Shiny: Yes
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Dizzy Punch
+- Fire Punch
+- Thunder Punch
+- Ice Punch
+
+LWW.YYYOO $ (Poliwrath) (M) @ Mystic Water
+Level: 51
+Ability: Swift Swim
+Ball: Poke Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Dynamic Punch
+- Waterfall
+- Ice Punch
+- Hypnosis
+
 === TRAINER_JUAN_1 ===
 Name: JUAN
 Class: Leader

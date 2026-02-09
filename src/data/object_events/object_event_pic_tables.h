@@ -1434,3 +1434,11 @@ static const struct SpriteFrameImage sPicTable_Elio[] = {
 static const struct SpriteFrameImage sPicTable_ElioBlonde[] = {
     overworld_ascending_frames(gObjectEventPic_ElioBlonde, 2, 4),
 };
+
+static const struct SpriteFrameImage sPicTable_Ethan[] = {
+    overworld_ascending_frames(gObjectEventPic_Ethan, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Kris[] = {
+    overworld_ascending_frames(gObjectEventPic_Kris, 2, 4),
+};

@@ -397,6 +397,10 @@ const u32 gObjectEventPic_Elio[] = INCBIN_U32("graphics/object_events/pics/peopl
 const u16 gObjectEventPal_Elio[] = INCBIN_U16("graphics/object_events/palettes/elio.gbapal");
 const u32 gObjectEventPic_ElioBlonde[] = INCBIN_U32("graphics/object_events/pics/people/hosts/elio_blonde.4bpp");
 const u16 gObjectEventPal_ElioBlonde[] = INCBIN_U16("graphics/object_events/palettes/elio_blonde.gbapal");
+const u32 gObjectEventPic_Ethan[] = INCBIN_U32("graphics/object_events/pics/people/hosts/ethan.4bpp");
+const u16 gObjectEventPal_Ethan[] = INCBIN_U16("graphics/object_events/palettes/ethan.gbapal");
+const u32 gObjectEventPic_Kris[] = INCBIN_U32("graphics/object_events/pics/people/hosts/kris.4bpp");
+const u16 gObjectEventPal_Kris[] = INCBIN_U16("graphics/object_events/palettes/kris.gbapal");
 
 const u32 gObjectEventPic_DeoxysOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/deoxys.4bpp");
 const u32 gObjectEventPic_MewOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/mew.4bpp");

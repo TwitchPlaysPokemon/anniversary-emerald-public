@@ -127,8 +127,10 @@
 #define TRAINER_PIC_MICHAEL              108
 #define TRAINER_PIC_ELIO                 109
 #define TRAINER_PIC_ELIO_BLONDE          110
+#define TRAINER_PIC_ETHAN                111
+#define TRAINER_PIC_KRIS                 112
 // End Hosts
-#define TRAINER_PIC_COUNT                111
+#define TRAINER_PIC_COUNT                113
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0
