@@ -202,7 +202,17 @@
 .include "sound/voicegroups/rg_sevii_67.inc"
 .include "sound/voicegroups/drumsets/rg_credits.inc"
 
-@ ANNIVERSARY
+@ ANNIVERSARY DRUMSETS 
+.include "sound/voicegroups/drumsets/dpdrums.inc"
+
+@ ANNIVERSARY KEYSPLITS
+.include "sound/voicegroups/keysplits/dpdistortionguitar.inc"
+.include "sound/voicegroups/keysplits/dpelectricpiano.inc"
+.include "sound/voicegroups/keysplits/dpflute.inc"
+.include "sound/voicegroups/keysplits/dpfrenchhorn.inc"
+
+@ ANNIVERSARY SONGS
 .include "sound/voicegroups/nemona.inc"
 .include "sound/voicegroups/swshtower.inc"
 .include "sound/voicegroups/susworld.inc"
+.include "sound/voicegroups/vs_kalos_dp.inc"
