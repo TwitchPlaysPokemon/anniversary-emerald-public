@@ -23,25 +23,30 @@ Route128_EventScript_KyogreAwakenedScene::
 	msgbox Route128_Text_ArchieIOnlyWanted, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_ROUTE128_MAXIE, Route128_Movement_MaxieApproachArchie
+	applymovement LOCALID_ROUTE128_MAXIE_2, Route128_Movement_Maxie2ApproachArchie
 	waitmovement 0
 	applymovement LOCALID_ROUTE128_ARCHIE, Common_Movement_WalkInPlaceFasterUp
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
 	msgbox Route128_Text_MaxieDoYouUnderstandNow, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_ROUTE128_MAXIE, Route128_Movement_MaxieApproachPlayer
+	applymovement LOCALID_ROUTE128_MAXIE_2, Route128_Movement_Maxie2ApproachPlayer
 	waitmovement 0
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
 	msgbox Route128_Text_MaxieResposibilityFallsToArchieAndMe, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_ROUTE128_ARCHIE, Route128_Movement_ArchieRunLeft
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
 	applymovement LOCALID_ROUTE128_MAXIE, Route128_Movement_MaxieWalkLeft
+	applymovement LOCALID_ROUTE128_MAXIE_2, Route128_Movement_Maxie2WalkLeft
 	waitmovement 0
 	msgbox Route128_Text_MaxieThisDefiesBelief, MSGBOX_DEFAULT
 	closemessage
 	delay 40
 	applymovement LOCALID_ROUTE128_MAXIE, Route128_Movement_MaxieExit
+	applymovement LOCALID_ROUTE128_MAXIE_2, Route128_Movement_Maxie2Exit
 	applymovement LOCALID_ROUTE128_ARCHIE, Route128_Movement_ArchieExit
 	waitmovement 0
 	removeobject LOCALID_ROUTE128_MAXIE
@@ -151,9 +156,22 @@ Route128_Movement_MaxieWalkLeft:
 	delay_4
 	step_end
 
+Route128_Movement_Maxie2WalkLeft:
+	walk_left
+	walk_left
+	delay_8
+	delay_4
+	step_end
+
 Route128_Movement_MaxieApproachArchie:
 	walk_left
 	walk_in_place_faster_down
+	step_end
+	
+Route128_Movement_Maxie2ApproachArchie:
+	walk_left
+	walk_left
+	walk_in_place_faster_up
 	step_end
 
 Route128_Movement_MaxieExit:
@@ -169,9 +187,27 @@ Route128_Movement_MaxieExit:
 	walk_fast_up
 	step_end
 
+Route128_Movement_Maxie2Exit:
+	walk_fast_up
+	walk_fast_up
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	step_end
+
 Route128_Movement_MaxieApproachPlayer:
 	walk_right
 	walk_in_place_faster_down
+	step_end
+
+Route128_Movement_Maxie2ApproachPlayer:
+	walk_right
+	walk_in_place_faster_up
 	step_end
 
 Route128_EventScript_Isaiah::

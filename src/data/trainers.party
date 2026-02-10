@@ -827,9 +827,9 @@ Level: 37
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_ARCHIE ===
-Name: ARCHIE
+Name: ”’ ’  …
 Class: Aqua Leader
-Pic: Aqua Leader Archie
+Pic: TriHard F3
 Gender: Male
 Music: Aqua
 Items: Super Potion / Super Potion

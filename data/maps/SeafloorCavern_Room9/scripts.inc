@@ -97,7 +97,7 @@ SeafloorCavern_Room9_EventScript_ArchieAwakenKyogre::
 	addobject VAR_0x8006
 	addobject VAR_0x8007
 	applymovement VAR_0x8007, SeafloorCavern_Room9_Movement_MagmaGruntArrive
-	applymovement VAR_0x8006, SeafloorCavern_Room9_Movement_MagmaGruntArrive
+	applymovement VAR_0x8006, SeafloorCavern_Room9_Movement_Maxie2Arrive
 	applymovement VAR_0x8005, SeafloorCavern_Room9_Movement_MaxieArrive
 	waitmovement 0
 	applymovement VAR_0x8004, Common_Movement_WalkInPlaceFasterLeft
@@ -112,6 +112,7 @@ SeafloorCavern_Room9_EventScript_ArchieAwakenKyogre::
 	msgbox SeafloorCavern_Room9_Text_MaxieWeDontHaveTimeToArgue, MSGBOX_DEFAULT
 	closemessage
 	applymovement VAR_0x8005, SeafloorCavern_Room9_Movement_MaxieExit
+	applymovement VAR_0x8006, SeafloorCavern_Room9_Movement_Maxie2Exit
 	applymovement VAR_0x8004, SeafloorCavern_Room9_Movement_ArchieExit
 	waitmovement 0
 	msgbox SeafloorCavern_Room9_Text_MaxieComeOnPlayer, MSGBOX_DEFAULT
@@ -199,13 +200,32 @@ SeafloorCavern_Room9_Movement_MaxieArrive:
 	walk_fast_right
 	walk_fast_right
 	walk_fast_right
+	walk_fast_down
+	walk_fast_right
+	walk_in_place_faster_up
 	step_end
 
 SeafloorCavern_Room9_Movement_MaxieExit:
 	walk_right
 	walk_right
+	face_up
+	step_end
+	
+SeafloorCavern_Room9_Movement_Maxie2Exit:
+	walk_right
+	walk_right
 	step_end
 
+SeafloorCavern_Room9_Movement_Maxie2Arrive:
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_down
+	walk_fast_right
+	step_end
+	
 SeafloorCavern_Room9_Movement_MagmaGruntArrive:
 	walk_fast_right
 	walk_fast_right
