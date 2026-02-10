@@ -1,4 +1,3 @@
-	.align 2
 voice_group vs_kalos_dp @ cut down for just the kalos e4
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0			 @ dummy
 	voice_keysplit_all voicegroup_dp_drums			 @ drums 1
@@ -19,7 +18,7 @@ voice_group vs_kalos_dp @ cut down for just the kalos e4
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0			 @ dummy
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0			 @ dummy
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0			 @ dummy
-	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0			 @ dummy
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_accordion, 255, 0, 255, 165
 	voice_directsound 60, 0, DirectSoundWaveData_dp_sawtoothlead60, 255, 200, 255, 171
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0			 @ dummy
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0			 @ dummy
