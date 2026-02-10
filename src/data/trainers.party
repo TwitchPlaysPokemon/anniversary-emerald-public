@@ -9852,25 +9852,43 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TABITHA_MOSSDEEP ===
-Name: TABITHA
-Class: Magma Admin
-Pic: Magma Admin
+Name: IJB
+Class: Sus
+Pic: Sus
 Gender: Male
 Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Camerupt
-Level: 36
+SusCream (Miltank Amogus) (F) @ Kings Rock
+Level: 51
+Ability: Sap Sipper
+Ball: Great Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Body Slam
+- Iron Tail
+- Rollout
+- Milk Drink
 
-Mightyena
-Level: 38
+Neon (Lanturn Amogus) (M) @ Mystic Water
+Level: 52
+Ability: Water Absorb
+Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Thunder
+- Surf
+- Thunder Wave
+- Flash
 
-Golbat
-Level: 40
+Sussynium (Meganium Amogus) (M) @ Miracle Seed
+Level: 53
+Ability: Leaf Guard
+Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Razor Leaf
+- Body Slam
+- Reflect
+- Synthesis
 
 === TRAINER_EDWIN_2 ===
 Name: EDWIN
@@ -14435,25 +14453,43 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MAXIE_MOSSDEEP ===
-Name: MAXIE
+Name: iii22MT
 Class: Magma Leader
-Pic: Magma Leader Maxie
+Pic: Tyra
 Gender: Male
 Music: Magma
 Double Battle: No
 AI: Basic Trainer
 
-Mightyena
-Level: 42
+2 (Florges Red Alt) (F)
+Level: 52
+Ability: Natural Cure
+Ball: Great Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Moonblast
+- Psychic
+- Magical Leaf
+- Calm Mind
 
-Crobat
-Level: 43
+Spout (Simipour) (F) @ Leftovers
+Level: 52
+Ability: Torrent
+Ball: Poke Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Surf
+- Rock Smash
+- Ice Beam
+- Shock Wave
 
-Camerupt
-Level: 44
+GHKK (Houndoom Mega Alt) (M)
+Level: 51
+Ability: Drought
+Ball: Great Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Flamethrower
+- Dark Pulse
+- Solar Beam
+- Sludge Bomb
 
 === TRAINER_PETE ===
 Name: PETE
