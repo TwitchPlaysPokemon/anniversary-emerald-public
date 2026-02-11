@@ -888,17 +888,65 @@ Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer
 
-Mightyena
-Level: 41
+rr (Jolteon Alt) (M) @ Magnet
+Ability: Rough Skin
+Level: 56
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ball: Poke Ball
+- Spore
+- Thunderbolt
+- Magical Leaf
+- Luster Purge
 
-Crobat
-Level: 41
+S aggor (Entei Alt) @ Charcoal
+Ability: Soundproof
+Level: 54
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ball: Poke Ball
+- Tri Attack
+- Fire Punch
+- Fly
+- Thunder Punch
 
-Sharpedo
-Level: 43
+,,zzzzyy y (Moltres Alt)
+Ability: Blaze
+Level: 54
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ball: Ultra Ball
+- Razor Leaf
+- Dragon Claw
+- Flamethrower
+- Psychic
+
+Jjpppsz (Donphan Alt) (M) @ Soft Sand
+Ability: Earth Rise
+Level: 54
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ball: Poke Ball
+- Bonemerang
+- Spore
+- Vicegrip
+- Substitute
+
+Fl (Slowbro Alt) (M) @ Shell Bell
+Ability: Insomnia
+Level: 55
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ball: Poke Ball
+- Muddy Water
+- Softboiled
+- Psybeam
+- Luster Purge
+
+ 99EXQBHM (Latias Alt) (F)
+Ability: Flame Body
+Level: 54
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ball: Master Ball
+- Synthesis
+- Psychic
+- Spore
+- Blizzard
 
 === TRAINER_LEAH ===
 Name: LEAH
