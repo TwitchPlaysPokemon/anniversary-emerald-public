@@ -810,21 +810,73 @@ Ball: Master Ball
 - Confuse Ray
 
 === TRAINER_SHELLY_SEAFLOOR_CAVERN ===
-Name: SHELLY
+Name: AGGGNNV
 Class: Aqua Admin
-Pic: Aqua Admin F
-Gender: Female
+Pic: Brendan Seafoam
+Gender: Male
 Music: Aqua
 Double Battle: No
 AI: Basic Trainer
 
-Sharpedo
-Level: 37
+TT     -  $ (Gliscor Alt) (F) @ Poke Ball
+Ability: Tough Claws
+Level: 54
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ball: Great Ball
+- Fly
+- Dig
+- Strength
+- Rock Smash
 
-Mightyena
-Level: 37
+ABBNK (Tentacruel Hoenn) (F) @ Master Ball
+Ability: Levin Skin
+Level: 54
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ball: Great Ball
+- Dive
+- Ice Beam
+- Bolt Blitz
+- Surf
+
+Sableye Blazing (F)
+Ability: Nefarious
+Level: 54
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ball: Poke Ball
+- Shadow Ball
+- Flash
+- Rock Smash
+- Will-O-Wisp
+
+,,,      $ (Beedrill) (F)
+Ability: Sniper
+Level: 54
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ball: Poke Ball
+- Pursuit
+- String Shot
+- Vigurait
+- U-Turn
+
+BHUUUX $ (Xatu) (M) @ Lucky Egg
+Ability: Synchronize
+Level: 54
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ball: Safari Ball
+- Brave Bird
+- Fly
+- Ominous Wind
+- Future Sight
+
+iiiiwoooic (Kecleon Green) (M) @ Nugget
+Ability: Color Change
+Level: 54
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ball: Great Ball
+- Strength
+- Rock Tomb
+- Dig
+- Cut
 
 === TRAINER_ARCHIE ===
 Name: ”’ ’  …
