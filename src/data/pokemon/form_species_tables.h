@@ -329,6 +329,9 @@ static const u16 sSlowbroFormSpeciesIdTable[] = {
 #if P_GALARIAN_FORMS
     SPECIES_SLOWBRO_GALAR,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_SLOWBRO_ALT,
+#endif
     FORM_SPECIES_END,
 };
 
@@ -595,6 +598,9 @@ static const u16 sMoltresFormSpeciesIdTable[] = {
     SPECIES_MOLTRES,
 #if P_GALARIAN_FORMS
     SPECIES_MOLTRES_GALAR,
+#endif
+#if P_EXTRA_FORMS
+    SPECIES_MOLTRES_ALT,
 #endif
     FORM_SPECIES_END,
 };
@@ -1058,6 +1064,9 @@ static const u16 sLatiasFormSpeciesIdTable[] = {
     SPECIES_LATIAS,
 #if P_MEGA_EVOLUTIONS
     SPECIES_LATIAS_MEGA,
+#endif
+#if P_EXTRA_FORMS
+    SPECIES_LATIAS_ALT,
 #endif
     FORM_SPECIES_END,
 };
@@ -2499,6 +2508,16 @@ static const u16 sTerapagosFormSpeciesIdTable[] = {
 
 // Extra forms - Abilities
 
+#if P_FAMILY_EEVEE
+static const u16 sJolteonFormSpeciesIdTable[] = {
+    SPECIES_JOLTEON,
+#if P_EXTRA_FORMS
+    SPECIES_JOLTEON_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_EEVEE
+
 #if P_FAMILY_WOOPER
 static const u16 sQuagsireFormSpeciesIdTable[] = {
     SPECIES_QUAGSIRE,
@@ -2508,6 +2527,36 @@ static const u16 sQuagsireFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_WOOPER
+
+#if P_FAMILY_GLIGAR
+static const u16 sGliscorFormSpeciesIdTable[] = {
+    SPECIES_GLISCOR,
+#if P_EXTRA_FORMS
+    SPECIES_GLISCOR_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_GLIGAR
+
+#if P_FAMILY_ENTEI
+static const u16 sDonphanFormSpeciesIdTable[] = {
+    SPECIES_DONPHAN,
+#if P_EXTRA_FORMS
+    SPECIES_DONPHAN_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_ENTEI
+
+#if P_FAMILY_ENTEI
+static const u16 sEnteiFormSpeciesIdTable[] = {
+    SPECIES_ENTEI,
+#if P_EXTRA_FORMS
+    SPECIES_ENTEI_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_ENTEI
 
 #if P_FAMILY_BOUNSWEET
 static const u16 sTsareenaFormSpeciesIdTable[] = {

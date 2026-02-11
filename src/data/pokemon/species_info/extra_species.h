@@ -734,7 +734,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 // Blazing Emerald
 
 #if P_FAMILY_POOCHYENA
-    [SPECIES_MIGHTYENA_BLAZING] =
+    [SPECIES_MIGHTYENA_BLAZING] = // Moveset is not accurate
     {
         .baseHP        = 70,
         .baseAttack    = 90,
@@ -804,6 +804,82 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .formSpeciesIdTable = sMightyenaFormSpeciesIdTable,
     },
 #endif //P_FAMILY_POOCHYENA
+
+#if P_FAMILY_SABLEYE
+    [SPECIES_SABLEYE_BLAZING] = // Moveset is not accurate
+    {
+        .baseHP        = 80,
+        .baseAttack    = 95,
+        .baseDefense   = 95,
+        .baseSpeed     = 50,
+        .baseSpAttack  = 75,
+        .baseSpDefense = 85,
+        .types = MON_TYPES(TYPE_DARK, TYPE_GHOST),
+        .catchRate = 45,
+        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 133 : 98,
+        .evYield_Attack = 1,
+        .evYield_Defense = 1,
+        .itemRare = ITEM_WIDE_LENS,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 25,
+        .friendship = 35,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE),
+        .abilities = { ABILITY_STALL, ABILITY_NEFARIOUS, ABILITY_PRANKSTER },
+        .bodyColor = BODY_COLOR_PURPLE,
+        .speciesName = _("Sableye"),
+        .cryId = CRY_SABLEYE,
+        .natDexNum = NATIONAL_DEX_SABLEYE,
+        .categoryName = _("Darkness"),
+        .height = 5,
+        .weight = 110,
+        .description = COMPOUND_STRING(
+            "It digs branching holes in caves using its\n"
+            "sharp claws in search of food--raw gems.\n"
+            "A Sableye lurks in darkness and is seen\n"
+            "only rarely."),
+        .pokemonScale = 451,
+        .pokemonOffset = 17,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Sableye,
+        .frontPicSize = MON_COORDS_SIZE(48, 48),
+        .frontPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 9 : 10,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_GLOW_BLACK,
+        .backPic = gMonBackPic_Sableye,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 48) : MON_COORDS_SIZE(48, 48),
+        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 8 : 13,
+        .backAnimId = BACK_ANIM_H_VIBRATE,
+        .palette = gMonPalette_Sableye,
+        .shinyPalette = gMonShinyPalette_Sableye,
+        .iconSprite = gMonIcon_Sableye,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
+        SHADOW(2, 3, SHADOW_SIZE_S)
+        FOOTPRINT(Sableye)
+        OVERWORLD(
+            sPicTable_Sableye,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Sableye,
+            gShinyOverworldPalette_Sableye
+        )
+        .levelUpLearnset = sSableyeLevelUpLearnset,
+        .teachableLearnset = sSableyeTeachableLearnset,
+        .eggMoveLearnset = sSableyeEggMoveLearnset,
+        .formSpeciesIdTable = sSableyeFormSpeciesIdTable,
+        .formChangeTable = sSableyeFormChangeTable,
+    },
+#endif //P_FAMILY_SABLEYE
 
 #if P_FAMILY_TENTACOOL
     [SPECIES_TENTACRUEL_HOENN] =
