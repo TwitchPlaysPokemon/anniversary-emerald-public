@@ -478,7 +478,7 @@ const struct SpeciesInfo gSpeciesInfoAlt[] =
 #endif //P_MEGA_EVOLUTIONS
 #endif //P_FAMILY_HOUNDOUR
 
-#if P_FAMILY_DONPHAN
+#if P_FAMILY_PHANPY
     [SPECIES_DONPHAN_ALT] =
     {
         .baseHP        = 90,
