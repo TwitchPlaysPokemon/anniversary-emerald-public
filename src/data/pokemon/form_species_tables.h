@@ -2538,7 +2538,7 @@ static const u16 sGliscorFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_GLIGAR
 
-#if P_FAMILY_ENTEI
+#if P_FAMILY_PHANPY
 static const u16 sDonphanFormSpeciesIdTable[] = {
     SPECIES_DONPHAN,
 #if P_EXTRA_FORMS
@@ -2546,7 +2546,7 @@ static const u16 sDonphanFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif //P_FAMILY_ENTEI
+#endif //P_FAMILY_PHANPY
 
 #if P_FAMILY_ENTEI
 static const u16 sEnteiFormSpeciesIdTable[] = {
