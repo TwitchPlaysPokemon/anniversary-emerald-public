@@ -479,7 +479,7 @@ const struct SpeciesInfo gSpeciesInfoAlt[] =
 #endif //P_FAMILY_HOUNDOUR
 
 #if P_FAMILY_DONPHAN
-    [SPECIES_DONPHAN] =
+    [SPECIES_DONPHAN_ALT] =
     {
         .baseHP        = 90,
         .baseAttack    = 120,
