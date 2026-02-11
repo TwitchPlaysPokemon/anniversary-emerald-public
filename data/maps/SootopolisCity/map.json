@@ -12,7 +12,7 @@
   "allow_running": true,
   "show_map_name": true,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
-  "connections": [],
+  "connections": null,
   "object_events": [
     {
       "local_id": "LOCALID_SOOTOPOLIS_EXPERT",
@@ -99,7 +99,7 @@
     },
     {
       "local_id": "LOCALID_SOOTOPOLIS_STEVEN",
-      "graphics_id": "OBJ_EVENT_GFX_STEVEN",
+      "graphics_id": "OBJ_EVENT_GFX_MAY_FLORA_SKY",
       "x": 20,
       "y": 36,
       "elevation": 3,
@@ -225,7 +225,7 @@
     },
     {
       "local_id": "LOCALID_SOOTOPOLIS_MAXIE",
-      "graphics_id": "OBJ_EVENT_GFX_MAXIE",
+      "graphics_id": "OBJ_EVENT_GFX_NEIL",
       "x": 29,
       "y": 33,
       "elevation": 3,
@@ -239,7 +239,7 @@
     },
     {
       "local_id": "LOCALID_SOOTOPOLIS_ARCHIE",
-      "graphics_id": "OBJ_EVENT_GFX_ARCHIE",
+      "graphics_id": "OBJ_EVENT_GFX_TRIHARD_F3",
       "x": 31,
       "y": 33,
       "elevation": 3,
@@ -264,6 +264,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "SootopolisCity_EventScript_Wallace",
       "flag": "FLAG_HIDE_SOOTOPOLIS_CITY_WALLACE"
+    },
+    {
+      "local_id": "LOCALID_SOOTOPOLIS_MAXIE_2",
+      "graphics_id": "OBJ_EVENT_GFX_TYRA",
+      "x": 28,
+      "y": 33,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SootopolisCity_EventScript_Maxie",
+      "flag": "FLAG_HIDE_SOOTOPOLIS_CITY_MAXIE"
     }
   ],
   "warp_events": [
