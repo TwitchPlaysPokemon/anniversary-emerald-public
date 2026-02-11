@@ -99,7 +99,7 @@
     },
     {
       "local_id": "LOCALID_SOOTOPOLIS_STEVEN",
-      "graphics_id": "OBJ_EVENT_GFX_MAY_FLORA_SKY",
+      "graphics_id": "OBJ_EVENT_GFX_LUCAS",
       "x": 20,
       "y": 36,
       "elevation": 3,
@@ -253,7 +253,7 @@
     },
     {
       "local_id": "LOCALID_SOOTOPOLIS_WALLACE",
-      "graphics_id": "OBJ_EVENT_GFX_WALLACE",
+      "graphics_id": "OBJ_EVENT_GFX_AKARI",
       "x": 31,
       "y": 18,
       "elevation": 3,
@@ -278,6 +278,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "SootopolisCity_EventScript_Maxie",
       "flag": "FLAG_HIDE_SOOTOPOLIS_CITY_MAXIE"
+    },
+    {
+      "local_id": "LOCALID_SOOTOPOLIS_RIVAL",
+      "graphics_id": "OBJ_EVENT_GFX_MAY_FLORA_SKY",
+      "x": 33,
+      "y": 21,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SootopolisCity_EventScript_Rival",
+      "flag": "FLAG_HIDE_SOOTOPOLIS_CITY_STEVEN"
     }
   ],
   "warp_events": [

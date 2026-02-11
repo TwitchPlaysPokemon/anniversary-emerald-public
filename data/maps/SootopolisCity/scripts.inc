@@ -114,6 +114,8 @@ SootopolisCity_EventScript_SetExitCaveOfOriginObjPos::
 SootopolisCity_EventScript_SetOutsideGymObjPos::
 	setobjectxyperm LOCALID_SOOTOPOLIS_EXPERT, 31, 18
 	setobjectxyperm LOCALID_SOOTOPOLIS_STEVEN, 29, 33
+	setobjectxyperm LOCALID_SOOTOPOLIS_RIVAL, 27, 35
+	setobjectmovementtype LOCALID_SOOTOPOLIS_RIVAL, MOVEMENT_TYPE_FACE_RIGHT
 	setobjectxyperm LOCALID_SOOTOPOLIS_MAXIE_2, 32, 35
 	setobjectxyperm LOCALID_SOOTOPOLIS_MAXIE, 33, 35
 	setobjectxyperm LOCALID_SOOTOPOLIS_ARCHIE, 34, 35
@@ -888,6 +890,21 @@ SootopolisCity_EventScript_Steven::
 	goto_if_set FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE, SootopolisCity_EventScript_StevenMaxieArchieLeft
 	msgbox SootopolisCity_Text_SoThatsRayquaza, MSGBOX_DEFAULT
 	releaseall
+	end
+	
+SootopolisCity_EventScript_Rival::
+	applymovement LOCALID_SOOTOPOLIS_RIVAL, Common_Movement_FacePlayer
+	waitmovement 0
+	goto_if_eq VAR_SOOTOPOLIS_CITY_STATE, 2, SootopolisCity_EventScript_RivalBeforeRayquaza
+	goto_if_eq VAR_SOOTOPOLIS_CITY_STATE, 3, SootopolisCity_EventScript_RivalBeforeRayquaza
+	goto_if_eq VAR_SOOTOPOLIS_CITY_STATE, 4, SootopolisCity_EventScript_RivalBeforeRayquaza
+	msgbox SootopolisCity_Text_RivalAfterRayquaza, MSGBOX_DEFAULT
+	release
+	end
+	
+SootopolisCity_EventScript_RivalBeforeRayquaza::
+	msgbox SootopolisCity_Text_RivalBeforeRayquaza, MSGBOX_DEFAULT
+	release
 	end
 
 SootopolisCity_EventScript_StevenHelpWallace::
@@ -1708,3 +1725,10 @@ SootopolisCity_Text_DazzledByMentor:
 	.string "WALLACE: I'm sure that you will be\n"
 	.string "dazzled by my mentor's breathtakingly\l"
 	.string "elegant battle style.$"
+
+SootopolisCity_Text_RivalBeforeRayquaza:
+	.string "MAY: If anyone can help, it's\n"
+	.string "you, {PLAYER}.$"
+
+SootopolisCity_Text_RivalAfterRayquaza:
+	.string "MAY: I knew you could do it!$"

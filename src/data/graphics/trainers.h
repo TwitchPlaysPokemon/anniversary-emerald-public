@@ -344,6 +344,12 @@ const u16 gTrainerPalette_Ethan[] = INCBIN_U16("graphics/trainers/front_pics/eth
 const u32 gTrainerFrontPic_Kris[] = INCBIN_U32("graphics/trainers/front_pics/kris.4bpp.smol");
 const u16 gTrainerPalette_Kris[] = INCBIN_U16("graphics/trainers/front_pics/kris.gbapal");
 
+const u32 gTrainerFrontPic_Lucas[] = INCBIN_U32("graphics/trainers/front_pics/lucas.4bpp.smol");
+const u16 gTrainerPalette_Lucas[] = INCBIN_U16("graphics/trainers/front_pics/lucas.gbapal");
+
+const u32 gTrainerFrontPic_Akari[] = INCBIN_U32("graphics/trainers/front_pics/akari.4bpp.smol");
+const u16 gTrainerPalette_Akari[] = INCBIN_U16("graphics/trainers/front_pics/akari.gbapal");
+
 // End Hosts
 
 const u8 gTrainerBackPic_Brendan[] = INCBIN_U8("graphics/trainers/back_pics/brendan.4bpp");
@@ -491,6 +497,8 @@ const struct TrainerSprite gTrainerSprites[] =
     TRAINER_SPRITE(TRAINER_PIC_ELIO_BLONDE, gTrainerFrontPic_ElioBlonde, gTrainerPalette_ElioBlonde),
     TRAINER_SPRITE(TRAINER_PIC_ETHAN, gTrainerFrontPic_Ethan, gTrainerPalette_Ethan),
     TRAINER_SPRITE(TRAINER_PIC_KRIS, gTrainerFrontPic_Kris, gTrainerPalette_Kris),
+    TRAINER_SPRITE(TRAINER_PIC_LUCAS, gTrainerFrontPic_Lucas, gTrainerPalette_Lucas),
+    TRAINER_SPRITE(TRAINER_PIC_AKARI, gTrainerFrontPic_Akari, gTrainerPalette_Akari),
 };
 
 static const union AnimCmd sAnimCmd_Hoenn[] =
