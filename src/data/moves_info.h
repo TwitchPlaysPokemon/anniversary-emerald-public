@@ -22980,9 +22980,9 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_VoltTackle,
     },
 
-    [MOVE_VIGURAIT] =
+    [MOVE_VIRUGAIT] =
     {
-        .name = COMPOUND_STRING("Vigurait"),
+        .name = COMPOUND_STRING("Virugait"),
         .description = COMPOUND_STRING(
             "A venomous charge that\n"
             "raises the user's Speed."),
@@ -23006,7 +23006,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestCategory = CONTEST_CATEGORY_TOUGH,
         .contestComboStarterId = 0,
         .contestComboMoves = {0},
-        .battleAnimScript = gBattleAnimMove_Vigurait,
+        .battleAnimScript = gBattleAnimMove_Virugait,
     },
 	
     [MOVE_CUT_STEEL] =

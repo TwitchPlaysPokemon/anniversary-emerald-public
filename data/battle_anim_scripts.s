@@ -38109,7 +38109,7 @@ gBattleAnimMove_ShadowFlame::
 	clearmonbg ANIM_ATTACKER
 	end
 	
-gBattleAnimMove_Vigurait::
+gBattleAnimMove_Virugait::
 	monbg ANIM_TARGET
 	setalpha 12, 8
 	loadspritegfx ANIM_TAG_PURPLE_SWIPE
