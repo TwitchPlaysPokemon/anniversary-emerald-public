@@ -50,6 +50,7 @@ Route128_EventScript_KyogreAwakenedScene::
 	applymovement LOCALID_ROUTE128_ARCHIE, Route128_Movement_ArchieExit
 	waitmovement 0
 	removeobject LOCALID_ROUTE128_MAXIE
+	removeobject LOCALID_ROUTE128_MAXIE_2
 	removeobject LOCALID_ROUTE128_ARCHIE
 	delay 100
 	setfieldeffectargument 0, 1
