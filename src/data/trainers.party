@@ -5664,54 +5664,145 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Hypnosis
 
 === TRAINER_JUAN_1 ===
-Name: JUAN
+Name: 2
 Class: Leader
-Pic: Leader Juan
+Pic: Akari
+Gender: Female
+Music: Female
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Basic Trainer
+
+'liLla (Lilligant Hisui) (F)
+Level: 58
+Ability: Hustle
+Ball: Great Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Leaf Blade
+- Drain Punch
+- Poison Jab
+- Victory Dance
+
+P;AEDtgD (Braviary Hisui) (M)
+Level: 58
+Ability: Sheer Force
+Ball: Great Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Esper Wing
+- Air Slash
+- Mystical Fire
+- Roost
+
+oiooooQQQSS (Goodra Hisui) (F)
+Level: 58
+Ability: Sap Sipper
+Ball: Fast Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Dragon Pulse
+- Steel Beam
+- Thunderbolt
+- Shelter
+
+Linda (Basculegion) (F)
+Level: 58
+Ability: Rattled
+Ball: Great Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Shadow Ball
+- Water Pulse
+- Ice Beam
+- Psychic
+
+Midnight (Zoroark Hisui) (M)
+Level: 58
+Ability: Illusion
+Ball: Poke Ball
+Shiny: Yes
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Shadow Ball
+- Bitter Malice
+- Extrasensory
+- Nasty Plot
+
+q/ (Decidueye Hisui) (M)
+Level: 58
+Ability: Overgrow
+Ball: Poke Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Leaf Blade
+- Triple Arrows
+- Brave Bird
+- Roost
+
+=== TRAINER_WALLACE_GYM ===
+Name: .      $
+Class: Leader
+Pic: Lucas
 Gender: Male
 Music: Male
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
-Luvdisc
-Level: 41
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Water Pulse
-- Attract
-- Sweet Kiss
-- Flail
-
-Whiscash
-Level: 41
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Rain Dance
-- Water Pulse
-- Amnesia
-- Earthquake
-
-Sealeo
-Level: 43
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Encore
-- Body Slam
-- Aurora Beam
-- Water Pulse
-
-Crawdaunt
-Level: 43
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Water Pulse
-- Crabhammer
-- Taunt
-- Leer
-
-Kingdra @ Chesto Berry
-Level: 46
+O {EMOJI_HAPPY}R0BAA4B (Roserade) (M) @ Rose Incense
+Level: 58
+Ability: Natural Cure
+Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Water Pulse
-- Double Team
-- Ice Beam
-- Rest
+- Sludge Bomb
+- Giga Drain
+- Magical Leaf
+- Growth
+
+VOLTJA (Zapdos) @ Wise Glasses
+Level: 58
+Ability: Pressure
+Ball: Master Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Thunderbolt
+- Heat Wave
+- U-Turn
+- Protect
+
+SPOON (Azelf) @ Luck Incense
+Level: 58
+Ability: Levitate
+Ball: Dusk Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Psychic
+- Signal Beam
+- Taunt
+- Nasty Plot
+
+PEOK (Porygon-Z) @ Choice Specs
+Level: 59
+Ability: Adaptability
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Tri Attack
+- Hyper Beam
+- Swift
+- Shadow Ball
+
+;aozbbpp  $ (Rhyperior) (M) @ Leftovers
+Level: 57
+Ability: Solid Rock
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Earthquake
+- Stone Edge
+- Focus Punch
+- Attract
+
+{EMOJI_ANGRY}Zz{UP_ARROW}{UP_ARROW}Zz (Floatzel) (M) @ Mystic Water
+Level: 57
+Ability: Swift Swim
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Waterfall
+- Crunch
+- Ice Fang
+- Rain Dance
 
 === TRAINER_JERRY_1 ===
 Name: JERRY
