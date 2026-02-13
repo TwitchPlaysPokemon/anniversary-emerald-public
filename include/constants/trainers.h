@@ -132,7 +132,7 @@
 #define TRAINER_PIC_LUCAS                113
 #define TRAINER_PIC_AKARI                114
 #define TRAINER_PIC_CHRONYA              115
-#define TRAINER_PIC_JULIANA              116
+#define TRAINER_PIC_FLORIAN              116
 #define TRAINER_PIC_EVAN                 117
 #define TRAINER_PIC_NATE                 118
 // End Hosts

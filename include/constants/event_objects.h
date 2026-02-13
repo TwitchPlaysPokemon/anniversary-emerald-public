@@ -271,7 +271,7 @@
 #define OBJ_EVENT_GFX_LUCAS                      263
 #define OBJ_EVENT_GFX_AKARI                      264
 #define OBJ_EVENT_GFX_CHRONYA                    265
-#define OBJ_EVENT_GFX_JULIANA                    266
+#define OBJ_EVENT_GFX_FLORIAN                    266
 #define OBJ_EVENT_GFX_EVAN                       267
 #define OBJ_EVENT_GFX_NATE                       268
 
@@ -430,7 +430,7 @@
 #define OBJ_EVENT_PAL_TAG_LUCAS                   0x1137
 #define OBJ_EVENT_PAL_TAG_AKARI                   0x1138
 #define OBJ_EVENT_PAL_TAG_CHRONYA                 0x1139
-#define OBJ_EVENT_PAL_TAG_JULIANA                 0x113A
+#define OBJ_EVENT_PAL_TAG_FLORIAN                 0x113A
 #define OBJ_EVENT_PAL_TAG_EVAN                    0x113B
 #define OBJ_EVENT_PAL_TAG_NATE                    0x113C
 

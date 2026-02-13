@@ -5109,55 +5109,76 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Moonlight
 
 === TRAINER_GLACIA ===
-Name: GLACIA
+Name: 2z
 Class: Elite Four
-Pic: Elite Four Glacia
-Gender: Female
+Pic: Florian
+Gender: Male
 Music: Elite Four
 Items: Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer
 Mugshot: Pink
 
-Sealeo
-Level: 50
+Doi (Hydrapple) (M)
+Level: 64
+Ability: Regenerator
+Ball: Ultra Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Encore
-- Body Slam
-- Hail
-- Ice Ball
+- Fickle Beam
+- Syrup Bomb
+- Nasty Plot
+- Recover
 
-Glalie
-Level: 50
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Light Screen
-- Crunch
-- Icy Wind
-- Ice Beam
-
-Sealeo
-Level: 52
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Attract
-- Double Edge
-- Hail
-- Blizzard
-
-Glalie
-Level: 52
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Shadow Ball
-- Explosion
-- Hail
-- Ice Beam
-
-Walrein @ Sitrus Berry
-Level: 53
+Tiool (Tinkaton) (F) @ Metal Coat
+Level: 64
+Ability: Mold Breaker
+Ball: Premier Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Surf
-- Body Slam
-- Ice Beam
-- Sheer Cold
+- Gigaton Hammer
+- Play Rough
+- Skitter Smack
+- Swords Dance
+
+Ponyo (Ogerpon Hearthflame) (F) @ Hearthflame Mask
+Level: 64
+Ability: Mold Breaker
+Ball: Ultra Ball
+Tera Type: Fire
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Ivy Cudgel
+- Horn Leech
+- Spiky Shield
+- Follow Me
+
+OrAI (Ursaluna Bloodmoon) (M)
+Level: 64
+Ability: Minds Eye
+Ball: Ultra Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Blood Moon
+- Earth Power
+- Calm Mind
+- Moonlight
+
+Deureka (Archaludon) (M)
+Level: 64
+Ability: Stamina
+Ball: Ultra Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Electro Shot
+- Dragon Claw
+- Flash Cannon
+- Metal Burst
+
+Yickadee (Fezandipiti) (M)
+Level: 64
+Ability: Toxic Chain
+Ball: Dusk Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Play Rough
+- Poison Jab
+- Shadow Claw
+- Roost
 
 === TRAINER_DRAKE ===
 Name: DRAKE
