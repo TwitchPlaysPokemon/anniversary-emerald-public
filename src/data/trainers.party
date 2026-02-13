@@ -5120,7 +5120,7 @@ AI: Basic Trainer
 Mugshot: Pink
 
 Doi (Hydrapple) (M)
-Level: 64
+Level: 65
 Ability: Regenerator
 Ball: Ultra Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -5130,7 +5130,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Recover
 
 Tiool (Tinkaton) (F) @ Metal Coat
-Level: 64
+Level: 66
 Ability: Mold Breaker
 Ball: Premier Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -5140,7 +5140,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Swords Dance
 
 Ponyo (Ogerpon Hearthflame) (F) @ Hearthflame Mask
-Level: 64
+Level: 65
 Ability: Mold Breaker
 Ball: Ultra Ball
 Tera Type: Fire
@@ -5151,7 +5151,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Follow Me
 
 OrAI (Ursaluna Bloodmoon) (M)
-Level: 64
+Level: 65
 Ability: Minds Eye
 Ball: Ultra Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -5171,7 +5171,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Metal Burst
 
 Yickadee (Fezandipiti) (M)
-Level: 64
+Level: 66
 Ability: Toxic Chain
 Ball: Dusk Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -5181,9 +5181,9 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Roost
 
 === TRAINER_DRAKE ===
-Name: DRAKE
+Name: EVAN
 Class: Elite Four
-Pic: Elite Four Drake
+Pic: Evan
 Gender: Male
 Music: Elite Four
 Items: Full Restore / Full Restore
@@ -5191,45 +5191,65 @@ Double Battle: No
 AI: Basic Trainer
 Mugshot: Blue
 
-Shelgon
-Level: 52
+KENYA (Noctowl) (F) @ Flower Mail
+Level: 67
+Ability: Tinted Lens
+Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Rock Tomb
-- Dragon Claw
-- Protect
-- Double Edge
+- Heat Wave
+- Air Slash
+- Psychic
+- Hyper Beam
 
-Altaria
-Level: 54
+JHH (Aerodactyl) (M)
+Level: 66
+Ability: Unnerve
+Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Double Edge
-- Dragon Breath
-- Dragon Dance
-- Aerial Ace
-
-Kingdra
-Level: 53
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Smokescreen
-- Dragon Dance
-- Surf
-- Body Slam
-
-Flygon
-Level: 53
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Flamethrower
 - Crunch
-- Dragon Breath
+- Rock Slide
+- Earthquake
+- Fly
+
+!L (Miltank) (F) @ Leftovers
+Level: 65
+Ability: Sap Sipper
+Ball: Great Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Milk Drink
+- Return
+- Toxic
 - Earthquake
 
-Salamence @ Sitrus Berry
-Level: 55
+---s×j×KKK (Kingdra) (F) @ Kings Rock
+Level: 65
+Ability: Damp
+Ball: Ultra Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Waterfall
+- Surf
+- Ice Beam
+- Outrage
+
+ul:::ut× (Venusaur) (M) @ Leftovers
+Level: 65
+Ability: Chlorophyll
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Flamethrower
-- Dragon Claw
-- Rock Slide
-- Crunch
+- Growth
+- Sludge Bomb
+- Sleep Powder
+- Petal Dance
+
+FOX,/!!!{EMOJI_RIGHT_PAREN}u (Jolteon) (M) @ Leftovers
+Level: 65
+Ability: Quick Feet
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Growth
+- Thunderbolt
+- Shadow Ball
+- Thunder
 
 === TRAINER_ROXANNE_1 ===
 Name: Rrwq:

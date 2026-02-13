@@ -409,6 +409,8 @@ const u32 gObjectEventPic_Chronya[] = INCBIN_U32("graphics/object_events/pics/pe
 const u16 gObjectEventPal_Chronya[] = INCBIN_U16("graphics/object_events/palettes/chronya.gbapal");
 const u32 gObjectEventPic_Florian[] = INCBIN_U32("graphics/object_events/pics/people/hosts/florian.4bpp");
 const u16 gObjectEventPal_Florian[] = INCBIN_U16("graphics/object_events/palettes/florian.gbapal");
+const u32 gObjectEventPic_Evan[] = INCBIN_U32("graphics/object_events/pics/people/hosts/evan.4bpp");
+const u16 gObjectEventPal_Evan[] = INCBIN_U16("graphics/object_events/palettes/evan.gbapal");
 
 const u32 gObjectEventPic_DeoxysOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/deoxys.4bpp");
 const u32 gObjectEventPic_MewOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/mew.4bpp");
