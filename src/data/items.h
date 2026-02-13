@@ -15178,6 +15178,24 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_FlowerMail,
     },
 
+    [ITEM_AUDINITE_DUD] =
+    {
+        .name = ITEM_NAME("Audinite"),
+        .price = 1000,
+        //.holdEffect = HOLD_EFFECT_MEGA_STONE,
+        .description = COMPOUND_STRING(
+            "This stone enables\n"
+            "Audino to Mega\n"
+            "Evolve in battle(?)"),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 80,
+        .iconPic = gItemIcon_Audinite,
+        .iconPalette = gItemIconPalette_Audinite,
+    },
+
 };
 
 

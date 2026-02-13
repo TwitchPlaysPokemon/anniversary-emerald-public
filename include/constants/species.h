@@ -1667,7 +1667,7 @@
 
 // Extra - Alt Abilities
 #define SPECIES_SLOWBRO_ALT                             1550
-#define SPECIES_EXEGGUTOR_ALOLAN_ALT                    1551
+#define SPECIES_EXEGGUTOR_ALOLA_ALT                    1551
 #define SPECIES_JOLTEON_ALT                             1552
 #define SPECIES_GLACEON_ALT                             1553
 #define SPECIES_MOLTRES_ALT                             1554

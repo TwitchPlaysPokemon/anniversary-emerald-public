@@ -433,6 +433,9 @@ static const u16 sExeggutorFormSpeciesIdTable[] = {
 #if P_ALOLAN_FORMS
     SPECIES_EXEGGUTOR_ALOLA,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_EXEGGUTOR_ALOLA_ALT,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_EXEGGCUTE
@@ -1176,6 +1179,7 @@ static const u16 sLopunnyFormSpeciesIdTable[] = {
 #if P_MEGA_EVOLUTIONS
     SPECIES_LOPUNNY_MEGA,
 #if P_EXTRA_FORMS
+    SPECIES_LOPUNNY_MEGA_ALT,
     SPECIES_LOPUNNY_MEGA_EX,
 #endif
 #endif
@@ -2058,6 +2062,9 @@ static const u16 sMelmetalFormSpeciesIdTable[] = {
 #if P_GIGANTAMAX_FORMS
     SPECIES_MELMETAL_GMAX,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_MELMETAL_ALT,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_MELTAN
@@ -2516,6 +2523,13 @@ static const u16 sJolteonFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
+static const u16 sGlaceonFormSpeciesIdTable[] = {
+    SPECIES_GLACEON,
+#if P_EXTRA_FORMS
+    SPECIES_GLACEON_ALT,
+#endif
+    FORM_SPECIES_END,
+};
 #endif //P_FAMILY_EEVEE
 
 #if P_FAMILY_WOOPER
@@ -2557,6 +2571,16 @@ static const u16 sEnteiFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_ENTEI
+
+#if P_FAMILY_TROPIUS
+static const u16 sTropiusFormSpeciesIdTable[] = {
+    SPECIES_TROPIUS,
+#if P_EXTRA_FORMS
+    SPECIES_TROPIUS_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_TROPIUS
 
 #if P_FAMILY_BOUNSWEET
 static const u16 sTsareenaFormSpeciesIdTable[] = {
