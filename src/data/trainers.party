@@ -1834,30 +1834,74 @@ Level: 42
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_VITO ===
-Name: VITO
-Class: Cooltrainer
-Pic: Cooltrainer M
+Name: AAABd
+Class: PkMn Trainer 1
+Pic: Hilbert
 Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Dodrio
-Level: 42
+PYRRAATE (Volcarona) (M) @ Expert Belt
+Level: 63
+Ability: Flame Body
+Ball: Ultra Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Psychic
+- Quiver Dance
+- Heat Wave
+- Bug Buzz
 
-Kadabra
-Level: 42
+Triphaset (Rotom Mow) @ Lucky Egg
+Level: 62
+Ability: Levitate
+Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Discharge
+- Thunderbolt
+- Shadow Ball
+- Leaf Storm
 
-Electrode
-Level: 42
+ADMIN{EMOJI_HEART}{EMOJI_HEART}{EMOJI_HEART} (Swanna) (F) @ Lucky Egg
+Level: 62
+Ability: Big Pecks
+Ball: Net Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Surf
+- Brave Bird
+- Roost
+- Fly
 
-Shiftry
-Level: 42
+”{CIRCLE_HOLLOW} (Zekrom) @ Magnet
+Level: 61
+Ability: Big Pecks
+Ball: Master Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Dragon Claw
+- Slash
+- Zen Headbutt
+- Fusion Bolt
+
+Crocorible (Krookodile) (M) @ Shell Bell
+Level: 61
+Ability: Intimidate
+Ball: Poke Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Crunch
+- Outrage
+- Earthquake
+- Strength
+
+Roitiflam (Emboar) (M) @ Rocky Helmet
+Level: 61
+Ability: Blaze
+Ball: Poke Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Brick Break
+- Flame Charge
+- Flare Blitz
+- Bulldoze
 
 === TRAINER_OWEN ===
 Name: OWEN
