@@ -4975,7 +4975,7 @@ Music: Elite Four
 Items: Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer / Force Setup First Turn
-Mugshot: Purple
+Mugshot: Yellow
 
   vvv783GG (Centiskorch) (F) @ Shell Bell
 Level: 64
@@ -5038,55 +5038,75 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Swords Dance
 
 === TRAINER_PHOEBE ===
-Name: PHOEBE
+Name: U!!!?
 Class: Elite Four
-Pic: Elite Four Phoebe
-Gender: Female
+Pic: Wes
+Gender: Male
 Music: Elite Four
 Items: Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer
-Mugshot: Green
+Mugshot: Purple
 
-Dusclops
-Level: 48
+4 X…PP (Ampharos Dragon) (F) @ Magnet
+Level: 65
+Ability: Minus
+Ball: Great Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Shadow Punch
-- Confuse Ray
-- Curse
+- Thunderbolt
+- Discharge
+- Dragon Pulse
 - Protect
 
-Banette
-Level: 49
+Plusle Fairy (M) @ Bright Powder
+Level: 65
+Ability: Plus
+Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Shadow Ball
-- Grudge
-- Will O Wisp
-- Feint Attack
+- Discharge
+- Moonblast
+- Encore
+- Protect
 
-Sableye
-Level: 50
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Shadow Ball
-- Double Team
-- Night Shade
-- Feint Attack
-
-Banette
-Level: 49
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Shadow Ball
-- Psychic
-- Thunderbolt
-- Facade
-
-Dusclops @ Sitrus Berry
-Level: 51
+XO $ (Espeon) (F) @ Exp Share
+Level: 64
+Ability: Synchronize
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Shadow Ball
-- Ice Beam
+- Psychic
+- Aura Sphere
+- Dazzling Gleam
+- Morning Sun
+
+ FF (Tropius Alt) (M) @ Exp Share
+Level: 63
+Ability: Thick Fat
+Ball: Great Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Leaf Blade
+- Dual Wingbeat
+- Dragon Dance
+- Roost
+
+W  RR (Typhlosion Ground) (M) @ Soft Sand
+Level: 64
+Ability: Flash Fire
+Ball: Great Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Flamethrower
+- Earth Power
+- Eruption
 - Rock Slide
-- Earthquake
+
+WOOMY (Umbreon) (M) @ Exp Share
+Level: 64
+Ability: Synchronize
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Crunch
+- Snarl
+- Helping Hand
+- Moonlight
 
 === TRAINER_GLACIA ===
 Name: GLACIA
