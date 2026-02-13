@@ -4967,55 +4967,75 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Roar
 
 === TRAINER_SIDNEY ===
-Name: SIDNEY
+Name: CHRONYA
 Class: Elite Four
-Pic: Elite Four Sidney
-Gender: Male
+Pic: Chronya
+Gender: Female
 Music: Elite Four
 Items: Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer / Force Setup First Turn
 Mugshot: Purple
 
-Mightyena
-Level: 46
+  vvv783GG (Centiskorch) (F) @ Shell Bell
+Level: 64
+Ability: Flash Fire
+Ball: Great Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Roar
-- Double Edge
-- Sand Attack
+- Leech Life
+- Fire Punch
 - Crunch
+- Bulk Up
 
-Shiftry
-Level: 48
+tg55hu hgg (Audino Alt) (F) @ Audinite Dud
+Level: 63
+Ability: Serene Grace
+Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Torment
-- Double Team
-- Swagger
-- Extrasensory
+- Dazzling Gleam
+- Calm Mind
+- Protect
+- Wish
 
-Cacturne
-Level: 46
+GJ h‘bccc (Glaceon Alt) (M) @ Exp Share
+Level: 62
+Ability: Serene Grace
+Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Leech Seed
-- Feint Attack
-- Needle Arm
-- Cotton Spore
+- Ice Beam
+- Water Pulse
+- Sheer Cold
+- Calm Mind
 
-Crawdaunt
-Level: 48
+v (Exeggutor Alola Alt) (F) @ Lucky Egg
+Level: 63
+Ability: Chlorophyll
+Ball: Great Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Surf
-- Swords Dance
-- Strength
-- Facade
+- Energy Ball
+- Dragon Pulse
+- Hidden Power
+- Sleep Powder
 
-Absol @ Sitrus Berry
-Level: 49
+W (Melmetal Alt) @ Quick Claw
+Level: 63
+Ability: Magnet Pull
+Ball: Poke Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Iron Head
+- Thunder Punch
+- Ice Punch
+- Thunder Wave
+
+AAGG3“  ”‘ (Lopunny Mega Alt) @ Extreminite
+Level: 64
+Ability: Limber
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Aerial Ace
-- Rock Slide
+- Return
+- Brick Break
+- Ice Punch
 - Swords Dance
-- Slash
 
 === TRAINER_PHOEBE ===
 Name: PHOEBE

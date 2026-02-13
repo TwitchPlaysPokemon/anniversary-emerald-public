@@ -73,8 +73,13 @@ VictoryRoad_1F_EventScript_RivalBattle::
 	waitmovement 0
 	msgbox VictoryRoad_1F_Text_RivalDidYouThink, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_MAY_VICTORY_ROAD, VictoryRoad_1F_Text_RivalDefeat
-	msgbox VictoryRoad_1F_Text_RivalPostBattle, MSGBOX_DEFAULT
 	setvar VAR_VICTORY_ROAD_RIVAL_STATE, 1
+	goto VictoryRoad_1F_EventScript_RivalPostBattle
+	releaseall
+	end
+
+VictoryRoad_1F_EventScript_RivalPostBattle::
+	msgbox VictoryRoad_1F_Text_RivalPostBattle, MSGBOX_DEFAULT
 	releaseall
 	end
 	

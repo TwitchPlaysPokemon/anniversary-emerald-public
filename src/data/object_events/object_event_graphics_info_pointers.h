@@ -274,6 +274,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Ethan;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Kris;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lucas;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Akari;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Chronya;
 
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
@@ -542,6 +543,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_KRIS] =                     &gObjectEventGraphicsInfo_Kris,
     [OBJ_EVENT_GFX_LUCAS] =                    &gObjectEventGraphicsInfo_Lucas,
     [OBJ_EVENT_GFX_AKARI] =                    &gObjectEventGraphicsInfo_Akari,
+    [OBJ_EVENT_GFX_CHRONYA] =                  &gObjectEventGraphicsInfo_Chronya,
 };
 
 const struct ObjectEventGraphicsInfo *const gMauvilleOldManGraphicsInfoPointers[] = {
