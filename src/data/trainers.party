@@ -2496,18 +2496,38 @@ Level: 42
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_CINDY_1 ===
-Name: CINDY
-Class: Lady
-Pic: Lady
+Name: BABA
+Class: Elf Coach
+Pic: Kris
 Gender: Female
 Music: Female
 Items: Full Restore
 Double Battle: No
 AI: Check Bad Move
 
-Zigzagoon @ Nugget
+BEST (Cyndaquil) (M)
 Level: 7
+Ability: Flash Fire
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Tackle
+- Leer
+- Smokescreen
+
+ORGY (Poliwag) (F)
+Level: 6
+Ability: Swift Swim
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Bubble
+
+EVER (Pidgey) (F)
+Level: 5
+Ability: Big Pecks
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Tackle
+- Sand Attack
 
 === TRAINER_DAPHNE ===
 Name: DAPHNE
@@ -2900,18 +2920,32 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Crunch
 
 === TRAINER_WINSTON_1 ===
-Name: WINSTON
-Class: Rich Boy
-Pic: Rich Boy
+Name: 3 B1A1 $
+Class: PkMn Trainer 1
+Pic: Nate
 Gender: Male
 Music: Rich
 Items: Full Restore
 Double Battle: No
 AI: Check Bad Move
 
-Zigzagoon @ Nugget
-Level: 7
+A (Oshawott) (M)
+Level: 12
+Ability: Torrent
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Tackle
+- Tail Whip
+- Water Gun
+- Focus Energy
+
+QW DGNGRHJ (Patrat) (M)
+Level: 7
+Ability: Run Away
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Tackle
+- Leer
 
 === TRAINER_MOLLIE ===
 Name: MOLLIE
@@ -12197,21 +12231,42 @@ Level: 4
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HALEY_1 ===
-Name: HALEY
-Class: Lass
-Pic: Lass
+Name: aa
+Class: PkMn Trainer 1
+Pic: RS May
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Lotad
-Level: 6
+BHHJVX    $ (Slakoth) (M)
+Level: 8
+Ability: Truant
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Scratch
+- Yawn
+- Encore
 
-Shroomish
-Level: 6
+UUK (Treecko) (F)
+Level: 12
+Ability: Overgrow
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Leer
+- Absorb
+- Pound
+- Quick Attack
+
+  e   sa (Wingull) (F)
+Level: 11
+Ability: Keen Eye
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Water Gun
+- Growl
+- Supersonic
+- Wing Attack
 
 === TRAINER_JANICE ===
 Name: JANICE

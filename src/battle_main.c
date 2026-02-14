@@ -370,6 +370,7 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_PYRAMID_KING] = { _("PYRAMID KING") },
     [TRAINER_CLASS_RS_PROTAG] = { _("{PKMN} TRAINER") },
     [TRAINER_CLASS_SUS] = { _("SUS") },
+    [TRAINER_CLASS_ELF_COACH] = { _("ELF COACH") },
 };
 
 static void (*const sTurnActionsFuncsTable[])(void) =
