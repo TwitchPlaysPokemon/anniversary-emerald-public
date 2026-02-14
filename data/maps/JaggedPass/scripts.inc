@@ -106,6 +106,7 @@ JaggedPass_EventScript_GuardDefeated::
 JaggedPass_EventScript_Movement_GruntStepsDown:
 	applymovement LOCALID_MAGMA_HIDEOUT_GUARD, Common_Movement_WalkDown
 	waitmovement 0
+	removeobject LOCALID_MAGMA_HIDEOUT_GUARD
 	return
 
 JaggedPass_EventScript_Movement_GruntLeaves:
@@ -119,7 +120,6 @@ JaggedPass_EventScript_Movement_GruntLeaves:
 	walk_down
 	walk_down
 	walk_down
-	set_invisible
 	step_end
 
 
