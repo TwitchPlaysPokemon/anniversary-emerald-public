@@ -644,8 +644,8 @@ Route111_Text_RouteSignMauville:
 	.string "{DOWN_ARROW} MAUVILLE CITY$"
 
 Route111_Text_WinstrateHouseSign:
-	.string "“Our family's hearts beat as one!”\n"
-	.string "THE WINSTRATE'S HOUSE$"
+	.string "“Our hearts beat as one!”\n"
+	.string "THE BREW'S HOUSE$"
 
 Route111_Text_RouteSign112:
 	.string "ROUTE 111\n"

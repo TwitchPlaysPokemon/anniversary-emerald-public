@@ -488,6 +488,9 @@ $(OBJEVENTGFXDIR)/people/hosts/evan.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/hosts/elio_ultra.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+$(OBJEVENTGFXDIR)/people/hosts/red_blue.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 
 $(OBJEVENTGFXDIR)/pokemon_old/azumarill.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 2
