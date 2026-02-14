@@ -17391,62 +17391,74 @@ Level: 30
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_STEVEN ===
-Name: STEVEN
+Name: BOH  LE
 Class: Rival
-Pic: Steven
+Pic: Rosa
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Skarmory
-Level: 77
+Bianca (Latias) (F) @ Soul Dew
+Level: 93
+Ability: Levitate
+Ball: Master Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Toxic
-- Aerial Ace
-- Spikes
-- Steel Wing
-
-Claydol
-Level: 75
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Reflect
-- Light Screen
-- Ancient Power
-- Earthquake
-
-Aggron
-Level: 76
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder
-- Earthquake
-- Solar Beam
-- Dragon Claw
-
-Cradily
-Level: 76
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Giga Drain
-- Ancient Power
-- Ingrain
-- Confuse Ray
-
-Armaldo
-Level: 76
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Ancient Power
-- Aerial Ace
-- Slash
-
-Metagross @ Sitrus Berry
-Level: 78
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earthquake
 - Psychic
-- Meteor Mash
-- Shadow Ball
+- Ice Beam
+- Calm Mind
+- Recover
+
+‘Verizo (Virizion) @ Choice Band
+Level: 93
+Ability: Justified
+Ball: Ultra Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Close Combat
+- Leaf Blade
+- Return
+- Stone Edge
+
+Gungnir (Cloyster) (F) @ Leftovers
+Level: 93
+Ability: Skill Link
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Icicle Spear
+- Dive
+- Rock Blast
+- Shell Smash
+
+Zenith (Kyurem White)
+Level: 93
+Ability: Turboblaze
+Ball: Ultra Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Draco Meteor
+- Ice Beam
+- Fusion Flare
+- Earth Power
+
+ghycICEIV (Cinccino) (M) @ Kings Rock
+Level: 93
+Ability: Skill Link
+Ball: Premier Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Tail Slap
+- Bullet Seed
+- Rock Blast
+- U-Turn
+
+DEEBY4 (Crustle) (M) @ Silver Powder
+Level: 93
+Ability: Sturdy
+Ball: Great Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- X-Scissor
+- Rock Slide
+- Shadow Claw
+- Shell Smash
 
 === TRAINER_ANABEL ===
 Name: ANABEL

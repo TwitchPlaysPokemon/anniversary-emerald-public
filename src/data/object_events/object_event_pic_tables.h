@@ -1470,3 +1470,7 @@ static const struct SpriteFrameImage sPicTable_ElioUltra[] = {
 static const struct SpriteFrameImage sPicTable_RedBlue[] = {
     overworld_ascending_frames(gObjectEventPic_RedBlue, 2, 4),
 };
+
+static const struct SpriteFrameImage sPicTable_Rosa[] = {
+    overworld_ascending_frames(gObjectEventPic_Rosa, 2, 4),
+};
