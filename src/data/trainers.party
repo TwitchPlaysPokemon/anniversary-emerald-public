@@ -6326,21 +6326,58 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Arm Thrust
 
 === TRAINER_VICTOR ===
-Name: VICTOR
+Name: AAAAAAA
 Class: Winstrate
-Pic: Pokefan M
+Pic: Red
 Gender: Male
 Music: Twins
 Double Battle: No
 AI: Check Bad Move
 
-Taillow @ Oran Berry
-Level: 16
+NN (Wartortle) (M) @ Persim Berry
+Level: 24
+Ability: Rain Dish
+Ball: Poke Ball
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Water Gun
+- Tail Whip
+- Bubble
+- Bite
 
-Zigzagoon @ Oran Berry
-Level: 16
+Birb (Spearow) (F) @ Oran Berry
+Level: 13
+Ability: Sniper
+Ball: Poke Ball
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Peck
+- Growl
+- Leer
+
+SSS×- (Magikarp) (F) @ Oran Berry
+Level: 6
+Ability: Rattled
+Ball: Poke Ball
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Splash
+
+Oddish (M) @ Oran Berry
+Level: 15
+Ability: Run Away
+Ball: Poke Ball
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Absorb
+- Poison Powder
+- Cut
+
+A (Dugtrio) (M) @ Sitrus Berry
+Level: 24
+Ability: Sand Force
+Ball: Poke Ball
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Scratch
+- Growl
+- Dig
+- Sand-Attack
 
 === TRAINER_MIGUEL_1 ===
 Name: MIGUEL
@@ -6465,17 +6502,49 @@ Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_VICTORIA ===
-Name: VICTORIA
+Name: AAAA
 Class: Winstrate
-Pic: Pokefan F
-Gender: Female
+Pic: Red Blue
+Gender: Male
 Music: Twins
 Double Battle: No
 AI: Check Bad Move / Try To Faint
 
-Roselia @ Oran Berry
-Level: 17
+HA (Nidoking) @ Persim Berry
+Level: 24
+Ability: Sheer Force
+Ball: Poke Ball
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Thrash
+- Bubble Beam
+- Horn Attack
+- Body Slam
+
+Ivysaur (M) @ Persim Berry
+Level: 23
+Ability: Chlorophyll
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Cut
+- Poison Powder
+- Leech Seed
+- Vine Whip
+
+FEESH (Magikarp) (M) @ Oran Berry
+Level: 15
+Ability: Rattled
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Splash
+- Tackle
+
+CAPONE (Pidgey) (M) @ Oran Berry
+Level: 15
+Ability: Big Pecks
+Ball: Great Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Sand-Attack
+- Quick Attack
 
 === TRAINER_VANESSA ===
 Name: VANESSA

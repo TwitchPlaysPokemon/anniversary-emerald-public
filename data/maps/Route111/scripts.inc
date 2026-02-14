@@ -568,7 +568,7 @@ Route111_EventScript_TrainerHillSign::
 Route111_Text_BattleOurFamily:
 	.string "Hello! I take it you're a traveler.\p"
 	.string "How's this? What do you say to taking\n"
-	.string "on our family of four in a series of\l"
+	.string "on our group of four in a series of\l"
 	.string "POKéMON battles?$"
 
 Route111_Text_IsThatSo:
@@ -589,7 +589,7 @@ Route111_Text_VictorPostBattle:
 Route111_Text_VictoriaIntro:
 	.string "Oh, my goodness! Aren't you young?\p"
 	.string "You must be quite the TRAINER to beat\n"
-	.string "my husband, though.\p"
+	.string "my friend, though.\p"
 	.string "It's my turn to battle now!$"
 
 Route111_Text_VictoriaDefeat:
@@ -601,7 +601,7 @@ Route111_Text_VictoriaPostBattle:
 	.string "This one's really strong!$"
 
 Route111_Text_ViviIntro:
-	.string "You're stronger than Mommy? Wow!\p"
+	.string "You're stronger than them? Wow!\p"
 	.string "But I'm strong, too!\n"
 	.string "Really! Honestly!$"
 
@@ -610,17 +610,17 @@ Route111_Text_ViviDefeat:
 
 Route111_Text_ViviPostBattle:
 	.string "This stinks…\p"
-	.string "…Snivel… Grandma!$"
+	.string "…Snivel… Buddy!$"
 
 Route111_Text_VickyIntro:
-	.string "How dare you make my granddaughter\n"
+	.string "How dare you make my friend\n"
 	.string "cry!\p"
 	.string "For that, I'm going to smack you!\n"
 	.string "Prepare to lose!$"
 
 Route111_Text_VickyDefeat:
 	.string "Kwah! You are strong…\n"
-	.string "My granddaughter was right…$"
+	.string "My friend was right…$"
 
 Route111_Text_VickyPostBattle:
 	.string "If you're not in any hurry,\n"
@@ -635,7 +635,7 @@ Route111_Text_ToughToKeepWinningUpTheRanks:
 	.string "any GYM LEADER.$"
 
 Route111_Text_WinstrateFamilyDestroyedMe:
-	.string "I challenged the WINSTRATE family,\n"
+	.string "I challenged the BREW'S HOUSE,\n"
 	.string "but four matches in a row is tough\l"
 	.string "going… They destroyed me.$"
 
