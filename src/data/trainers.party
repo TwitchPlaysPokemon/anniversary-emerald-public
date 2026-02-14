@@ -12545,21 +12545,66 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JAMES_1 ===
-Name: JAMES
-Class: Bug Catcher
-Pic: Bug Catcher
+Name: KAY
+Class: PkMn Trainer 1
+Pic: Red
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Nincada
-Level: 6
+Pidgey (M)
+Level: 10
+Ability: Keen Eye
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Gust
+- Sand-Attack
+- Quick Attack
 
-Nincada
-Level: 6
+TUU (Rattata) (F)
+Level: 7
+Ability: Guts
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Tackle
+- Tail Whip
+- Quick Attack
+
+Charmander (M) @ Potion
+Level: 10
+Ability: Blaze
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Scratch
+- Growl
+- Ember
+
+AAAJJJJSSS (Rattata) (M)
+Level: 3
+Ability: Run Away
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Tackle
+- Tail Whip
+
+BBhb7    $ (Rattata) (M)
+Level: 7
+Ability: Run Away
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Tackle
+- Tail Whip
+- Quick Attack
+
+JJKSS (Rattata) (M)
+Level: 9
+Ability: Run Away
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Tackle
+- Tail Whip
+- Quick Attack
 
 === TRAINER_JAMES_2 ===
 Name: JAMES
