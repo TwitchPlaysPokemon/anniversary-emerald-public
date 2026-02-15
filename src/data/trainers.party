@@ -13809,66 +13809,66 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Acccddd (Shaymin) (F) @ Orange Mail
-Level: 46
+Acccddd (Shaymin Sky) (F) @ Mech Mail
+Level: 63
 Ability: Natural Cure
 Ball: Master Ball
 Shiny: Yes
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Seed Flare
+- Fly
 - Flame of Rage
-- Shock Wave
 - Morning Sun
 
-AAAGGGAAAA (Gallade Alt) (M) @ Choice Band
-Level: 44
+AAAGGGAAAA (Gallade Alt) (M) @ Poke Ball
+Level: 61
 Ability: Trace
 Ball: Poke Ball
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Rock Tomb
-- Psychic
 - Brick Break
+- Psychic
 - Protect
 
-NODEEWe9 $ (Garchomp) (M) @ Soft Sand
-Level: 45
+NODEEWe9 $ (Garchomp) (M) @ Choice Band
+Level: 62
 Ability: Rough Skin
 Ball: Poke Ball
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Earthquake
-- Dragon Breath
 - Dragon Claw
+- Rock Climb
 - Explosion
 
-Avvvv33333 (Shedinja) @ Exp Share
-Level: 48
+   T (Linoone) (F) @ Kings Rock
+Level: 61
+Ability: Pickup
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Strength
+- Rock Smash
+- Air Cutter
+- Surf
+
+Avvvv33333 (Shedinja) @ Wood Mail
+Level: 83
 Ability: Wonder Guard
 Ball: Great Ball
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Shadow Flame
 - Shadow Ball
 - Air Cutter
 - Toxic
 
 xq” (Empoleon) (M) @ Orange Mail
-Level: 45
+Level: 62
 Ability: Torrent
 Ball: Poke Ball
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Waterfall
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Iceberg
+- Waterfall
 - Dive
 - Drill Peck
-
-   T (Linoone) (F) @ Kings Rock
-Level: 44
-Ability: Pickup
-Ball: Poke Ball
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Strength
-- Air Cutter
-- Rock Smash
-- Surf
 
 === TRAINER_JONAH ===
 Name: JONAH
