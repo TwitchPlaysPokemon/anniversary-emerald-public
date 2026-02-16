@@ -100,26 +100,29 @@ JaggedPass_EventScript_GuardDefeated::
 	call_if_eq VAR_FACING, DIR_WEST, JaggedPass_EventScript_Movement_GruntStepsDown
 	applymovement LOCALID_MAGMA_HIDEOUT_GUARD, JaggedPass_EventScript_Movement_GruntLeaves
 	waitmovement 0
+	removeobject LOCALID_MAGMA_HIDEOUT_GUARD
+	waitmovement 0
 	releaseall
 	end
 
 JaggedPass_EventScript_Movement_GruntStepsDown:
 	applymovement LOCALID_MAGMA_HIDEOUT_GUARD, Common_Movement_WalkDown
 	waitmovement 0
-	removeobject LOCALID_MAGMA_HIDEOUT_GUARD
 	return
 
 JaggedPass_EventScript_Movement_GruntLeaves:
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_down
-	walk_down
-	walk_down
-	walk_down
-	walk_down
+	walk_faster_right
+	walk_faster_right
+	walk_faster_right
+	walk_faster_right
+	walk_faster_right
+	walk_faster_down
+	walk_faster_down
+	walk_faster_down
+	walk_faster_down
+	walk_faster_down
+	walk_faster_down
+	walk_faster_down
 	step_end
 
 

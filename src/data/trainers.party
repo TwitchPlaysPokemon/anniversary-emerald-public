@@ -11594,21 +11594,74 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_JAGGED_PASS ===
-Name: GRUNT
+Name: SIM
 Class: Team Magma
-Pic: Magma Grunt M
-Gender: Male
+Pic: Kris
+Gender: Female
 Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Poochyena
-Level: 22
+KOOL (Nidoking) (M) @ Scope Lens
+Level: 44
+Ability: Sheer Force
+Ball: Poke Ball
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Earthquake
+- Sludge Bomb
+- Shadow Ball
+- Cut
 
-Numel
-Level: 22
+JEFF (Umbreon) (M) @ Sitrus Berry
+Level: 43
+Ability: Inner Focus
+Ball: Poke Ball
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Faint Attack
+- Toxic
+- Sand-Attack
+- Moonlight
+
+CAT (Venomoth) (F) @ Sitrus Berry
+Level: 43
+Ability: Wonder Skin
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Sludge Bomb
+- Psychic
+- Stun Spore
+- Sleep Powder
+
+Crobat (M) @ Sitrus Berry
+Level: 45
+Ability: Infiltrator
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Wing Attack
+- Bite
+- Toxic
+- Confuse Ray
+
+Hypno (M) @ Sitrus Berry
+Level: 43
+Ability: Inner Focus
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Psychic
+- Shadow Ball
+- Hypnosis
+- Meditate
+
+CLEFABLE (Gengar) (M) @ Sitrus Berry
+Level: 45
+Ability: Cursed Body
+Ball: Poke Ball
+Shiny: Yes
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Sludge Bomb
+- Shadow Ball
+- Dream Eater
+- Hypnosis
 
 === TRAINER_MARC ===
 Name: MARC
