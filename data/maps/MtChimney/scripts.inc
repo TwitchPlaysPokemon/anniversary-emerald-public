@@ -420,7 +420,7 @@ MtChimney_EventScript_BusyMagmaGrunt1::
 	end
 
 MtChimney_EventScript_BusyMagmaGrunt2::
-	msgbox MtChimney_Text_MeteoritesPackAmazingPower, MSGBOX_SIGN
+	msgbox MtChimney_Text_WhereEvenIsCourtney, MSGBOX_SIGN
 	end
 
 MtChimney_EventScript_BusyMagmaGrunt3::
@@ -428,7 +428,7 @@ MtChimney_EventScript_BusyMagmaGrunt3::
 	end
 
 MtChimney_EventScript_BusyMagmaGrunt4::
-	msgbox MtChimney_Text_WhereEvenIsCourtney, MSGBOX_SIGN
+	msgbox MtChimney_Text_AquasNameSimilar, MSGBOX_SIGN
 	end
 
 MtChimney_EventScript_BusyMagmaGrunt5::
