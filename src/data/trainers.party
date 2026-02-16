@@ -449,7 +449,7 @@ AI: Check Bad Move
 
 WEEB (Vaporeon) (F) @ Persim Berry
 Ability: Hydration
-Level: 20
+Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Ball: Poke Ball
 - Tackle
@@ -458,7 +458,7 @@ Ball: Poke Ball
 
 GG (Flareon) (M) @ Persim Berry
 Ability: Guts
-Level: 20
+Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Ball: Poke Ball
 - Tackle
@@ -466,7 +466,7 @@ Ball: Poke Ball
 
 SUNRA (Jolteon) (M) @ Persim Berry
 Ability: Quick Feet
-Level: 20
+Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Ball: Poke Ball
 - Tackle
@@ -497,7 +497,7 @@ AI: Check Bad Move
 
 Wooper (F) @ Sapphire Mega
 Ability: Damp
-Level: 22
+Level: 18
 IVs: 0 HP / 1 Atk / 0 Def / 1 SpA / 0 SpD / 1 Spe
 Ball: Poke Ball
 - Hidden Power
@@ -507,7 +507,7 @@ Ball: Poke Ball
 
 Diglett (F)
 Ability: Arena Trap
-Level: 19
+Level: 15
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Ball: Poke Ball
 - Fury Swipes
@@ -517,7 +517,7 @@ Ball: Poke Ball
 
 GGGHH (Diglett) (M)
 Ability: Arena Trap
-Level: 18
+Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Ball: Poke Ball
 - Scratch
@@ -527,7 +527,7 @@ Ball: Poke Ball
 
 Nidorino (M)
 Ability: Poison Point
-Level: 21
+Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Ball: Poke Ball
 - Double Kick
@@ -537,7 +537,7 @@ Ball: Poke Ball
 
 Wooper (F)
 Ability: Damp
-Level: 20
+Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Ball: Poke Ball
 - Water Gun
@@ -5366,7 +5366,7 @@ Double Battle: No
 AI: Basic Trainer
 
 IMmMMLLIR (Kirlia) (M)
-Level: 20
+Level: 19
 Ability: Synchronize
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Future Sight
@@ -5375,7 +5375,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Confusion
 
 FFFEEEF (Vulpix) (F) @ Aspear Berry
-Level: 20
+Level: 19
 Ability: Flash Fire
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Tri Attack Tri
@@ -5384,7 +5384,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Swift
 
 YYYYXOOOOO (Azumarill) (F)
-Level: 21
+Level: 19
 Ability: Huge Power
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Tackle
@@ -5393,7 +5393,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Sing
 
 Flaaffy (M) @ Ether
-Level: 20
+Level: 19
 Ability: Static
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Spark
@@ -5411,7 +5411,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Swift
 
 Pupitar (F) @ Soft Sand
-Level: 22
+Level: 20
 Ability: Shed Skin
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Bite
