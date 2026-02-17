@@ -596,7 +596,7 @@ MossdeepCity_Gym_Text_ExplainCalmMind:
 	.string "… … … … … …$"
 
 MossdeepCity_Gym_Text_RegisteredTateAndLiza:
-	.string "Registered GYM LEADERS XYY & AMANDA\n"
+	.string "Registered GYM LEADER AMANDA\n"
 	.string "in the POKéNAV.$"
 
 MossdeepCity_Gym_Text_TateAndLizaPostBattle:
