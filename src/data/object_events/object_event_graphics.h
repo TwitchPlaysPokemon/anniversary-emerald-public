@@ -425,6 +425,8 @@ const u32 gObjectEventPic_BrendanORAS[] = INCBIN_U32("graphics/object_events/pic
 const u32 gObjectEventPic_MayORAS[] = INCBIN_U32("graphics/object_events/pics/people/hosts/may_oras.4bpp");
 const u32 gObjectEventPic_Gloria[] = INCBIN_U32("graphics/object_events/pics/people/hosts/gloria.4bpp");
 const u16 gObjectEventPal_Gloria[] = INCBIN_U16("graphics/object_events/palettes/gloria.gbapal");
+const u32 gObjectEventPic_Honey[] = INCBIN_U32("graphics/object_events/pics/people/hosts/honey.4bpp");
+const u16 gObjectEventPal_Honey[] = INCBIN_U16("graphics/object_events/palettes/honey.gbapal");
 
 const u32 gObjectEventPic_DeoxysOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/deoxys.4bpp");
 const u32 gObjectEventPic_MewOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/mew.4bpp");

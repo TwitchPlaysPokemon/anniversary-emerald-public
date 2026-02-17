@@ -2776,29 +2776,73 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JESSICA_1 ===
-Name: JESSICA
-Class: Beauty
-Pic: Beauty
+Name: AHUNIgg
+Class: PkMn Trainer 1
+Pic: Honey
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Kecleon
-Level: 29
+AAAAATMAAA (Shelgon) (M) @ Wave Mail
+Level: 41
+Ability: Rock Head
+Ball: Great Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Bind
-- Lick
-- Fury Swipes
-- Feint Attack
-
-Seviper
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Poison Tail
-- Screech
-- Glare
+- Dragon Claw
+- Dragon Breath
 - Crunch
+- Zen Headbutt
+
+BBBC Hbvvv (Mightyena) (F) @ Harbor Mail
+Level: 41
+Ability: Intimidate
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Bite
+- Strength
+- Rock Smash
+- Fire Fang
+
+AAATTTTTTT (Houndoom) (F) @ Wave Mail
+Level: 41
+Ability: Flash Fire
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thunder Fang
+- Fire Fang
+- Bite
+- Snarl
+
+MGNNNNGGSC (Samurott) (M) @ Harbor Mail
+Level: 41
+Ability: Torrent
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Surf
+- Cut
+- Ice Beam
+- Sacred Sword
+
+.  yz ,hgg (Scolipede) (F) @ Harbor Mail
+Level: 42
+Ability: Speed Boost
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Poison Jab
+- Swords Dance
+- X-Scissor
+- Rollout
+
+Torterra (M) @ Harbor Mail
+Level: 43
+Ability: Overgrow
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Wood Hammer
+- Razor Leaf
+- Earthquake
+- Giga Drain
 
 === TRAINER_CONNIE ===
 Name: CONNIE
@@ -4919,17 +4963,73 @@ Level: 43
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_WALTER_1 ===
-Name: WALTER
-Class: Gentleman
-Pic: Gentleman
+Name: nqpppnl
+Class: PkMn Trainer 1
+Pic: Lucas
 Gender: Male
 Music: Rich
 Double Battle: No
 AI: Check Bad Move
 
-Manectric
-Level: 29
+0”{EMOJI_BIGWHEEL} {EMOJI_BIGWHEEL}0{EMOJI_BIGWHEEL}{EMOJI_HAPPY} {EMOJI_ANGRY} (Shinx) (F) @ Flower Mail
+Level: 41
+Ability: Rivalry
+Ball: Heal Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thunderbolt
+- Return
+- Discharge
+- Roar
+
+00  00 06 $ (Bibarel) (F) @ Exp Share
+Level: 42
+Ability: Simple
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Headbutt
+- Superpower
+- Surf
+- Rock Climb
+
+Flareon (M) @ Flower Mail
+Level: 43
+Ability: Flash Fire
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Rock Smash
+- Fire Blast
+- Strength
+- Fire Fang
+
+!{EMOJI_LEAF}!!{EMOJI_BIGWHEEL}! !:1 (Roserade) (F) @ Flower Mail
+Level: 42
+Ability: Poison Point
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Stun Spore
+- Absorb
+- Petal Dance
+- Cut
+
+Bronzong @ Flower Mail
+Level: 42
+Ability: Levitate
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Confuse Ray
+- Future Sight
+- Extrasensory
+- Faint Attack
+
+Golbat (M) @ Flower Mail
+Level: 41
+Ability: Inner Focus
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Aerial Ace
+- Confuse Ray
+- Leech Life
+- Air Cutter
 
 === TRAINER_MICAH ===
 Name: MICAH
@@ -15908,22 +16008,74 @@ Level: 25
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_CRISTIN_1 ===
-Name: CRISTIN
-Class: Cooltrainer
-Pic: Cooltrainer F
+Name: CL Y .,
+Class: PkMn Trainer 1
+Pic: Rosa
 Gender: Female
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
-Loudred
-Level: 29
+u2E{EMOJI_LEAF}{EMOJI_LEAF}{EMOJI_LEAF}M{EMOJI_LEAF}‘ (Feraligatr) (M) @ Everstone
+Level: 43
+Ability: Torrent
+Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Aqua Tail
+- Strength
+- Rock Slide
+- Surf
 
-Vigoroth
-Level: 29
+Zoroark (M) @ Rare Candy
+Level: 42
+Ability: Illusion
+Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Night Slash
+- Nasty Plot
+- Fury Swipes
+- Foul Play
+
+qfwwqhhzwu (Unfezant) (F) @ Moon Stone
+Level: 41
+Ability: Super Luck
+Ball: Poke Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Gust
+- Fly
+- Air Slash
+- Roost
+
+VVUU (Emboar) (M) @ Kings Rock
+Level: 43
+Ability: Blaze
+Ball: Poke Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Flamethrower
+- Grass Knot
+- Earthquake
+- Heat Crash
+
+zzffzz zzw (Leavanny) (M)
+Level: 41
+Ability: Swarm
+Ball: Poke Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Entrainment
+- X-Scissor
+- Grass Knot
+- Razor Leaf
+
+AEEEEOPM.J (Sceptile) (M) @ Focus Band
+Level: 42
+Ability: Overgrow
+Ball: Poke Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Rock Slide
+- Earthquake
+- Strength
+- Energy Ball
 
 === TRAINER_MAY_RUSTBORO_TREECKO ===
 Name: MAY
