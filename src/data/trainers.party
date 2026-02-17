@@ -3942,21 +3942,79 @@ Level: 17
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_FERNANDO_1 ===
-Name: FERNANDO
-Class: Guitarist
-Pic: Guitarist
-Gender: Male
+Name: 11sdccvggg
+Class: PkMn Trainer 1
+Pic: Gloria
+Gender: Female
 Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Electrike
-Level: 30
+Oberon (Morgrem) (M) @ Eviolite
+Level: 41
+Ability: Prankster
+Ball: Dusk Ball
+Dynamax Level: 0
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- False Surrender
+- Dark Pulse
+- Sucker Punch
+- Swagger
 
-Loudred
-Level: 30
+Cadie (Pangoro) (F) @ Choice Scarf
+Level: 42
+Ability: Iron Fist
+Ball: Poke Ball
+Dynamax Level: 0
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Beat Up
+- Low Sweep
+- Night Slash
+- Poison Jab
+
+Crawdaunt (M) @ Black Glasses
+Level: 41
+Ability: Hyper Cutter
+Ball: Poke Ball
+Dynamax Level: 0
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Waterfall
+- Night Slash
+- Aqua Jet
+- Swords Dance
+
+Yakni (Malamar) (M) @ Rocky Helmet
+Level: 41
+Ability: Suction Cups
+Ball: Great Ball
+Dynamax Level: 0
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Psycho Cut
+- Night Slash
+- Slash
+- Swagger
+
+Lkiuu (Thievul) (M) @ Amulet Coin
+Level: 43
+Ability: Run Away
+Ball: Poke Ball
+Dynamax Level: 0
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Dark Pulse
+- Burning Jealousy
+- Psychic
+- Nasty Plot
+
+Arnie (Morpeko) (M) @ Shell Bell
+Level: 43
+Ability: Hunger Switch
+Ball: Great Ball
+Dynamax Level: 0
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Bite
+- Spark
+- Seed Bomb
+- Power Trip
 
 === TRAINER_DALTON_1 ===
 Name: DALTON
@@ -4706,17 +4764,73 @@ Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CAMERON_1 ===
-Name: CAMERON
-Class: Psychic
-Pic: Psychic M
+Name: {PK}{PK}{PK}{PK}{PK}
+Class: PkMn Trainer 1
+Pic: Red
 Gender: Male
 Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Solrock
-Level: 31
+×{MN}{MN}{MN}{MN}{MN}{MN}{MN}{MN}{MN} (Blastoise) (M) @ Persim Berry
+Level: 43
+Ability: Rain Dish
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Surf
+- Bubble Beam
+- Ice Beam
+- Dig
+
+LAB (Alakazam) (M) @ Persim Berry
+Level: 44
+Ability: Rain Dish
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Psybeam
+- Psychic
+- Seismic Toss
+- Metronome
+
+{EMOJI_RIGHT_PAREN}UMM SA (Tangela) (M) @ Persim Berry
+Level: 42
+Ability: Regenerator
+Ball: Safari Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Mega Drain
+- Stun Spore
+- Bind
+- Toxic
+
+DUX (Farfetchd) (M) @ Persim Berry
+Level: 42
+Ability: Defiant
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Fly
+- Slash
+- Cut
+- Swords Dance
+
+MNOPQE; (Nidoking) (M) @ Persim Berry
+Level: 43
+Ability: Sheer Force
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Earthquake
+- Strength
+- Rock Slide
+- Horn Drill
+
+STTUy (Raichu) (F) @ Pretty Feather
+Level: 43
+Ability: Sheer Force
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thunderbolt
+- Swift
+- Double Team
+- Thunder Wave
 
 === TRAINER_CAMERON_2 ===
 Name: CAMERON
@@ -4878,21 +4992,73 @@ Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JACKI_1 ===
-Name: JACKI
-Class: Psychic
-Pic: Psychic F
+Name: BBBBBa
+Class: PkMn Trainer 1
+Pic: Green
 Gender: Female
 Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Kadabra
-Level: 30
+ROO (Kangaskhan) (F) @ Persim Berry
+Level: 41
+Ability: Inner Focus
+Ball: Safari Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Strength
+- Thunderbolt
+- Double Team
+- Rest
 
-Lunatone
-Level: 30
+MUTTB (Nidoking) (M) @ Persim Berry
+Level: 42
+Ability: Sheer Force
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Earthquake
+- Blizzard
+- Water Gun
+- Bide
+
+LOLA (Jynx) (F) @ Persim Berry
+Level: 43
+Ability: Dry Skin
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Ice Punch
+- Psychic
+- Lovely Kiss
+- Metronome
+
+T IHG (Seaking) (M) @ Pretty Wing
+Level: 42
+Ability: Lightning Rod
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Surf
+- Ice Beam
+- Hyper Beam
+- Toxic
+
+SKJJ (Sandslash) (M) @ Oran Berry
+Level: 43
+Ability: Sand Rush
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Dig
+- Rock Slide
+- Slash
+- Swords Dance
+
+:LAYLA (Mew) @ Persim Berry
+Level: 44
+Ability: Synchronize 
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thunder
+- Fly
+- Transform
+- Psychic
 
 === TRAINER_JACKI_2 ===
 Name: JACKI
