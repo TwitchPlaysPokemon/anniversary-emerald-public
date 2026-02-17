@@ -279,11 +279,13 @@
 #define OBJ_EVENT_GFX_ROSA                       271
 #define OBJ_EVENT_GFX_LUCAS_DP                   272
 #define OBJ_EVENT_GFX_DAWN_DP                    273
+#define OBJ_EVENT_GFX_BRENDAN_ORAS               274
+#define OBJ_EVENT_GFX_MAY_ORAS                   275
 
 // NOTE: The maximum amount of object events has been expanded from 255 to 65535.
 // Since dynamic graphics ids still require at least 16 free values, the actual limit
 // is 65519, but even considering follower Pokémon, this should be more than enough :)
-#define NUM_OBJ_EVENT_GFX                        274
+#define NUM_OBJ_EVENT_GFX                        276
 
 
 // These are dynamic object gfx ids.

@@ -377,6 +377,12 @@ const u16 gTrainerPalette_LucasDP[] = INCBIN_U16("graphics/trainers/front_pics/l
 const u32 gTrainerFrontPic_DawnDP[] = INCBIN_U32("graphics/trainers/front_pics/dawn_dp.4bpp.smol");
 const u16 gTrainerPalette_DawnDP[] = INCBIN_U16("graphics/trainers/front_pics/dawn_dp.gbapal");
 
+const u32 gTrainerFrontPic_BrendanORAS[] = INCBIN_U32("graphics/trainers/front_pics/brendan_oras.4bpp.smol");
+const u16 gTrainerPalette_BrendanORAS[] = INCBIN_U16("graphics/trainers/front_pics/brendan_oras.gbapal");
+
+const u32 gTrainerFrontPic_MayORAS[] = INCBIN_U32("graphics/trainers/front_pics/may_oras.4bpp.smol");
+const u16 gTrainerPalette_MayORAS[] = INCBIN_U16("graphics/trainers/front_pics/may_oras.gbapal");
+
 // End Hosts
 
 const u8 gTrainerBackPic_Brendan[] = INCBIN_U8("graphics/trainers/back_pics/brendan.4bpp");
@@ -535,6 +541,8 @@ const struct TrainerSprite gTrainerSprites[] =
     TRAINER_SPRITE(TRAINER_PIC_ROSA, gTrainerFrontPic_Rosa, gTrainerPalette_Rosa),
     TRAINER_SPRITE(TRAINER_PIC_LUCAS_DP, gTrainerFrontPic_LucasDP, gTrainerPalette_LucasDP),
     TRAINER_SPRITE(TRAINER_PIC_DAWN_DP, gTrainerFrontPic_DawnDP, gTrainerPalette_DawnDP),
+    TRAINER_SPRITE(TRAINER_PIC_BRENDAN_ORAS, gTrainerFrontPic_BrendanORAS, gTrainerPalette_BrendanORAS),
+    TRAINER_SPRITE(TRAINER_PIC_MAY_ORAS, gTrainerFrontPic_MayORAS, gTrainerPalette_MayORAS),
 };
 
 static const union AnimCmd sAnimCmd_Hoenn[] =

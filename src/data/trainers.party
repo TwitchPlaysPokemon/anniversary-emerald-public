@@ -11398,18 +11398,74 @@ Level: 31
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_JACKSON_1 ===
-Name: JACKSON
-Class: Pkmn Ranger
-Pic: Pokemon Ranger M
+Name: !12rtyhasz
+Class: PkMn Trainer 1
+Pic: Brendan ORAS
 Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Breloom
-Level: 27
+Whismur  v (Loudred) (M) @ Hard Stone
+Level: 37
+Ability: Soundproof
+Ball: Great Ball
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Incinerate
+- Echoed Voice
+- Supersonic
+- Stomp
+
+♀2e!0yy5ee2y (Minun) (M) @ Escape Rope
+Level: 38
+Ability: Minus
+Ball: Great Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Volt Switch
+- Swift
+- Fake Tears
+- Quick Attack
+
+!t44444’’’tu (Azumarill) (F) @ Root Fossil
+Level: 39
+Ability: Huge Power
+Ball: Great Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Double-Edge
+- Superpower
+- Rollout
+- Aqua Ring
+
+Latios (M) @ Heart Scale
+Level: 36
+Ability: Levitate
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Telekinesis
+- Dragon Breath
+- Luster Purge
+- Steel Wing
+
+w6aa:nn5ek22 (Manectric) (F) @ Ultra Ball
+Level: 37
+Ability: Lightning Rod
+Ball: Great Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Overheat
+- Secret Power
+- Volt Switch
+- Strength
+
+Zigzagoony  $ (Linoone) (F) @ Stardust
+Level: 37
+Ability: Pickup
+Ball: Great Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Cut
+- Surf
+- Rock Smash
+- Pin Missile
 
 === TRAINER_LORENZO ===
 Name: LORENZO
@@ -11508,22 +11564,74 @@ Level: 39
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 
 === TRAINER_CATHERINE_1 ===
-Name: CATHERINE
-Class: Pkmn Ranger
-Pic: Pokemon Ranger F
+Name: ACCPPQ
+Class: PkMn Trainer 1
+Pic: May
 Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
-Gloom
-Level: 26
+ABBQS    L (Sharpedo) (M)
+Level: 37
+Ability: Speed Boost
+Ball: Poke Ball
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Scary Face
+- Waterfall
+- Crunch
+- Poison Fang
 
-Roselia
-Level: 26
+AAAAAAEEee (Gogoat) (F) @ Poke Ball
+Level: 39
+Ability: Grass Pelt
+Ball: Poke Ball
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Zen Headbutt
+- Double-Edge
+- Razor Leaf
+- Synthesis
+
+Vigoroth (M) @ Full Heal
+Level: 37
+Ability: Vital Spirit
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Night Slash
+- Chip Away
+- Counter
+- Feint Attack
+
+AABUUN  SS (Swellow) (F)
+Level: 38
+Ability: Scrappy
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Agility
+- Focus Energy
+- Quick Attack
+- Wing Attack
+
+Ampharos (F)
+Level: 39
+Ability: Static
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Thunderbolt
+- Signal Beam
+- Rock Smash
+- Confuse Ray
+
+AA (Doublade) (F)
+Level: 37
+Ability: No Guard
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Iron Head
+- Shadow Sneak
+- Shadow Claw
+- Aerial Ace
 
 === TRAINER_JENNA ===
 Name: JENNA

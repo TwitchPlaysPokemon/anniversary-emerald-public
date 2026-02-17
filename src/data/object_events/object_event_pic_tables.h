@@ -1482,3 +1482,11 @@ static const struct SpriteFrameImage sPicTable_LucasDP[] = {
 static const struct SpriteFrameImage sPicTable_DawnDP[] = {
     overworld_ascending_frames(gObjectEventPic_DawnDP, 2, 4),
 };
+
+static const struct SpriteFrameImage sPicTable_BrendanORAS[] = {
+    overworld_ascending_frames(gObjectEventPic_BrendanORAS, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_MayORAS[] = {
+    overworld_ascending_frames(gObjectEventPic_MayORAS, 2, 4),
+};
