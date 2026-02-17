@@ -1490,3 +1490,7 @@ static const struct SpriteFrameImage sPicTable_BrendanORAS[] = {
 static const struct SpriteFrameImage sPicTable_MayORAS[] = {
     overworld_ascending_frames(gObjectEventPic_MayORAS, 2, 4),
 };
+
+static const struct SpriteFrameImage sPicTable_Gloria[] = {
+    overworld_ascending_frames(gObjectEventPic_Gloria, 2, 4),
+};

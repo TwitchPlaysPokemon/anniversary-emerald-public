@@ -506,6 +506,9 @@ $(OBJEVENTGFXDIR)/people/hosts/brendan_oras.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/hosts/may_oras.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+$(OBJEVENTGFXDIR)/people/hosts/gloria.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 
 $(OBJEVENTGFXDIR)/pokemon_old/azumarill.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 2
