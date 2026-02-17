@@ -6219,6 +6219,24 @@ Cry_MissingNo::
 	.incbin "sound/direct_sound_samples/cries/missingno.bin"
 .endif @ P_FAMILY_MISSINGNO
 	
+.if P_FAMILY_MADIO == TRUE
+	.align 2
+Cry_Gluemadio::
+	.incbin "sound/direct_sound_samples/cries/gluemadio.bin"
+
+		.align 2
+Cry_Earthmadio::
+	.incbin "sound/direct_sound_samples/cries/earthmadio.bin"
+
+		.align 2
+Cry_Bonemadio::
+	.incbin "sound/direct_sound_samples/cries/bonemadio.bin"
+
+		.align 2
+Cry_Crazymadio::
+	.incbin "sound/direct_sound_samples/cries/crazymadio.bin"
+.endif @ P_FAMILY_MADIO
+	
 .endif @ P_CRIES_ENABLED
 
 	.align 2

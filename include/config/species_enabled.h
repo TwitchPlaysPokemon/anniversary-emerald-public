@@ -612,6 +612,7 @@
 #define P_FAMILY_GRINDON                 P_EXTRA_POKEMON
 #define P_FAMILY_MISSINGNO               P_EXTRA_POKEMON
 #define P_FAMILY_M                       P_EXTRA_POKEMON
+#define P_FAMILY_MADIO                   P_EXTRA_POKEMON
 
 #define P_EXTRA_FORMS                    TRUE
 

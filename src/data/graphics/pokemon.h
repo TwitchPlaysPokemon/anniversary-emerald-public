@@ -27260,6 +27260,71 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 
 #endif //P_FAMILY_KECLEON
 
+#if P_FAMILY_MADIO
+    const u32 gMonFrontPic_Gluemadio[] = INCBIN_U32("graphics/pokemon/gluemadio/anim_front.4bpp.smol");
+    const u16 gMonPalette_Gluemadio[] = INCBIN_U16("graphics/pokemon/gluemadio/normal.gbapal");
+    const u32 gMonBackPic_Gluemadio[] = INCBIN_U32("graphics/pokemon/gluemadio/back.4bpp.smol");
+    const u16 gMonShinyPalette_Gluemadio[] = INCBIN_U16("graphics/pokemon/gluemadio/shiny.gbapal");
+    const u8 gMonIcon_Gluemadio[] = INCBIN_U8("graphics/pokemon/gluemadio/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Gluemadio[] = INCBIN_U8("graphics/pokemon/gluemadio/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Gluemadio[] = INCBIN_COMP("graphics/pokemon/gluemadio/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Gluemadio[] = INCBIN_U16("graphics/pokemon/gluemadio/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Gluemadio[] = INCBIN_U16("graphics/pokemon/gluemadio/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+
+    const u32 gMonFrontPic_Earthmadio[] = INCBIN_U32("graphics/pokemon/earthmadio/anim_front.4bpp.smol");
+    const u16 gMonPalette_Earthmadio[] = INCBIN_U16("graphics/pokemon/earthmadio/normal.gbapal");
+    const u32 gMonBackPic_Earthmadio[] = INCBIN_U32("graphics/pokemon/earthmadio/back.4bpp.smol");
+    const u16 gMonShinyPalette_Earthmadio[] = INCBIN_U16("graphics/pokemon/earthmadio/shiny.gbapal");
+    const u8 gMonIcon_Earthmadio[] = INCBIN_U8("graphics/pokemon/earthmadio/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Earthmadio[] = INCBIN_U8("graphics/pokemon/earthmadio/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Earthmadio[] = INCBIN_COMP("graphics/pokemon/earthmadio/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Earthmadio[] = INCBIN_U16("graphics/pokemon/earthmadio/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Earthmadio[] = INCBIN_U16("graphics/pokemon/earthmadio/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+
+    const u32 gMonFrontPic_Bonemadio[] = INCBIN_U32("graphics/pokemon/bonemadio/anim_front.4bpp.smol");
+    const u16 gMonPalette_Bonemadio[] = INCBIN_U16("graphics/pokemon/bonemadio/normal.gbapal");
+    const u32 gMonBackPic_Bonemadio[] = INCBIN_U32("graphics/pokemon/bonemadio/back.4bpp.smol");
+    const u16 gMonShinyPalette_Bonemadio[] = INCBIN_U16("graphics/pokemon/bonemadio/shiny.gbapal");
+    const u8 gMonIcon_Bonemadio[] = INCBIN_U8("graphics/pokemon/bonemadio/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Bonemadio[] = INCBIN_U8("graphics/pokemon/bonemadio/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Bonemadio[] = INCBIN_COMP("graphics/pokemon/bonemadio/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Bonemadio[] = INCBIN_U16("graphics/pokemon/bonemadio/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Bonemadio[] = INCBIN_U16("graphics/pokemon/bonemadio/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+
+    const u32 gMonFrontPic_Crazymadio[] = INCBIN_U32("graphics/pokemon/crazymadio/anim_front.4bpp.smol");
+    const u16 gMonPalette_Crazymadio[] = INCBIN_U16("graphics/pokemon/crazymadio/normal.gbapal");
+    const u32 gMonBackPic_Crazymadio[] = INCBIN_U32("graphics/pokemon/crazymadio/back.4bpp.smol");
+    const u16 gMonShinyPalette_Crazymadio[] = INCBIN_U16("graphics/pokemon/crazymadio/shiny.gbapal");
+    const u8 gMonIcon_Crazymadio[] = INCBIN_U8("graphics/pokemon/crazymadio/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Crazymadio[] = INCBIN_U8("graphics/pokemon/crazymadio/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Crazymadio[] = INCBIN_COMP("graphics/pokemon/crazymadio/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Crazymadio[] = INCBIN_U16("graphics/pokemon/crazymadio/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Crazymadio[] = INCBIN_U16("graphics/pokemon/crazymadio/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_MADIO
 // Extra Pokémon - End
 
     const u32 gMonFrontPic_Egg[] = INCBIN_U32("graphics/pokemon/egg/anim_front.4bpp.smol");

@@ -1667,7 +1667,7 @@
 
 // Extra - Alt Abilities
 #define SPECIES_SLOWBRO_ALT                             1550
-#define SPECIES_EXEGGUTOR_ALOLA_ALT                    1551
+#define SPECIES_EXEGGUTOR_ALOLA_ALT                     1551
 #define SPECIES_JOLTEON_ALT                             1552
 #define SPECIES_GLACEON_ALT                             1553
 #define SPECIES_MOLTRES_ALT                             1554
@@ -1761,7 +1761,13 @@
 #define SPECIES_KECLEON_BLUE                            1620
 #define SPECIES_KECLEON_PURPLE                          1621
 
-#define SPECIES_EGG                                     (SPECIES_KECLEON_PURPLE + 1)
+// Extra - Snakewood (DX)
+#define SPECIES_GLUEMADIO                               1622
+#define SPECIES_EARTHMADIO                              1623
+#define SPECIES_BONEMADIO                               1624
+#define SPECIES_CRAZYMADIO                              1625
+
+#define SPECIES_EGG                                     (SPECIES_CRAZYMADIO + 1)
 
 #define NUM_SPECIES SPECIES_EGG
 
