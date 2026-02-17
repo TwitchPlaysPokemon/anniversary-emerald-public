@@ -2729,9 +2729,9 @@ MatchCall_Text_Norman3::
 	.string "DAD: I see…\n"
 	.string "You've collected four GYM BADGES…\p"
 	.string "There's no avoiding it now.\n"
-	.string "We will battle like I promised.\p"
+	.string "I promised you a battle.\p"
 	.string "Come anytime.\n"
-	.string "We'll all be waiting for you!$"
+	.string "We'll be waiting for you!$"
 
 MatchCall_Text_Norman4::
 	.string "DAD: {PLAYER}! You'd better go visit\n"
@@ -2764,10 +2764,10 @@ MatchCall_Text_Norman7::
 MatchCall_Text_Norman8::
 	.string "DAD: Hm? {PLAYER}?\n"
 	.string "What good timing!\p"
-	.string "This time, I'm going to challenge\n"
-	.string "you to battle.\p"
-	.string "I'm waiting in the PETALBURG GYM.\n"
-	.string "Accept my challenge anytime!$"
+	.string "Stars wanted to challenge you to\n"
+	.string "battle.\p"
+	.string "We're waiting in the PETALBURG GYM.\n"
+	.string "Accept the challenge anytime!$"
 
 MatchCall_Text_Norman9::
 	.string "DAD: …You amaze me, {PLAYER}.\n"
