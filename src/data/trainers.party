@@ -82,17 +82,73 @@ Music: Male
 Double Battle: No
 
 === TRAINER_SAWYER_1 ===
-Name: SAWYER
-Class: Hiker
-Pic: Hiker
+Name: p♀P
+Class: PkMn Trainer 1
+Pic: Lucas DP
 Gender: Male
 Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-Geodude
-Level: 21
+GOROCHU (Pikachu) (M) @ Amulet Coin
+Level: 31
+Ability: Static
+Ball: Dusk Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thunder Wave
+- Thunderbolt
+- Grass Knot
+- Nasty Plot
+
+MIMAR (Haunter) (M) @ Spooky Plate
+Level: 30
+Ability: Levitate
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 1 Def / 1 SpA / 1 SpD / 0 Spe
+- Hidden Power
+- Confuse Ray
+- Night Shade
+- Curse
+
+ABLOOO (Shellos East) (F)
+Level: 30
+Ability: Sticky Hold
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 1 SpD / 0 Spe
+- Rain Dance
+- Water Pulse
+- Mud Bomb
+- Hidden Power
+
+A  {EMOJI_IRRITATED}{EMOJI_HAPPY}4F44 $ (Murkrow) (F)
+Level: 31
+Ability: Insomnia
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Wing Attack
+- Fly
+- Assurance
+- Taunt
+
+p2WE♀L (Monferno) (M)
+Level: 30
+Ability: Blaze
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Fury Swipes
+- Fire Blast
+- Rock Smash
+- Flame Wheel
+
+ANNA (Girafarig) (F)
+Level: 31
+Ability: Inner Focus
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Stomp
+- Agility
+- Psybeam
+- Baton Pass
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_1 ===
 Name: GRUNT
@@ -6764,21 +6820,73 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Detect
 
 === TRAINER_SHELBY_1 ===
-Name: SHELBY
-Class: Expert
-Pic: Expert F
-Gender: Female
+Name: AAAAAAA
+Class: PkMn Trainer 1
+Pic: Dawn DP
+Gender: Male
 Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-Meditite
-Level: 21
+UH{EMOJI_RIGHT_PAREN} (Prinplup) (M) @ Amulet Coin
+Level: 32
+Ability: Torrent
+Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Bide
+- Blizzard
+- Brine
+- Pluck
 
-Makuhita
-Level: 21
+HHEHEE (Noctowl) (M)
+Level: 30
+Ability: Keen Eye
+Ball: Safari Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Natural Gift
+- Hypnosis
+- Confusion
+- Roost
+
+Queen (Misdreavus) (F) @ Spooky Plate
+Level: 31
+Ability: Levitate
+Ball: Great Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Psybeam
+- Substitute
+- Attract
+- Confuse Ray
+
+NpICHAA (Pachirisu) (M) @ Revive
+Level: 32
+Ability: Pickup
+Ball: Dusk Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Thunder
+- Charm
+- Discharge
+- Grass Knot
+
+AEGIS (Bastiodon) (F) @ Quick Claw
+Level: 31
+Ability: Sturdy
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Iron Defense
+- Toxic
+- Rock Tomb
+- Stealth Rock
+
+LGCHODQII (Lopunny) (F)
+Level: 30
+Ability: Cute Charm
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Rock Smash
+- Jump Kick
+- Return
+- Cut
 
 === TRAINER_SHELBY_2 ===
 Name: SHELBY

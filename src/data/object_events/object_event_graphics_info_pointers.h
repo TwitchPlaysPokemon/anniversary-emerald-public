@@ -280,6 +280,8 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Evan;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ElioUltra;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RedBlue;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Rosa;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LucasDP;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DawnDP;
 
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
@@ -554,6 +556,8 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_ELIO_ULTRA] =               &gObjectEventGraphicsInfo_ElioUltra,
     [OBJ_EVENT_GFX_RED_BLUE] =                 &gObjectEventGraphicsInfo_RedBlue,
     [OBJ_EVENT_GFX_ROSA] =                     &gObjectEventGraphicsInfo_Rosa,
+    [OBJ_EVENT_GFX_LUCAS_DP] =                 &gObjectEventGraphicsInfo_LucasDP,
+    [OBJ_EVENT_GFX_DAWN_DP] =                  &gObjectEventGraphicsInfo_DawnDP,
 };
 
 const struct ObjectEventGraphicsInfo *const gMauvilleOldManGraphicsInfoPointers[] = {
