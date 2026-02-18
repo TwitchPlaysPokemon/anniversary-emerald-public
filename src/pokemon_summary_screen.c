@@ -919,6 +919,18 @@ static const union AnimCmd sSpriteAnim_TypeTri[] = {
     ANIMCMD_FRAME(TYPE_TRI * 8, 0, FALSE, FALSE),
     ANIMCMD_END
 };
+static const union AnimCmd sSpriteAnim_TypeBird[] = {
+    ANIMCMD_FRAME(TYPE_BIRD * 8, 0, FALSE, FALSE),
+    ANIMCMD_END
+};
+static const union AnimCmd sSpriteAnim_TypeGas[] = {
+    ANIMCMD_FRAME(TYPE_GAS * 8, 0, FALSE, FALSE),
+    ANIMCMD_END
+};
+static const union AnimCmd sSpriteAnim_TypeDisease[] = {
+    ANIMCMD_FRAME(TYPE_DISEASE * 8, 0, FALSE, FALSE),
+    ANIMCMD_END
+};
 static const union AnimCmd sSpriteAnim_CategoryCool[] = {
     ANIMCMD_FRAME((CONTEST_CATEGORY_COOL + NUMBER_OF_MON_TYPES) * 8, 0, FALSE, FALSE),
     ANIMCMD_END
@@ -963,6 +975,9 @@ static const union AnimCmd *const sSpriteAnimTable_MoveTypes[NUMBER_OF_MON_TYPES
     [TYPE_STELLAR] = sSpriteAnim_TypeStellar,
     [TYPE_SOUND] = sSpriteAnim_TypeSound,
     [TYPE_TRI] = sSpriteAnim_TypeTri,
+    [TYPE_BIRD] = sSpriteAnim_TypeBird,
+    [TYPE_GAS] = sSpriteAnim_TypeGas,
+    [TYPE_DISEASE] = sSpriteAnim_TypeDisease,
     [NUMBER_OF_MON_TYPES + CONTEST_CATEGORY_COOL] = sSpriteAnim_CategoryCool,
     [NUMBER_OF_MON_TYPES + CONTEST_CATEGORY_BEAUTY] = sSpriteAnim_CategoryBeauty,
     [NUMBER_OF_MON_TYPES + CONTEST_CATEGORY_CUTE] = sSpriteAnim_CategoryCute,
