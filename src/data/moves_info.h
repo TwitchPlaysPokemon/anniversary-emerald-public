@@ -23154,6 +23154,28 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_Paleobreath,
     },
 	
+    [MOVE_GULP_MISSILE] =
+    {
+        .name = COMPOUND_STRING("Gulp Missile"),
+        .description = COMPOUND_STRING(
+            "Gulps prey on one turn,\n"
+            "then spits it the next."),
+        .effect = EFFECT_TWO_TURNS_ATTACK,
+        .power = 120,
+        .type = TYPE_WATER,
+        .accuracy = 100,
+        .pp = 15,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .argument.twoTurnAttack = { .stringId = STRINGID_GULPEDUPAFISH },
+        .contestEffect = CONTEST_EFFECT_JAMS_OTHERS_BUT_MISS_ONE_TURN,
+        .contestCategory = CONTEST_CATEGORY_BEAUTY,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_GulpMissileMove,
+    },
+	
     [MOVE_SUPER_GLITCH] =
     {
         .name = COMPOUND_STRING("Super Glitch"),

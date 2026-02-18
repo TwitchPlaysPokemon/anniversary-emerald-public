@@ -1015,6 +1015,7 @@ extern const u8 gBattleAnimMove_ShadowFlame[];
 extern const u8 gBattleAnimMove_Virugait[];
 extern const u8 gBattleAnimMove_DazzleDust[];
 extern const u8 gBattleAnimMove_Paleobreath[];
+extern const u8 gBattleAnimMove_GulpMissileMove[];
 extern const u8 gBattleAnimMove_SuperGlitch[];
 
 // special animations

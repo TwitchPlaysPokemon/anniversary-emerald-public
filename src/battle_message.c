@@ -875,6 +875,7 @@ const u8 *const gBattleStringsTable[STRINGID_COUNT] =
     [STRINGID_ABILITYSHIELDPROTECTS]                = COMPOUND_STRING("{B_ATK_NAME_WITH_PREFIX}'s Ability is protected by the effects of its {B_LAST_ITEM}!"),
 	//Extra
 	[STRINGID_PKMNMAKESWATERMISS]                  = COMPOUND_STRING("{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY} made {B_CURRENT_MOVE} ineffective!"), //not in gen 5+, ability popup
+	[STRINGID_GULPEDUPAFISH]                       = COMPOUND_STRING("{B_ATK_NAME_WITH_PREFIX} gulped up a fish!"),
 };
 
 const u16 gTrainerUsedItemStringIds[] =
