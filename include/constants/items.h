@@ -1028,10 +1028,12 @@
 #define ITEM_ULTRA_SUS_BALL 858
 #define ITEM_EXTREMINITE 859
 #define ITEM_SAPPHIRE_MEGA 860
-#define ITEM_FLOWER_MAIL 861
-#define ITEM_AUDINITE_DUD 862
+#define ITEM_AUDINITE_DUD 861
+#define ITEM_SILVER_LEAF 862
+#define ITEM_GOLD_LEAF 863
+#define ITEM_FLOWER_MAIL 864
 
-#define ITEMS_COUNT 863
+#define ITEMS_COUNT 865
 #define ITEM_FIELD_ARROW ITEMS_COUNT
 
 // A special item id associated with "Cancel"/"Exit" etc. in a list of items or decorations

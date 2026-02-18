@@ -15160,24 +15160,6 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_Sapphire,
     },
 
-    [ITEM_FLOWER_MAIL] =
-    {
-        .name = ITEM_NAME("Flower Mail"),
-        .pluralName = ITEM_PLURAL_NAME("Flower Mail"),
-        .price = 50,
-        .description = COMPOUND_STRING(
-            "A Flower-print\n"
-            "Mail that sells\n"
-            "at a cheap price."),
-        .pocket = POCKET_ITEMS,
-        .sortType = ITEM_TYPE_SELLABLE,
-        .type = ITEM_USE_BAG_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
-        .flingPower = 10,
-        .iconPic = gItemIcon_FlowerMail,
-        .iconPalette = gItemIconPalette_FlowerMail,
-    },
-
     [ITEM_AUDINITE_DUD] =
     {
         .name = ITEM_NAME("Audinite"),
@@ -15194,6 +15176,60 @@ const struct Item gItemsInfo[] =
         .flingPower = 80,
         .iconPic = gItemIcon_Audinite,
         .iconPalette = gItemIconPalette_Audinite,
+    },
+
+    [ITEM_SILVER_LEAF] =
+    {
+        .name = ITEM_NAME("Silver Leaf"),
+        .pluralName = ITEM_PLURAL_NAME("Silver Leaves"),
+        .price = 500,
+        .description = COMPOUND_STRING(
+            "A mysterious,\n"
+            "silver-colored\n"
+			"leaf."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 20,
+        .iconPic = gItemIcon_SilverLeaf,
+        .iconPalette = gItemIconPalette_SilverLeaf,
+    },
+
+    [ITEM_GOLD_LEAF] =
+    {
+        .name = ITEM_NAME("Gold Leaf"),
+        .pluralName = ITEM_PLURAL_NAME("Gold Leaves"),
+        .price = 1000,
+        .description = COMPOUND_STRING(
+            "A mysterious,\n"
+            "gold-colored\n"
+			"leaf."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 20,
+        .iconPic = gItemIcon_GoldLeaf,
+        .iconPalette = gItemIconPalette_GoldLeaf,
+    },
+
+    [ITEM_FLOWER_MAIL] =
+    {
+        .name = ITEM_NAME("Flower Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Flower Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "A Flower-print\n"
+            "Mail that sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_FlowerMail,
+        .iconPalette = gItemIconPalette_FlowerMail,
     },
 
 };
