@@ -1765,6 +1765,8 @@ extern const u32 gItemIcon_GreatSusBall[];
 extern const u16 gItemIconPalette_GreatSusBall[];
 extern const u32 gItemIcon_UltraSusBall[];
 extern const u16 gItemIconPalette_UltraSusBall[];
+extern const u32 gItemIcon_PinkBow[];
+extern const u16 gItemIconPalette_PinkBow[];
 extern const u32 gItemIcon_Extreminite[];
 extern const u16 gItemIconPalette_Extreminite[];
 extern const u32 gItemIcon_SilverLeaf[];
