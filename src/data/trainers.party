@@ -10267,21 +10267,73 @@ Level: 13
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ERNEST_1 ===
-Name: ERNEST
-Class: Sailor
-Pic: Sailor
+Name: ASH
+Class: PkMn Trainer 1
+Pic: Red
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Wingull
-Level: 33
+BOOBER (Magmar) (M) @ Persim Berry
+Level: 49
+Ability: Vital Spirit
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Fire Punch
+- Hyper Beam
+- Psywave
+- Metronome
 
-Machoke
-Level: 33
+P..{EMOJI_RIGHT_PAREN}XXMMJJ (Weezing) (F) @ Pretty Feather
+Level: 48
+Ability: Stench
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Sludge
+- Double Team
+- Rest
+- Thunderbolt
+
+DVKBDDMNEF (Barraskewda) (M)
+Level: 48
+Ability: Propeller Tail
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Surf
+- Blizzard
+- Agility
+- Super Fang
+
+BB{EMOJI_LEFT_PAREN}?------ (Clefable) (F) @ Leftovers
+Level: 47
+Ability: Unaware
+Ball: Safari Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Tri Attack
+- Ice Beam
+- Psychic
+- Bubblebeam
+
+AL (Golem) (F) @ Persim Berry
+Level: 48
+Ability: Sand Veil
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Earthquake
+- Rock Slide
+- Body Slam
+- Explosion
+
+BCDEFaa (Cramorant) (M)
+Level: 51
+Ability: Gulp Missile 
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Drill Peck
+- Fly
+- Amnesia
+- Hydro Pump
 
 === TRAINER_DWAYNE ===
 Name: DWAYNE
