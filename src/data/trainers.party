@@ -15801,25 +15801,73 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CORY_1 ===
-Name: CORY
-Class: Sailor
-Pic: Sailor
+Name: NEEKO
+Class: PkMn Trainer 1
+Pic: Ethan
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Wingull
-Level: 24
+LUMINARY (Ampharos) (M) @ Magnet
+Level: 38
+Ability: Plus
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thunder Punch
+- Tackle
+- Flash
+- Thunder Wave
 
-Machop
-Level: 24
+YUUGI (Heracross) (F) @ Silk Scarf
+Level: 38
+Ability: Moxie
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Strength
+- Horn Attack
+- Cut
+- Counter
 
-Tentacool
-Level: 24
+ASUS (Sudowoodo) (F) @ Pecha Berry
+Level: 38
+Ability: Rattled
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Rock Slide
+- Mimic
+- Flail
+- Low Kick
+
+SUNNY (Espeon) (M) @ Oran Berry
+Level: 40
+Ability: Rattled
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Psybeam
+- Bite
+- Quick Attack
+- Tackle
+
+JAVELIN (Skarmory) (M) @ Sharp Beak
+Level: 38
+Ability: Weak Armor
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Fly
+- Peck
+- Swift
+- Agility
+
+CROC (Feraligatr) (M) @ Never Melt Ice
+Level: 41
+Ability: Sheer Force
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Surf
+- Slash
+- Bite
+- Ice Punch
 
 === TRAINER_CAROLINA ===
 Name: CAROLINA
