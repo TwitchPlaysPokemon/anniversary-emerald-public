@@ -14553,17 +14553,73 @@ Level: 34
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_KOJI_1 ===
-Name: KOJI
-Class: Black Belt
-Pic: Black Belt
+Name: a;;;/{EMOJI_RIGHT_PAREN}{EMOJI_RIGHT_PAREN}%
+Class: PkMn Trainer 1
+Pic: Lucas DP
 Gender: Male
 Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Machoke
-Level: 34
+¥¥¥¥¥¥¥¥xS (Pikachu) (M) 
+Level: 49
+Ability: Static
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thief
+- Surf
+- Discharge
+- Thunderbolt
+
+112drfic (Manaphy)
+Level: 48
+Ability: Hydration
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Water Pulse
+- Ice Beam
+- Tail Glow
+- Dazzling Gleam
+
+Gardevoir (F)
+Level: 49
+Ability: Trace
+Ball: Heal Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Heal Pulse
+- Dazzling Gleam
+- Thunderbolt
+- Focus Blast
+
+Toxicroak (F)
+Level: 52
+Ability: Dry Skin
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Drain Punch
+- Sludge Bomb
+- Sucker Punch
+- Rock Smash
+
+1 (Drapion) (F)
+Level: 51
+Ability: Battle Armor
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Crunch
+- Bug Bite
+- Venoshock
+- Night Slash
+
+¥¥puuuuyyn $ (Houndoom) (M)
+Level: 50
+Ability: Early Bird
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Fire Blast
+- Flamethrower
+- Payback
+- Snarl
 
 === TRAINER_WAYNE ===
 Name: WAYNE
