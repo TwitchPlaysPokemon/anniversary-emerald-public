@@ -7529,9 +7529,9 @@ Level: 13
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_WALLACE ===
-Name: 44X N Y
+Name: Adam
 Class: Champion
-Pic: Nate
+Pic: Adam
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
@@ -7539,65 +7539,65 @@ Double Battle: No
 AI: Basic Trainer
 Mugshot: Green
 
-aooop $ (Archeops) (M)
+Vivian (Mismagius) (F) @ Leftovers
 Level: 66
-Ability: Defeatist
+Ability: Levitate
 Ball: Ultra Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rock Slide
-- Acrobatics
+- Shadow Ball
+- Energy Ball
+- Power Gem
+- Nasty Plot
+
+Aiihgyox (Glalie) (F) @ Black Glasses
+Level: 66
+Ability: Inner Focus
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Ice Beam
 - Earthquake
 - Crunch
+- Icy Wind
 
-Stu{EMOJI_RIGHT_PAREN} ;?,54 (Volbeat Electric) (M) @ Shell Bell
-Level: 68
-Ability: Prankster
+Kkjiijjpoo (Yanmega) (F) @ Kings Rock
+Level: 66
+Ability: Speed Boost
 Ball: Great Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Bug Buzz
-- Thunderbolt
-- Giga Drain
-- Tail Glow
-
-Sora (Lucario) (M) @ Expert Belt
-Level: 67
-Ability: Justified
-Ball: Poke Ball
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Aura Sphere
-- Flash Cannon
-- Shadow Ball
-- Nasty Plot
-
-Terumi (Serperior Dragon) (M) @ Wise Glasses
-Level: 67
-Ability: Contrary
-Ball: Premier Ball
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Leaf Storm
-- Dragon Pulse
-- Synthesis
-- Reflect
-
-ATISSRZM4 (Vanilluxe Fairy) (M) @ Leftovers
-Level: 66
-Ability: Snow Warning
-Ball: Poke Ball
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Blizzard
-- Dazzling Gleam
-- Flash Cannon
-- Light Screen
-
-Sigilyph (M) @ Life Orb
-Level: 66
-Ability: Magic Guard
-Ball: Dream Ball
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Psychic
 - Air Slash
-- Mystical Fire
-- Calm Mind
+- Surf
+- Psychic
+
+Saa{MN}{MN}r (Torkoal Gas) (F) @ Leftovers
+Level: 66
+Ability: White Smoke
+Ball: Great Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flamethrower
+- Mustard Gas
+- Earthquake
+- Fire Spin
+
+Afqmk{EMOJI_LEFT_PAREN}ktts (Libabeel) (F) @ Metal Coat
+Level: 66
+Ability: White Smoke
+Ball: Ultra Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Iron Head
+- Poison Jab
+- Earthquake
+- Bass Tremor
+
+Eyw  zzggi (Gliscor) (F) @ Soft Sand
+Level: 66
+Ability: Hyper Cutter
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Fly
+- Poison Jab
+- Swords Dance
 
 === TRAINER_ANDREW ===
 Name: ANDREW
