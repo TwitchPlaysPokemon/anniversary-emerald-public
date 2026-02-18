@@ -2612,6 +2612,18 @@ static const u16 sTapuLeleFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_TAPU_LELE
 
+// Extra forms - Prism
+
+#if P_FAMILY_TORKOAL
+static const u16 sTorkoalFormSpeciesIdTable[] = {
+    SPECIES_TORKOAL,
+#if P_EXTRA_FORMS
+    SPECIES_TORKOAL_GAS,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_TORKOAL
+
 // Extra forms - XG
 
 #if P_FAMILY_EEVEE
