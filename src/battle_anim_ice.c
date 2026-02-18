@@ -384,6 +384,17 @@ const struct SpriteTemplate gPoisonGasCloudSpriteTemplate =
     .callback = InitPoisonGasCloudAnim,
 };
 
+const struct SpriteTemplate gMustardGasCloudSpriteTemplate =
+{
+    .tileTag = ANIM_TAG_PURPLE_GAS_CLOUD,
+    .paletteTag = ANIM_TAG_REALLY_BIG_ROCK,
+    .oam = &gOamData_AffineOff_ObjBlend_32x16,
+    .anims = sAnims_Cloud,
+    .images = NULL,
+    .affineAnims = gDummySpriteAffineAnimTable,
+    .callback = InitPoisonGasCloudAnim,
+};
+
 static const struct HailStruct sHailCoordData[] =
 {
     {.x = 100, .y = 120, .bPosition = B_POSITION_PLAYER_LEFT,    .type = HAILSTRUCTTYPE_FIXED_POSITION},

@@ -22822,6 +22822,56 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboMoves = {0},
         .battleAnimScript = gBattleAnimMove_PowerBallad,
     },
+
+    [MOVE_BASS_TREMOR] =
+    {
+        .name = COMPOUND_STRING("Bass Tremor"),
+        .description = COMPOUND_STRING(
+            "A powerful sound-based\n"
+            "attack."),
+        .effect = EFFECT_HIT,
+        .power = 100,
+        .type = TYPE_SOUND,
+        .accuracy = 100,
+        .pp = 10,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .soundMove = TRUE,
+        .damagesUnderground = TRUE,
+        .ignoresSubstitute = B_UPDATED_MOVE_FLAGS >= GEN_6,
+        .contestEffect = CONTEST_EFFECT_BADLY_STARTLE_PREV_MONS,
+        .contestCategory = CONTEST_CATEGORY_COOL,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_BassTremor,
+    },
+
+    [MOVE_MUSTARD_GAS] =
+    {
+        .name = COMPOUND_STRING("Mustard Gas"),
+        .description = COMPOUND_STRING(
+            "Hits the foe with a toxic\n"
+            "gas that may burn."),
+        .effect = EFFECT_HIT,
+        .power = 90,
+        .type = TYPE_GAS,
+        .accuracy = 100,
+        .pp = 10,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_BURN,
+            .chance = 30
+        }),
+        .ignoresSubstitute = B_UPDATED_MOVE_FLAGS >= GEN_6,
+        .contestEffect = CONTEST_EFFECT_WORSEN_CONDITION_OF_PREV_MONS,
+        .contestCategory = CONTEST_CATEGORY_TOUGH,
+        .contestComboStarterId = COMBO_STARTER_POISON_GAS,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_MustardGas,
+    },
 	
     [MOVE_TRI_ATTACK_TRI] =
     {
@@ -22874,7 +22924,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboMoves = {COMBO_STARTER_POUND},
         .battleAnimScript = gBattleAnimMove_DoubleSlap,
     },
-
+	
     [MOVE_FLAME_OF_RAGE] =
     {
         .name = COMPOUND_STRING("Flame of Rage"),

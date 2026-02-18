@@ -2457,6 +2457,12 @@ gCryTable::
 .if P_FAMILY_MISSINGNO == TRUE
 	cry Cry_MissingNo
 .endif @ P_FAMILY_MISSINGNO
+.if P_FAMILY_MADIO == TRUE
+	cry Cry_Gluemadio
+	cry Cry_Earthmadio
+	cry Cry_Bonemadio
+	cry Cry_Crazymadio
+.endif @ P_FAMILY_MADIO
 
 .endif @ P_CRIES_ENABLED
 
@@ -4919,5 +4925,11 @@ gCryTable_Reverse::
 .if P_FAMILY_MISSINGNO == TRUE
 	cry_reverse Cry_MissingNo
 .endif @ P_FAMILY_MISSINGNO
+.if P_FAMILY_MADIO == TRUE
+	cry_reverse Cry_Gluemadio
+	cry_reverse Cry_Earthmadio
+	cry_reverse Cry_Bonemadio
+	cry_reverse Cry_Crazymadio
+.endif @ P_FAMILY_MADIO
 
 .endif @ P_CRIES_ENABLED

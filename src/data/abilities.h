@@ -2412,6 +2412,13 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 	
 	// Extra
 	
+    [ABILITY_NALJO_FURY] =
+    {
+        .name = _("Naljo Fury"),
+        .description = COMPOUND_STRING("Boosts Power in Naljo."), // Does nothing
+        .aiRating = 3,
+    },
+	
     [ABILITY_EARTH_RISE] =
     {
         .name = _("Earth Rise"),
