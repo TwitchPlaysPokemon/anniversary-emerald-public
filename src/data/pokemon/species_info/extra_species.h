@@ -155,6 +155,78 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_TORKOAL
 
+#if P_FAMILY_LIBABEEL
+    [SPECIES_LIBABEEL] =
+    {
+        .baseHP        = 125,
+        .baseAttack    = 100,
+        .baseDefense   = 125,
+        .baseSpeed     = 100,
+        .baseSpAttack  = 100,
+        .baseSpDefense = 100,
+        .types = MON_TYPES(TYPE_STEEL, TYPE_POISON),
+        .catchRate = 3,
+        .expYield = 215,
+        .evYield_Defense = 3,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 120,
+        .friendship = 0,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_NALJO_FURY, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GRAY,
+        .speciesName = _("Libabeel"),
+        .cryId = CRY_NINETALES, // Placeholder
+        .natDexNum = NATIONAL_DEX_LIBABEEL,
+        .categoryName = _("Needle"),
+        .height = 16,
+        .weight = 1240,
+        .description = COMPOUND_STRING(
+            "This fierce and powerful beast is one of\n"
+            "the guardians of Naljo. Its blood is a\n"
+            "deadly poison to all other living beings."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 365,
+        .trainerOffset = 7,
+        .frontPic = gMonFrontPic_Libabeel,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 50),
+        ),
+        .frontAnimId = ANIM_V_SHAKE,
+        .backPic = gMonBackPic_Libabeel,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 5,
+        .backAnimId = BACK_ANIM_GROW_STUTTER,
+        .palette = gMonPalette_Libabeel,
+        .shinyPalette = gMonShinyPalette_Libabeel,
+        .iconSprite = gMonIcon_Libabeel,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(2, 11, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Libabeel)
+        /*OVERWORLD(
+            sPicTable_Solgaleo,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Solgaleo,
+            gShinyOverworldPalette_Solgaleo
+        )*/
+        .isLegendary = TRUE,
+        .isFrontierBanned = TRUE,
+        .perfectIVCount = LEGENDARY_PERFECT_IV_COUNT,
+        .levelUpLearnset = sLibabeelLevelUpLearnset,
+        .teachableLearnset = sLibabeelTeachableLearnset,
+    },
+#endif //P_FAMILY_LIBABEEL
 
 // XG
 

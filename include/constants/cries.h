@@ -2430,6 +2430,10 @@ enum PokemonCry
 
 // Extra
 
+#if P_FAMILY_LIBABEEL
+    CRY_LIBABEEL,
+#endif //P_FAMILY_LIBABEEL
+
 #if P_FAMILY_PIKACHU
     CRY_MACHU,
 #endif //P_FAMILY_PIKACHU
