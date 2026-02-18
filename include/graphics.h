@@ -723,6 +723,12 @@ extern const u16 gItemIconPalette_RetroMail[];
 // Extra mail
 extern const u32 gItemIcon_FlowerMail[];
 extern const u16 gItemIconPalette_FlowerMail[];
+extern const u32 gItemIcon_AirMail[];
+extern const u16 gItemIconPalette_AirMail[];
+extern const u32 gItemIcon_BloomMail[];
+extern const u16 gItemIconPalette_BloomMail[];
+extern const u32 gItemIcon_HeartMail[];
+extern const u16 gItemIconPalette_HeartMail[];
 // Evolution Items
 extern const u32 gItemIcon_FireStone[];
 extern const u16 gItemIconPalette_FireStone[];

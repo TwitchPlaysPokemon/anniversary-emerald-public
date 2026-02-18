@@ -1033,8 +1033,11 @@
 #define ITEM_SILVER_LEAF 863
 #define ITEM_GOLD_LEAF 864
 #define ITEM_FLOWER_MAIL 865
+#define ITEM_AIR_MAIL 866
+#define ITEM_BLOOM_MAIL 867
+#define ITEM_HEART_MAIL 868
 
-#define ITEMS_COUNT 866
+#define ITEMS_COUNT 869
 #define ITEM_FIELD_ARROW ITEMS_COUNT
 
 // A special item id associated with "Cancel"/"Exit" etc. in a list of items or decorations

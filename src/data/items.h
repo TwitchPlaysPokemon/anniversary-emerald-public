@@ -15253,6 +15253,60 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_FlowerMail,
     },
 
+    [ITEM_AIR_MAIL] =
+    {
+        .name = ITEM_NAME("Air Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Air Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "A colorful-print\n"
+            "Mail that sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_AirMail,
+        .iconPalette = gItemIconPalette_AirMail,
+    },
+
+    [ITEM_BLOOM_MAIL] =
+    {
+        .name = ITEM_NAME("Bloom Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Bloom Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "A floral-pattern\n"
+            "Mail that sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_BloomMail,
+        .iconPalette = gItemIconPalette_BloomMail,
+    },
+
+    [ITEM_HEART_MAIL] =
+    {
+        .name = ITEM_NAME("Heart Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Heart Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "A heart-pattern\n"
+            "Mail that sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_HeartMail,
+        .iconPalette = gItemIconPalette_HeartMail,
+    },
+
 };
 
 

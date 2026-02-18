@@ -2129,3 +2129,12 @@ const u16 gItemIconPalette_GoldLeaf[] = INCBIN_U16("graphics/items/icon_palettes
 const u32 gItemIcon_FlowerMail[] = INCBIN_U32("graphics/items/icons/flower_mail.4bpp.smol");
 const u16 gItemIconPalette_FlowerMail[] = INCBIN_U16("graphics/items/icon_palettes/flower_mail.gbapal");
 
+const u32 gItemIcon_AirMail[] = INCBIN_U32("graphics/items/icons/air_mail.4bpp.smol");
+const u16 gItemIconPalette_AirMail[] = INCBIN_U16("graphics/items/icon_palettes/air_mail.gbapal");
+
+const u32 gItemIcon_BloomMail[] = INCBIN_U32("graphics/items/icons/bloom_mail.4bpp.smol");
+const u16 gItemIconPalette_BloomMail[] = INCBIN_U16("graphics/items/icon_palettes/bloom_mail.gbapal");
+
+const u32 gItemIcon_HeartMail[] = INCBIN_U32("graphics/items/icons/heart_mail.4bpp.smol");
+const u16 gItemIconPalette_HeartMail[] = INCBIN_U16("graphics/items/icon_palettes/heart_mail.gbapal");
+
