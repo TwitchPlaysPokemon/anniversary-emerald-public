@@ -36297,7 +36297,11 @@ static const u16 sMissingNoTeachableLearnset[] = {
     MOVE_TOXIC,
     MOVE_UNAVAILABLE,
 };
-	
+
+static const u16 sMissingNoBronzeTeachableLearnset[] = {
+    MOVE_RAIN_DANCE,
+    MOVE_UNAVAILABLE,
+};
 
 static const u16 sMissingNoRocketTeachableLearnset[] = {
     MOVE_AERIAL_ACE,

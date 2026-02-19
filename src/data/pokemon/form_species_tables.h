@@ -2617,6 +2617,7 @@ static const u16 sTapuLeleFormSpeciesIdTable[] = {
 #if P_FAMILY_MISSINGNO
 static const u16 sMissingNoFormSpeciesIdTable[] = {
     SPECIES_MISSINGNO,
+    SPECIES_MISSINGNO_BRONZE,
     SPECIES_MISSINGNO_ROCKET,
     FORM_SPECIES_END,
 };

@@ -306,6 +306,85 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_LIBABEEL
 
+// Bronze
+
+#if P_FAMILY_MISSINGNO
+    [SPECIES_MISSINGNO_BRONZE] =
+    {
+        .baseHP        = 106,
+        .baseAttack    = 90,
+        .baseDefense   = 154,
+        .baseSpeed     = 90,
+        .baseSpAttack  = 110,
+        .baseSpDefense = 130,
+        .types = MON_TYPES(TYPE_WATER, TYPE_FLYING),
+        .catchRate = 45,
+        .expYield = 255,
+        .evYield_Attack = 0,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 120,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_EARLY_BIRD, ABILITY_SCRAPPY, ABILITY_INNER_FOCUS },
+        .bodyColor = BODY_COLOR_GRAY,
+        .speciesName = _("MissingNo."),
+        .cryId = CRY_NIDORAN_F,
+        .natDexNum = NATIONAL_DEX_MISSINGNO,
+        .categoryName = _("Glitch"),
+        .height = 33,
+        .weight = 15908,
+        .description = COMPOUND_STRING(
+			"Once the lag gets off Sanic,\n"
+			"you gotta go fast."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_MissingNo,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 3,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 20),
+        ),
+        .enemyMonElevation = 6,
+        .frontAnimId = ANIM_H_VIBRATE,
+        .backPic = gMonBackPic_MissingNo,
+        .backPicSize = MON_COORDS_SIZE(64, 56),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_H_VIBRATE,
+        .palette = gMonPalette_MissingNo,
+        .shinyPalette = gMonShinyPalette_MissingNo,
+        .iconSprite = gMonIcon_MissingNo,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 17, SHADOW_SIZE_S)
+        FOOTPRINT(MissingNo)
+        /*OVERWORLD(
+            sPicTable_Kabutops,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Kabutops,
+            gShinyOverworldPalette_Kabutops
+        )*/
+        .levelUpLearnset = sMissingNoBronzeLevelUpLearnset,
+        .teachableLearnset = sMissingNoBronzeTeachableLearnset, // Missing TM/HM
+		.formSpeciesIdTable = sMissingNoFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_MISSINGNO
+
 // XG
 
 #if P_FAMILY_EEVEE

@@ -10,7 +10,7 @@
         "Move": "MOVE_WATER_GUN"
       },
       {
-        "Level": "4",
+        "Level": "1",
         "Move": "MOVE_SKY_ATTACK"
       }
     ],
@@ -182,6 +182,54 @@
       "MOVE_TOXIC",
       "MOVE_TRI_ATTACK_TRI",
       "MOVE_ZAP_CANNON"
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	  ]
+  },
+  "MISSING_NO_BRONZE": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_GUST"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_CLAMP"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_WATER_GUN"
+      },
+      {
+        "Level": "5",
+        "Move": "MOVE_BUBBLE_BEAM"
+      },
+      {
+        "Level": "15",
+        "Move": "MOVE_WHIRLWIND"
+      },
+      {
+        "Level": "25",
+        "Move": "MOVE_MIRROR_MOVE"
+      },
+      {
+        "Level": "35",
+        "Move": "MOVE_HYDRO_PUMP"
+      },
+      {
+        "Level": "45",
+        "Move": "MOVE_RAIN_DANCE"
+      },
+      {
+        "Level": "55",
+        "Move": "MOVE_SKY_ATTACK"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
     ],
     "TutorMoves": [
 	],
