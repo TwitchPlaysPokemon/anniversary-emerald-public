@@ -15124,6 +15124,27 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_UltraSusBall,
     },
 	
+    [ITEM_PINK_BOW] =
+    {
+        .name = ITEM_NAME("Pink Bow"),
+        .pluralName = ITEM_PLURAL_NAME("Pink Bows"),
+        .price = 50,
+        .holdEffect = HOLD_EFFECT_TYPE_POWER,
+        .holdEffectParam = 10,
+        .description = COMPOUND_STRING(
+            "A hold item that\n"
+            "raises the power of\n"
+            "Normal-type moves."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .secondaryId = TYPE_NORMAL,
+        .flingPower = 10,
+        .iconPic = gItemIcon_PinkBow,
+        .iconPalette = gItemIconPalette_PinkBow,
+    },
+	
     [ITEM_EXTREMINITE] =
     {
         .name = ITEM_NAME("Extreminite"),
@@ -15160,6 +15181,60 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_Sapphire,
     },
 
+    [ITEM_AUDINITE_DUD] =
+    {
+        .name = ITEM_NAME("Audinite"),
+        .price = 1000,
+        //.holdEffect = HOLD_EFFECT_MEGA_STONE,
+        .description = COMPOUND_STRING(
+            "This stone enables\n"
+            "Audino to Mega\n"
+            "Evolve in battle(?)"),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 80,
+        .iconPic = gItemIcon_Audinite,
+        .iconPalette = gItemIconPalette_Audinite,
+    },
+
+    [ITEM_SILVER_LEAF] =
+    {
+        .name = ITEM_NAME("Silver Leaf"),
+        .pluralName = ITEM_PLURAL_NAME("Silver Leaves"),
+        .price = 500,
+        .description = COMPOUND_STRING(
+            "A mysterious,\n"
+            "silver-colored\n"
+			"leaf."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 20,
+        .iconPic = gItemIcon_SilverLeaf,
+        .iconPalette = gItemIconPalette_SilverLeaf,
+    },
+
+    [ITEM_GOLD_LEAF] =
+    {
+        .name = ITEM_NAME("Gold Leaf"),
+        .pluralName = ITEM_PLURAL_NAME("Gold Leaves"),
+        .price = 1000,
+        .description = COMPOUND_STRING(
+            "A mysterious,\n"
+            "gold-colored\n"
+			"leaf."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 20,
+        .iconPic = gItemIcon_GoldLeaf,
+        .iconPalette = gItemIconPalette_GoldLeaf,
+    },
+
     [ITEM_FLOWER_MAIL] =
     {
         .name = ITEM_NAME("Flower Mail"),
@@ -15178,22 +15253,58 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_FlowerMail,
     },
 
-    [ITEM_AUDINITE_DUD] =
+    [ITEM_AIR_MAIL] =
     {
-        .name = ITEM_NAME("Audinite"),
-        .price = 1000,
-        //.holdEffect = HOLD_EFFECT_MEGA_STONE,
+        .name = ITEM_NAME("Air Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Air Mail"),
+        .price = 50,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Audino to Mega\n"
-            "Evolve in battle(?)"),
+            "A colorful-print\n"
+            "Mail that sells\n"
+            "at a cheap price."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
-        .flingPower = 80,
-        .iconPic = gItemIcon_Audinite,
-        .iconPalette = gItemIconPalette_Audinite,
+        .flingPower = 10,
+        .iconPic = gItemIcon_AirMail,
+        .iconPalette = gItemIconPalette_AirMail,
+    },
+
+    [ITEM_BLOOM_MAIL] =
+    {
+        .name = ITEM_NAME("Bloom Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Bloom Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "A floral-pattern\n"
+            "Mail that sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_BloomMail,
+        .iconPalette = gItemIconPalette_BloomMail,
+    },
+
+    [ITEM_HEART_MAIL] =
+    {
+        .name = ITEM_NAME("Heart Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Heart Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "A heart-pattern\n"
+            "Mail that sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_HeartMail,
+        .iconPalette = gItemIconPalette_HeartMail,
     },
 
 };

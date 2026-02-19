@@ -2114,8 +2114,27 @@ const u16 gItemIconPalette_GreatSusBall[] = INCBIN_U16("graphics/items/icon_pale
 const u32 gItemIcon_UltraSusBall[] = INCBIN_U32("graphics/items/icons/ultra_sus_ball.4bpp.smol");
 const u16 gItemIconPalette_UltraSusBall[] = INCBIN_U16("graphics/items/icon_palettes/ultra_sus_ball.gbapal");
 
+const u32 gItemIcon_PinkBow[] = INCBIN_U32("graphics/items/icons/pink_bow.4bpp.smol");
+const u16 gItemIconPalette_PinkBow[] = INCBIN_U16("graphics/items/icon_palettes/pink_bow.gbapal");
+
 const u32 gItemIcon_Extreminite[] = INCBIN_U32("graphics/items/icons/extreminite.4bpp.smol");
 const u16 gItemIconPalette_Extreminite[] = INCBIN_U16("graphics/items/icon_palettes/extreminite.gbapal");
 
+const u32 gItemIcon_SilverLeaf[] = INCBIN_U32("graphics/items/icons/silver_leaf.4bpp.smol");
+const u16 gItemIconPalette_SilverLeaf[] = INCBIN_U16("graphics/items/icon_palettes/silver_leaf.gbapal");
+
+const u32 gItemIcon_GoldLeaf[] = INCBIN_U32("graphics/items/icons/gold_leaf.4bpp.smol");
+const u16 gItemIconPalette_GoldLeaf[] = INCBIN_U16("graphics/items/icon_palettes/gold_leaf.gbapal");
+
 const u32 gItemIcon_FlowerMail[] = INCBIN_U32("graphics/items/icons/flower_mail.4bpp.smol");
 const u16 gItemIconPalette_FlowerMail[] = INCBIN_U16("graphics/items/icon_palettes/flower_mail.gbapal");
+
+const u32 gItemIcon_AirMail[] = INCBIN_U32("graphics/items/icons/air_mail.4bpp.smol");
+const u16 gItemIconPalette_AirMail[] = INCBIN_U16("graphics/items/icon_palettes/air_mail.gbapal");
+
+const u32 gItemIcon_BloomMail[] = INCBIN_U32("graphics/items/icons/bloom_mail.4bpp.smol");
+const u16 gItemIconPalette_BloomMail[] = INCBIN_U16("graphics/items/icon_palettes/bloom_mail.gbapal");
+
+const u32 gItemIcon_HeartMail[] = INCBIN_U32("graphics/items/icons/heart_mail.4bpp.smol");
+const u16 gItemIconPalette_HeartMail[] = INCBIN_U16("graphics/items/icon_palettes/heart_mail.gbapal");
+

@@ -8863,3 +8863,21 @@ BattleScript_NaturePowerAttackstring::
 	printstring STRINGID_NATUREPOWERTURNEDINTO
 	waitmessage B_WAIT_TIME_LONG
 	return
+
+BattleScript_EffectLavaPool::
+	attackcanceler
+	setlavapool BattleScript_ButItFailed
+	attackanimation
+	waitanimation
+	printstring STRINGID_LAVAPOOLEDAROUND
+	waitmessage B_WAIT_TIME_LONG
+	goto BattleScript_MoveEnd
+
+BattleScript_LavaPoolBurned::
+	printstring STRINGID_LAVAPOOLBURNED
+	waitmessage B_WAIT_TIME_LONG
+	statusanimation BS_SCRIPTING
+	updatestatusicon BS_SCRIPTING
+	waitstate
+	return
+	

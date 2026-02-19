@@ -2425,6 +2425,10 @@ gCryTable::
 	cry Cry_Pecharunt
 .endif @ P_FAMILY_PECHARUNT
 
+.if P_FAMILY_LIBABEEL == TRUE
+	cry Cry_Libabeel
+.endif @ P_FAMILY_LIBABEEL
+
 .if P_FAMILY_PIKACHU == TRUE
 	cry Cry_Machu
 .endif @ P_FAMILY_PIKACHU
@@ -2456,7 +2460,14 @@ gCryTable::
 .endif @ P_FAMILY_SEVIPER
 .if P_FAMILY_MISSINGNO == TRUE
 	cry Cry_MissingNo
+	cry Cry_MissingNoRocket
 .endif @ P_FAMILY_MISSINGNO
+.if P_EXTRA_FORMS == TRUE
+	cry Cry_Amogus
+	cry Cry_Amogos
+	cry Cry_Amogusmathias
+	cry Cry_Amogusatma
+.endif @ P_EXTRA_FORMS
 .if P_FAMILY_MADIO == TRUE
 	cry Cry_Gluemadio
 	cry Cry_Earthmadio
@@ -4893,6 +4904,10 @@ gCryTable_Reverse::
 	cry_reverse Cry_Pecharunt
 .endif @ P_FAMILY_PECHARUNT
 
+.if P_FAMILY_LIBABEEL == TRUE
+	cry_reverse Cry_Libabeel
+.endif @ P_FAMILY_LIBABEEL
+
 .if P_FAMILY_PIKACHU == TRUE
 	cry_reverse Cry_Machu
 .endif @ P_FAMILY_PIKACHU
@@ -4924,7 +4939,14 @@ gCryTable_Reverse::
 .endif @ P_FAMILY_SEVIPER
 .if P_FAMILY_MISSINGNO == TRUE
 	cry_reverse Cry_MissingNo
+	cry_reverse Cry_MissingNoRocket
 .endif @ P_FAMILY_MISSINGNO
+.if P_EXTRA_FORMS == TRUE
+	cry_reverse Cry_Amogus
+	cry_reverse Cry_Amogos
+	cry_reverse Cry_Amogusmathias
+	cry_reverse Cry_Amogusatma
+.endif @ P_EXTRA_FORMS
 .if P_FAMILY_MADIO == TRUE
 	cry_reverse Cry_Gluemadio
 	cry_reverse Cry_Earthmadio

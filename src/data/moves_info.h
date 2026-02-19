@@ -22873,6 +22873,33 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_MustardGas,
     },
 	
+    [MOVE_LAVA_POOL] =
+    {
+        .name = COMPOUND_STRING("Lava Pool"),
+        .description = COMPOUND_STRING(
+            "Opens up a lava pool that\n"
+            "burns foes switching in."),
+        .effect = EFFECT_LAVA_POOL,
+        .power = 0,
+        .type = TYPE_FIRE,
+        .accuracy = 80,
+        .pp = 15,
+        .target = MOVE_TARGET_OPPONENTS_FIELD,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_STATUS,
+        .zMove = { .effect = Z_EFFECT_DEF_UP_1 },
+        .ignoresProtect = TRUE,
+        .mirrorMoveBanned = TRUE,
+        .magicCoatAffected = B_UPDATED_MOVE_FLAGS >= GEN_5,
+        .forcePressure = TRUE,
+        .skyBattleBanned = TRUE,
+        .contestEffect = CONTEST_EFFECT_MAKE_FOLLOWING_MONS_NERVOUS,
+        .contestCategory = CONTEST_CATEGORY_BEAUTY,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_LavaPool,
+    },
+	
     [MOVE_TRI_ATTACK_TRI] =
     {
         .name = COMPOUND_STRING("Tri Attack"),
@@ -23152,6 +23179,28 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboStarterId = 0,
         .contestComboMoves = {0},
         .battleAnimScript = gBattleAnimMove_Paleobreath,
+    },
+	
+    [MOVE_GULP_MISSILE] =
+    {
+        .name = COMPOUND_STRING("Gulp Missile"),
+        .description = COMPOUND_STRING(
+            "Gulps prey on one turn,\n"
+            "then spits it the next."),
+        .effect = EFFECT_TWO_TURNS_ATTACK,
+        .power = 120,
+        .type = TYPE_WATER,
+        .accuracy = 100,
+        .pp = 15,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .argument.twoTurnAttack = { .stringId = STRINGID_GULPEDUPAFISH },
+        .contestEffect = CONTEST_EFFECT_JAMS_OTHERS_BUT_MISS_ONE_TURN,
+        .contestCategory = CONTEST_CATEGORY_BEAUTY,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_GulpMissileMove,
     },
 	
     [MOVE_SUPER_GLITCH] =

@@ -38120,6 +38120,30 @@ gBattleAnimMove_MustardGas::
 	clearmonbg ANIM_DEF_PARTNER
 	delay 0
 	end
+	
+gBattleAnimMove_LavaPool::
+	loadspritegfx ANIM_TAG_WHITE_SHADOW
+	loadspritegfx ANIM_TAG_SMALL_EMBER
+	playsewithpan SE_M_FLAMETHROWER, SOUND_PAN_ATTACKER
+	waitbgfadein
+	createvisualtask AnimTask_DestinyBondWhiteShadow, 5, 0, 48
+	playsewithpan SE_M_CONFUSE_RAY, SOUND_PAN_ATTACKER
+	waitforvisualfinish
+	panse SE_M_FLAMETHROWER, SOUND_PAN_ATTACKER, SOUND_PAN_TARGET, +2, 0
+	createsprite gFirePledgeSpriteTemplate, ANIM_TARGET, 3, -24, 10, -40, 2
+	delay 4
+	panse SE_M_FLAMETHROWER, SOUND_PAN_ATTACKER, SOUND_PAN_TARGET, +2, 0
+	createsprite gFirePledgeSpriteTemplate, ANIM_TARGET, 3,   0, 10, -40, 2
+	delay 4
+	panse SE_M_FLAMETHROWER, SOUND_PAN_ATTACKER, SOUND_PAN_TARGET, +2, 0
+	createsprite gFirePledgeSpriteTemplate, ANIM_TARGET, 3, 24,  10, -40, 2
+	delay 4
+	waitforvisualfinish
+	blendoff
+	end
+
+	
+	end
 
 gBattleAnimMove_FlameOfRage::
 	loadspritegfx ANIM_TAG_SMALL_EMBER
@@ -38253,6 +38277,37 @@ PaleobreathSwirlingRocks:
 	createsprite gSwirlingRocksSpriteTemplate, ANIM_TARGET, 40, 0, -5, 0, -5, 72, 1
 	return
 
+gBattleAnimMove_GulpMissileMove::
+	choosetwoturnanim GulpMissileSetUp, GulpMissileAttack
+GulpMissileEnd:
+	end
+GulpMissileSetUp:
+	call SkullBashSetUpHeadDown
+	call SkullBashSetUpHeadDown
+	waitforvisualfinish
+	goto SkullBashEnd
+GulpMissileSetUpHeadDown:
+	createsprite gSlideMonToOffsetAndBackSpriteTemplate, ANIM_ATTACKER, 2, ANIM_ATTACKER, -24, 0, 0, 10, 0
+	playsewithpan SE_M_WATERFALL, SOUND_PAN_ATTACKER
+	waitforvisualfinish
+	createvisualtask AnimTask_RotateMonSpriteToSide, 2, 16, 96, ANIM_ATTACKER, 2
+	waitforvisualfinish
+	return
+GulpMissileAttack:
+	loadspritegfx ANIM_TAG_IMPACT
+	loadspritegfx ANIM_TAG_TATSUGIRI_CURLY
+	monbg ANIM_DEF_PARTNER
+	splitbgprio ANIM_TARGET
+	setalpha 12, 8
+	createsprite gTatsugiriMissileSpriteTemplate, ANIM_TARGET, 2, 20, 0, 0, 0, 35, -25
+	playsewithpan SE_M_HYDRO_PUMP, -64
+	waitforvisualfinish
+	createsprite gBasicHitSplatSpriteTemplate, ANIM_ATTACKER, 2, 0, 0, ANIM_TARGET, 2
+	createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 3, 0, 6, 1
+	playsewithpan SE_M_WATERFALL, +63
+	clearmonbg ANIM_DEF_PARTNER
+	blendoff
+	goto GulpMissileEnd
 
 gBattleAnimMove_SuperGlitch::
 	createvisualtask SoundTask_PlaySE2WithPanning, 5, SE_M_COSMIC_POWER, 0

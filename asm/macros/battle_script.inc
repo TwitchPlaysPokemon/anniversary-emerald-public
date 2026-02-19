@@ -1297,8 +1297,9 @@
 	.byte 0xf3
 	.endm
 
-	.macro unused_0xf4
+	.macro setlavapool failInstr:req
 	.byte 0xf4
+	.4byte \failInstr
 	.endm
 
 	.macro removeattackerstatus1

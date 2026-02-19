@@ -723,6 +723,12 @@ extern const u16 gItemIconPalette_RetroMail[];
 // Extra mail
 extern const u32 gItemIcon_FlowerMail[];
 extern const u16 gItemIconPalette_FlowerMail[];
+extern const u32 gItemIcon_AirMail[];
+extern const u16 gItemIconPalette_AirMail[];
+extern const u32 gItemIcon_BloomMail[];
+extern const u16 gItemIconPalette_BloomMail[];
+extern const u32 gItemIcon_HeartMail[];
+extern const u16 gItemIconPalette_HeartMail[];
 // Evolution Items
 extern const u32 gItemIcon_FireStone[];
 extern const u16 gItemIconPalette_FireStone[];
@@ -1765,8 +1771,14 @@ extern const u32 gItemIcon_GreatSusBall[];
 extern const u16 gItemIconPalette_GreatSusBall[];
 extern const u32 gItemIcon_UltraSusBall[];
 extern const u16 gItemIconPalette_UltraSusBall[];
+extern const u32 gItemIcon_PinkBow[];
+extern const u16 gItemIconPalette_PinkBow[];
 extern const u32 gItemIcon_Extreminite[];
 extern const u16 gItemIconPalette_Extreminite[];
+extern const u32 gItemIcon_SilverLeaf[];
+extern const u16 gItemIconPalette_SilverLeaf[];
+extern const u32 gItemIcon_GoldLeaf[];
+extern const u16 gItemIconPalette_GoldLeaf[];
 
 //menu graphics
 extern const u16 gMenuInfoElements1_Pal[16];
