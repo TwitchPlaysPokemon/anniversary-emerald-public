@@ -2237,4 +2237,10 @@ const struct BattleMoveEffect gBattleMoveEffects[NUM_BATTLE_MOVE_EFFECTS] =
         .battleScript = BattleScript_EffectHit,
         .battleTvScore = 0, // TODO: Assign points
     },
+	
+    [EFFECT_LAVA_POOL] =
+    {
+        .battleScript = BattleScript_EffectLavaPool,
+        .battleTvScore = 0, // TODO: Assign points
+    },
 };

@@ -876,6 +876,8 @@ const u8 *const gBattleStringsTable[STRINGID_COUNT] =
 	//Extra
 	[STRINGID_PKMNMAKESWATERMISS]                  = COMPOUND_STRING("{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY} made {B_CURRENT_MOVE} ineffective!"), //not in gen 5+, ability popup
 	[STRINGID_GULPEDUPAFISH]                       = COMPOUND_STRING("{B_ATK_NAME_WITH_PREFIX} gulped up a fish!"),
+    [STRINGID_LAVAPOOLEDAROUND]                    = COMPOUND_STRING("Lava pooled around {B_DEF_TEAM2} team!"),
+    [STRINGID_LAVAPOOLBURNED]                      = COMPOUND_STRING("{B_SCR_NAME_WITH_PREFIX} was burned!"),
 };
 
 const u16 gTrainerUsedItemStringIds[] =
