@@ -7069,21 +7069,73 @@ IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 - Dig
 
 === TRAINER_VICKY ===
-Name: VICKY
+Name: MILTON
 Class: Winstrate
-Pic: Expert F
-Gender: Female
+Pic: Brendan
+Gender: Male
 Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-Meditite
-Level: 18
+UNO (Vigoroth Steel) (F)
+Level: 23
+Ability: Drizzle
+Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- High Jump Kick
-- Meditate
-- Confusion
-- Detect
+- Iron Tail
+- Muddy Water
+- Revenge
+- Yawn
+
+BORB (Spheal Flying) (F) @ Pecha Berry
+Level: 22
+Ability: Volt Absorb
+Ball: Great Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Revenge
+- Wing Attack
+- Surf
+- Fissure
+
+CUBE (Voltorb Psychic)
+Level: 22
+Ability: Rain Dish
+Ball: Great Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Extreme Speed
+- Curse
+- Octazooka
+- Guillotine
+
+kQQPJ (Venonat Electric) (M)
+Level: 22
+Ability: Clear Body
+Ball: Great Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Mega Drain
+- Muddy Water
+- Sonicboom
+- Rock Slide
+
+BRAY (Murkrow Flying) (M) @ Silk Scarf
+Level: 22
+Ability: Serene Grace
+Ball: Great Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Extreme Speed
+- Bounce
+- Thunderbolt
+- Cross Chop
+
+NAPPY (Beautifly Water) (M) @ Great Ball
+Level: 21
+Ability: Serene Grace
+Ball: Great Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Surf
+- Ice Punch
+- Brick Break
+- Spore
 
 === TRAINER_SHELBY_1 ===
 Name: AAAAAAA
@@ -12943,25 +12995,73 @@ Level: 9
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_VIVI ===
-Name: VIVI
+Name: C
 Class: Winstrate
-Pic: Lass
-Gender: Female
+Pic: Brendan
+Gender: Male
 Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Marill
-Level: 15
+SIIJKK (Beautifly Dragon) (F)
+Level: 23
+Ability: Liquid Ooze
+Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Fire Punch
+- Dragon Rage
+- Outrage
+- Luster Purge
 
-Shroomish
-Level: 15
+DEF (Psyduck Steel) (M)
+Level: 24
+Ability: Keen Eye
+Ball: Great Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Ice Beam
+- Night Shade
+- Ember
+- Absorb
 
-Numel
-Level: 15
+Lotad Poison (M)
+Level: 24
+Ability: Water Veil
+Ball: Premier Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Charm
+- Nature Power
+- Horn Drill
+- Whirlpool
+
+AAAAA (Marill Dark) (F)
+Level: 8
+Ability: Shed Skin
+Ball: Great Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Flatter
+- Round
+- Secret Power
+- Absorb
+
+AGA1 (Kirlia Psychic) (F)
+Level: 8
+Ability: Trace
+Ball: Poke Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Rage
+- Skill Swap
+- Ember
+- Rock Tomb
+
+Jigglypuff Ice (F)
+Level: 24
+Ability: Plus
+Ball: Poke Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Growth
+- Helping Hand
+- Aurora Beam
+- Haze
 
 === TRAINER_HALEY_2 ===
 Name: HALEY
