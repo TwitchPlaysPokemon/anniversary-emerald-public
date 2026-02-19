@@ -415,6 +415,9 @@ static const u16 sVoltorbFormSpeciesIdTable[] = {
 #if P_HISUIAN_FORMS
     SPECIES_VOLTORB_HISUI,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_VOLTORB_PSYCHIC,
+#endif
     FORM_SPECIES_END,
 };
 
@@ -2772,8 +2775,6 @@ static const u16 sChikoritaFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 
-//// SPECIES_MEGANIUM_AMOGUS is defined in the already existing Meganium table.
-
 #endif //P_FAMILY_CHIKORITA
 
 #if P_FAMILY_CHINCHOU
@@ -2796,8 +2797,6 @@ static const u16 sTogeticFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_TOGEPI
 
-//// SPECIES_AMPHAROS_AMOGUS is defined in the already existing Ampharos table.
-
 #if P_FAMILY_SUDOWOODO
 static const u16 sSudowoodoFormSpeciesIdTable[] = {
     SPECIES_SUDOWOODO,
@@ -2807,10 +2806,6 @@ static const u16 sSudowoodoFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_SUDOWOODO
-
-//// SPECIES_SKARMORY_AMOGUS is defined in the already existing Skarmory table.
-
-//// SPECIES_SCEPTILE_AMOGUS is defined in the already existing Sceptile table.
 
 #if P_FAMILY_NINCADA
 static const u16 sShedinjaFormSpeciesIdTable[] = {
@@ -2822,10 +2817,6 @@ static const u16 sShedinjaFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_NINCADA
 
-//// SPECIES_SHARPEDO_AMOGUS is defined in the already existing Sharpedo table.
-
-//// SPECIES_CAMERUPT_AMOGUS is defined in the already existing Camerupt table.
-
 #if P_FAMILY_RELICANTH
 static const u16 sRelicanthFormSpeciesIdTable[] = {
     SPECIES_RELICANTH,
@@ -2835,6 +2826,58 @@ static const u16 sRelicanthFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_RELICANTH
+
+// Extra forms - Multiworld Emerald
+
+#if P_FAMILY_JIGGLYPUFF
+static const u16 sJigglypuffFormSpeciesIdTable[] = {
+    SPECIES_JIGGLYPUFF,
+#if P_EXTRA_FORMS
+    SPECIES_JIGGLYPUFF_ICE,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_JIGGLYPUFF
+
+#if P_FAMILY_VENONAT
+static const u16 sVenonatFormSpeciesIdTable[] = {
+    SPECIES_VENONAT,
+#if P_EXTRA_FORMS
+    SPECIES_VENONAT_ELECTRIC,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_VENONAT
+
+#if P_FAMILY_PSYDUCK
+static const u16 sPsyduckFormSpeciesIdTable[] = {
+    SPECIES_PSYDUCK,
+#if P_EXTRA_FORMS
+    SPECIES_PSYDUCK_STEEL,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_PSYDUCK
+
+#if P_FAMILY_MARILL
+static const u16 sMarillFormSpeciesIdTable[] = {
+    SPECIES_MARILL,
+#if P_EXTRA_FORMS
+    SPECIES_MARILL_DARK,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_MARILL
+
+#if P_FAMILY_MURKROW
+static const u16 sMurkrowFormSpeciesIdTable[] = {
+    SPECIES_MURKROW,
+#if P_EXTRA_FORMS
+    SPECIES_MURKROW_FLYING,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_MURKROW
 
 // Extra forms - Emerald Anniversary
 
