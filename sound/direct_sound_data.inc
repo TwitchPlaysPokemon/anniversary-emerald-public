@@ -6673,3 +6673,139 @@ DirectSoundWaveData_dp_synbass2_c1_16::
 	.align 2
 DirectSoundWaveData_dp_sy_clarinet_c3_16::
 	.incbin "sound/direct_sound_samples/dp_sy_clarinet_c3_16.bin"
+
+	.align 2
+DirectSoundWaveData_dp_synthsnare::
+	.incbin "sound/direct_sound_samples/dp_synthsnare.bin"
+
+	.align 2
+DirectSoundWaveData_b2_addictivekick::
+	.incbin "sound/direct_sound_samples/b2_addictivekick.bin"
+
+	.align 2
+DirectSoundWaveData_b2_addictivetom::
+	.incbin "sound/direct_sound_samples/b2_addictivetom.bin"
+
+	.align 2
+DirectSoundWaveData_b2_chh_colress::
+	.incbin "sound/direct_sound_samples/b2_chh_colress.bin"
+
+	.align 2
+DirectSoundWaveData_b2_drumloop_pwthoennleader1::
+	.incbin "sound/direct_sound_samples/b2_drumloop_pwthoennleader1.bin"
+
+	.align 2
+DirectSoundWaveData_b2_ohh_shadowtriad::
+	.incbin "sound/direct_sound_samples/b2_ohh_shadowtriad.bin"
+
+	.align 2
+DirectSoundWaveData_b2_synthkick::
+	.incbin "sound/direct_sound_samples/b2_synthkick.bin"
+
+	.align 2
+DirectSoundWaveData_b2_synthsnare_shadowtriad::
+	.incbin "sound/direct_sound_samples/b2_synthsnare_shadowtriad.bin"
+
+	.align 2
+DirectSoundWaveData_bw_010kick::
+	.incbin "sound/direct_sound_samples/bw_010kick.bin"
+
+	.align 2
+DirectSoundWaveData_bw_011kick::
+	.incbin "sound/direct_sound_samples/bw_011kick.bin"
+
+	.align 2
+DirectSoundWaveData_bw_074glocknc5::
+	.incbin "sound/direct_sound_samples/bw_074glocknc5.bin"
+
+	.align 2
+DirectSoundWaveData_bw_075pnoc2::
+	.incbin "sound/direct_sound_samples/bw_075pnoc2.bin"
+
+	.align 2
+DirectSoundWaveData_bw_076pnoc3::
+	.incbin "sound/direct_sound_samples/bw_076pnoc3.bin"
+
+	.align 2
+DirectSoundWaveData_bw_077pnoc4::
+	.incbin "sound/direct_sound_samples/bw_077pnoc4.bin"
+
+	.align 2
+DirectSoundWaveData_bw_078pnoc5::
+	.incbin "sound/direct_sound_samples/bw_078pnoc5.bin"
+
+	.align 2
+DirectSoundWaveData_bw_079pnog2::
+	.incbin "sound/direct_sound_samples/bw_079pnog2.bin"
+
+	.align 2
+DirectSoundWaveData_bw_080pnog3::
+	.incbin "sound/direct_sound_samples/bw_080pnog3.bin"
+
+	.align 2
+DirectSoundWaveData_bw_081pnog4::
+	.incbin "sound/direct_sound_samples/bw_081pnog4.bin"
+
+	.align 2
+DirectSoundWaveData_bw_082pnog5::
+	.incbin "sound/direct_sound_samples/bw_082pnog5.bin"
+
+	.align 2
+DirectSoundWaveData_hg_022china::
+	.incbin "sound/direct_sound_samples/hg_022china.bin"
+
+	.align 2
+DirectSoundWaveData_hg_032crash::
+	.incbin "sound/direct_sound_samples/hg_032crash.bin"
+
+	.align 2
+DirectSoundWaveData_hg_033orccym::
+	.incbin "sound/direct_sound_samples/hg_033orccym.bin"
+
+	.align 2
+DirectSoundWaveData_hg_063ohh::
+	.incbin "sound/direct_sound_samples/hg_063ohh.bin"
+
+	.align 2
+DirectSoundWaveData_hg_094flt1a4::
+	.incbin "sound/direct_sound_samples/hg_094flt1a4.bin"
+
+	.align 2
+DirectSoundWaveData_hg_095flt1c4::
+	.incbin "sound/direct_sound_samples/hg_095flt1c4.bin"
+
+	.align 2
+DirectSoundWaveData_hg_096flt1c6::
+	.incbin "sound/direct_sound_samples/hg_096flt1c6.bin"
+
+	.align 2
+DirectSoundWaveData_hg_097flt1f5::
+	.incbin "sound/direct_sound_samples/hg_097flt1f5.bin"
+
+	.align 2
+DirectSoundWaveData_hg_123elastkc2::
+	.incbin "sound/direct_sound_samples/hg_123elastkc2.bin"
+
+	.align 2
+DirectSoundWaveData_hg_124elastkc3::
+	.incbin "sound/direct_sound_samples/hg_124elastkc3.bin"
+
+	.align 2
+DirectSoundWaveData_hg_143tpta4::
+	.incbin "sound/direct_sound_samples/hg_143tpta4.bin"
+
+	.align 2
+DirectSoundWaveData_hg_144tptc4::
+	.incbin "sound/direct_sound_samples/hg_144tptc4.bin"
+
+	.align 2
+DirectSoundWaveData_hg_145tptg5::
+	.incbin "sound/direct_sound_samples/hg_145tptg5.bin"
+
+	.align 2
+DirectSoundWaveData_shamisen::
+	.incbin "sound/direct_sound_samples/shamisen.bin"
+
+	.align 2
+DirectSoundWaveData_synthbrass2::
+	.incbin "sound/direct_sound_samples/synthbrass2.bin"

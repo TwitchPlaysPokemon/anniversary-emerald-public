@@ -1,4 +1,3 @@
-	.align 2
 voice_group susworld @ 8675D04
 	voice_keysplit_all voicegroup_rs_drumset  @ 8675D04
 	voice_keysplit voicegroup_piano_keysplit, keysplit_piano  @ 8675D10

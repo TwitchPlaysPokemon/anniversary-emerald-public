@@ -3653,7 +3653,8 @@ static void DebugAction_DestroyFollowerNPC(u8 taskId)
     X(MUS_SWSHTOWER)                \
     X(MUS_VS_SUS)                   \
     X(MUS_SUSWORLD)                 \
-    X(MUS_VS_KALOS_DP)
+    X(MUS_VS_KALOS_DP)              \
+    X(MUS_VS_UBE4)
 
 #define SOUND_LIST_SE               \
     X(SE_USE_ITEM)                  \
