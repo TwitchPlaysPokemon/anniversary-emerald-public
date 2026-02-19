@@ -4822,7 +4822,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Rock Slide
 - Horn Drill
 
-STTUy (Raichu) (F) @ Pretty Feather
+STTUy (Raichu) (F) @ Gold Leaf
 Level: 43
 Ability: Sheer Force
 Ball: Poke Ball
@@ -5030,7 +5030,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Lovely Kiss
 - Metronome
 
-T IHG (Seaking) (M) @ Pretty Wing
+T IHG (Seaking) (M) @ Silver Leaf
 Level: 42
 Ability: Lightning Rod
 Ball: Great Ball
@@ -5137,7 +5137,7 @@ Music: Rich
 Double Battle: No
 AI: Check Bad Move
 
-0”{EMOJI_BIGWHEEL} {EMOJI_BIGWHEEL}0{EMOJI_BIGWHEEL}{EMOJI_HAPPY} {EMOJI_ANGRY} (Shinx) (F) @ Flower Mail
+0”{EMOJI_BIGWHEEL} {EMOJI_BIGWHEEL}0{EMOJI_BIGWHEEL}{EMOJI_HAPPY} {EMOJI_ANGRY} (Shinx) (F) @ Bloom Mail
 Level: 41
 Ability: Rivalry
 Ball: Heal Ball
@@ -5157,7 +5157,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Surf
 - Rock Climb
 
-Flareon (M) @ Flower Mail
+Flareon (M) @ Heart Mail
 Level: 43
 Ability: Flash Fire
 Ball: Poke Ball
@@ -5167,7 +5167,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Strength
 - Fire Fang
 
-!{EMOJI_LEAF}!!{EMOJI_BIGWHEEL}! !:1 (Roserade) (F) @ Flower Mail
+!{EMOJI_LEAF}!!{EMOJI_BIGWHEEL}! !:1 (Roserade) (F) @ Bloom Mail
 Level: 42
 Ability: Poison Point
 Ball: Poke Ball
@@ -5177,7 +5177,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Petal Dance
 - Cut
 
-Bronzong @ Flower Mail
+Bronzong @ Bloom Mail
 Level: 42
 Ability: Levitate
 Ball: Poke Ball
@@ -5187,7 +5187,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Extrasensory
 - Faint Attack
 
-Golbat (M) @ Flower Mail
+Golbat (M) @ Air Mail
 Level: 41
 Ability: Inner Focus
 Ball: Poke Ball
@@ -7547,7 +7547,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flamethrower
 - Mustard Gas
 - Earthquake
-- Fire Spin
+- Lava Pool
 
 Aiihgyox (Glalie) (F) @ Black Glasses
 Level: 67
@@ -10333,7 +10333,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Drill Peck
 - Fly
 - Amnesia
-- Hydro Pump
+- Gulp Missile
 
 === TRAINER_DWAYNE ===
 Name: DWAYNE
@@ -11155,7 +11155,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Shadow Flame
 - Air Cutter
 
-Acccddd (Shaymin) (F) @ Orange Mail
+Acccddd (Shaymin Flora) (F) @ Orange Mail
 Level: 41
 Ability: Natural Cure
 Ball: Master Ball
@@ -14276,7 +14276,7 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Acccddd (Shaymin) (F) @ Orange Mail
+Acccddd (Shaymin Flora) (F) @ Orange Mail
 Level: 46
 Ability: Natural Cure
 Ball: Master Ball
@@ -14396,7 +14396,7 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Acccddd (Shaymin Sky) (F) @ Mech Mail
+Acccddd (Shaymin Sky Flora) (F) @ Mech Mail
 Level: 63
 Ability: Natural Cure
 Ball: Master Ball
@@ -15829,7 +15829,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Cut
 - Counter
 
-ASUS (Sudowoodo) (F) @ Pecha Berry
+ASUS (Sudowoodo) (F) @ Pink Bow
 Level: 38
 Ability: Rattled
 Ball: Poke Ball
