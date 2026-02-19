@@ -2879,6 +2879,57 @@ static const u16 sMurkrowFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_MURKROW
 
+#if P_FAMILY_WURMPLE
+static const u16 sBeautiflyFormSpeciesIdTable[] = {
+    SPECIES_BEAUTIFLY,
+#if P_EXTRA_FORMS
+    SPECIES_BEAUTIFLY_DRAGON,
+	SPECIES_BEAUTIFLY_WATER,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_WURMPLE
+
+#if P_FAMILY_LOTAD
+static const u16 sLotadFormSpeciesIdTable[] = {
+    SPECIES_LOTAD,
+#if P_EXTRA_FORMS
+    SPECIES_LOTAD_POISON,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_LOTAD
+
+#if P_FAMILY_RALTS
+static const u16 sKirliaFormSpeciesIdTable[] = {
+    SPECIES_KIRLIA,
+#if P_EXTRA_FORMS
+    SPECIES_KIRLIA_PSYCHIC,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_RALTS
+
+#if P_FAMILY_SLAKOTH
+static const u16 sVigorothFormSpeciesIdTable[] = {
+    SPECIES_VIGOROTH,
+#if P_EXTRA_FORMS
+    SPECIES_VIGOROTH_STEEL,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_SLAKOTH
+
+#if P_FAMILY_SPHEAL
+static const u16 sSphealFormSpeciesIdTable[] = {
+    SPECIES_SPHEAL,
+#if P_EXTRA_FORMS
+    SPECIES_SPHEAL_FLYING,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_SPHEAL
+
 // Extra forms - Emerald Anniversary
 
 #if P_FAMILY_KECLEON
