@@ -6286,17 +6286,53 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Rain Dance
 
 === TRAINER_JERRY_1 ===
-Name: JERRY
-Class: School Kid
-Pic: School Kid M
+Name: RR ?-{MN}Z
+Class: PkMn Trainer 1
+Pic: Ethan
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Ralts
-Level: 9
+PAIN (Psyduck) (M) @ Sitrus Berry
+Level: 12
+Ability: Swift Swim
+Ball: Poke Ball
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Surf
+- Hypnosis
+- Ice Punch
+- Mega Kick
+
+Cyndaquil (M) @ Charcoal
+Level: 12
+Ability: Flash Fire
+Ball: Poke Ball
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Fire Blast
+- Toxic
+- Dig
+- Rollout
+
+yxS jr (Geodude) (M) @ Berry Juice
+Level: 12
+Ability: Sand Veil
+Ball: Poke Ball
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Earthquake
+- Fire Punch
+- Rollout
+- Dynamic Punch
+
+JOEY (Rattata) (F) @ Oran Berry
+Level: 12
+Ability: Hustle
+Ball: Great Ball
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Headbutt
+- Dig
+- Iron Tail
+- Shadow Ball
 
 === TRAINER_TED ===
 Name: TED
@@ -6405,17 +6441,59 @@ Level: 34
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_KAREN_1 ===
-Name: KAREN
-Class: School Kid
-Pic: School Kid F
+Name: QJv{EMOJI_LEFT_PAREN}
+Class: PkMn Trainer 1
+Pic: Azure
 Gender: Female
 Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Shroomish
-Level: 9
+CBb (Cubone) (M)
+Level: 12
+Ability: Battle Armor
+Ball: Poke Ball
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Mud-Slap
+- Tail Whip
+- Growl
+- Double Kick
+
+YYPPOFDCDD (Pikachu) (M)
+Level: 7
+Ability: Lightning Rod
+Ball: Poke Ball
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Thunder Shock
+- Growl
+- Quick Attack
+
+IKLLLLLUUT (Charmander) (M)
+Level: 13
+Ability: Solar Power
+Ball: Poke Ball
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Fire Spin
+- Smokescreen
+- Ember
+- Metal Claw
+
+OLDEN (Grimer) (F)
+Level: 4
+Ability: Poison Touch
+Ball: Poke Ball
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Pound
+- Harden
+- Lick
+
+OLDEN (Caterpie) (M)
+Level: 5
+Ability: Run Away
+Ball: Poke Ball
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Tackle
+- String Shot
 
 === TRAINER_GEORGIA ===
 Name: GEORGIA
