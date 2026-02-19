@@ -36279,6 +36279,26 @@ static const u16 sAnedepamiTeachableLearnset[] = {
 #endif //P_FAMILY_M
 
 #if P_FAMILY_MISSINGNO
+static const u16 sMissingNoTeachableLearnset[] = {
+    MOVE_BLIZZARD,
+    MOVE_CUT,
+    MOVE_DOUBLE_EDGE,
+    MOVE_EARTHQUAKE,
+    MOVE_FLY,
+    MOVE_ICE_BEAM,
+    MOVE_MEGA_KICK,
+    MOVE_MEGA_PUNCH,
+    MOVE_PSYCHIC,
+    MOVE_REST,
+    MOVE_SEISMIC_TOSS,
+    MOVE_SWORDS_DANCE,
+    MOVE_THUNDER,
+    MOVE_THUNDER_WAVE,
+    MOVE_TOXIC,
+    MOVE_UNAVAILABLE,
+};
+	
+
 static const u16 sMissingNoRocketTeachableLearnset[] = {
     MOVE_AERIAL_ACE,
     MOVE_BLIZZARD,

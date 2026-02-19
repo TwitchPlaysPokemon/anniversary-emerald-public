@@ -3,6 +3,84 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 {
 #endif
 
+// Red
+
+#if P_FAMILY_MISSINGNO
+    [SPECIES_MISSINGNO] =
+    {
+        .baseHP        = 33,
+        .baseAttack    = 136,
+        .baseDefense   = 0,
+        .baseSpeed     = 29,
+        .baseSpAttack  = 6,
+        .baseSpDefense = 6,
+        .types = MON_TYPES(TYPE_BIRD, TYPE_NORMAL),
+        .catchRate = 29,
+        .expYield = 1,
+        .evYield_Attack = 0,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 120,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_NONE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GRAY,
+        .speciesName = _("MissingNo."),
+        .cryId = CRY_MISSINGNO,
+        .natDexNum = NATIONAL_DEX_MISSINGNO,
+        .categoryName = _("???"),
+        .height = 33,
+        .weight = 15908,
+        .description = COMPOUND_STRING(
+			""),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_MissingNo,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 3,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 20),
+        ),
+        .enemyMonElevation = 6,
+        .frontAnimId = ANIM_H_VIBRATE,
+        .backPic = gMonBackPic_MissingNo,
+        .backPicSize = MON_COORDS_SIZE(64, 56),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_H_VIBRATE,
+        .palette = gMonPalette_MissingNo,
+        .shinyPalette = gMonShinyPalette_MissingNo,
+        .iconSprite = gMonIcon_MissingNo,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 17, SHADOW_SIZE_S)
+        FOOTPRINT(MissingNo)
+        /*OVERWORLD(
+            sPicTable_Kabutops,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Kabutops,
+            gShinyOverworldPalette_Kabutops
+        )*/
+        .levelUpLearnset = sMissingNoLevelUpLearnset,
+        .teachableLearnset = sMissingNoTeachableLearnset,
+		.formSpeciesIdTable = sMissingNoFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_MISSINGNO
+
 // Green
 
 #if P_FAMILY_M
@@ -3212,6 +3290,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         )*/
         .levelUpLearnset = sMissingNoRocketLevelUpLearnset,
         .teachableLearnset = sMissingNoRocketTeachableLearnset,
+		.formSpeciesIdTable = sMissingNoFormSpeciesIdTable,
     },
 #endif //P_FAMILY_MISSINGNO
 

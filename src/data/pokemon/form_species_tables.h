@@ -2612,6 +2612,16 @@ static const u16 sTapuLeleFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_TAPU_LELE
 
+// Extra forms - Red/Green/Blue
+
+#if P_FAMILY_MISSINGNO
+static const u16 sMissingNoFormSpeciesIdTable[] = {
+    SPECIES_MISSINGNO,
+    SPECIES_MISSINGNO_ROCKET,
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_MISSINGNO
+
 // Extra forms - Prism
 
 #if P_FAMILY_TORKOAL
