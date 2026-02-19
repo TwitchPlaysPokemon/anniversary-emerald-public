@@ -3,6 +3,88 @@ const struct SpeciesInfo gSpeciesInfoAlt[] =
 {
 #endif
 
+#if P_FAMILY_JIGGLYPUFF
+   [SPECIES_WIGGLYTUFF_ALT] =
+    {
+        .baseHP        = 140,
+        .baseAttack    = 70,
+        .baseDefense   = 45,
+        .baseSpeed     = 45,
+        .baseSpAttack  = WIGGLYTUFF_SP_ATK,
+        .baseSpDefense = 50,
+        .types = JIGGLYPUFF_FAMILY_TYPES,
+        .catchRate = 50,
+    #if P_UPDATED_EXP_YIELDS >= GEN_8
+        .expYield = 218,
+    #elif P_UPDATED_EXP_YIELDS >= GEN_7
+        .expYield = 196,
+    #elif P_UPDATED_EXP_YIELDS >= GEN_5
+        .expYield = 191,
+    #else
+        .expYield = 109,
+    #endif
+        .evYield_HP = 3,
+        .itemRare = ITEM_MOON_STONE,
+        .genderRatio = PERCENT_FEMALE(75),
+        .eggCycles = 10,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FAIRY),
+        .abilities = { ABILITY_SKILL_LINK, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_PINK,
+        .noFlip = TRUE,
+        .speciesName = _("Wigglytuff"),
+        .cryId = CRY_WIGGLYTUFF,
+        .natDexNum = NATIONAL_DEX_WIGGLYTUFF,
+        .categoryName = _("Balloon"),
+        .height = 10,
+        .weight = 120,
+        .description = COMPOUND_STRING(
+            "Its fur is the ultimate in luxuriousness.\n"
+            "Sleeping alongside a Wigglytuff is simply\n"
+            "divine. Its body expands seemingly without\n"
+            "end when it inhales."),
+        .pokemonScale = 328,
+        .pokemonOffset = 11,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Wigglytuff,
+        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(48, 56) : MON_COORDS_SIZE(48, 64),
+        .frontPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 8 : 4,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_H_JUMPS,
+        .backPic = gMonBackPic_Wigglytuff,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(48, 48) : MON_COORDS_SIZE(56, 64),
+        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 8 : 0,
+        .backAnimId = BACK_ANIM_GROW,
+        .palette = gMonPalette_Wigglytuff,
+        .shinyPalette = gMonShinyPalette_Wigglytuff,
+        .iconSprite = gMonIcon_Wigglytuff,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-1, 8, SHADOW_SIZE_M)
+        FOOTPRINT(Wigglytuff)
+        OVERWORLD(
+            sPicTable_Wigglytuff,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Wigglytuff,
+            gShinyOverworldPalette_Wigglytuff
+        )
+        .levelUpLearnset = sWigglytuffLevelUpLearnset,
+        .teachableLearnset = sWigglytuffTeachableLearnset,
+		.formSpeciesIdTable = sWigglytuffFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_JIGGLYPUFF
+
 #if P_FAMILY_SLOWPOKE
     [SPECIES_SLOWBRO_ALT] =
     {
@@ -229,7 +311,7 @@ const struct SpeciesInfo gSpeciesInfoAlt[] =
         .friendship = 35,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
-        .abilities = { ABILITY_SERENE_GRACE, ABILITY_NONE, ABILITY_NONE },
+        .abilities = { ABILITY_SERENE_GRACE, ABILITY_TOUGH_CLAWS, ABILITY_NONE },
         .bodyColor = BODY_COLOR_BLUE,
         .speciesName = _("Glaceon"),
         .cryId = CRY_GLACEON,
@@ -390,6 +472,79 @@ const struct SpeciesInfo gSpeciesInfoAlt[] =
         .formSpeciesIdTable = sMoltresFormSpeciesIdTable,
     },
 #endif //P_FAMILY_MOLTRES
+
+#if P_FAMILY_CHINCHOU
+    [SPECIES_LANTURN_ALT] =
+    {
+        .baseHP        = 125,
+        .baseAttack    = 58,
+        .baseDefense   = 58,
+        .baseSpeed     = 67,
+        .baseSpAttack  = 76,
+        .baseSpDefense = 76,
+        .types = MON_TYPES(TYPE_WATER, TYPE_ELECTRIC),
+        .catchRate = 75,
+        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 161 : 156,
+        .evYield_HP = 2,
+        .itemRare = ITEM_DEEP_SEA_SCALE,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2),
+        .abilities = { ABILITY_FRISK, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Lanturn"),
+        .cryId = CRY_LANTURN,
+        .natDexNum = NATIONAL_DEX_LANTURN,
+        .categoryName = _("Light"),
+        .height = 12,
+        .weight = 225,
+        .description = COMPOUND_STRING(
+            "The light-emitting orbs on its back are\n"
+            "very bright. They are formed from a part of\n"
+            "its dorsal fin. This Pokémon illuminates\n"
+            "the inky darkness of deep seas."),
+        .pokemonScale = 269,
+        .pokemonOffset = 6,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Lanturn,
+        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(64, 56) : MON_COORDS_SIZE(64, 48),
+        .frontPicYOffset = 11,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 11),
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_V_SLIDE_WOBBLE_SMALL,
+        .backPic = gMonBackPic_Lanturn,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(64, 48) : MON_COORDS_SIZE(64, 56),
+        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 8 : 6,
+        .backAnimId = BACK_ANIM_SHAKE_FLASH_YELLOW,
+        .palette = gMonPalette_Lanturn,
+        .shinyPalette = gMonShinyPalette_Lanturn,
+        .iconSprite = gMonIcon_Lanturn,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(5, 4, SHADOW_SIZE_M)
+        FOOTPRINT(Lanturn)
+        OVERWORLD(
+            sPicTable_Lanturn,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_SPOT,
+            sAnimTable_Following,
+            gOverworldPalette_Lanturn,
+            gShinyOverworldPalette_Lanturn
+        )
+        .levelUpLearnset = sLanturnLevelUpLearnset,
+        .teachableLearnset = sLanturnTeachableLearnset,
+		.formSpeciesIdTable = sLanturnFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_CHINCHOU
 
 #if P_FAMILY_WOOPER
     [SPECIES_QUAGSIRE_ALT] =
@@ -858,6 +1013,91 @@ const struct SpeciesInfo gSpeciesInfoAlt[] =
 #endif //P_GEN_4_CROSS_EVOS
 #endif //P_FAMILY_RALTS
 
+#if P_FAMILY_CACNEA
+    [SPECIES_CACTURNE_ALT] =
+    {
+        .baseHP        = 70,
+        .baseAttack    = 115,
+        .baseDefense   = 60,
+        .baseSpeed     = 55,
+        .baseSpAttack  = 115,
+        .baseSpDefense = 60,
+        .types = MON_TYPES(TYPE_GRASS, TYPE_DARK),
+        .catchRate = 60,
+        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 166 : 177,
+        .evYield_Attack = 1,
+        .evYield_SpAttack = 1,
+        .itemRare = ITEM_STICKY_BARB,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = 35,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_GRASS, EGG_GROUP_HUMAN_LIKE),
+        .abilities = { ABILITY_SWEET_VEIL, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("Cacturne"),
+        .cryId = CRY_CACTURNE,
+        .natDexNum = NATIONAL_DEX_CACTURNE,
+        .categoryName = _("Scarecrow"),
+        .height = 13,
+        .weight = 774,
+        .description = COMPOUND_STRING(
+            "After spending thousands of years in\n"
+            "harsh deserts, its blood transformed into\n"
+            "the same substances as sand. It is\n"
+            "nocturnal, so it hunts at night."),
+        .pokemonScale = 327,
+        .pokemonOffset = 5,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Cacturne,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_V_SLIDE,
+        .backPic = gMonBackPic_Cacturne,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(64, 56) : MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 7 : 0,
+        .backAnimId = BACK_ANIM_H_SHAKE,
+        .palette = gMonPalette_Cacturne,
+        .shinyPalette = gMonShinyPalette_Cacturne,
+        .iconSprite = gMonIcon_Cacturne,
+        .iconPalIndex = 1,
+#if P_GENDER_DIFFERENCES
+        .frontPicFemale = gMonFrontPic_CacturneF,
+        .frontPicSizeFemale = MON_COORDS_SIZE(64, 64),
+#endif //P_GENDER_DIFFERENCES
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-1, 14, SHADOW_SIZE_M)
+        FOOTPRINT(Cacturne)
+        OVERWORLD(
+            sPicTable_Cacturne,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Cacturne,
+            gShinyOverworldPalette_Cacturne
+        )
+        OVERWORLD_FEMALE(
+            sPicTable_CacturneF,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following
+        )
+        .levelUpLearnset = sCacturneLevelUpLearnset,
+        .teachableLearnset = sCacturneTeachableLearnset,
+		.formSpeciesIdTable = sCacturneFormSpeciesIdTable
+    },
+#endif //P_FAMILY_CACNEA
+
 #if P_FAMILY_TROPIUS
     [SPECIES_TROPIUS_ALT] =
     {
@@ -1307,6 +1547,97 @@ const struct SpeciesInfo gSpeciesInfoAlt[] =
         .formChangeTable = sAudinoFormChangeTable,
     },
 #endif //P_FAMILY_AUDINO
+
+#if P_FAMILY_FRILLISH
+    [SPECIES_JELLICENT_ALT] =
+    {
+        .baseHP        = 100,
+        .baseAttack    = 60,
+        .baseDefense   = 70,
+        .baseSpeed     = 60,
+        .baseSpAttack  = 85,
+        .baseSpDefense = 105,
+        .types = MON_TYPES(TYPE_WATER, TYPE_GHOST),
+        .catchRate = 60,
+        .expYield = 168,
+        .evYield_SpDefense = 2,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_FLAME_BODY, ABILITY_AROMA_VEIL, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_WHITE,
+        .speciesName = _("Jellicent"),
+        .cryId = CRY_JELLICENT,
+        .natDexNum = NATIONAL_DEX_JELLICENT,
+        .categoryName = _("Floating"),
+        .height = 22,
+        .weight = 1350,
+        .description = COMPOUND_STRING(
+            "They propel themselves by expelling\n"
+            "absorbed seawater from their bodies.\n"
+            "It's said there's a castle of ships\n"
+            "Jellicent have sunk on the seafloor."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 348,
+        .trainerOffset = 6,
+        .frontPic = gMonFrontPic_Jellicent,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 3,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 8),
+            ANIMCMD_FRAME(1, 30),
+            ANIMCMD_FRAME(0, 8),
+            ANIMCMD_FRAME(1, 30),
+            ANIMCMD_FRAME(0, 8),
+        ),
+        .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_Jellicent,
+        .backPicSize = MON_COORDS_SIZE(64, 48),
+        .backPicYOffset = 10,
+        .backAnimId = BACK_ANIM_GROW_STUTTER,
+        .palette = gMonPalette_Jellicent,
+        .shinyPalette = gMonShinyPalette_Jellicent,
+        .iconSprite = gMonIcon_Jellicent,
+        .iconPalIndex = 0,
+#if P_GENDER_DIFFERENCES
+        .frontPicFemale = gMonFrontPic_JellicentF,
+        .frontPicSizeFemale = MON_COORDS_SIZE(64, 64),
+        .backPicFemale = gMonBackPic_JellicentF,
+        .backPicSizeFemale = MON_COORDS_SIZE(64, 48),
+        .paletteFemale = gMonPalette_JellicentF,
+        .shinyPaletteFemale = gMonShinyPalette_JellicentF,
+        .iconSpriteFemale = gMonIcon_JellicentF,
+        .iconPalIndexFemale = 1,
+#endif //P_GENDER_DIFFERENCES
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-1, 11, SHADOW_SIZE_M)
+        FOOTPRINT(Jellicent)
+        OVERWORLD(
+            sPicTable_Jellicent,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Jellicent,
+            gShinyOverworldPalette_Jellicent
+        )
+        OVERWORLD_FEMALE(
+            sPicTable_JellicentF,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_JellicentF,
+            gShinyOverworldPalette_JellicentF
+        )
+        .levelUpLearnset = sJellicentLevelUpLearnset,
+        .teachableLearnset = sJellicentTeachableLearnset,
+		.formSpeciesIdTable = sJellicentFormSpeciesIdTable
+    },
+#endif //P_FAMILY_FRILLISH
 
 #if P_FAMILY_FLABEBE
     [SPECIES_FLORGES_RED_ALT] =

@@ -2522,6 +2522,16 @@ static const u16 sTerapagosFormSpeciesIdTable[] = {
 
 // Extra forms - Abilities
 
+#if P_FAMILY_JIGGLYPUFF
+static const u16 sWigglytuffFormSpeciesIdTable[] = {
+    SPECIES_WIGGLYTUFF,
+#if P_EXTRA_FORMS
+    SPECIES_WIGGLYTUFF_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_JIGGLYPUFF
+
 #if P_FAMILY_EEVEE
 static const u16 sJolteonFormSpeciesIdTable[] = {
     SPECIES_JOLTEON,
@@ -2579,6 +2589,16 @@ static const u16 sEnteiFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_ENTEI
 
+#if P_FAMILY_CACNEA
+static const u16 sCacturneFormSpeciesIdTable[] = {
+    SPECIES_CACTURNE,
+#if P_EXTRA_FORMS
+    SPECIES_CACTURNE_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_CACNEA
+
 #if P_FAMILY_TROPIUS
 static const u16 sTropiusFormSpeciesIdTable[] = {
     SPECIES_TROPIUS,
@@ -2588,6 +2608,16 @@ static const u16 sTropiusFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_TROPIUS
+
+#if P_FAMILY_FRILLISH
+static const u16 sJellicentFormSpeciesIdTable[] = {
+    SPECIES_JELLICENT,
+#if P_EXTRA_FORMS
+    SPECIES_JELLICENT_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_FRILLISH
 
 #if P_FAMILY_BOUNSWEET
 static const u16 sTsareenaFormSpeciesIdTable[] = {
@@ -2785,6 +2815,7 @@ static const u16 sChikoritaFormSpeciesIdTable[] = {
 static const u16 sLanturnFormSpeciesIdTable[] = {
     SPECIES_LANTURN,
 #if P_EXTRA_FORMS
+    SPECIES_LANTURN_ALT,
     SPECIES_LANTURN_AMOGUS,
 #endif
     FORM_SPECIES_END,
