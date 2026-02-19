@@ -6155,6 +6155,12 @@ Cry_Pecharunt::
 	.incbin "sound/direct_sound_samples/cries/pecharunt.bin"
 .endif @ P_FAMILY_PECHARUNT
 
+.if P_FAMILY_LIBABEEL == TRUE
+	.align 2
+Cry_Libabeel::
+	.incbin "sound/direct_sound_samples/cries/libabeel.bin"
+.endif @ P_FAMILY_LIBABEEL
+
 .if P_FAMILY_PIKACHU == TRUE
 	.align 2
 Cry_Machu::
@@ -6217,6 +6223,10 @@ Cry_Silviper::
 	.align 2
 Cry_MissingNo::
 	.incbin "sound/direct_sound_samples/cries/missingno.bin"
+	
+	.align 2
+Cry_MissingNoRocket::
+	.incbin "sound/direct_sound_samples/cries/missingno_rocket.bin"
 .endif @ P_FAMILY_MISSINGNO
 	
 .if P_FAMILY_MADIO == TRUE
