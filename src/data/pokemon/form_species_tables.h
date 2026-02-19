@@ -1263,6 +1263,10 @@ static const u16 sGiratinaFormSpeciesIdTable[] = {
 static const u16 sShayminFormSpeciesIdTable[] = {
     SPECIES_SHAYMIN_LAND,
     SPECIES_SHAYMIN_SKY,
+#if P_EXTRA_FORMS
+    SPECIES_SHAYMIN_FLORA,
+    SPECIES_SHAYMIN_SKY_FLORA,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_SHAYMIN
