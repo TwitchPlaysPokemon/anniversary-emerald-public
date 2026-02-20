@@ -857,6 +857,80 @@ const struct SpeciesInfo gSpeciesInfoAlt[] =
     },
 #endif //P_FAMILY_PHANPY
 
+#if P_FAMILY_ZIGZAGOON
+    [SPECIES_LINOONE_ALT] =
+    {
+        .baseHP        = 78,
+        .baseAttack    = 70,
+        .baseDefense   = 61,
+        .baseSpeed     = 100,
+        .baseSpAttack  = 50,
+        .baseSpDefense = 61,
+        .types = MON_TYPES(TYPE_NORMAL),
+        .catchRate = 90,
+        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 147 : 128,
+        .evYield_Speed = 2,
+        .itemCommon = ITEM_POTION,
+        .itemRare = ITEM_MAX_REVIVE,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 15,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_HUGE_POWER, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_WHITE,
+        .speciesName = _("Linoone"),
+        .cryId = CRY_LINOONE,
+        .natDexNum = NATIONAL_DEX_LINOONE,
+        .categoryName = _("Rushing"),
+        .height = 5,
+        .weight = 325,
+        .description = COMPOUND_STRING(
+            "It is exceedingly fast if it only has to run\n"
+            "in a straight line. When it spots pond-\n"
+            "dwelling prey underwater, it quickly leaps\n"
+            "in and catches it with its sharp claws."),
+        .pokemonScale = 321,
+        .pokemonOffset = 7,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Linoone,
+        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 64) : MON_COORDS_SIZE(64, 40),
+        .frontPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 3 : 13,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 14),
+            ANIMCMD_FRAME(1, 14),
+            ANIMCMD_FRAME(0, 14),
+            ANIMCMD_FRAME(1, 14),
+            ANIMCMD_FRAME(0, 14),
+        ),
+        .frontAnimId = ANIM_GROW_VIBRATE,
+        .backPic = gMonBackPic_Linoone,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(64, 40) : MON_COORDS_SIZE(56, 40),
+        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 15 : 12,
+        .backAnimId = BACK_ANIM_JOLT_RIGHT,
+        .palette = gMonPalette_Linoone,
+        .shinyPalette = gMonShinyPalette_Linoone,
+        .iconSprite = gMonIcon_Linoone,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
+        SHADOW(-6, 0, SHADOW_SIZE_L)
+        FOOTPRINT(Linoone)
+        OVERWORLD(
+            sPicTable_Linoone,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Linoone,
+            gShinyOverworldPalette_Linoone
+        )
+        .levelUpLearnset = sLinooneLevelUpLearnset,
+        .teachableLearnset = sLinooneTeachableLearnset,
+        .formSpeciesIdTable = sLinooneFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_ZIGZAGOON
+
 #if P_FAMILY_ENTEI
     [SPECIES_ENTEI_ALT] =
     {
@@ -1474,6 +1548,80 @@ const struct SpeciesInfo gSpeciesInfoAlt[] =
 #endif //P_MEGA_EVOLUTIONS
 #endif //P_FAMILY_SNOVER
 
+#if P_FAMILY_WOOBAT
+    [SPECIES_SWOOBAT_ALT] =
+    {
+        .baseHP        = 67,
+        .baseAttack    = 57,
+        .baseDefense   = 55,
+        .baseSpeed     = 114,
+        .baseSpAttack  = 77,
+        .baseSpDefense = 55,
+        .types = MON_TYPES(TYPE_PSYCHIC, TYPE_FLYING),
+        .catchRate = 45,
+        .expYield = 149,
+        .evYield_Speed = 2,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 15,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_FLYING),
+        .abilities = { ABILITY_WHITE_SMOKE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Swoobat"),
+        .cryId = CRY_SWOOBAT,
+        .natDexNum = NATIONAL_DEX_SWOOBAT,
+        .categoryName = _("Courting"),
+        .height = 9,
+        .weight = 105,
+        .description = COMPOUND_STRING(
+            "Anyone who comes into contact with\n"
+            "the ultrasonic waves emitted by a\n"
+            "courting male experiences a positive\n"
+            "mood shift."),
+        .pokemonScale = 338,
+        .pokemonOffset = 8,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Swoobat,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 4,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_BOUNCE_ROTATE_TO_SIDES_SMALL,
+        .enemyMonElevation = 10,
+        .backPic = gMonBackPic_Swoobat,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 7,
+        .backAnimId = BACK_ANIM_V_STRETCH,
+        .palette = gMonPalette_Swoobat,
+        .shinyPalette = gMonShinyPalette_Swoobat,
+        .iconSprite = gMonIcon_Swoobat,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-1, 17, SHADOW_SIZE_M)
+        FOOTPRINT(Swoobat)
+        OVERWORLD(
+            sPicTable_Swoobat,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Swoobat,
+            gShinyOverworldPalette_Swoobat
+        )
+        .levelUpLearnset = sSwoobatLevelUpLearnset,
+        .teachableLearnset = sSwoobatTeachableLearnset,
+		.formSpeciesIdTable = sSwoobatFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_WOOBAT
+
 #if P_FAMILY_AUDINO
     [SPECIES_AUDINO_ALT] =
     {
@@ -1704,6 +1852,80 @@ const struct SpeciesInfo gSpeciesInfoAlt[] =
     },
 #endif //P_FAMILY_FLABEBE
 
+#if P_FAMILY_PANCHAM
+    [SPECIES_PANGORO_ALT] =
+    {
+        .baseHP        = 95,
+        .baseAttack    = 124,
+        .baseDefense   = 78,
+        .baseSpeed     = 58,
+        .baseSpAttack  = 69,
+        .baseSpDefense = 71,
+        .types = MON_TYPES(TYPE_FIGHTING, TYPE_DARK),
+        .catchRate = 65,
+        .expYield = 173,
+        .evYield_Attack = 2,
+        .itemRare = ITEM_MENTAL_HERB,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 25,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_HUMAN_LIKE),
+        .abilities = { ABILITY_HUGE_POWER, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_WHITE,
+        .speciesName = _("Pangoro"),
+        .cryId = CRY_PANGORO,
+        .natDexNum = NATIONAL_DEX_PANGORO,
+        .categoryName = _("Daunting"),
+        .height = 21,
+        .weight = 1360,
+        .description = COMPOUND_STRING(
+            "It boasts superb physical strength.\n"
+            "Those who wish to become Pangoro's\n"
+            "Trainer have no choice but to converse\n"
+            "with their fists."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 365,
+        .trainerOffset = 7,
+        .frontPic = gMonFrontPic_Pangoro,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 8),
+            ANIMCMD_FRAME(0, 8),
+            ANIMCMD_FRAME(1, 8),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_BACK_AND_LUNGE,
+        .backPic = gMonBackPic_Pangoro,
+        .backPicSize = MON_COORDS_SIZE(64, 56),
+        .backPicYOffset = 4,
+        .backAnimId = BACK_ANIM_V_SHAKE_LOW,
+        .palette = gMonPalette_Pangoro,
+        .shinyPalette = gMonShinyPalette_Pangoro,
+        .iconSprite = gMonIcon_Pangoro,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-2, 13, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Pangoro)
+        OVERWORLD(
+            sPicTable_Pangoro,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Pangoro,
+            gShinyOverworldPalette_Pangoro
+        )
+        .levelUpLearnset = sPangoroLevelUpLearnset,
+        .teachableLearnset = sPangoroTeachableLearnset,
+		.formSpeciesIdTable = sPangoroFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_PANCHAM
+
 #if P_FAMILY_LITLEO
     [SPECIES_PYROAR_ALT] =
     {
@@ -1856,6 +2078,76 @@ const struct SpeciesInfo gSpeciesInfoAlt[] =
         .formSpeciesIdTable = sTsareenaFormSpeciesIdTable,
     },
 #endif //P_FAMILY_BOUNSWEET
+
+#if P_FAMILY_WIMPOD
+    [SPECIES_GOLISOPOD_ALT] =
+    {
+        .baseHP        = 75,
+        .baseAttack    = 125,
+        .baseDefense   = 140,
+        .baseSpeed     = 40,
+        .baseSpAttack  = 60,
+        .baseSpDefense = 90,
+        .types = MON_TYPES(TYPE_BUG, TYPE_WATER),
+        .catchRate = 45,
+        .expYield = 186,
+        .evYield_Defense = 2,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG, EGG_GROUP_WATER_3),
+        .abilities = { ABILITY_KEEN_EYE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GRAY,
+        .speciesName = _("Golisopod"),
+        .cryId = CRY_GOLISOPOD,
+        .natDexNum = NATIONAL_DEX_GOLISOPOD,
+        .categoryName = _("Hard Scale"),
+        .height = 20,
+        .weight = 1080,
+        .description = COMPOUND_STRING(
+            "It battles skillfully with its six arms,\n"
+            "with a flashing slash of its giant sharp\n"
+            "claws, it cleaves seawater--or even\n"
+            "air--right in two."),
+        .pokemonScale = 261,
+        .pokemonOffset = 1,
+        .trainerScale = 334,
+        .trainerOffset = 4,
+        .frontPic = gMonFrontPic_Golisopod,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 25),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 1),
+        ),
+        .frontAnimId = ANIM_SHRINK_GROW_VIBRATE_FAST,
+        .backPic = gMonBackPic_Golisopod,
+        .backPicSize = MON_COORDS_SIZE(64, 48),
+        .backPicYOffset = 9,
+        //.backAnimId = BACK_ANIM_NONE,
+        .palette = gMonPalette_Golisopod,
+        .shinyPalette = gMonShinyPalette_Golisopod,
+        .iconSprite = gMonIcon_Golisopod,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(2, 13, SHADOW_SIZE_L)
+        FOOTPRINT(Golisopod)
+        OVERWORLD(
+            sPicTable_Golisopod,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Golisopod,
+            gShinyOverworldPalette_Golisopod
+        )
+        .levelUpLearnset = sGolisopodLevelUpLearnset,
+        .teachableLearnset = sGolisopodTeachableLearnset,
+		.formSpeciesIdTable = sGolisopodFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_WIMPOD
 
 #if P_FAMILY_CELESTEELA
     [SPECIES_CELESTEELA_ALT] =
