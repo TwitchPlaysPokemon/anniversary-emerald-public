@@ -429,6 +429,8 @@ const u32 gObjectEventPic_Honey[] = INCBIN_U32("graphics/object_events/pics/peop
 const u16 gObjectEventPal_Honey[] = INCBIN_U16("graphics/object_events/palettes/honey.gbapal");
 const u32 gObjectEventPic_Green[] = INCBIN_U32("graphics/object_events/pics/people/hosts/green.4bpp");
 const u16 gObjectEventPal_Green[] = INCBIN_U16("graphics/object_events/palettes/green.gbapal");
+const u32 gObjectEventPic_Iron[] = INCBIN_U32("graphics/object_events/pics/people/hosts/iron.4bpp");
+const u16 gObjectEventPal_Iron[] = INCBIN_U16("graphics/object_events/palettes/iron.gbapal");
 
 const u32 gObjectEventPic_DeoxysOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/deoxys.4bpp");
 const u32 gObjectEventPic_MewOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/mew.4bpp");

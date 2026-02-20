@@ -1174,21 +1174,73 @@ Level: 34
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_DUSTY_1 ===
-Name: DUSTY
-Class: Ruin Maniac
-Pic: Ruin Maniac
+Name: B
+Class: PkMn Trainer 1
+Pic: Iron
 Gender: Male
 Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Sandslash
-Level: 23
+dddkklffxx (Fraxure Fighting) (M) @ Leftovers
+Level: 35
+Ability: Guts
+Ball: Poke Ball
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-- Dig
-- Slash
-- Sand Attack
-- Poison Sting
+- Swords Dance
+- Dragon Claw
+- Surf
+- Facade
+
+ivta (Swoobat Alt) (M) @ Leftovers
+Level: 36
+Ability: White Smoke
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Psychic
+- Future Sight
+- Imprison
+- Air Cutter
+
+AIOPo (Salazzle) (F) @ Leftovers
+Level: 36
+Ability: Oblivious
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Flash
+- Cut
+- Flamethrower
+- Poison Fang
+
+GG (Wobbuffet) (M) @ Leftovers
+Level: 35
+Ability: Shadow Tag
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Counter
+- Destiny Bond
+- Safeguard
+- Mirror Coat
+
+o (Magnezone) @ Leftovers
+Level: 36
+Ability: Sturdy
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Sonicboom
+- Spark
+- Thundershock
+- Thunder Wave
+
+C2k♂♂vv (Golisopod Alt) (M) @ Leftovers
+Level: 35
+Ability: Keen Eye
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Iron Defense
+- Pin Missile
+- Rock Smash
+- Crunch
 
 === TRAINER_CHIP ===
 Name: CHIP
@@ -1810,26 +1862,73 @@ Level: 46
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_WILTON_1 ===
-Name: WILTON
-Class: Cooltrainer
-Pic: Cooltrainer M
+Name: RED
+Class: PkMn Trainer 1
+Pic: Red Red
 Gender: Male
 Music: Cool
 Items: Super Potion
 Double Battle: No
 AI: Basic Trainer
 
-Electrike
-Level: 17
+AIIIIH (Poliwhirl) (F) @ Oran Berry
+Level: 25
+Ability: Swift Swim
+Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Surf
+- Hypnosis
+- Water Gun
+- Bubble
 
-Wailmer
-Level: 17
+ JJI???UUT (Rhyhorn) (F) @ Oran Berry
+Level: 26
+Ability: Reckless
+Ball: Safari Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Horn Attack
+- Earthquake
+- Stomp
+- Tail Whip
 
-Makuhita
-Level: 17
+BCCLLMDDML (Electrode) @ Silver Leaf
+Level: 26
+Ability: Aftermath
+Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Self-Destruct
+- Sonicboom
+- Thunderbolt
+- Screech
+
+FJJAA{EMOJI_RIGHT_PAREN} (Dodrio) (M) @ Persim Berry
+Level: 26
+Ability: Tangled Feet
+Ball: Poke Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Peck
+- Growl
+- Fury Attack
+- Fly
+
+---- (Vileplume) (M) @ Persim Berry
+Level: 27
+Ability: Effect Spore
+Ball: Poke Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Solar Beam
+- Poison Powder
+- Stun Spore
+- Petal Dance
+
+J (Ponyta) (M) @ Oran Berry
+Level: 26
+Ability: Flame Body
+Ball: Poke Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Ember
+- Tail Whip
+- Stomp
 
 === TRAINER_EDGAR ===
 Name: EDGAR
@@ -2189,26 +2288,64 @@ Level: 45
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BROOKE_1 ===
-Name: BROOKE
-Class: Cooltrainer
-Pic: Cooltrainer F
+Name: Etr
+Class: PkMn Trainer 1
+Pic: Serena
 Gender: Female
 Music: Cool
 Items: Super Potion
 Double Battle: No
 AI: Basic Trainer
 
-Wingull
-Level: 17
+Heliolisk (M)
+Level: 27
+Ability: Sand Veil
+Ball: Great Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Surf
+- Parabolic Charge
+- Razor Wind
+- Mud-Slap
 
-Numel
-Level: 17
+Sigilyph (F) @ Black Belt
+Level: 26
+Ability: Magic Guard
+Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Fly
+- Tailwind
+- Air Cutter
+- Light Screen
 
-Roselia
-Level: 17
+Mothim (M)
+Level: 27
+Ability: Swarm
+Ball: Poke Ball
+IVs: 12 HP / 11 Atk / 11 Def / 12 SpA / 11 SpD / 11 Spe
+- Psybeam
+- Gust
+- Bug Bite
+- Hidden Power
+
+Amééépura2 (Amaura) (M)
+Level: 27
+Ability: Refrigerate
+Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Icy Wind
+- Ancient Power
+- Nature Power
+- Avalanche
+
+!!!!!!!!tttt (Luvdisc) (M)
+Level: 26
+Ability: Swift Swim
+Ball: Poke Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Surf
+- Water Gun
+- Flail
+- Take Down
 
 === TRAINER_JENNIFER ===
 Name: JENNIFER
