@@ -19531,6 +19531,75 @@ Wobbuffet
 Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
+=== TRAINER_DREAM_BATTLE ===
+Name: A
+Class: Dream Girl
+Pic: May
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+A♀NIIIIc33 (Hariyama) (F) @ Nugget
+Ability: Thick Fat
+Level: 90
+Ball: Ultra Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Brick Break
+- Strength
+- Reversal
+- Rock Smash
+
+Mightyena (M) @ Heart Scale
+Ability: Intimidate
+Level: 71
+Ball: Great Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Crunch
+- Strength
+- Shadow Ball
+- Double-Edge
+
+Vileplume (F) @ Poke Ball
+Ability: Chlorophyll
+Level: 70
+Ball: Safari Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Petal Dance
+- Sludge Bomb
+- Sleep Powder
+- Giga Drain
+
+   -5'”7”Y (Graveler) (F) @ TM03
+Ability: Sturdy
+Level: 89
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Rock Blast
+- Strength
+- Rock Throw
+- Double-Edge
+
+GJKLFFZ $ (Tentacruel) (F) @ Sea Incense
+Ability: Liquid Ooze
+Level: 90
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 30 SpA / 31 SpD / 31 Spe
+- Surf
+- Hidden Power
+- Dive
+- Waterfall
+
+M ---/'/'4 (Azumarill) (F) @ Lax Incense
+Ability: Thick Fat
+Level: 100
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Rollout
+- Surf
+- Strength
+- Rock Smash
+
 === TRAINER_RED ===
 Name: RED
 Class: Rival
