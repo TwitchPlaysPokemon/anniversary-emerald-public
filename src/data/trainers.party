@@ -4766,7 +4766,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_CAMERON_1 ===
 Name: {PK}{PK}{PK}{PK}{PK}
 Class: PkMn Trainer 1
-Pic: Red
+Pic: Red Red
 Gender: Male
 Music: Intense
 Double Battle: No
@@ -6728,7 +6728,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 === TRAINER_VICTOR ===
 Name: AAAAAAA
 Class: Winstrate
-Pic: Red
+Pic: Red Red
 Gender: Male
 Music: Twins
 Double Battle: No
@@ -10460,7 +10460,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_ERNEST_1 ===
 Name: ASH
 Class: PkMn Trainer 1
-Pic: Red
+Pic: Red Yellow
 Gender: Male
 Music: Male
 Double Battle: No
@@ -13479,7 +13479,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_JAMES_1 ===
 Name: KAY
 Class: PkMn Trainer 1
-Pic: Red
+Pic: Red Red
 Gender: Male
 Music: Male
 Double Battle: No
