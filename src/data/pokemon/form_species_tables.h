@@ -880,6 +880,9 @@ static const u16 sLinooneFormSpeciesIdTable[] = {
 #if P_GALARIAN_FORMS
     SPECIES_LINOONE_GALAR,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_LINOONE_ALT,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_ZIGZAGOON
@@ -2609,6 +2612,16 @@ static const u16 sTropiusFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_TROPIUS
 
+#if P_FAMILY_WOOBAT
+static const u16 sSwoobatFormSpeciesIdTable[] = {
+    SPECIES_SWOOBAT,
+#if P_EXTRA_FORMS
+    SPECIES_SWOOBAT_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_WOOBAT
+
 #if P_FAMILY_FRILLISH
 static const u16 sJellicentFormSpeciesIdTable[] = {
     SPECIES_JELLICENT,
@@ -2619,6 +2632,16 @@ static const u16 sJellicentFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_FRILLISH
 
+#if P_FAMILY_PANCHAM
+static const u16 sPangoroFormSpeciesIdTable[] = {
+    SPECIES_PANGORO,
+#if P_EXTRA_FORMS
+    SPECIES_PANGORO_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_PANCHAM
+
 #if P_FAMILY_BOUNSWEET
 static const u16 sTsareenaFormSpeciesIdTable[] = {
     SPECIES_TSAREENA,
@@ -2628,6 +2651,16 @@ static const u16 sTsareenaFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_BOUNSWEET
+
+#if P_FAMILY_WIMPOD
+static const u16 sGolisopodFormSpeciesIdTable[] = {
+    SPECIES_GOLISOPOD,
+#if P_EXTRA_FORMS
+    SPECIES_GOLISOPOD_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_WIMPOD
 
 #if P_FAMILY_CELESTEELA
 static const u16 sCelesteelaFormSpeciesIdTable[] = {
@@ -2742,10 +2775,6 @@ static const u16 sDunsparceFormSpeciesIdTable[] = {
 
 // Extra forms - Grand Colosseum
 
-//// SPECIES_TYPHLOSION_GROUND is defined in the already existing Typhlosion table.
-
-//// SPECIES_AMPHAROS_DRAGON is defined in the already existing Ampharos table.
-
 #if P_FAMILY_PLUSLE
 static const u16 sPlusleFormSpeciesIdTable[] = {
     SPECIES_PLUSLE,
@@ -2787,6 +2816,18 @@ static const u16 sVanilluxeFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_VANILLITE
+
+// Extra forms - Victory Fire
+
+#if P_FAMILY_AXEW
+static const u16 sFraxureFormSpeciesIdTable[] = {
+    SPECIES_FRAXURE,
+#if P_EXTRA_FORMS
+    SPECIES_FRAXURE_FIGHTING,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_AXEW
 
 // Extra forms - PokéSus
 

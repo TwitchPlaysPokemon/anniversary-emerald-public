@@ -1678,129 +1678,136 @@
 #define SPECIES_HOUNDOOM_MEGA_ALT                       1559
 #define SPECIES_DONPHAN_ALT                             1560
 #define SPECIES_ENTEI_ALT                               1561
-#define SPECIES_GALLADE_ALT                             1562
-#define SPECIES_CACTURNE_ALT                            1563
-#define SPECIES_TROPIUS_ALT                             1564
-#define SPECIES_LATIAS_ALT                              1565
-#define SPECIES_GROUDON_PRIMAL_ALT                      1566
-#define SPECIES_LOPUNNY_MEGA_ALT                        1567
-#define SPECIES_ABOMASNOW_MEGA_ALT                      1568
-#define SPECIES_AUDINO_ALT                              1569
-#define SPECIES_JELLICENT_ALT                           1570
-#define SPECIES_FLORGES_RED_ALT                         1571
-#define SPECIES_PYROAR_ALT                              1572
-#define SPECIES_TSAREENA_ALT                            1573
-#define SPECIES_CELESTEELA_ALT                          1574
-#define SPECIES_TAPU_LELE_ALT                           1575
-#define SPECIES_MELMETAL_ALT                            1576
+#define SPECIES_LINOONE_ALT                             1562
+#define SPECIES_GALLADE_ALT                             1563
+#define SPECIES_CACTURNE_ALT                            1564
+#define SPECIES_TROPIUS_ALT                             1565
+#define SPECIES_LATIAS_ALT                              1566
+#define SPECIES_GROUDON_PRIMAL_ALT                      1567
+#define SPECIES_LOPUNNY_MEGA_ALT                        1568
+#define SPECIES_ABOMASNOW_MEGA_ALT                      1569
+#define SPECIES_SWOOBAT_ALT                             1570
+#define SPECIES_AUDINO_ALT                              1571
+#define SPECIES_JELLICENT_ALT                           1572
+#define SPECIES_FLORGES_RED_ALT                         1573
+#define SPECIES_PANGORO_ALT                             1574
+#define SPECIES_PYROAR_ALT                              1575
+#define SPECIES_TSAREENA_ALT                            1576
+#define SPECIES_GOLISOPOD_ALT                           1577
+#define SPECIES_CELESTEELA_ALT                          1578
+#define SPECIES_TAPU_LELE_ALT                           1579
+#define SPECIES_MELMETAL_ALT                            1580
 
 // Extra - Red
-#define SPECIES_MISSINGNO                               1577
+#define SPECIES_MISSINGNO                               1581
 
 // Extra - Green
-#define SPECIES_ANEDEPAMI                               1578
+#define SPECIES_ANEDEPAMI                               1582
 
 // Extra - Prism
-#define SPECIES_TORKOAL_GAS                             1579
-#define SPECIES_LIBABEEL                                1580
+#define SPECIES_TORKOAL_GAS                             1583
+#define SPECIES_LIBABEEL                                1584
 
 // Extra - Bronze
-#define SPECIES_MISSINGNO_BRONZE                        1581
+#define SPECIES_MISSINGNO_BRONZE                        1585
 
 // Extra - Flora Sky
-#define SPECIES_SHAYMIN_FLORA                           1582
-#define SPECIES_SHAYMIN_SKY_FLORA                       1583
+#define SPECIES_SHAYMIN_FLORA                           1586
+#define SPECIES_SHAYMIN_SKY_FLORA                       1587
 
 // Extra - XG
-#define SPECIES_VAPOREON_XG                             1584
-#define SPECIES_SCEPTILE_DRAGON                         1585
-#define SPECIES_SWAMPERT_XG                             1586
-#define SPECIES_METANG_XG                               1587
-#define SPECIES_SHELGON_XG                              1588
+#define SPECIES_VAPOREON_XG                             1588
+#define SPECIES_SCEPTILE_DRAGON                         1589
+#define SPECIES_SWAMPERT_XG                             1590
+#define SPECIES_METANG_XG                               1591
+#define SPECIES_SHELGON_XG                              1592
 
 // Extra - Vega
-#define SPECIES_MACHU                                   1589
-#define SPECIES_KINEGASUS                               1590
-#define SPECIES_SNALO                                   1591
-#define SPECIES_SERPLANT                                1592
-#define SPECIES_SCIMITOOTH                              1593
-#define SPECIES_NOSTRATOS                               1594
+#define SPECIES_MACHU                                   1593
+#define SPECIES_KINEGASUS                               1594
+#define SPECIES_SNALO                                   1595
+#define SPECIES_SERPLANT                                1596
+#define SPECIES_SCIMITOOTH                              1597
+#define SPECIES_NOSTRATOS                               1598
 
 // Extra - Blazing Emerald
-#define SPECIES_MIGHTYENA_BLAZING                       1595
-#define SPECIES_SABLEYE_BLAZING                         1596
-#define SPECIES_TENTACRUEL_HOENN                        1597
-#define SPECIES_SHUCKLE_HOENN                           1598
-#define SPECIES_DUNSPARCE_HOENN                         1599
-#define SPECIES_DRASPARATH                              1600
-#define SPECIES_MALLARKI                                1601
-#define SPECIES_ZANGARO                                 1602
-#define SPECIES_SILVIPER                                1603
+#define SPECIES_MIGHTYENA_BLAZING                       1599
+#define SPECIES_SABLEYE_BLAZING                         1600
+#define SPECIES_TENTACRUEL_HOENN                        1601
+#define SPECIES_SHUCKLE_HOENN                           1602
+#define SPECIES_DUNSPARCE_HOENN                         1603
+#define SPECIES_DRASPARATH                              1604
+#define SPECIES_MALLARKI                                1605
+#define SPECIES_ZANGARO                                 1606
+#define SPECIES_SILVIPER                                1607
 
 // Extra - Grand Colosseum
-#define SPECIES_TYPHLOSION_GROUND                       1604
-#define SPECIES_AMPHAROS_DRAGON                         1605
-#define SPECIES_PLUSLE_FAIRY                            1606
+#define SPECIES_TYPHLOSION_GROUND                       1608
+#define SPECIES_AMPHAROS_DRAGON                         1609
+#define SPECIES_PLUSLE_FAIRY                            1610
 
 // Extra - Randomized TriHard Emerald
-#define SPECIES_MAWILE_MINUS                            1607
-#define SPECIES_MAWILE_MINUS_MEGA                       1608
+#define SPECIES_MAWILE_MINUS                            1611
+#define SPECIES_MAWILE_MINUS_MEGA                       1612
 
 // Extra - Volt White 2 Redux
-#define SPECIES_VOLBEAT_ELECTRIC                        1609
-#define SPECIES_SERPERIOR_DRAGON                        1610
-#define SPECIES_VANILLUXE_FAIRY                         1611
+#define SPECIES_VOLBEAT_ELECTRIC                        1613
+#define SPECIES_SERPERIOR_DRAGON                        1614
+#define SPECIES_VANILLUXE_FAIRY                         1615
+
+// Extra - Victory Fire
+#define SPECIES_FRAXURE_FIGHTING                        1616
 
 // Extra - PokéSus
-#define SPECIES_MAGMAR_AMOGUS                           1612
-#define SPECIES_CHIKORITA_AMOGUS                        1613
-#define SPECIES_MEGANIUM_AMOGUS                         1614
-#define SPECIES_LANTURN_AMOGUS                          1615
-#define SPECIES_TOGETIC_AMOGUS                          1616
-#define SPECIES_AMPHAROS_AMOGUS                         1617
-#define SPECIES_SUDOWOODO_AMOGUS                        1618
-#define SPECIES_SKARMORY_AMOGUS                         1619
-#define SPECIES_MILTANK_AMOGUS                          1620
-#define SPECIES_SCEPTILE_AMOGUS                         1621
-#define SPECIES_SHEDINJA_AMOGUS                         1622
-#define SPECIES_SHARPEDO_AMOGUS                         1623
-#define SPECIES_CAMERUPT_AMOGUS                         1624
-#define SPECIES_RELICANTH_AMOGUS                        1625
+#define SPECIES_MAGMAR_AMOGUS                           1617
+#define SPECIES_CHIKORITA_AMOGUS                        1618
+#define SPECIES_MEGANIUM_AMOGUS                         1619
+#define SPECIES_LANTURN_AMOGUS                          1620
+#define SPECIES_TOGETIC_AMOGUS                          1621
+#define SPECIES_AMPHAROS_AMOGUS                         1622
+#define SPECIES_SUDOWOODO_AMOGUS                        1623
+#define SPECIES_SKARMORY_AMOGUS                         1624
+#define SPECIES_MILTANK_AMOGUS                          1625
+#define SPECIES_SCEPTILE_AMOGUS                         1626
+#define SPECIES_SHEDINJA_AMOGUS                         1627
+#define SPECIES_SHARPEDO_AMOGUS                         1628
+#define SPECIES_CAMERUPT_AMOGUS                         1629
+#define SPECIES_RELICANTH_AMOGUS                        1630
 
 // Extra - Nameless
-#define SPECIES_LOPUNNY_MEGA_EX                         1626
+#define SPECIES_LOPUNNY_MEGA_EX                         1631
 
 // Extra - Multiworld Emerald
-#define SPECIES_JIGGLYPUFF_ICE                          1627
-#define SPECIES_VENONAT_ELECTRIC                        1628
-#define SPECIES_PSYDUCK_STEEL                           1629
-#define SPECIES_VOLTORB_PSYCHIC                         1630
-#define SPECIES_MARILL_DARK                             1631
-#define SPECIES_MURKROW_FLYING                          1632
-#define SPECIES_BEAUTIFLY_DRAGON                        1633
-#define SPECIES_BEAUTIFLY_WATER                         1634
-#define SPECIES_LOTAD_POISON                            1635
-#define SPECIES_KIRLIA_PSYCHIC                          1636
-#define SPECIES_VIGOROTH_STEEL                          1637
-#define SPECIES_SPHEAL_FLYING                           1638
+#define SPECIES_JIGGLYPUFF_ICE                          1632
+#define SPECIES_VENONAT_ELECTRIC                        1633
+#define SPECIES_PSYDUCK_STEEL                           1634
+#define SPECIES_VOLTORB_PSYCHIC                         1635
+#define SPECIES_MARILL_DARK                             1636
+#define SPECIES_MURKROW_FLYING                          1637
+#define SPECIES_BEAUTIFLY_DRAGON                        1638
+#define SPECIES_BEAUTIFLY_WATER                         1639
+#define SPECIES_LOTAD_POISON                            1640
+#define SPECIES_KIRLIA_PSYCHIC                          1641
+#define SPECIES_VIGOROTH_STEEL                          1642
+#define SPECIES_SPHEAL_FLYING                           1643
 
 // Extra - Rocket Edition
-#define SPECIES_MISSINGNO_ROCKET                        1639
+#define SPECIES_MISSINGNO_ROCKET                        1644
 
 // Extra - Emerald Anniversary
-#define SPECIES_KECLEON_GREEN                           1640
-#define SPECIES_KECLEON_RED                             1641
-#define SPECIES_KECLEON_BROWN                           1642
-#define SPECIES_KECLEON_ORANGE                          1643
-#define SPECIES_KECLEON_CYAN                            1644
-#define SPECIES_KECLEON_BLUE                            1645
-#define SPECIES_KECLEON_PURPLE                          1646
+#define SPECIES_KECLEON_GREEN                           1645
+#define SPECIES_KECLEON_RED                             1646
+#define SPECIES_KECLEON_BROWN                           1647
+#define SPECIES_KECLEON_ORANGE                          1648
+#define SPECIES_KECLEON_CYAN                            1649
+#define SPECIES_KECLEON_BLUE                            1650
+#define SPECIES_KECLEON_PURPLE                          1651
 
 // Extra - Snakewood (DX)
-#define SPECIES_GLUEMADIO                               1647
-#define SPECIES_EARTHMADIO                              1648
-#define SPECIES_BONEMADIO                               1649
-#define SPECIES_CRAZYMADIO                              1650
+#define SPECIES_GLUEMADIO                               1652
+#define SPECIES_EARTHMADIO                              1653
+#define SPECIES_BONEMADIO                               1654
+#define SPECIES_CRAZYMADIO                              1655
 
 #define SPECIES_EGG                                     (SPECIES_CRAZYMADIO + 1)
 

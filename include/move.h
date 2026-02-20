@@ -101,6 +101,7 @@ struct MoveInfo
     bool32 minimizeDoubleDamage:1;
     bool32 ignoresTargetAbility:1;
     bool32 ignoresTargetDefenseEvasionStages:1;
+    bool32 shadowMove:1;
     // end of word
     bool32 damagesUnderground:1;
     bool32 damagesUnderwater:1;
@@ -481,6 +482,11 @@ static inline bool32 IsMoveDampBanned(u32 moveId)
 static inline bool32 IsValidApprenticeMove(u32 moveId)
 {
     return gMovesInfo[SanitizeMoveId(moveId)].validApprenticeMove;
+}
+
+static inline bool32 IsShadowMove(u32 moveId)
+{
+    return gMovesInfo[SanitizeMoveId(moveId)].shadowMove;
 }
 
 static inline u32 GetMoveTwoTurnAttackStringId(u32 moveId)

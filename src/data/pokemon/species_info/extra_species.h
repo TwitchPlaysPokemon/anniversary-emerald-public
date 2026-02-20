@@ -2386,6 +2386,78 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_VANILLITE
 
+// Victory Fire
+
+#if P_FAMILY_AXEW
+    [SPECIES_FRAXURE_FIGHTING] = // Moveset is not accurate
+    {
+        .baseHP        = 66,
+        .baseAttack    = 117,
+        .baseDefense   = 70,
+        .baseSpeed     = 67,
+        .baseSpAttack  = 40,
+        .baseSpDefense = 50,
+        .types = MON_TYPES(TYPE_DRAGON, TYPE_FIGHTING),
+        .catchRate = 60,
+        .expYield = 144,
+        .evYield_Attack = 2,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 40,
+        .friendship = 35,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_DRAGON),
+        .abilities = { ABILITY_GUTS, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("Fraxure"),
+        .cryId = CRY_FRAXURE,
+        .natDexNum = NATIONAL_DEX_FRAXURE,
+        .categoryName = _("Axe Jaw"),
+        .height = 10,
+        .weight = 360,
+        .description = COMPOUND_STRING(
+            "Their tusks can shatter rocks.\n"
+            "A broken tusk will not grow back,\n"
+            "so it diligently sharpens its tusks on\n"
+            "river rocks after the end of a battle."),
+        .pokemonScale = 305,
+        .pokemonOffset = 7,
+        .trainerScale = 257,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Fraxure,
+        .frontPicSize = MON_COORDS_SIZE(56, 56),
+        .frontPicYOffset = 5,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_Fraxure,
+        .backPicSize = MON_COORDS_SIZE(64, 48),
+        .backPicYOffset = 13,
+        .backAnimId = BACK_ANIM_V_SHAKE_H_SLIDE,
+        .palette = gMonPalette_Fraxure,
+        .shinyPalette = gMonShinyPalette_Fraxure,
+        .iconSprite = gMonIcon_Fraxure,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-2, 8, SHADOW_SIZE_L)
+        FOOTPRINT(Fraxure)
+        OVERWORLD(
+            sPicTable_Fraxure,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Fraxure,
+            gShinyOverworldPalette_Fraxure
+        )
+        .levelUpLearnset = sFraxureLevelUpLearnset,
+        .teachableLearnset = sFraxureTeachableLearnset,
+        //.evolutions = EVOLUTION({EVO_LEVEL, 48, SPECIES_HAXORUS}),
+		.formSpeciesIdTable = sFraxureFormSpeciesIdTable
+    },
+#endif //P_FAMILY_AXEW
+
 // PokéSus
 
 #if P_FAMILY_MAGMAR
