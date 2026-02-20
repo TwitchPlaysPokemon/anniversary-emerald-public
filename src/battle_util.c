@@ -8815,16 +8815,20 @@ static inline uq4_12_t CalcTypeEffectivenessMultiplierInternal(struct DamageCont
 uq4_12_t CalcTypeEffectivenessMultiplier(struct DamageContext *ctx)
 {
     uq4_12_t modifier = UQ_4_12(1.0);
-
-    if (ctx->move != MOVE_STRUGGLE && ctx->moveType != TYPE_MYSTERY)
-    {
-        modifier = CalcTypeEffectivenessMultiplierInternal(ctx, modifier);
-        if (GetMoveEffect(ctx->move) == EFFECT_TWO_TYPED_MOVE && !ctx->isAnticipation)
-        {
-            ctx->moveType = GetMoveArgType(ctx->move);
-            modifier = CalcTypeEffectivenessMultiplierInternal(ctx, modifier);
-        }
-    }
+	
+	if(!IsShadowMove(ctx->move)) {
+		if (ctx->move != MOVE_STRUGGLE && ctx->moveType != TYPE_MYSTERY)
+		{
+			modifier = CalcTypeEffectivenessMultiplierInternal(ctx, modifier);
+			if (GetMoveEffect(ctx->move) == EFFECT_TWO_TYPED_MOVE && !ctx->isAnticipation)
+			{
+				ctx->moveType = GetMoveArgType(ctx->move);
+				modifier = CalcTypeEffectivenessMultiplierInternal(ctx, modifier);
+			}
+		}
+	} else {
+		modifier = UQ_4_12(2.0);
+	}
 
     if (ctx->updateFlags)
         UpdateMoveResultFlags(modifier, &gBattleStruct->moveResultFlags[ctx->battlerDef]);
