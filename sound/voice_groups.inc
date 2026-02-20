@@ -224,3 +224,4 @@
 .include "sound/voicegroups/susworld.inc"
 .include "sound/voicegroups/vs_kalos_dp.inc"
 .include "sound/voicegroups/vs_ube4.inc"
+.include "sound/voicegroups/vs_yumegatari.inc"

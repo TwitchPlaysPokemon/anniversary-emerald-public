@@ -6809,3 +6809,291 @@ DirectSoundWaveData_shamisen::
 	.align 2
 DirectSoundWaveData_synthbrass2::
 	.incbin "sound/direct_sound_samples/synthbrass2.bin"
+	
+	.align 2
+DirectSoundWaveData_yume_0::
+.incbin "sound/direct_sound_samples/yumegatari/yume_0.bin"
+
+	.align 2
+DirectSoundWaveData_yume_1::
+.incbin "sound/direct_sound_samples/yumegatari/yume_1.bin"
+
+	.align 2
+DirectSoundWaveData_yume_2::
+.incbin "sound/direct_sound_samples/yumegatari/yume_2.bin"
+
+	.align 2
+DirectSoundWaveData_yume_3::
+.incbin "sound/direct_sound_samples/yumegatari/yume_3.bin"
+
+	.align 2
+DirectSoundWaveData_yume_4::
+.incbin "sound/direct_sound_samples/yumegatari/yume_4.bin"
+
+	.align 2
+DirectSoundWaveData_yume_5::
+.incbin "sound/direct_sound_samples/yumegatari/yume_5.bin"
+
+	.align 2
+DirectSoundWaveData_yume_6::
+.incbin "sound/direct_sound_samples/yumegatari/yume_6.bin"
+
+	.align 2
+DirectSoundWaveData_yume_7::
+.incbin "sound/direct_sound_samples/yumegatari/yume_7.bin"
+
+	.align 2
+DirectSoundWaveData_yume_8::
+.incbin "sound/direct_sound_samples/yumegatari/yume_8.bin"
+
+	.align 2
+DirectSoundWaveData_yume_9::
+.incbin "sound/direct_sound_samples/yumegatari/yume_9.bin"
+
+	.align 2
+DirectSoundWaveData_yume_10::
+.incbin "sound/direct_sound_samples/yumegatari/yume_10.bin"
+
+	.align 2
+DirectSoundWaveData_yume_11::
+.incbin "sound/direct_sound_samples/yumegatari/yume_11.bin"
+
+	.align 2
+DirectSoundWaveData_yume_12::
+.incbin "sound/direct_sound_samples/yumegatari/yume_12.bin"
+
+	.align 2
+DirectSoundWaveData_yume_13::
+.incbin "sound/direct_sound_samples/yumegatari/yume_13.bin"
+
+	.align 2
+DirectSoundWaveData_yume_14::
+.incbin "sound/direct_sound_samples/yumegatari/yume_14.bin"
+
+	.align 2
+DirectSoundWaveData_yume_15::
+.incbin "sound/direct_sound_samples/yumegatari/yume_15.bin"
+
+	.align 2
+DirectSoundWaveData_yume_16::
+.incbin "sound/direct_sound_samples/yumegatari/yume_16.bin"
+
+	.align 2
+DirectSoundWaveData_yume_17::
+.incbin "sound/direct_sound_samples/yumegatari/yume_17.bin"
+
+	.align 2
+DirectSoundWaveData_yume_18::
+.incbin "sound/direct_sound_samples/yumegatari/yume_18.bin"
+
+	.align 2
+DirectSoundWaveData_yume_19::
+.incbin "sound/direct_sound_samples/yumegatari/yume_19.bin"
+
+	.align 2
+DirectSoundWaveData_yume_20::
+.incbin "sound/direct_sound_samples/yumegatari/yume_20.bin"
+
+	.align 2
+DirectSoundWaveData_yume_21::
+.incbin "sound/direct_sound_samples/yumegatari/yume_21.bin"
+
+	.align 2
+DirectSoundWaveData_yume_22::
+.incbin "sound/direct_sound_samples/yumegatari/yume_22.bin"
+
+	.align 2
+DirectSoundWaveData_yume_23::
+.incbin "sound/direct_sound_samples/yumegatari/yume_23.bin"
+
+	.align 2
+DirectSoundWaveData_yume_24::
+.incbin "sound/direct_sound_samples/yumegatari/yume_24.bin"
+
+	.align 2
+DirectSoundWaveData_yume_25::
+.incbin "sound/direct_sound_samples/yumegatari/yume_25.bin"
+
+	.align 2
+DirectSoundWaveData_yume_26::
+.incbin "sound/direct_sound_samples/yumegatari/yume_26.bin"
+
+	.align 2
+DirectSoundWaveData_yume_27::
+.incbin "sound/direct_sound_samples/yumegatari/yume_27.bin"
+
+	.align 2
+DirectSoundWaveData_yume_28::
+.incbin "sound/direct_sound_samples/yumegatari/yume_28.bin"
+
+	.align 2
+DirectSoundWaveData_yume_29::
+.incbin "sound/direct_sound_samples/yumegatari/yume_29.bin"
+
+	.align 2
+DirectSoundWaveData_yume_30::
+.incbin "sound/direct_sound_samples/yumegatari/yume_30.bin"
+
+	.align 2
+DirectSoundWaveData_yume_31::
+.incbin "sound/direct_sound_samples/yumegatari/yume_31.bin"
+
+	.align 2
+DirectSoundWaveData_yume_32::
+.incbin "sound/direct_sound_samples/yumegatari/yume_32.bin"
+
+	.align 2
+DirectSoundWaveData_yume_33::
+.incbin "sound/direct_sound_samples/yumegatari/yume_33.bin"
+
+	.align 2
+DirectSoundWaveData_yume_34::
+.incbin "sound/direct_sound_samples/yumegatari/yume_34.bin"
+
+	.align 2
+DirectSoundWaveData_yume_35::
+.incbin "sound/direct_sound_samples/yumegatari/yume_35.bin"
+
+	.align 2
+DirectSoundWaveData_yume_36::
+.incbin "sound/direct_sound_samples/yumegatari/yume_36.bin"
+
+	.align 2
+DirectSoundWaveData_yume_37::
+.incbin "sound/direct_sound_samples/yumegatari/yume_37.bin"
+
+	.align 2
+DirectSoundWaveData_yume_38::
+.incbin "sound/direct_sound_samples/yumegatari/yume_38.bin"
+
+	.align 2
+DirectSoundWaveData_yume_39::
+.incbin "sound/direct_sound_samples/yumegatari/yume_39.bin"
+
+	.align 2
+DirectSoundWaveData_yume_40::
+.incbin "sound/direct_sound_samples/yumegatari/yume_40.bin"
+
+	.align 2
+DirectSoundWaveData_yume_41::
+.incbin "sound/direct_sound_samples/yumegatari/yume_41.bin"
+
+	.align 2
+DirectSoundWaveData_yume_42::
+.incbin "sound/direct_sound_samples/yumegatari/yume_42.bin"
+
+	.align 2
+DirectSoundWaveData_yume_43::
+.incbin "sound/direct_sound_samples/yumegatari/yume_43.bin"
+
+	.align 2
+DirectSoundWaveData_yume_44::
+.incbin "sound/direct_sound_samples/yumegatari/yume_44.bin"
+
+	.align 2
+DirectSoundWaveData_yume_45::
+.incbin "sound/direct_sound_samples/yumegatari/yume_45.bin"
+
+	.align 2
+DirectSoundWaveData_yume_46::
+.incbin "sound/direct_sound_samples/yumegatari/yume_46.bin"
+
+	.align 2
+DirectSoundWaveData_yume_47::
+.incbin "sound/direct_sound_samples/yumegatari/yume_47.bin"
+
+	.align 2
+DirectSoundWaveData_yume_48::
+.incbin "sound/direct_sound_samples/yumegatari/yume_48.bin"
+
+	.align 2
+DirectSoundWaveData_yume_49::
+.incbin "sound/direct_sound_samples/yumegatari/yume_49.bin"
+
+	.align 2
+DirectSoundWaveData_yume_50::
+.incbin "sound/direct_sound_samples/yumegatari/yume_50.bin"
+
+	.align 2
+DirectSoundWaveData_yume_51::
+.incbin "sound/direct_sound_samples/yumegatari/yume_51.bin"
+
+	.align 2
+DirectSoundWaveData_yume_52::
+.incbin "sound/direct_sound_samples/yumegatari/yume_52.bin"
+
+	.align 2
+DirectSoundWaveData_yume_53::
+.incbin "sound/direct_sound_samples/yumegatari/yume_53.bin"
+
+	.align 2
+DirectSoundWaveData_yume_54::
+.incbin "sound/direct_sound_samples/yumegatari/yume_54.bin"
+
+	.align 2
+DirectSoundWaveData_yume_55::
+.incbin "sound/direct_sound_samples/yumegatari/yume_55.bin"
+
+	.align 2
+DirectSoundWaveData_yume_56::
+.incbin "sound/direct_sound_samples/yumegatari/yume_56.bin"
+
+	.align 2
+DirectSoundWaveData_yume_57::
+.incbin "sound/direct_sound_samples/yumegatari/yume_57.bin"
+
+	.align 2
+DirectSoundWaveData_yume_58::
+.incbin "sound/direct_sound_samples/yumegatari/yume_58.bin"
+
+	.align 2
+DirectSoundWaveData_yume_59::
+.incbin "sound/direct_sound_samples/yumegatari/yume_59.bin"
+
+	.align 2
+DirectSoundWaveData_yume_60::
+.incbin "sound/direct_sound_samples/yumegatari/yume_60.bin"
+
+	.align 2
+DirectSoundWaveData_yume_61::
+.incbin "sound/direct_sound_samples/yumegatari/yume_61.bin"
+
+	.align 2
+DirectSoundWaveData_yume_62::
+.incbin "sound/direct_sound_samples/yumegatari/yume_62.bin"
+
+	.align 2
+DirectSoundWaveData_yume_63::
+.incbin "sound/direct_sound_samples/yumegatari/yume_63.bin"
+
+	.align 2
+DirectSoundWaveData_yume_64::
+.incbin "sound/direct_sound_samples/yumegatari/yume_64.bin"
+
+	.align 2
+DirectSoundWaveData_yume_65::
+.incbin "sound/direct_sound_samples/yumegatari/yume_65.bin"
+
+	.align 2
+DirectSoundWaveData_yume_66::
+.incbin "sound/direct_sound_samples/yumegatari/yume_66.bin"
+
+	.align 2
+DirectSoundWaveData_yume_67::
+.incbin "sound/direct_sound_samples/yumegatari/yume_67.bin"
+
+	.align 2
+DirectSoundWaveData_yume_68::
+.incbin "sound/direct_sound_samples/yumegatari/yume_68.bin"
+
+	.align 2
+DirectSoundWaveData_yume_69::
+.incbin "sound/direct_sound_samples/yumegatari/yume_69.bin"
+
+	.align 2
+DirectSoundWaveData_yume_70::
+.incbin "sound/direct_sound_samples/yumegatari/yume_70.bin"
+
+	.align 2
+DirectSoundWaveData_yume_71::
+.incbin "sound/direct_sound_samples/yumegatari/yume_71.bin"
