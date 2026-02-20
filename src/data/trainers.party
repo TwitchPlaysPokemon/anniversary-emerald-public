@@ -4902,8 +4902,8 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_JACLYN ===
 Name: JACLYN
-Class: Psychic
-Pic: Psychic F
+Class: Triathlete
+Pic: Cycling Triathlete F
 Gender: Female
 Music: Intense
 Double Battle: No
@@ -6981,21 +6981,52 @@ Level: 39
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_ISABEL_1 ===
-Name: ISABEL
-Class: Pokefan
-Pic: Pokefan F
+Name: TERRA
+Class: PkMn Trainer 1
+Pic: RS May
 Gender: Female
 Music: Twins
 Double Battle: No
 AI: Check Bad Move
 
-Plusle @ Oran Berry
-Level: 14
+WKKIII (Combusken) (F)
+Level: 19
+Ability: Blaze
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Peck
+- Ember
+- Focus Energy
+- Scratch
 
-Minun @ Oran Berry
-Level: 14
+IRPWWC (Nuzleaf) (M) @ Miracle Seed
+Level: 20
+Ability: Chlorophyll
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Fake Out
+- Nature Power
+- Growth
+- Bullet Seed
+
+bnnuy (Minun) (M) @ Exp Share
+Level: 19
+Ability: Minus
+Ball: Premier Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Growl
+- Thunder Wave
+- Quick Attack
+- Helping Hand
+
+QQEZXOO (Zigzagoon) (F) @ Nugget
+Level: 4
+Ability: Pickup
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Tackle
+- Growl
+- Cut
 
 === TRAINER_ISABEL_2 ===
 Name: ISABEL
@@ -8079,17 +8110,41 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BENJAMIN_1 ===
-Name: BENJAMIN
-Class: Triathlete
-Pic: Cycling Triathlete M
+Name: TPPSIM
+Class: PkMn Trainer 1
+Pic: Ethan
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Magnemite
-Level: 16
+RIGHT (Wooper) (F)
+Level: 10
+Ability: Unaware
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Water Gun
+- Tail Whip
+
+Cookie (Kingler) (M)
+Level: 21
+Ability: Sheer Force
+Ball: Master Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Crabhammer
+- Stomp
+- Guillotine
+- Protect
+
+FUTA (Celebi)
+Level: 5
+Ability: Natural Cure 
+Ball: Master Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Leech Seed
+- Confusion
+- Recover
+- Heal Bell
 
 === TRAINER_BENJAMIN_2 ===
 Name: BENJAMIN
@@ -8144,17 +8199,23 @@ Level: 39
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_ABIGAIL_1 ===
-Name: ABIGAIL
-Class: Triathlete
-Pic: Cycling Triathlete F
+Name: DOOT
+Class: PkMn Trainer 1
+Pic: Leaf
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Magnemite
-Level: 16
+0 (Vulpix) (F)
+Level: 26
+Ability: Flash Fire
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Quick Attack
+- Ember
+- Confuse Ray
+- Imprison
 
 === TRAINER_JASMINE ===
 Name: JASMINE
@@ -10811,21 +10872,53 @@ Level: 33
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_EDWIN_1 ===
-Name: EDWIN
-Class: Collector
-Pic: Collector
+Name: CHIVTETESE
+Class: PkMn Trainer JP
+Pic: RS Brendan
 Gender: Male
 Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Lombre
-Level: 14
+KASHISAUI (Beautifly) (F)
+Level: 20
+Ability: Swarm
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Absorb
+- Stun Spore
+- Gust
+- Morning Sun
 
-Nuzleaf
-Level: 14
+KUKEKEVt (Combusken) (M)
+Level: 21
+Ability: Blaze
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Cut
+- Peck
+- Double Kick
+- Bulk Up
+
+ESUHAHAFU (Gulpin) (F)
+Level: 20
+Ability: Sticky Hold
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Poison Gas
+- Pound
+- Sludge
+- Yawn
+
+Makunoshita (Makuhita) (M)
+Level: 10
+Ability: Guts
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Tackle
+- Arm Thrust
+- Strength
+- Rock Smash
 
 === TRAINER_HECTOR ===
 Name: HECTOR
