@@ -1511,10 +1511,14 @@ static const struct SpriteFrameImage sPicTable_Iron[] = {
     overworld_ascending_frames(gObjectEventPic_Iron, 2, 4),
 };
 
-static const struct SpriteFrameImage sPicTable_GloriaLight[] = {
-    overworld_ascending_frames(gObjectEventPic_GloriaLight, 2, 4),
+static const struct SpriteFrameImage sPicTable_GloriaFair[] = {
+    overworld_ascending_frames(gObjectEventPic_GloriaFair, 2, 4),
 };
 
-static const struct SpriteFrameImage sPicTable_GloriaLightBlonde[] = {
-    overworld_ascending_frames(gObjectEventPic_GloriaLightBlonde, 2, 4),
+static const struct SpriteFrameImage sPicTable_GloriaFairBlonde[] = {
+    overworld_ascending_frames(gObjectEventPic_GloriaFairBlonde, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Calem[] = {
+    overworld_ascending_frames(gObjectEventPic_Calem, 2, 4),
 };

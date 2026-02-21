@@ -290,13 +290,14 @@
 #define OBJ_EVENT_GFX_RED_YELLOW                 282
 #define OBJ_EVENT_GFX_SERENA                     283
 #define OBJ_EVENT_GFX_IRON                       284
-#define OBJ_EVENT_GFX_GLORIA_LIGHT               285
-#define OBJ_EVENT_GFX_GLORIA_LIGHT_BLONDE        286
+#define OBJ_EVENT_GFX_GLORIA_FAIR                285
+#define OBJ_EVENT_GFX_GLORIA_FAIR_BLONDE         286
+#define OBJ_EVENT_GFX_CALEM                      287
 
 // NOTE: The maximum amount of object events has been expanded from 255 to 65535.
 // Since dynamic graphics ids still require at least 16 free values, the actual limit
 // is 65519, but even considering follower Pokémon, this should be more than enough :)
-#define NUM_OBJ_EVENT_GFX                        287
+#define NUM_OBJ_EVENT_GFX                        288
 
 
 // These are dynamic object gfx ids.
@@ -465,43 +466,44 @@
 #define OBJ_EVENT_PAL_TAG_RED_YELLOW              0x1148
 #define OBJ_EVENT_PAL_TAG_SERENA                  0x1149
 #define OBJ_EVENT_PAL_TAG_IRON                    0x114A
-#define OBJ_EVENT_PAL_TAG_GLORIA_LIGHT            0x114B
-#define OBJ_EVENT_PAL_TAG_GLORIA_LIGHT_BLONDE     0x114C
+#define OBJ_EVENT_PAL_TAG_GLORIA_FAIR             0x114B
+#define OBJ_EVENT_PAL_TAG_GLORIA_FAIR_BLONDE      0x114C
+#define OBJ_EVENT_PAL_TAG_CALEM                   0x114D
 
 #if OW_FOLLOWERS_POKEBALLS
 // Vanilla
-#define OBJ_EVENT_PAL_TAG_BALL_MASTER             0x1150
-#define OBJ_EVENT_PAL_TAG_BALL_ULTRA              0x1151
-#define OBJ_EVENT_PAL_TAG_BALL_GREAT              0x1152
-#define OBJ_EVENT_PAL_TAG_BALL_SAFARI             0x1153
-#define OBJ_EVENT_PAL_TAG_BALL_NET                0x1154
-#define OBJ_EVENT_PAL_TAG_BALL_DIVE               0x1155
-#define OBJ_EVENT_PAL_TAG_BALL_NEST               0x1156
-#define OBJ_EVENT_PAL_TAG_BALL_REPEAT             0x1157
-#define OBJ_EVENT_PAL_TAG_BALL_TIMER              0x1158
-#define OBJ_EVENT_PAL_TAG_BALL_LUXURY             0x1159
-#define OBJ_EVENT_PAL_TAG_BALL_PREMIER            0x115A
+#define OBJ_EVENT_PAL_TAG_BALL_MASTER             0x1250
+#define OBJ_EVENT_PAL_TAG_BALL_ULTRA              0x1251
+#define OBJ_EVENT_PAL_TAG_BALL_GREAT              0x1252
+#define OBJ_EVENT_PAL_TAG_BALL_SAFARI             0x1253
+#define OBJ_EVENT_PAL_TAG_BALL_NET                0x1254
+#define OBJ_EVENT_PAL_TAG_BALL_DIVE               0x1255
+#define OBJ_EVENT_PAL_TAG_BALL_NEST               0x1256
+#define OBJ_EVENT_PAL_TAG_BALL_REPEAT             0x1257
+#define OBJ_EVENT_PAL_TAG_BALL_TIMER              0x1258
+#define OBJ_EVENT_PAL_TAG_BALL_LUXURY             0x1259
+#define OBJ_EVENT_PAL_TAG_BALL_PREMIER            0x125A
 // Gen IV/Sinnoh
-#define OBJ_EVENT_PAL_TAG_BALL_DUSK               0x115B
-#define OBJ_EVENT_PAL_TAG_BALL_HEAL               0x115C
-#define OBJ_EVENT_PAL_TAG_BALL_QUICK              0x115D
-#define OBJ_EVENT_PAL_TAG_BALL_CHERISH            0x115E
-#define OBJ_EVENT_PAL_TAG_BALL_PARK               0x115F
+#define OBJ_EVENT_PAL_TAG_BALL_DUSK               0x125B
+#define OBJ_EVENT_PAL_TAG_BALL_HEAL               0x125C
+#define OBJ_EVENT_PAL_TAG_BALL_QUICK              0x125D
+#define OBJ_EVENT_PAL_TAG_BALL_CHERISH            0x125E
+#define OBJ_EVENT_PAL_TAG_BALL_PARK               0x125F
 // Gen II/Johto Apricorns
-#define OBJ_EVENT_PAL_TAG_BALL_FAST               0x1160
-#define OBJ_EVENT_PAL_TAG_BALL_LEVEL              0x1161
-#define OBJ_EVENT_PAL_TAG_BALL_LURE               0x1162
-#define OBJ_EVENT_PAL_TAG_BALL_HEAVY              0x1163
-#define OBJ_EVENT_PAL_TAG_BALL_LOVE               0x1164
-#define OBJ_EVENT_PAL_TAG_BALL_FRIEND             0x1165
-#define OBJ_EVENT_PAL_TAG_BALL_MOON               0x1166
-#define OBJ_EVENT_PAL_TAG_BALL_SPORT              0x1167
+#define OBJ_EVENT_PAL_TAG_BALL_FAST               0x1260
+#define OBJ_EVENT_PAL_TAG_BALL_LEVEL              0x1261
+#define OBJ_EVENT_PAL_TAG_BALL_LURE               0x1262
+#define OBJ_EVENT_PAL_TAG_BALL_HEAVY              0x1263
+#define OBJ_EVENT_PAL_TAG_BALL_LOVE               0x1264
+#define OBJ_EVENT_PAL_TAG_BALL_FRIEND             0x1265
+#define OBJ_EVENT_PAL_TAG_BALL_MOON               0x1266
+#define OBJ_EVENT_PAL_TAG_BALL_SPORT              0x1267
 // Gen V
-#define OBJ_EVENT_PAL_TAG_BALL_DREAM              0x1168
+#define OBJ_EVENT_PAL_TAG_BALL_DREAM              0x1268
 // Gen VII
-#define OBJ_EVENT_PAL_TAG_BALL_BEAST              0x1169
+#define OBJ_EVENT_PAL_TAG_BALL_BEAST              0x1269
 // Gen VIII
-#define OBJ_EVENT_PAL_TAG_BALL_STRANGE            0x116A
+#define OBJ_EVENT_PAL_TAG_BALL_STRANGE            0x126A
 #endif //OW_FOLLOWERS_POKEBALLS
 // Used as a placeholder follower graphic
 #define OBJ_EVENT_PAL_TAG_SUBSTITUTE              0x7611

@@ -5416,9 +5416,9 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Iron = {
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
-const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_GloriaLight = {
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_GloriaFair = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_GLORIA_LIGHT,
+    .paletteTag = OBJ_EVENT_PAL_TAG_GLORIA_FAIR,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,
@@ -5431,13 +5431,13 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_GloriaLight = {
     .oam = &gObjectEventBaseOam_16x32,
     .subspriteTables = sOamTables_16x32,
     .anims = sAnimTable_Standard,
-    .images = sPicTable_GloriaLight,
+    .images = sPicTable_GloriaFair,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
-const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_GloriaLightBlonde = {
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_GloriaFairBlonde = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_GLORIA_LIGHT_BLONDE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_GLORIA_FAIR_BLONDE,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,
@@ -5450,6 +5450,25 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_GloriaLightBlonde 
     .oam = &gObjectEventBaseOam_16x32,
     .subspriteTables = sOamTables_16x32,
     .anims = sAnimTable_Standard,
-    .images = sPicTable_GloriaLightBlonde,
+    .images = sPicTable_GloriaFairBlonde,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Calem = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_CALEM,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_4,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .compressed = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = sOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_Calem,
     .affineAnims = gDummySpriteAffineAnimTable,
 };

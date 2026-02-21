@@ -433,10 +433,12 @@ const u32 gObjectEventPic_Adam[] = INCBIN_U32("graphics/object_events/pics/peopl
 const u16 gObjectEventPal_Adam[] = INCBIN_U16("graphics/object_events/palettes/adam.gbapal");
 const u32 gObjectEventPic_Iron[] = INCBIN_U32("graphics/object_events/pics/people/hosts/iron.4bpp");
 const u16 gObjectEventPal_Iron[] = INCBIN_U16("graphics/object_events/palettes/iron.gbapal");
-const u32 gObjectEventPic_GloriaLight[] = INCBIN_U32("graphics/object_events/pics/people/hosts/gloria_light.4bpp");
-const u16 gObjectEventPal_GloriaLight[] = INCBIN_U16("graphics/object_events/palettes/gloria_light.gbapal");
-const u32 gObjectEventPic_GloriaLightBlonde[] = INCBIN_U32("graphics/object_events/pics/people/hosts/gloria_light_blonde.4bpp");
-const u16 gObjectEventPal_GloriaLightBlonde[] = INCBIN_U16("graphics/object_events/palettes/gloria_light_blonde.gbapal");
+const u32 gObjectEventPic_GloriaFair[] = INCBIN_U32("graphics/object_events/pics/people/hosts/gloria_fair.4bpp");
+const u16 gObjectEventPal_GloriaFair[] = INCBIN_U16("graphics/object_events/palettes/gloria_fair.gbapal");
+const u32 gObjectEventPic_GloriaFairBlonde[] = INCBIN_U32("graphics/object_events/pics/people/hosts/gloria_fair_blonde.4bpp");
+const u16 gObjectEventPal_GloriaFairBlonde[] = INCBIN_U16("graphics/object_events/palettes/gloria_fair_blonde.gbapal");
+const u32 gObjectEventPic_Calem[] = INCBIN_U32("graphics/object_events/pics/people/hosts/calem.4bpp");
+const u16 gObjectEventPal_Calem[] = INCBIN_U16("graphics/object_events/palettes/calem.gbapal");
 
 const u32 gObjectEventPic_DeoxysOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/deoxys.4bpp");
 const u32 gObjectEventPic_MewOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/mew.4bpp");

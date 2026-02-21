@@ -3932,17 +3932,73 @@ Level: 28
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_NOB_1 ===
-Name: NOB
-Class: Black Belt
-Pic: Black Belt
+Name: pqoj99
+Class: PkMn Trainer 1
+Pic: Calem
 Gender: Male
 Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Machop
-Level: 19
+Wondy (Slurpuff) (F) @ Amulet Coin
+Level: 29
+Ability: Sweet Veil
+Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Sweet Scent
+- Return
+- Belly Drum
+- Fairy Wind
+
+AA77N25?? {EMOJI_EQUALS}o (Granbull) (M) @ Black Belt
+Level: 28
+Ability: Quick Feet
+Ball: Poke Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Bulldoze
+- Bite
+- Return
+- Close Combat
+
+TR (Sylveon) (M) @ Rocky Helmet
+Level: 28
+Ability: Cute Charm
+Ball: Poke Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Quick Attack
+- Swift
+- Baby-Doll Eyes
+- Bite
+
+eRra!!y (Aromatisse) (M) @ Quick Claw
+Level: 30
+Ability: Healer
+Ball: Poke Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Calm Mind
+- Draining Kiss
+- Sweet Kiss
+- Echoed Voice
+
+Ookwee (Dedenne) (F)
+Level: 30
+Ability: Healer
+Ball: Timer Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Volt Switch
+- Charm
+- Parabolic Charge
+- Nuzzle
+
+Shania (Mawile) (F) @ Mawilite
+Level: 31
+Ability: Intimidate
+Ball: Luxury Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Swords Dance
+- Rock Smash
+- Fairy Wind
+- Bite
 
 === TRAINER_NOB_2 ===
 Name: NOB
@@ -9629,21 +9685,53 @@ Level: 13
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_CYNDY_1 ===
-Name: CYNDY
-Class: Battle Girl
-Pic: Battle Girl
+Name: Lkhcxloons
+Class: PkMn Trainer 1
+Pic: Serena
 Gender: Female
 Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Meditite
-Level: 18
+Luca (Hawlucha) (F) @ Amulet Coin
+Level: 31
+Ability: Limber
+Ball: Great Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Rock Smash
+- Roost
+- Aerial Ace
+- Encore
 
-Makuhita
-Level: 18
+♂Dc  $ (Braixen) (M)
+Level: 32
+Ability: Blaze
+Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Ember
+- Flame Charge
+- Psyshock
+- Psybeam
+
+! orrofacc (Furfrou La Reine) (M)
+Level: 31
+Ability: Fur Coat
+Ball: Poke Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Bite
+- Return
+- Headbutt
+- Baby-Doll Eyes
+
+oScaiugo (Vivillon Modern) (F) @ Wide Lens
+Level: 31
+Ability: Compound Eyes
+Ball: Poke Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Struggle Bug
+- Stun Spore
+- Psybeam
+- Draining Kiss
 
 === TRAINER_CORA ===
 Name: CORA
@@ -9742,7 +9830,7 @@ IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 === TRAINER_MADELINE_1 ===
 Name: 1qqaaazzzz
 Class: PkMn Trainer 1
-Pic: Gloria Light Blonde
+Pic: Gloria Fair Blonde
 Gender: Female
 Music: Female
 Double Battle: No
