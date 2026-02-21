@@ -95,6 +95,7 @@ enum {
     MSG_CONTINUE_BOX,
     MSG_CAME_BACK,
     MSG_WORRIED,
+	MSG_TOO_FOND,
     MSG_SURPRISE,
     MSG_PLEASE_REMOVE_MAIL,
     MSG_IS_SELECTED2,
@@ -504,6 +505,7 @@ struct PokemonStorageSystemData
     u16 releaseCheckState;
     u16 restrictedReleaseMonMoves;
     u16 restrictedMoveList[8];
+	u8 notReleasedMessage;
     u8 summaryMaxPos;
     u8 summaryStartPos;
     u8 summaryScreenMode;
@@ -1062,6 +1064,7 @@ static const struct StorageMessage sMessages[] =
     [MSG_CONTINUE_BOX]         = {COMPOUND_STRING("Continue BOX operations?"),   MSG_VAR_NONE},
     [MSG_CAME_BACK]            = {COMPOUND_STRING("{DYNAMIC 0} came back!"),     MSG_VAR_MON_NAME_1},
     [MSG_WORRIED]              = {COMPOUND_STRING("Was it worried about you?"),  MSG_VAR_NONE},
+    [MSG_TOO_FOND]             = {COMPOUND_STRING("It's too fond of you to go!"),  MSG_VAR_NONE},
     [MSG_SURPRISE]             = {COMPOUND_STRING("… … … … !"),                  MSG_VAR_NONE},
     [MSG_PLEASE_REMOVE_MAIL]   = {COMPOUND_STRING("Please remove the MAIL."),    MSG_VAR_NONE},
     [MSG_IS_SELECTED2]         = {gText_PkmnIsSelected,                          MSG_VAR_ITEM_NAME},
@@ -3004,7 +3007,7 @@ static void Task_ReleaseMon(u8 taskId)
     case 12:
         if (JOY_NEW(A_BUTTON | B_BUTTON | DPAD_ANY))
         {
-            PrintMessage(MSG_WORRIED);
+            PrintMessage(sStorage->notReleasedMessage);
             sStorage->state++;
         }
         break;
@@ -6602,9 +6605,17 @@ static void InitCanReleaseMonVars(void)
     }
     else
     {
-        // Pokémon knows no restricted moves, can be released
-        sStorage->releaseStatusResolved = TRUE;
-        sStorage->canReleaseMon = TRUE;
+		if (GetMonData(&sStorage->tempMon, MON_DATA_FRIENDSHIP, NULL) > 120) {
+			sStorage->notReleasedMessage = MSG_TOO_FOND;
+			sStorage->releaseStatusResolved = TRUE;
+			sStorage->canReleaseMon = FALSE;
+		} 
+		else 
+		{
+			// Pokémon knows no restricted moves, can be released
+			sStorage->releaseStatusResolved = TRUE;
+			sStorage->canReleaseMon = TRUE;
+		}
     }
 
     sStorage->releaseCheckState = 0;
@@ -6707,6 +6718,7 @@ static s8 RunCanReleaseMon(void)
                     // Checked every Pokémon in the PC, release Pokémon is
                     // the sole owner of at least one restricted move.
                     // It cannot be released.
+					sStorage->notReleasedMessage = MSG_WORRIED;
                     sStorage->releaseStatusResolved = TRUE;
                     sStorage->canReleaseMon = FALSE;
                 }
