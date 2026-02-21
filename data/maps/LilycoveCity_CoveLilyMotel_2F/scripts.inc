@@ -65,6 +65,10 @@ LilycoveCity_CoveLilyMotel_2F_EventScript_MetScott::
 	msgbox LilycoveCity_CoveLilyMotel_2F_Text_ContestsDoTakeStrategy, MSGBOX_DEFAULT
 	release
 	end
+	
+LilycoveCity_CoveLilyMotel_2F_EventScript_Bookshelf::
+	msgbox LilycoveCity_CoveLilyMotel_2F_Text_Bookshelf, MSGBOX_SIGN
+	end
 
 LilycoveCity_CoveLilyMotel_2F_Text_ShowMeCompletedDex:
 	.string "I'm the GAME DESIGNER.\p"
@@ -133,4 +137,22 @@ LilycoveCity_CoveLilyMotel_2F_Text_ContestsDoTakeStrategy:
 	.string "to win a CONTEST.\p"
 	.string "Devising CONTEST strategies is one way\n"
 	.string "of becoming a better TRAINER, I'd say.$"
+	
+LilycoveCity_CoveLilyMotel_2F_Text_Bookshelf:
+	.string "{PLAYER} flipped through a guidebook.\p"
+	.string "“MissingNO is a programming quirk,\n"
+	.string "and not a real part of the game.”\p"
+	.string "“When you get this, your game can\n"
+	.string "perform strangely, and the graphics\l"
+	.string "will often become scrambled.”\p"
+	.string "“The MissingNO Pokémon is most often\n"
+	.string "found after you perform the Fight\l"
+	.string "Safari Zone Pokémon trick.”\p"
+	.string "“To fix the scrambled graphics, try\n"
+	.string "releasing the MissingNo Pokémon.”\p"
+	.string "“If the problem persists, the only\n"
+	.string "solution is to re-start your game.”\p"
+	.string "“This means erasing your current\n"
+	.string "game and starting a brand new one.”\p"
+	.string "Sure, that sounds right.$"
 
