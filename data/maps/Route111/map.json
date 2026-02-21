@@ -32,7 +32,7 @@
   "object_events": [
     {
       "local_id": "LOCALID_ROUTE111_VICTOR",
-      "graphics_id": "OBJ_EVENT_GFX_RED",
+      "graphics_id": "OBJ_EVENT_GFX_RED_RED",
       "x": 13,
       "y": 114,
       "elevation": 3,
@@ -444,7 +444,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_RED",
+      "graphics_id": "OBJ_EVENT_GFX_RED_RED",
       "x": 9,
       "y": 27,
       "elevation": 3,
