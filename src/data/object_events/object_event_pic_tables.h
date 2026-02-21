@@ -1534,3 +1534,7 @@ static const struct SpriteFrameImage sPicTable_Calem[] = {
 static const struct SpriteFrameImage sPicTable_Stiles[] = {
     overworld_ascending_frames(gObjectEventPic_Stiles, 2, 4),
 };
+
+static const struct SpriteFrameImage sPicTable_Dawn[] = {
+    overworld_ascending_frames(gObjectEventPic_Dawn, 2, 4),
+};

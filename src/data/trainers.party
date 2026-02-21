@@ -16502,21 +16502,73 @@ Level: 15
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ANDRES_1 ===
-Name: ANDRES
-Class: Ruin Maniac
-Pic: Ruin Maniac
-Gender: Male
+Name: .iecbw
+Class: PkMn Trainer 1
+Pic: Dawn
+Gender: Female
 Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Sandshrew
-Level: 25
+GUUEEEEFFn (Probopass) (M) @ Air Mail
+Level: 38
+Ability: Sturdy
+Ball: Poke Ball
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Rock Slide
+- Thunder Wave
+- Rest
+- Rock Smash
 
-Sandshrew
-Level: 25
+AACm   neg (Lumineon) (M) @ Air Mail
+Level: 37
+Ability: Swift Swim
+Ball: Great Ball
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Surf
+- Attract
+- Rain Dance
+- Safeguard
+
+BFG (Torterra) (M) @ Air Mail
+Level: 39
+Ability: Overgrow
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Crunch
+- Synthesis
+- Curse
+- Razor Leaf
+
+!!    $ (Altaria) (F) @ Air Mail
+Level: 38
+Ability: Natural Cure
+Ball: Great Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Fire Blast
+- Dragon Breath
+- Take Down
+- Fly
+
+{EMOJI_HAPPY}{EMOJI_HAPPY}{EMOJI_HAPPY}’{EMOJI_RIGHT_PAREN} ! (Leafeon) (M) @ Air Mail
+Level: 39
+Ability: Leaf Guard
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Bullet Seed
+- Giga Drain
+- Strength
+- Synthesis
+
+AAAL (Sneasel) (M) @ Grip Claw
+Level: 37
+Ability: Inner Focus
+Ball: Repeat Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Fury Swipes
+- Agility
+- Icy Wind
+- Slash
 
 === TRAINER_JOSUE ===
 Name: JOSUE

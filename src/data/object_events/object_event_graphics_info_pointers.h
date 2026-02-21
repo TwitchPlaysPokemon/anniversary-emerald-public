@@ -295,6 +295,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_GloriaFair;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_GloriaFairBlonde;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Calem;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Stiles;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Dawn;
 
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
@@ -584,6 +585,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_GLORIA_FAIR_BLONDE] =       &gObjectEventGraphicsInfo_GloriaFairBlonde,
     [OBJ_EVENT_GFX_CALEM] =                    &gObjectEventGraphicsInfo_Calem,
     [OBJ_EVENT_GFX_STILES] =                   &gObjectEventGraphicsInfo_Stiles,
+    [OBJ_EVENT_GFX_DAWN] =                     &gObjectEventGraphicsInfo_Dawn,
 };
 
 const struct ObjectEventGraphicsInfo *const gMauvilleOldManGraphicsInfoPointers[] = {
