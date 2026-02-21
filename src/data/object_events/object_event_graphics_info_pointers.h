@@ -288,6 +288,9 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Gloria;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Honey;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Green;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Iron;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Iron;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_GloriaLight;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_GloriaLightBlonde;
 
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
@@ -570,6 +573,8 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_HONEY] =                    &gObjectEventGraphicsInfo_Honey,
     [OBJ_EVENT_GFX_GREEN] =                    &gObjectEventGraphicsInfo_Green,
     [OBJ_EVENT_GFX_IRON] =                     &gObjectEventGraphicsInfo_Iron,
+    [OBJ_EVENT_GFX_GLORIA_LIGHT] =             &gObjectEventGraphicsInfo_GloriaLight,
+    [OBJ_EVENT_GFX_GLORIA_LIGHT_BLONDE] =      &gObjectEventGraphicsInfo_GloriaLightBlonde,
 };
 
 const struct ObjectEventGraphicsInfo *const gMauvilleOldManGraphicsInfoPointers[] = {

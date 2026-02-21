@@ -9266,36 +9266,71 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LAO_1 ===
-Name: LAO
-Class: Ninja Boy
-Pic: Ninja Boy
+Name: AAAAAAA
+Class: PkMn Trainer 1
+Pic: Wes
 Gender: Male
 Music: Suspicious
 Double Battle: No
 
-Koffing
-Level: 17
+Umbreon (M) @ Antidote
+Level: 30
+Ability: Synchronize
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Poison Gas
-- Tackle
-- Smog
-- Self Destruct
+- Bite
+- Taunt
+- Snatch
+- Secret Power
 
-Koffing
-Level: 17
+Bayleef (M) @ Ice Heal
+Level: 30
+Ability: Overgrow
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Poison Gas
-- Tackle
-- Smog
-- Self Destruct
+- Shadow Rush
+- Synthesis
+- Razor Leaf
+- Body Slam
 
-Koffing
-Level: 17
+Skiploom (F) @ Ice Heal
+Level: 30
+Ability: Chlorophyll
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Poison Gas
-- Tackle
-- Sludge
-- Self Destruct
+- Shadow Rush
+- Sleep Powder
+- Cotton Spore
+- Mega Drain
+
+Espeon (M) @ Poke Ball
+Level: 30
+Ability: Synchronize
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Confusion
+- Helping Hand
+- Return
+- Reflect
+
+Remoraid (M)
+Level: 20
+Ability: Hustle
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Shadow Rush
+- Lock-On
+- Psybeam
+- Aurora Beam
+
+Misdreavus (M) @ Spell Tag
+Level: 30
+Ability: Levitate
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Shadow Rush
+- Confuse Ray
+- Mean Look
 
 === TRAINER_LUNG ===
 Name: LUNG
@@ -9597,21 +9632,77 @@ Level: 35
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 
 === TRAINER_MADELINE_1 ===
-Name: MADELINE
-Class: Parasol Lady
-Pic: Parasol Lady
+Name: 1qqaaazzzz
+Class: PkMn Trainer 1
+Pic: Gloria Light Blonde
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Numel
-Level: 19
+çç (Hitmonchan) (M) @ Magnet
+Level: 29
+Ability: Keen Eye
+Ball: Poke Ball
+Dynamax Level: 0
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Ember
-- Tackle
-- Magnitude
-- Sunny Day
+- Fire Punch
+- Drain Punch
+- Ice Punch
+- Thunder Punch
+
+Lab (Dubwool) (F) @ Silk Scarf
+Level: 28
+Ability: Fluffy
+Ball: Premier Ball
+Dynamax Level: 0
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Payback
+- Facade
+- Defense Curl
+- Copycat
+
+¥¥¥ (Corvisquire) (M) @ Shell Bell
+Level: 29
+Ability: Keen Eye
+Ball: Poke Ball
+Dynamax Level: 0
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Pluck
+- Facade
+- Power Trip
+- Hone Claws
+
+shpion (Drizzile) (M) @ Mystic Water
+Level: 29
+Ability: Torrent
+Ball: Poke Ball
+Dynamax Level: 0
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Water Gun
+- Water Pulse
+- U-Turn
+- Sucker Punch
+
+mwwzzz aaaa (Applin) (M) @ Leftovers
+Level: 28
+Ability: Ripen
+Ball: Poke Ball
+Dynamax Level: 0
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Withdraw
+- Astonish
+
+!3/4{EMOJI_CIRCLE}{EMOJI_CIRCLE}2 (Slowpoke Galar) (M)
+Level: 29
+Ability: Gluttony
+Ball: Poke Ball
+Dynamax Level: 0
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Headbutt
+- Acid
+- Yawn
+- Zen Headbutt
 
 === TRAINER_CLARISSA ===
 Name: CLARISSA
