@@ -443,6 +443,8 @@ const u32 gObjectEventPic_GloriaFairBlonde[] = INCBIN_U32("graphics/object_event
 const u16 gObjectEventPal_GloriaFairBlonde[] = INCBIN_U16("graphics/object_events/palettes/gloria_fair_blonde.gbapal");
 const u32 gObjectEventPic_Calem[] = INCBIN_U32("graphics/object_events/pics/people/hosts/calem.4bpp");
 const u16 gObjectEventPal_Calem[] = INCBIN_U16("graphics/object_events/palettes/calem.gbapal");
+const u32 gObjectEventPic_Stiles[] = INCBIN_U32("graphics/object_events/pics/people/hosts/stiles.4bpp");
+const u16 gObjectEventPal_Stiles[] = INCBIN_U16("graphics/object_events/palettes/stiles.gbapal");
 
 const u32 gObjectEventPic_DeoxysOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/deoxys.4bpp");
 const u32 gObjectEventPic_MewOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/mew.4bpp");

@@ -14056,25 +14056,73 @@ Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TRENT_1 ===
-Name: TRENT
-Class: Hiker
-Pic: Hiker
+Name: TA
+Class: PkMn Trainer 1
+Pic: Stiles
 Gender: Male
 Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Geodude
-Level: 16
+GGGOpp (Braixen) (M)
+Level: 27
+Ability: Blaze
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Flame Wheel
+- Psybeam
+- Scratch
+- Howl
 
-Geodude
-Level: 17
+JK (Pangoro Alt) (F)
+Level: 27
+Ability: Huge Power
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Slash
+- Vital Throw
+- Karate Chop
+- Arm Thrust
 
-Geodude
-Level: 16
+FEESH (Gyarados) (M)
+Level: 26
+Ability: Intimidate
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Bite
+- Tackle
+- Flail
+- Dragon Rage
+
+W (Gloom) (F)
+Level: 25
+Ability: Chlorophyll
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Acid
+- Mega Drain
+- Poison Powder
+- Stun Spore
+
+JJJl (Linoone Alt) (F)
+Level: 26
+Ability: Huge Power
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Covet
+- Headbutt
+- Pin Missile
+- Sand-Attack
+
+twitch (Kirlia) (F) @ Exp Share
+Level: 27
+Ability: Trace
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Calm Mind
+- Magical Leaf
+- Teleport
+- Draining Kiss
 
 === TRAINER_LENNY ===
 Name: LENNY
