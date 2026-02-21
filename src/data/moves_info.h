@@ -23205,6 +23205,33 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_Paleobreath,
     },
 	
+    [MOVE_COVET_FAIRY] =
+    {
+        .name = COMPOUND_STRING("Covet"),
+        .description = COMPOUND_STRING(
+            "Cutely begs to obtain an\n"
+            "item held by the foe."),
+        .effect = EFFECT_STEAL_ITEM,
+        .power = B_UPDATED_MOVE_DATA >= GEN_5 ? 60 : 40,
+        .type = TYPE_FAIRY,
+        .accuracy = 100,
+        .pp = B_UPDATED_MOVE_DATA >= GEN_6 ? 25 : 40,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .makesContact = B_UPDATED_MOVE_DATA >= GEN_4,
+        .meFirstBanned = TRUE,
+        .metronomeBanned = TRUE,
+        .copycatBanned = TRUE,
+        .assistBanned = TRUE,
+        .contestEffect = CONTEST_EFFECT_APPEAL_AS_GOOD_AS_PREV_ONES,
+        .contestCategory = CONTEST_CATEGORY_CUTE,
+        .contestComboStarterId = COMBO_STARTER_COVET,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_Covet,
+        .validApprenticeMove = TRUE,
+    },
+	
     [MOVE_GULP_MISSILE] =
     {
         .name = COMPOUND_STRING("Gulp Missile"),
