@@ -3276,17 +3276,73 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Sand Attack
 
 === TRAINER_STEVE_1 ===
-Name: STEVE
-Class: Pokemaniac
-Pic: Pokemaniac
+Name: 9'l
+Class: PkMn Trainer 1
+Pic: Elio
 Gender: Male
 Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Aron
-Level: 19
+cc5cch8ccc88 (Fearow) (M) @ Grassium Z
+Level: 30
+Ability: Keen Eye
+Ball: Great Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Fly
+- Aerial Ace
+- Mirror Move
+- Assurance
+
+cccc55gg111f (Kadabra) (M) @ Tiny Mushroom
+Level: 28
+Ability: Inner Focus
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Psycho Cut
+- Psychic
+- Kinesis
+- Telekinesis
+
+Ribombee (M) @ Waterium Z
+Level: 28
+Ability: Shield Dust
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Pollen Puff
+- Psychic
+- Draining Kiss
+- Dazzling Gleam
+
+Ariados (F)
+Level: 31
+Ability: Swarm
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Shadow Sneak
+- Sucker Punch
+- Agility
+- Night Shade
+
+Fearow (M) @ Mystic Water
+Level: 29
+Ability: Keen Eye
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Fly
+- Mirror Move
+- Echoed Voice
+- Agility
+
+Uuuc77czzpzz (Crabrawler) (M) @ Aspear Berry
+Level: 28
+Ability: Hyper Cutter
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Pursuit
+- Bubble Beam
+- Crabhammer
+- Dizzy Punch
 
 === TRAINER_THALIA_1 ===
 Name: THALIA
@@ -4324,21 +4380,73 @@ Level: 23
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_BERNIE_1 ===
-Name: BERNIE
-Class: Kindler
-Pic: Kindler
+Name: ébneert
+Class: PkMn Trainer 1
+Pic: Brendan ORAS
 Gender: Male
 Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Slugma
-Level: 18
+CEO’’{EMOJI_LEFT_PAREN}+ ~{EMOJI_IRRITATED}{EMOJI_IRRITATED}~ (Drilbur) (F) @ Leftovers
+Level: 28
+Ability: Sand Force
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Hone Claws
+- Slash
+- Rock Smash
+- Dig
 
-Wingull
-Level: 18
+FCR RSKR (Swablu) (M)
+Level: 28
+Ability: Cloud Nine
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Cotton Guard
+- Round
+- Take Down
+- Pluck
+
+!whhy (Delcatty) (F) @ Leftovers
+Level: 29
+Ability: Cloud Nine
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Icy Wind
+- Sing
+- Moonblast
+- Assist
+
+fish (Kingdra) (F)
+Level: 30
+Ability: Swift Swim
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Bubble Beam
+- Brine
+- Dragon Rage
+- Octazooka
+
+ja (Shedinja)
+Level: 34
+Ability: Wonder Guard
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Bug Bite
+- Night Slash
+- X-Scissor
+- Shadow Ball
+
+AZZ TTTXXSSS (Lilligant) (F) @ Miracle Seed
+Level: 31
+Ability: Chlorophyll
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Cut
+- Sleep Powder
+- Quiver Dance
+- Petal Dance
 
 === TRAINER_BERNIE_2 ===
 Name: BERNIE
