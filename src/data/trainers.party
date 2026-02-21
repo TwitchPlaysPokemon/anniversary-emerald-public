@@ -7398,17 +7398,73 @@ Level: 35
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_TIMOTHY_1 ===
-Name: TIMOTHY
-Class: Expert
-Pic: Expert M
+Name: tim
+Class: PkMn Trainer 1
+Pic: RS Brendan
 Gender: Male
 Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-Hariyama
-Level: 27
+GEORGE (Manectric) (M) @ Amulet Coin
+Level: 39
+Ability: Static
+Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Bite
+- Strength
+- Thunderbolt
+- Thunder Wave
+
+ALICE (Gardevoir) (F) @ Kings Rock
+Level: 37
+Ability: Synchronize
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Confusion
+- Calm Mind
+- Psychic
+- Shock Wave
+
+EXCALIBUR (Ninjask) (F)
+Level: 39
+Ability: Speed Boost
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Slash
+- Fury Cutter
+- Swords Dance
+- Aerial Ace
+
+AYA (Swellow) (F) @ Silk Scarf
+Level: 38
+Ability: Guts
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Aerial Ace
+- Fly
+- Return
+- Quick Attack
+
+lif (Swampert) (M) @ Mystic Water
+Level: 39
+Ability: Torrent
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Surf
+- Mud-Slap
+- Mud Shot
+- Muddy Water
+
+NOT HELIX (Armaldo) (F)
+Level: 40
+Ability: Battle Armor
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Water Gun
+- Rock Tomb
+- Protect
+- Ancient Power
 
 === TRAINER_TIMOTHY_2 ===
 Name: TIMOTHY
