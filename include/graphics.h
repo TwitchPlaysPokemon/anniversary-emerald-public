@@ -723,6 +723,8 @@ extern const u16 gItemIconPalette_RetroMail[];
 // Extra mail
 extern const u32 gItemIcon_FlowerMail[];
 extern const u16 gItemIconPalette_FlowerMail[];
+extern const u32 gItemIcon_EonMail[];
+extern const u16 gItemIconPalette_EonMail[];
 extern const u32 gItemIcon_AirMail[];
 extern const u16 gItemIconPalette_AirMail[];
 extern const u32 gItemIcon_BloomMail[];
