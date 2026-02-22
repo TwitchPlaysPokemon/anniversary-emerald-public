@@ -4908,7 +4908,6 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Earthquake
 - Fly
 
-
 === TRAINER_DEREK ===
 Name: DEREK
 Class: Bug Maniac
@@ -8230,25 +8229,73 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ELLIOT_1 ===
-Name: ELLIOT
-Class: Fisherman
-Pic: Fisherman
+Name: GMYC   $
+Class: PkMn Trainer 1
+Pic: Hilbert
 Gender: Male
 Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Magikarp
-Level: 10
+Tirtouga (M)
+Level: 15
+Ability: Solid Rock
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Aqua Jet
+- Ancient Power
+- Crunch
+- Smack Down
 
-Tentacool
-Level: 7
+Pidove (M)
+Level: 16
+Ability: Big Pecks
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Roost
+- Detect
+- Air Cutter
+- Quick Attack
 
-Magikarp
-Level: 10
+Lillil (Petilil) (F)
+Level: 16
+Ability: Chlorophyll
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Magical Leaf
+- Energy Ball
+- Aromatherapy
+- Helping Hand
+
+F3O3OO3OGO (Pidove) (M)
+Level: 17
+Ability: Super Luck
+Ball: Premier Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Air Slash
+- Razor Wind
+- Feather Dance
+- Swagger
+
+NONNQWMMSO (Tympole) (F) @ Miracle Seed
+Level: 15
+Ability: Swift Swim
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Mud Shot
+- Uproar
+- Round
+- Growl
+
+wg2gnxgrrr (Venipede) (F)
+Level: 15
+Ability: Swarm
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Venoshock
+- Agility
+- Pursuit
+- Poison Sting
 
 === TRAINER_NED ===
 Name: NED
