@@ -15253,6 +15253,24 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_FlowerMail,
     },
 
+    [ITEM_EON_MAIL] =
+    {
+        .name = ITEM_NAME("Eon Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Eon Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "An Eevee-print\n"
+            "Mail that sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_EonMail,
+        .iconPalette = gItemIconPalette_EonMail,
+    },
+
     [ITEM_AIR_MAIL] =
     {
         .name = ITEM_NAME("Air Mail"),
