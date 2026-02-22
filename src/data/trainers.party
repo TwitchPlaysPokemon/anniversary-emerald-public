@@ -9000,17 +9000,75 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ISAIAH_1 ===
-Name: ISAIAH
-Class: Triathlete
-Pic: Swimming Triathlete M
-Gender: Male
+Name: 2wdcnnmmnv
+Class: PkMn Trainer 1
+Pic: Juliana
+Gender: Female
 Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Staryu
-Level: 35
+Orthuiwm (Orthworm) (F) @ Lucky Egg
+Level: 49
+Ability: Earth Eater
+Ball: Net Ball
+Shiny: Yes
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Iron Head
+- Earthquake
+- Smack Down
+- Coil
+
+Belbo (Bellibolt) (M) @ Wise Glasses
+Level: 50
+Ability: Electromorphosis
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thunderbolt
+- Parabolic Charge
+- Mud Shot
+- Slack Off
+
+Glimmer (Glimmora) (F) @ Focus Sash
+Level: 49
+Ability: Toxic Debris
+Ball: Great Ball
+Tera Type: Grass
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Sludge Wave
+- Power Gem
+- Mud Shot
+- Mortal Spin
+
+T333d (Maushold Four) @ Wide Lens
+Level: 51
+Ability: Technician
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Population Bomb
+- Play Rough
+- Bullet Seed
+- Tidy Up
+
+RekooIor (Rabsca) (M) @ Leftovers
+Level: 50
+Ability: Synchronize
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Psychic
+- Bug Buzz
+- Calm Mind
+- Revival Blessing
+
+Meowscarada (F) @ Muscle Band
+Level: 51
+Ability: Overgrow
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Flower Trick
+- Night Slash
+- Play Rough
+- Hone Claws
 
 === TRAINER_PABLO_1 ===
 Name: PABLO
@@ -9142,17 +9200,74 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KATELYN_1 ===
-Name: KATELYN
-Class: Triathlete
-Pic: Swimming Triathlete F
+Name: qqq//////?
+Class: PkMn Trainer 1
+Pic: Juliana Uva
 Gender: Female
 Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Staryu
-Level: 35
+Mikroc (Skeledirge) (M) @ Throat Spray
+Level: 51
+Ability: Tangled Feet
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Torch Song
+- Shadow Ball
+- Yawn
+- Slack Off
+
+Revavroom (F)
+Level: 50
+Ability: Overcoat
+Ball: Heal Ball
+Tera Type: Fighting
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Poison Jab
+- Iron Head
+- Tera Blast
+- Shift Gear
+
+Slush (Avalugg) (M) @ Leftovers
+Level: 50
+Ability: Ice Body
+Ball: Ultra Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Icicle Crash
+- Crunch
+- Curse
+- Recover
+
+Toe (Toedscruel) (M) @ Big Root
+Level: 50
+Ability: Mycelium Might
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Earth Power
+- Giga Drain
+- Spore
+- Growth
+
+eepy (Drakloak) (M) @ Wise Glasses
+Level: 50
+Ability: Clear Body
+Ball: Quick Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Dragon Pulse
+- Phantom Force
+- U-turn
+- Dragon Dance
+
+Glovian (Flamigo) (F) @ Lucky Egg
+Level: 50
+Ability: Blaze
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Wing Attack
+- Low Kick
+- Throat Chop
+- Roost
 
 === TRAINER_ALLISON ===
 Name: ALLISON
