@@ -9071,21 +9071,73 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Hone Claws
 
 === TRAINER_PABLO_1 ===
-Name: PABLO
-Class: Triathlete
-Pic: Swimming Triathlete M
+Name: {NBSP}{NBSP}{NBSP}♀Yss
+Class: PkMn Trainer 1
+Pic: Hilbert
 Gender: Male
 Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Staryu
-Level: 33
+Hecatia (Krookodile) (F) @ Black Glasses
+Level: 51
+Ability: Intimidate
+Ball : Great Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Dig
+- Crunch
+- Rock Slide
+- Strength
 
-Staryu
-Level: 33
+OBR2ERT (Sawk) (M) @ Shell Bell
+Level: 51
+Ability: Sturdy
+Ball : Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Rock Slide
+- Retaliate
+- Close Combat
+- Bulk Up
+
+Tiki (Galvantula) (M) @ Light Clay
+Level: 49
+Ability: Compound Eyes
+Ball : Dusk Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thunder
+- Signal Beam
+- Thunder Wave
+- Light Screen
+
+beep boop (Beheeyem) (M) @ Bright Powder
+Level: 50
+Ability: Synchronize
+Ball : Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thunderbolt
+- Psychic
+- Recover
+- Calm Mind
+
+FYinn (Alomomola) (M)
+Level: 50
+Ability: Healer
+Ball : Net Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Scald
+- Safeguard
+- Protect
+- Wish
+
+APWFFFlDSX (Serperior) (M) @ Big Root
+Level: 50
+Ability: Overgrow
+Ball : Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Aerial Ace
+- Leaf Blade
+- Leech Seed
+- Coil
 
 === TRAINER_CHASE ===
 Name: CHASE
