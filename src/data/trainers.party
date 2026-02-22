@@ -4840,25 +4840,74 @@ Level: 27
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_JEFFREY_1 ===
-Name: JEFFREY
-Class: Bug Maniac
-Pic: Bug Maniac
+Name: ASH
+Class: PkMn Trainer 1
+Pic: Red Red
 Gender: Male
 Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Surskit
-Level: 27
+AAAJA (Onix) (M) @ Persim Berry
+Level: 40
+Ability: Weak Armor
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Screech
+- Bind
+- Dig
+- Rock Slide
 
-Surskit
-Level: 27
+AAAIIRR (Arbok) (M) @ Oran Berry
+Level: 39
+Ability: Unnerve
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Strength
+- Poison Sting
+- Bite
+- Wrap
 
-Surskit
-Level: 27
+VNT---×{EMOJI_RIGHT_PAREN}{EMOJI_RIGHT_PAREN}? (Vileplume) (M) @ Oran Berry
+Level: 41
+Ability: Unnerve
+Ball: Great Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Petal Dance
+- Sleep Powder
+- Absorb
+- Cut
+
+BTLmNNNNo (Hypno) (F) @ Gold Leaf
+Level: 40
+Ability: Inner Focus
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Psychic
+- Headbutt
+- Poison Gas
+- Disable
+
+--?{PK}z (Gyarados) (F) @ Persim Berry
+Level: 39
+Ability: Moxie
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Body Slam
+- Surf
+- Thunderbolt
+- Bubble Beam
+
+bkkkttTW; (MissingNo)
+Level: 100
+Ability: None
+Ball: Master Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Tri Attack
+- Water Gun
+- Earthquake
+- Fly
+
 
 === TRAINER_DEREK ===
 Name: DEREK
@@ -9274,17 +9323,73 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ROBERT_1 ===
-Name: ROBERT
-Class: Bird Keeper
-Pic: Bird Keeper
+Name: RITCHIE
+Class: PkMn Trainer 1
+Pic: Red Yellow
 Gender: Male
 Music: Cool
 Double Battle: No
 AI: Check Bad Move
 
-Swablu
-Level: 29
+KIRBY (Snorlax) (M) @ Leftovers 
+Level: 40
+Ability: Gluttony
+Ball: Great Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Strength
+- Amnesia
+- Rest
+- Body Slam
+
+AVES (Fearow) (M) @ Oran Berry 
+Level: 41
+Ability: Sniper
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Fury Attack
+- Fly
+- Mirror Move
+- Drill Peck
+
+SPLATOON (Tentacruel) (F) @ Silver Leaf
+Level: 38
+Ability: Rain Dish
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Supersonic
+- Water Gun
+- Ice Beam
+- Surf
+
+SPARKY (Pikachu) (M) @ Light Ball
+Level: 42
+Ability: Lightning Rod
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thunderbolt
+- Quick Attack
+- Double Team
+- Thunder Wave
+
+PunOko (Primeape) (F) @ Gold Leaf
+Level: 41
+Ability: Defiant
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Karate Chop
+- Double Team
+- Low Kick
+- Rock Slide
+
+MILES (Mr Mime) (F) @ Persim Berry
+Level: 39
+Ability: Technician
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Confusion
+- Barrier
+- Light Screen
+- Reflect
 
 === TRAINER_BENNY ===
 Name: BENNY
