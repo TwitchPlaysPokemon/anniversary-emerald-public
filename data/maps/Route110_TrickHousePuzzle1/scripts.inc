@@ -3,6 +3,8 @@ Route110_TrickHousePuzzle1_MapScripts::
 	.byte 0
 
 Route110_TrickHousePuzzle1_OnLoad:
+	setvar VAR_TEMP_F, 0
+	setflag FLAG_SYS_FAST_BONK
 	goto_if_eq VAR_TRICK_HOUSE_PUZZLE_1_STATE, 2, Route110_TrickHousePuzzle1_EventScript_OpenDoor
 	end
 
@@ -20,6 +22,39 @@ Route110_TrickHousePuzzle1_EventScript_FoundScroll::
 	setvar VAR_TRICK_HOUSE_PUZZLE_1_STATE, 1
 	goto Route110_TrickHousePuzzle_EventScript_FoundScroll
 	end
+
+Route110_TrickHousePuzzle1_EventScript_TalkToRacc::
+	lockall
+	faceplayer
+	goto_if_eq VAR_TRICK_HOUSE_PUZZLE_1_STATE, 0, Route110_TrickHousePuzzle1_EventScript_RaccGivesScroll
+	waitse
+	playmoncry SPECIES_ZIGZAGOON, 0
+	msgbox Route110_TrickHousePuzzle1_Text_ZiggyTalk
+	waitmoncry
+	releaseall
+	return
+
+Route110_TrickHousePuzzle1_EventScript_RaccGivesScroll:
+	playfanfare MUS_OBTAIN_ITEM
+	message Route110_TrickHousePuzzle1_Text_ZiggyFound
+	waitfanfare
+	msgbox Route110_TrickHousePuzzle1_Text_ZiggyHandOverScroll
+	setvar VAR_TRICK_HOUSE_PUZZLE_1_STATE, 1
+	setobjectmovementtype 4, MOVEMENT_TYPE_WANDER_AROUND
+	goto Route110_TrickHousePuzzle_EventScript_FoundScroll
+	end
+
+Route110_TrickHousePuzzle1_EventScript_RaccTakesScroll::
+	lockall
+	setmetatile 2, 16, METATILE_TrickHousePuzzle_Floor, FALSE
+	setvar VAR_TEMP_F, 1
+	setobjectmovementtype 4, MOVEMENT_TYPE_COPY_PLAYER
+	waitse
+	playmoncry SPECIES_ZIGZAGOON, 0
+	msgbox Route110_TrickHousePuzzle1_Text_ZiggyPickUpScroll
+	waitmoncry
+	releaseall
+	return
 
 Route110_TrickHousePuzzle1_EventScript_Sally::
 	trainerbattle_single TRAINER_SALLY, Route110_TrickHousePuzzle1_Text_SallyIntro, Route110_TrickHousePuzzle1_Text_SallyDefeat
@@ -44,26 +79,27 @@ Route110_TrickHousePuzzle1_Text_WroteSecretCodeLockOpened::
 	.string "The lock clicked open!$"
 
 Route110_TrickHousePuzzle1_Text_SallyIntro:
-	.string "I'll hack and slash my way to victory\n"
-	.string "with the CUT we just learned!$"
+	.string "AAACK!\n"
+	.string "Someone let a ZIGZAGOON loose in here!$"
 
 Route110_TrickHousePuzzle1_Text_SallyDefeat:
-	.string "Why are you so serious?$"
+	.string "AAACK!$"
 
 Route110_TrickHousePuzzle1_Text_SallyPostBattle:
-	.string "I never get tired of hacking\n"
-	.string "and slashing!$"
+	.string "Is someone going to battle or\n"
+	.string "catch that crazy thing?$"
 
 Route110_TrickHousePuzzle1_Text_EddieIntro:
-	.string "I wandered into this weird house\n"
-	.string "by accident…$"
+    .string "I love ZIGZAGOON!\p"
+	.string "I wanted to catch this one\n"
+	.string "but this is a dead-end…$"
 
 Route110_TrickHousePuzzle1_Text_EddieDefeat:
 	.string "And now I've lost…$"
 
 Route110_TrickHousePuzzle1_Text_EddiePostBattle:
-	.string "I lost my way, I lost a battle, and I'm\n"
-	.string "now even more lost… I can't get out…$"
+	.string "Can't catch it now with my team fainted…\n"
+	.string "Thanks a lot…$"
 
 Route110_TrickHousePuzzle1_Text_RobinIntro:
 	.string "Just who is the TRICK MASTER?$"
@@ -75,3 +111,14 @@ Route110_TrickHousePuzzle1_Text_RobinPostBattle:
 	.string "You're strong!\n"
 	.string "Just who are you?$"
 
+Route110_TrickHousePuzzle1_Text_ZiggyPickUpScroll:
+	.string "The ZIGZAGOON picked up the scroll!$"
+
+Route110_TrickHousePuzzle1_Text_ZiggyFound:
+	.string "{PLAYER} found the ZIGZAGOON.$"
+
+Route110_TrickHousePuzzle1_Text_ZiggyHandOverScroll:
+	.string "ZIGZAGOON gives {PLAYER} the scroll.$"
+
+Route110_TrickHousePuzzle1_Text_ZiggyTalk:
+	.string "ZIGZAGOON: Guguu$"
