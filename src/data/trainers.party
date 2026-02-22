@@ -246,37 +246,73 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GABRIELLE_1 ===
-Name: GABRIELLE
-Class: Pkmn Breeder
-Pic: Pokemon Breeder F
+Name: EWWYPPP
+Class: PkMn Trainer 1
+Pic: Kris
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Skitty
-Level: 26
+- (Magmar) (F)
+Level: 44
+Ability: Vital Spirit
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Flamethrower
+- Thunder Punch
+- Smokescreen
+- Fire Punch
 
-Poochyena
-Level: 26
+HHHIIIIHGH (Furret) (F) @ Fab Mail
+Level: 45
+Ability: Frisk
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Slash
+- Surf
+- Cut
+- Headbutt
 
-Zigzagoon
-Level: 26
+OOOOOOPOOO (Exeggutor) (F) @ Pink Apricorn
+Level: 44
+Ability: Harvest
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Stun Spore
+- Leech Seed
+- Solar Beam
+- Confusion
 
-Lotad
-Level: 26
+::::;n;;{PK}- (Magneton) @ Poke Ball
+Level: 44
+Ability: Analytic
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thunderbolt
+- Supersonic
+- Swift
+- Thunder Shock
 
-Seedot
-Level: 26
+WWww y (Dewgong) (M)
+Level: 44
+Ability: Ice Body
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Surf
+- Ice Beam
+- Aurora Beam
+- Take Down
 
-Taillow
-Level: 26
+YZZZQQQC (Feraligatr) (M) @ Fab Mail
+Level: 43
+Ability: Sheer Force
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Surf
+- Crunch
+- Slash
+- Strength
 
 === TRAINER_GRUNT_PETALBURG_WOODS ===
 Name: IJB
@@ -2591,17 +2627,74 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_VALERIE_1 ===
-Name: VALERIE
-Class: Hex Maniac
-Pic: Hex Maniac
+Name: !!!0999 qq
+Class: PkMn Trainer 1
+Pic: May ORAS
 Gender: Female
 Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Sableye
-Level: 32
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Chansey (Wigglytuff Alt) (F) @ Blazikenite
+Level: 43
+Ability: Skill Link
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Pound
+- Dragon Rush
+- Strength
+- Rock Smash
+
+Duskugbe (Jellicent Alt) (M) @ Medichamite
+Level: 45
+Ability: Flame Body
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Sandstorm
+- Discharge
+- Brick Break
+- Surf
+
+Glaceonhfeer (Glaceon Alt) (F) @ Sea Incense
+Level: 43
+Ability: Tough Claws
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Shadow Ball
+- Heat Wave
+- Water Sport
+- Scald
+
+Swinu   1xcc (Lanturn Alt) (F) @ Heracronite
+Level: 44
+Ability: Frisk
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Sweet Scent
+- Rototiller
+- Stealth Rock
+- Moonblast
+
+Wingull9xx88 (Jellicent Alt) (F) @ Poke Ball
+Level: 45
+Ability: Aroma Veil
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Brick Break
+- Baby-Doll Eyes
+- Toxic
+- Dive
+
+r (Cacturne Alt) (F) @ Aerodactylite
+Level: 44
+Ability: Sweet Veil
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Razor Shell
+- Camouflage
+- Thief
+- Sleep Talk
 
 === TRAINER_TASHA ===
 Name: TASHA
