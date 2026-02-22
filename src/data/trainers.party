@@ -264,7 +264,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Smokescreen
 - Fire Punch
 
-HHHIIIIHGH (Furret) (F) @ Fab Mail
+HHHIIIIHGH (Furret) (F) @ Eon Mail
 Level: 45
 Ability: Frisk
 Ball: Poke Ball
@@ -304,7 +304,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Aurora Beam
 - Take Down
 
-YZZZQQQC (Feraligatr) (M) @ Fab Mail
+YZZZQQQC (Feraligatr) (M) @ Eon Mail
 Level: 43
 Ability: Sheer Force
 Ball: Poke Ball
@@ -2634,7 +2634,6 @@ Gender: Female
 Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
-
 
 Chansey (Wigglytuff Alt) (F) @ Blazikenite
 Level: 43
