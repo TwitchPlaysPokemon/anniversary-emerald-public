@@ -1071,25 +1071,73 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ROSE_1 ===
-Name: ROSE
-Class: Aroma Lady
-Pic: Aroma Lady
+Name: lthjity55o
+Class: PkMn Trainer 1
+Pic: Serena Pale
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Roselia
-Level: 14
+!!iyyéééroff (Frogadier) (M) @ Amulet Coin
+Level: 23
+Ability: Torrent
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thief
+- Return
+- Water Pulse
+- Quick Attack
 
-Shroomish
-Level: 14
+Dodues (Doduo) (M) @ Leftovers
+Level: 21
+Ability: Tangled Feet
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thief
+- Return
+- Quick Attack
+- Fury Attack
 
-Roselia
-Level: 14
+!zbaBaa (Floette Blue) (F)
+Level: 21
+Ability: Symbiosis
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Magical Leaf
+- Vine Whip
+- Fairy Wind
+- Leech Seed
+
+EleSHha!A♂♂ (Elekid) (M) @ Electirizer
+Level: 22
+Ability: Vital Spirit
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Return
+- Low Kick
+- Thunder Wave
+- Shock Wave
+
+!!!!dce5ap (Mawile) (M)
+Level: 21
+Ability: Intimidate
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Sweet Scent
+- Bite
+- Vice Grip
+- Feint Attack
+
+Magboo (Magby) (M) @ Leftovers
+Level: 22
+Ability: Vital Spirit
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thief
+- Return
+- Flame Burst
+- Clear Smog
 
 === TRAINER_FELIX ===
 Name: FELIX
@@ -4358,21 +4406,73 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Power Trip
 
 === TRAINER_DALTON_1 ===
-Name: DALTON
-Class: Guitarist
-Pic: Guitarist
+Name: ♀♀R
+Class: PkMn Trainer 1
+Pic: Nate
 Gender: Male
 Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Magnemite
-Level: 15
+AAAOAYT-UP (Gurdurr) (F)
+Level: 22
+Ability: Sheer Force
+Ball: Quick Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Rock Throw
+- Wake-Up Slap
+- Low Sweep
+- Smack Down
 
-Whismur
-Level: 15
+VQFFEVNTIR (Darumaka) (F) @ Eviolite
+Level: 22
+Ability: Hustle
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thrash
+- Fire Fang
+- Headbutt
+- Facade
+
+TRSNNEAESK (Milotic) (M) @ Like Mail
+Level: 23
+Ability: Marvel Scale
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Twister
+- Return
+- Water Pulse
+- Recover
+
+L GGG HGMY (Sandile) (F)
+Level: 21
+Ability: Moxie
+Ball: Quick Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Sand-Attack
+- Torment
+- Sand Tomb
+- Assurance
+
+TP (Prinplup) (M)
+Level: 21
+Ability: Torrent
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Bide
+- Metal Claw
+- Bubble
+- Bubble Beam
+
+AATT6PGPSI (Lombre) (F) @ Paralyze Heal
+Level: 23
+Ability: Swift Swim
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Return
+- Bubble Beam
+- Absorb
+- Nature Power
 
 === TRAINER_DALTON_2 ===
 Name: DALTON
