@@ -431,6 +431,12 @@ const u16 gTrainerPalette_Juliana[] = INCBIN_U16("graphics/trainers/front_pics/j
 const u32 gTrainerFrontPic_JulianaUva[] = INCBIN_U32("graphics/trainers/front_pics/juliana_uva.4bpp.smol");
 const u16 gTrainerPalette_JulianaUva[] = INCBIN_U16("graphics/trainers/front_pics/juliana_uva.gbapal");
 
+const u32 gTrainerFrontPic_SerenaFair[] = INCBIN_U32("graphics/trainers/front_pics/serena_fair.4bpp.smol");
+const u16 gTrainerPalette_SerenaFair[] = INCBIN_U16("graphics/trainers/front_pics/serena_fair.gbapal");
+
+const u32 gTrainerFrontPic_SerenaPale[] = INCBIN_U32("graphics/trainers/front_pics/serena_pale.4bpp.smol");
+const u16 gTrainerPalette_SerenaPale[] = INCBIN_U16("graphics/trainers/front_pics/serena_pale.gbapal");
+
 // End Hosts
 
 const u8 gTrainerBackPic_Brendan[] = INCBIN_U8("graphics/trainers/back_pics/brendan.4bpp");
@@ -607,6 +613,8 @@ const struct TrainerSprite gTrainerSprites[] =
     TRAINER_SPRITE(TRAINER_PIC_DAWN, gTrainerFrontPic_Dawn, gTrainerPalette_Dawn),
     TRAINER_SPRITE(TRAINER_PIC_JULIANA, gTrainerFrontPic_Juliana, gTrainerPalette_Juliana),
     TRAINER_SPRITE(TRAINER_PIC_JULIANA_UVA, gTrainerFrontPic_JulianaUva, gTrainerPalette_JulianaUva),
+    TRAINER_SPRITE(TRAINER_PIC_SERENA_FAIR, gTrainerFrontPic_SerenaFair, gTrainerPalette_SerenaFair),
+    TRAINER_SPRITE(TRAINER_PIC_SERENA_PALE, gTrainerFrontPic_SerenaPale, gTrainerPalette_SerenaPale),
 };
 
 static const union AnimCmd sAnimCmd_Hoenn[] =

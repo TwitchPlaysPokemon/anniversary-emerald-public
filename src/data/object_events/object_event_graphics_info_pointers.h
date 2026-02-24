@@ -290,6 +290,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Green;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Adam;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RedRed;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RedYellow;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Serena;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Iron;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_GloriaFair;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_GloriaFairBlonde;
@@ -298,6 +299,8 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Stiles;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Dawn;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Juliana;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_JulianaUva;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SerenaFair;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SerenaPale;
 
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
@@ -582,6 +585,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_ADAM] =                     &gObjectEventGraphicsInfo_Adam,
     [OBJ_EVENT_GFX_RED_RED] =                  &gObjectEventGraphicsInfo_RedRed,
     [OBJ_EVENT_GFX_RED_YELLOW] =               &gObjectEventGraphicsInfo_RedYellow,
+    [OBJ_EVENT_GFX_SERENA] =                   &gObjectEventGraphicsInfo_Serena,
     [OBJ_EVENT_GFX_IRON] =                     &gObjectEventGraphicsInfo_Iron,
     [OBJ_EVENT_GFX_GLORIA_FAIR] =              &gObjectEventGraphicsInfo_GloriaFair,
     [OBJ_EVENT_GFX_GLORIA_FAIR_BLONDE] =       &gObjectEventGraphicsInfo_GloriaFairBlonde,
@@ -590,6 +594,8 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_DAWN] =                     &gObjectEventGraphicsInfo_Dawn,
     [OBJ_EVENT_GFX_JULIANA] =                  &gObjectEventGraphicsInfo_Juliana,
     [OBJ_EVENT_GFX_JULIANA_UVA] =              &gObjectEventGraphicsInfo_JulianaUva,
+    [OBJ_EVENT_GFX_SERENA_FAIR] =              &gObjectEventGraphicsInfo_SerenaFair,
+    [OBJ_EVENT_GFX_SERENA_PALE] =              &gObjectEventGraphicsInfo_SerenaPale,
 };
 
 const struct ObjectEventGraphicsInfo *const gMauvilleOldManGraphicsInfoPointers[] = {
