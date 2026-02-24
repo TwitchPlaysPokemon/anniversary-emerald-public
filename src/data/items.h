@@ -15328,6 +15328,60 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_HeartMail,
     },
 
+    [ITEM_LIKE_MAIL] =
+    {
+        .name = ITEM_NAME("Like Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Like Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "Mail used for\n"
+            "praise that sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_LikeMail,
+        .iconPalette = gItemIconPalette_LikeMail,
+    },
+
+    [ITEM_GREET_MAIL] =
+    {
+        .name = ITEM_NAME("Greet Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Greet Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "Mail used for\n"
+            "lead-ins. Sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_GreetMail,
+        .iconPalette = gItemIconPalette_GreetMail,
+    },
+
+    [ITEM_FAVORED_MAIL] =
+    {
+        .name = ITEM_NAME("Favored Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Favored Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "Mail used for\n"
+            "gushing. Sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_FavoredMail,
+        .iconPalette = gItemIconPalette_FavoredMail,
+    },
+
 };
 
 
