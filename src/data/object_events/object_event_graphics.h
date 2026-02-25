@@ -457,6 +457,10 @@ const u32 gObjectEventPic_SerenaFair[] = INCBIN_U32("graphics/object_events/pics
 const u16 gObjectEventPal_SerenaFair[] = INCBIN_U16("graphics/object_events/palettes/serena_fair.gbapal");
 const u32 gObjectEventPic_SerenaPale[] = INCBIN_U32("graphics/object_events/pics/people/hosts/serena_pale.4bpp");
 const u16 gObjectEventPal_SerenaPale[] = INCBIN_U16("graphics/object_events/palettes/serena_pale.gbapal");
+const u32 gObjectEventPic_BrendanEm[] = INCBIN_U32("graphics/object_events/pics/people/hosts/brendan_em.4bpp");
+const u16 gObjectEventPal_BrendanEm[] = INCBIN_U16("graphics/object_events/palettes/brendan_em.gbapal");
+const u32 gObjectEventPic_MayEm[] = INCBIN_U32("graphics/object_events/pics/people/hosts/may_em.4bpp");
+const u16 gObjectEventPal_MayEm[] = INCBIN_U16("graphics/object_events/palettes/may_em.gbapal");
 
 const u32 gObjectEventPic_DeoxysOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/deoxys.4bpp");
 const u32 gObjectEventPic_MewOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/mew.4bpp");

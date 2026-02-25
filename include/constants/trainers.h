@@ -161,8 +161,10 @@
 #define TRAINER_PIC_SERENA_FAIR          143
 #define TRAINER_PIC_SERENA_PALE          144
 #define TRAINER_PIC_BRONZE_F             145
+#define TRAINER_PIC_BRENDAN_EM           146
+#define TRAINER_PIC_MAY_EM               147
 // End Hosts
-#define TRAINER_PIC_COUNT                146
+#define TRAINER_PIC_COUNT                148
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0
