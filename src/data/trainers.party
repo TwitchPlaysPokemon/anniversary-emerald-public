@@ -4858,21 +4858,73 @@ Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ETHAN_1 ===
-Name: ETHAN
-Class: Camper
-Pic: Camper
+Name: d{PK}
+Class: PkMn Trainer 1
+Pic: Ethan
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Zigzagoon
-Level: 20
+AAAxtux (Poliwhirl) (F) @ Poke Ball
+Level: 31
+Ability: Swift Swim
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Surf
+- Double Slap
+- Water Gun
+- Attract
 
-Taillow
-Level: 20
+CA.XX (Teddiursa) (M)
+Level: 31
+Ability: Honey Gather
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Strength
+- Leer
+- Fury Swipes
+- Scratch
+
+    ZZZZY (Meganium) (M)
+Level: 32
+Ability: Leaf Guard
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Fury Cutter
+- Razor Leaf
+- Body Slam
+- Poison Powder
+
+JJJJSSS??S (Machop) (M)
+Level: 31
+Ability: Steadfast
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Leer
+- Low Kick
+- Focus Energy
+- Karate Chop
+
+AABBBBBpp (Golbat) (F)
+Level: 30
+Ability: Infiltrator
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Screech
+- Leech Life
+- Supersonic
+- Bite
+
+ROCKY (Onix) (M) @ Hard Stone
+Level: 32
+Ability: Weak Armor
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Dig
+- Tackle
+- Strength
+- Bind
 
 === TRAINER_AUTUMN ===
 Name: AUTUMN
@@ -11107,25 +11159,74 @@ Level: 23
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DIANA_1 ===
-Name: DIANA
-Class: Picnicker
-Pic: Picnicker
+Name: FEEFFr $
+Class: PkMn Trainer 1
+Pic: Bronze F
 Gender: Female
 Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Shroomish
-Level: 19
+RRRRRRRRRR (Arcanine) (M) @ Flower Mail
+Level: 30
+Ability: Justified
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Dig
+- Ember
+- Bite
+- Leer
 
-Oddish
-Level: 19
+VVMNOO--- $ (Vaporeon) (M) @ Flower Mail
+Level: 30
+Ability: Hydration
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Bite
+- Surf
+- Tail Whip
+- Whirlpool
 
-Swablu
-Level: 19
+IHH{MN}{MN}{MN}gghg (Skiploom) (F) @ Flower Mail
+Level: 29
+Ability: Infiltrator
+Ball: Poke Ball
+Shiny: Yes
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Sleep Powder
+- Synthesis
+- Flash
+- Tail Whip
+
+NONNG (Sneasel) (M) @ Flower Mail
+Level: 28
+Ability: Pickpocket
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Scratch
+- Leer
+- Quick Attack
+- Screech
+
+LLLLLLLCCC (MissingNo Bronze) @ Flower Mail
+Level: 32
+Ability: Inner Focus
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Surf
+- Bubble Beam
+- Fly
+- Mirror Move
+
+PPPYY SSSK (Furret) (M) @ Flower Mail
+Level: 31
+Ability: Frisk
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Strength
+- Cut
+- Quick Attack
+- Surf
 
 === TRAINER_CEDRIC ===
 Name: CEDRIC

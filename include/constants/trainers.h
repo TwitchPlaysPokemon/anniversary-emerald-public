@@ -160,8 +160,9 @@
 #define TRAINER_PIC_JULIANA_UVA          141
 #define TRAINER_PIC_SERENA_FAIR          143
 #define TRAINER_PIC_SERENA_PALE          144
+#define TRAINER_PIC_BRONZE_F             145
 // End Hosts
-#define TRAINER_PIC_COUNT                145
+#define TRAINER_PIC_COUNT                146
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0
