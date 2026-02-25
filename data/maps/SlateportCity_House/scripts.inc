@@ -15,8 +15,8 @@ SlateportCity_House_Text_NatureToDoWithStatGains:
 	.string "my other POKéMON.\p"
 	.string "Maybe their nature has something to\n"
 	.string "do with the stat gains of POKéMON.\p"
-	.string "Huh? Red and blue numbers? Is it\n"
-	.string "really that simple?$"
+	.string "Huh? Red and blue numbers? Is it really\n"
+	.string "that simple?$"
 
 SlateportCity_House_Text_MustBeGoingToBattleTent:
 	.string "You're a TRAINER, aren't you?\p"
