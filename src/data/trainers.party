@@ -3569,21 +3569,79 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Dizzy Punch
 
 === TRAINER_THALIA_1 ===
-Name: THALIA
-Class: Beauty
-Pic: Beauty
+Name: ::?89977re
+Class: PkMn Trainer 1
+Pic: Gloria
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Wailmer
-Level: 25
+1111 (Mew)
+Level: 37
+Ability: Synchronize
+Ball: Poke Ball
+Dynamax Level: 0
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Charm
+- Magical Leaf
+- Ancient Power
+- Pay Day
 
-Horsea
-Level: 25
+fffffrrrr444 (Drednaw) (F)
+Level: 38
+Ability: Shell Armor
+Ball: Poke Ball
+Dynamax Level: 0
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Jaw Lock
+- Protect
+- Headbutt
+- Counter
+
+Obstagoon (F) @ Big Mushroom
+Level: 39
+Ability: Reckless
+Ball: Poke Ball
+Dynamax Level: 0
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Obstruct
+- Fury Swipes
+- Rest
+- Take Down
+
+1 (Hattrem) (F) @ Poke Doll
+Level: 37
+Ability: Healer
+Ball: Poke Ball
+Dynamax Level: 0
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Aromatherapy
+- Psybeam
+- Heal Pulse
+- Dazzling Gleam
+
+Flapple (F) @ Revive
+Level: 37
+Ability: Ripen
+Ball: Great Ball
+Dynamax Level: 0
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Iron Defense
+- Astonish
+- Protect
+- Wing Attack
+
+Toxtricity Amped (F)
+Level: 37
+Ability: Punk Rock
+Ball: Luxury Ball
+Dynamax Level: 0
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Spark
+- Growl
+- Flail
+- Acid
 
 === TRAINER_MARK ===
 Name: MARK
