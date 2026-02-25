@@ -7457,17 +7457,53 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - Sand-Attack
 
 === TRAINER_MIGUEL_1 ===
-Name: MIGUEL
-Class: Pokefan
-Pic: Pokefan M
+Name: d $
+Class: PkMn Trainer 1
+Pic: Calem
 Gender: Male
 Music: Twins
 Double Battle: No
 AI: Check Bad Move
 
-Skitty @ Oran Berry
-Level: 15
+QQYyy25o6wf7 (Absol) (F)
+Level: 20
+Ability: Super Luck
+Ball: Net Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Bite
+- Rock Smash
+- Taunt
+- Pursuit
+
+0,  DR (Pikachu) (F)
+Level: 19
+Ability: Static
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Quick Attack
+- Double Team
+- Electro Ball
+- Play Nice
+
+!taj11yygaaa (Charmeleon) (M) @ Thunder Stone
+Level: 21
+Ability: Blaze
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Smokescreen
+- Return
+- Strength
+- Dragon Rage
+
+Oi!oiswhhve! (Honedge) (F)
+Level: 20
+Ability: No Guard
+Ball: Ultra Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Autotomize
+- Swords Dance
+- Fury Cutter
+- Metal Sound
 
 === TRAINER_COLTON ===
 Name: COLTON
