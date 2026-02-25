@@ -1096,7 +1096,9 @@ SlateportCity_Text_CantChangeTradeMonName:
 	.string "Any POKéMON you get in a trade,\n"
 	.string "you can't change its nickname.\p"
 	.string "The original TRAINER's love for that\n"
-	.string "POKéMON is in the nickname.$"
+	.string "POKéMON is in the nickname.\p"
+	.string "Even if it is unreadable, like\n"
+	.string "one my friend traded for recently…$"
 
 SlateportCity_Text_BattleTentBuiltRecently:
 	.string "Recently, a BATTLE TENT was built\n"
