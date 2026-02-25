@@ -211,9 +211,11 @@ RustboroCity_PokemonSchool_Text_ExplainPoison:
 	.string "steadily lose HP.\p"
 	.string "The effects of poison remain after\n"
 	.string "a battle.\p"
-	.string "A poisoned POKéMON's HP will drop\n"
+	.string "A poisoned POKéMON's HP will NOT drop\n"
 	.string "while it is traveling.\p"
-	.string "Heal a poisoning using an ANTIDOTE.$"
+	.string "Heal a poisoning using an ANTIDOTE.\p"
+	.string "The word “NOT” appears to have been\n"
+	.string "added hastily.$"
 
 RustboroCity_PokemonSchool_Text_ExplainParalysis:
 	.string "If a POKéMON becomes paralyzed,\n"
