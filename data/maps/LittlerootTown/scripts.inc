@@ -953,9 +953,12 @@ LittlerootTown_Text_ComeHomeIfAnythingHappens:
 	.string "Go on, go get them, honey!$"
 
 LittlerootTown_Text_CanUsePCToStoreItems:
-	.string "If you use a PC, you can store items\n"
-	.string "and POKéMON.\p"
-	.string "The power of science is staggering!$"
+	.string "The power of science is staggering!\n"
+	.string "Now you can now play the same games\p"
+	.string "you were playing twelve years ago but\n"
+	.string "with two decades of new features!\p"
+	.string "…\p"
+	.string "And… whatever else got added.$"
 
 LittlerootTown_Text_BirchSpendsDaysInLab:
 	.string "PROF. BIRCH spends days in his LAB\n"
