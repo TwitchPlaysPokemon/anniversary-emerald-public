@@ -1563,21 +1563,59 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Hyper Voice
 
 === TRAINER_LOLA_1 ===
-Name: LOLA
-Class: Tuber F
-Pic: Tuber F
+Name: A
+Class: PkMn Trainer 1
+Pic: May Em
 Gender: Female
 Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Azurill
-Level: 12
+Nincada (F) @ Antidote
+Level: 9
+Ability: Compound Eyes
+Ball: Poke Ball
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Cut
+- Harden
+- Leech Life
+- Scratch
 
-Azurill
-Level: 12
+ATA (Poochyena) (F)
+Level: 7
+Ability: Run Away
+Ball: Poke Ball
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Tackle
+- Howl
+
+Marill (F)
+Level: 17
+Ability: Thick Fat
+Ball: Poke Ball
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Rollout
+- Defense Curl
+- Tail Whip
+- Tackle
+
+    zyyxyy (Torchic) (M) @ Poke Ball
+Level: 18
+Ability: Blaze
+Ball: Poke Ball
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Peck
+- Sand-Attack
+- Focus Energy
+- Ember
+
+Poochyena (M)
+Level: 5
+Ability: Run Away
+Ball: Poke Ball
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Howl
+- Tackle
 
 === TRAINER_AUSTINA ===
 Name: AUSTINA
@@ -1674,21 +1712,67 @@ Level: 35
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_RICKY_1 ===
-Name: RICKY
-Class: Tuber M
-Pic: Tuber M
+Name: AJDNNW
+Class: PkMn Trainer 1
+Pic: Ethan
 Gender: Male
 Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Zigzagoon
-Level: 13
+Pidgey (M) @ Miracle Seed
+Level: 17
+Ability: Big Pecks
+Ball: Poke Ball
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-- Sand Attack
-- Headbutt
+- Sand-Attack
+- Tackle
+- Gust
+- Quick Attack
+
+Togepi (M) @ Cheri Berry
+Level: 10
+Ability: Super Luck
+Ball: Poke Ball
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Growl
+- Metronome
+- Charm
+
+ADiiiiihhh (Sentret) (M)
+Level: 7
+Ability: Frisk
+Ball: Poke Ball
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Defense Curl
+- Tackle
+- Cut
+
+OXXOZZ -: (Caterpie) (F)
+Level: 6
+Ability: Run Away
+Ball: Poke Ball
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Tackle
+- String Shot
+
+Wooper (M) @ Antidote
+Level: 7
+Ability: Unaware
+Ball: Poke Ball
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Water Gun
 - Tail Whip
-- Surf
+
+Totodile (M)
+Level: 18
+Ability: Sheer Force
+Ball: Poke Ball
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Bite
+- Scratch
+- Rage
+- Water Gun
 
 === TRAINER_SIMON ===
 Name: SIMON
@@ -8035,7 +8119,7 @@ IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 === TRAINER_CALVIN_1 ===
 Name: n
 Class: PkMn Trainer 1
-Pic: May
+Pic: May Em
 Gender: Female
 Music: Female
 Double Battle: No
@@ -13199,7 +13283,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 === TRAINER_CATHERINE_1 ===
 Name: ACCPPQ
 Class: PkMn Trainer 1
-Pic: May
+Pic: May Em
 Gender: Female
 Music: Cool
 Items: Full Restore
