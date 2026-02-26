@@ -2695,6 +2695,18 @@ static const u16 sMissingNoFormSpeciesIdTable[] = {
 
 // Extra forms - Prism
 
+#if P_FAMILY_PORYGON
+static const u16 sPorygonFormSpeciesIdTable[] = {
+    SPECIES_PORYGON,
+#if P_EXTRA_FORMS
+    SPECIES_PORYGON_ABNORMAL,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_PORYGON
+
+// Extra forms - Prism
+
 #if P_FAMILY_TORKOAL
 static const u16 sTorkoalFormSpeciesIdTable[] = {
     SPECIES_TORKOAL,
@@ -2716,10 +2728,6 @@ static const u16 sVaporeonFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_EEVEE
-
-//// SPECIES_SCEPTILE_DRAGON is defined in the already existing Sceptile table.
-
-//// SPECIES_SWAMPERT_XG is defined in the already existing Sceptile table.
 
 #if P_FAMILY_BAGON
 static const u16 sShelgonFormSpeciesIdTable[] = {

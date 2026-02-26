@@ -183,6 +183,7 @@ const union AnimCmd *const sSpriteAnimTable_TypeIcons[] =
     [TYPE_GAS] =        sSpriteAnim_TypeIcon_Mystery,
     [TYPE_DISEASE] =    sSpriteAnim_TypeIcon_Mystery,
     [TYPE_SHADOW] =     sSpriteAnim_TypeIcon_Mystery,
+    [TYPE_ABNORMAL] =   sSpriteAnim_TypeIcon_Mystery,
 };
 
 const struct SpritePalette sTypeIconPal1 =
