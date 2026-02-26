@@ -2069,7 +2069,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Thunderbolt
 - Screech
 
-FJJAA{EMOJI_RIGHT_PAREN} (Dodrio) (M) @ Persim Berry
+FJJAA{RIGHT_PAREN} (Dodrio) (M) @ Persim Berry
 Level: 26
 Ability: Tangled Feet
 Ball: Poke Ball
@@ -4778,7 +4778,7 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-CEO’’{EMOJI_LEFT_PAREN}+ ~{EMOJI_IRRITATED}{EMOJI_IRRITATED}~ (Drilbur) (F) @ Leftovers
+CEO’’{LEFT_PAREN}+ ~{EMOJI_IRRITATED}{EMOJI_IRRITATED}~ (Drilbur) (F) @ Leftovers
 Level: 28
 Ability: Sand Force
 Ball: Poke Ball
@@ -5254,7 +5254,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Bite
 - Wrap
 
-VNT---×{EMOJI_RIGHT_PAREN}{EMOJI_RIGHT_PAREN}? (Vileplume) (M) @ Oran Berry
+VNT---×{RIGHT_PAREN}{RIGHT_PAREN}? (Vileplume) (M) @ Oran Berry
 Level: 41
 Ability: Unnerve
 Ball: Great Ball
@@ -5527,7 +5527,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Seismic Toss
 - Metronome
 
-{EMOJI_RIGHT_PAREN}UMM SA (Tangela) (M) @ Persim Berry
+{RIGHT_PAREN}UMM SA (Tangela) (M) @ Persim Berry
 Level: 42
 Ability: Regenerator
 Ball: Safari Ball
@@ -6332,7 +6332,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sleep Powder
 - Petal Dance
 
-FOX,/!!!{EMOJI_RIGHT_PAREN}u (Jolteon) (M) @ Leftovers
+FOX,/!!!{RIGHT_PAREN}u (Jolteon) (M) @ Leftovers
 Level: 65
 Ability: Quick Feet
 Ball: Poke Ball
@@ -6506,7 +6506,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Needle Arm
 - Synthesis
 
-{EMOJI_ANGRY}{EMOJI_RIGHT_PAREN}‘WA86VXx (Pignite) (M) @ Black Belt
+{EMOJI_ANGRY}{RIGHT_PAREN}‘WA86VXx (Pignite) (M) @ Black Belt
 Level: 27
 Ability: Blaze
 Ball: Poke Ball
@@ -7176,7 +7176,7 @@ Level: 34
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_KAREN_1 ===
-Name: QJv{EMOJI_LEFT_PAREN}
+Name: QJv{LEFT_PAREN}
 Class: PkMn Trainer 1
 Pic: Azure
 Gender: Female
@@ -8082,7 +8082,7 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-UH{EMOJI_RIGHT_PAREN} (Prinplup) (M) @ Amulet Coin
+UH{RIGHT_PAREN} (Prinplup) (M) @ Amulet Coin
 Level: 32
 Ability: Torrent
 Ball: Poke Ball
@@ -8567,7 +8567,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Power Gem
 - Nasty Plot
 
-Afqmk{EMOJI_LEFT_PAREN}ktts (Libabeel) (F) @ Metal Coat
+Afqmk{LEFT_PAREN}ktts (Libabeel) (F) @ Metal Coat
 Level: 67
 Ability: White Smoke
 Ball: Ultra Ball
@@ -9184,7 +9184,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Mud Slap
 - Dig
 
--{PK}{PK}{PK}{PK}{PK}{PK}{PK}{EMOJI_RIGHT_PAREN}{EMOJI_LEFT_PAREN} (Golbat) (M) @ Oran Berry
+-{PK}{PK}{PK}{PK}{PK}{PK}{PK}{RIGHT_PAREN}{LEFT_PAREN} (Golbat) (M) @ Oran Berry
 Level: 21
 Ability: Infiltrator
 Ball: Poke Ball
@@ -9194,7 +9194,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Swift
 - Bite
 
-{EMOJI_LEFT_PAREN}{EMOJI_LEFT_PAREN}........ (Beedrill) (M) @ Persim Berry
+{LEFT_PAREN}{LEFT_PAREN}........ (Beedrill) (M) @ Persim Berry
 Level: 22
 Ability: Sniper
 Ball: Great Ball
@@ -9204,7 +9204,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Cut
 - Focus Energy
 
-AAA{EMOJI_LEFT_PAREN}{EMOJI_LEFT_PAREN}{EMOJI_LEFT_PAREN}TRR (Porygon Abnormal) @ Persim Berry
+AAA{LEFT_PAREN}{LEFT_PAREN}{LEFT_PAREN}TRR (Porygon Abnormal) @ Persim Berry
 Level: 21
 Ability: Analytic
 Ball: Poke Ball
@@ -9315,7 +9315,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Trump Card
 - Swift
 
-{EMOJI_HAPPY} {EMOJI_BIGWHEEL} {EMOJI_LEFT_PAREN}{EMOJI_LEFT_PAREN}GG6W (Diglett Alt) (F)
+{EMOJI_HAPPY} {EMOJI_BIGWHEEL} {LEFT_PAREN}{LEFT_PAREN}GG6W (Diglett Alt) (F)
 Level: 21
 Ability: Multitype
 Ball: Poke Ball
@@ -11891,7 +11891,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Psywave
 - Metronome
 
-P..{EMOJI_RIGHT_PAREN}XXMMJJ (Weezing) (F) @ Pretty Feather
+P..{RIGHT_PAREN}XXMMJJ (Weezing) (F) @ Pretty Feather
 Level: 48
 Ability: Stench
 Ball: Poke Ball
@@ -11911,7 +11911,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Agility
 - Super Fang
 
-BB{EMOJI_LEFT_PAREN}?------ (Clefable) (F) @ Leftovers
+BB{LEFT_PAREN}?------ (Clefable) (F) @ Leftovers
 Level: 47
 Ability: Unaware
 Ball: Safari Ball
@@ -13242,7 +13242,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Dual Chop
 - Slash
 
-,,,,,{EMOJI_LEFT_PAREN}{EMOJI_LEFT_PAREN}{EMOJI_LEFT_PAREN}{EMOJI_LEFT_PAREN}% (Musharna) (M) @ Greet Mail
+,,,,,{LEFT_PAREN}{LEFT_PAREN}{LEFT_PAREN}{LEFT_PAREN}% (Musharna) (M) @ Greet Mail
 Level: 23
 Ability: Synchronize
 Ball: Poke Ball
@@ -16364,7 +16364,7 @@ Level: 34
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_KOJI_1 ===
-Name: a;;;/{EMOJI_RIGHT_PAREN}{EMOJI_RIGHT_PAREN}%
+Name: a;;;/{RIGHT_PAREN}{RIGHT_PAREN}%
 Class: PkMn Trainer 1
 Pic: Lucas DP
 Gender: Male
@@ -17613,7 +17613,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 - Take Down
 - Fly
 
-{EMOJI_HAPPY}{EMOJI_HAPPY}{EMOJI_HAPPY}’{EMOJI_RIGHT_PAREN} ! (Leafeon) (M) @ Air Mail
+{EMOJI_HAPPY}{EMOJI_HAPPY}{EMOJI_HAPPY}’{RIGHT_PAREN} ! (Leafeon) (M) @ Air Mail
 Level: 39
 Ability: Leaf Guard
 Ball: Poke Ball
