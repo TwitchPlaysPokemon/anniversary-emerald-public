@@ -95,3 +95,6 @@ const u16 gBallPal_GreatSus[] = INCBIN_U16("graphics/balls/greatsus.gbapal");
 
 const u32 gBallGfx_UltraSus[] = INCBIN_U32("graphics/balls/ultrasus.4bpp.smol");
 const u16 gBallPal_UltraSus[] = INCBIN_U16("graphics/balls/ultrasus.gbapal");
+
+const u32 gBallGfx_Stranger[] = INCBIN_U32("graphics/balls/strange.4bpp.smol");
+const u16 gBallPal_Stranger[] = INCBIN_U16("graphics/balls/strange.gbapal");

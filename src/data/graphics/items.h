@@ -2114,6 +2114,9 @@ const u16 gItemIconPalette_GreatSusBall[] = INCBIN_U16("graphics/items/icon_pale
 const u32 gItemIcon_UltraSusBall[] = INCBIN_U32("graphics/items/icons/ultra_sus_ball.4bpp.smol");
 const u16 gItemIconPalette_UltraSusBall[] = INCBIN_U16("graphics/items/icon_palettes/ultra_sus_ball.gbapal");
 
+const u32 gItemIcon_StrangerBall[] = INCBIN_U32("graphics/items/icons/strange_ball.4bpp.smol");
+const u16 gItemIconPalette_StrangerBall[] = INCBIN_U16("graphics/items/icon_palettes/strange_ball.gbapal");
+
 const u32 gItemIcon_PinkBow[] = INCBIN_U32("graphics/items/icons/pink_bow.4bpp.smol");
 const u16 gItemIconPalette_PinkBow[] = INCBIN_U16("graphics/items/icon_palettes/pink_bow.gbapal");
 

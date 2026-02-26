@@ -74,6 +74,8 @@ extern const u32 gBallGfx_GreatSus[];
 extern const u16 gBallPal_GreatSus[];
 extern const u32 gBallGfx_UltraSus[];
 extern const u16 gBallPal_UltraSus[];
+extern const u32 gBallGfx_Stranger[];
+extern const u16 gBallPal_Stranger[];
 
 // Pokémon gfx
 extern const u16 gMonIconPalettes[][16];
@@ -1779,6 +1781,8 @@ extern const u32 gItemIcon_GreatSusBall[];
 extern const u16 gItemIconPalette_GreatSusBall[];
 extern const u32 gItemIcon_UltraSusBall[];
 extern const u16 gItemIconPalette_UltraSusBall[];
+extern const u32 gItemIcon_StrangerBall[];
+extern const u16 gItemIconPalette_StrangerBall[];
 extern const u32 gItemIcon_PinkBow[];
 extern const u16 gItemIconPalette_PinkBow[];
 extern const u32 gItemIcon_Extreminite[];

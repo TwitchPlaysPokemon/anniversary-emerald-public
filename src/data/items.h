@@ -15126,6 +15126,22 @@ const struct Item gItemsInfo[] =
         .iconPic = gItemIcon_UltraSusBall,
         .iconPalette = gItemIconPalette_UltraSusBall,
     },
+
+    [ITEM_STRANGER_BALL] =
+    {
+        .name = ITEM_NAME("Strange Ball"),
+        .price = 0,
+        .description = COMPOUND_STRING(
+            "An unusual Ball\n"
+            "warped through\n"
+            "space and time."),
+        .pocket = POCKET_POKE_BALLS,
+        .type = ITEM_USE_BAG_MENU,
+        .battleUsage = EFFECT_ITEM_THROW_BALL,
+        .secondaryId = BALL_STRANGER,
+        .iconPic = gItemIcon_StrangerBall,
+        .iconPalette = gItemIconPalette_StrangerBall,
+    },
 	
     [ITEM_PINK_BOW] =
     {
