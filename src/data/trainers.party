@@ -327,7 +327,7 @@ SUS (SPECIES_CHIKORITA_AMOGUS) (M)
 Level: 10
 Ability: Leaf Guard
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-Ball: Sus Ball
+Ball: Super Potion
 - Tackle
 - Growl
 - Razor Leaf
@@ -763,7 +763,7 @@ ef (Sceptile Amogus) (M) @ Miracle Seed
 Ability: Overgrow
 Level: 48
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-Ball: Sus Ball
+Ball: Super Potion
 - Leaf Blade
 - Dynamic Punch
 - Dragon Claw
@@ -773,7 +773,7 @@ SORD (Sharpedo Amogus) (F) @ Black Glasses
 Ability: Rough Skin
 Level: 46
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-Ball: Ultra Sus Ball
+Ball: Max Potion
 - Crunch
 - Surf
 - Blizzard
@@ -783,7 +783,7 @@ SUSHI (Relicanth Amogus) (M) @ Exp Share
 Ability: Rock Head
 Level: 47
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-Ball: Sus Ball
+Ball: Super Potion
 - Waterfall
 - Rock Tomb
 - Double-Edge
@@ -793,7 +793,7 @@ JERMA (Camerupt Amogus) (M) @ Soft Sand
 Ability: Magma Armor
 Level: 46
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-Ball: Sus Ball
+Ball: Super Potion
 - Earthquake
 - Fire Blast
 - Rollout
@@ -803,7 +803,7 @@ tppHP (Shedinja Amogus) @ Focus Band
 Ability: Wonder Guard
 Level: 50
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-Ball: Great Sus Ball
+Ball: Hyper Potion
 - Shadow Ball
 - Return
 - Swords Dance
@@ -813,7 +813,7 @@ SK (Skarmory Amogus) (M) @ Lax Incense
 Ability: Keen Eye
 Level: 47
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-Ball: Sus Ball
+Ball: Super Potion
 - Fly
 - Steel Wing
 - Spikes
@@ -6892,7 +6892,7 @@ AI: Basic Trainer
 'liLla (Lilligant Hisui) (F)
 Level: 58
 Ability: Hustle
-Ball: Strange Ball
+Ball: Full Restore
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Leaf Blade
 - Drain Punch
@@ -6902,7 +6902,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 P;AEDtgD (Braviary Hisui) (M)
 Level: 58
 Ability: Sheer Force
-Ball: Strange Ball
+Ball: Full Restore
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Esper Wing
 - Air Slash
@@ -6912,7 +6912,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 oiooooQQQSS (Goodra Hisui) (F)
 Level: 58
 Ability: Sap Sipper
-Ball: Strange Ball
+Ball: Full Restore
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Dragon Pulse
 - Steel Beam
@@ -6922,7 +6922,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Linda (Basculegion) (F)
 Level: 58
 Ability: Rattled
-Ball: Strange Ball
+Ball: Full Restore
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Shadow Ball
 - Water Pulse
@@ -6932,7 +6932,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Midnight (Zoroark Hisui) (M)
 Level: 58
 Ability: Illusion
-Ball: Strange Ball
+Ball: Full Restore
 Shiny: Yes
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Shadow Ball
@@ -6943,7 +6943,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 q/ (Decidueye Hisui) (M)
 Level: 58
 Ability: Overgrow
-Ball: Strange Ball
+Ball: Full Restore
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Leaf Blade
 - Triple Arrows
@@ -9732,7 +9732,7 @@ AI: Check Bad Move
 yeet (Wyrdeer) (M)
 Level: 60
 Ability: Frisk
-Ball: Poke Ball
+Ball: Full Restore
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Extrasensory
 - Bulldoze
@@ -9742,7 +9742,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 roc (Typhlosion Hisui) (M)
 Level: 61
 Ability: Blaze
-Ball: Poke Ball
+Ball: Full Restore
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Flamethrower
 - Hex
@@ -9752,7 +9752,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 wulll (Kleavor) (M)
 Level: 60
 Ability: Sheer Force
-Ball: Great Ball
+Ball: Full Restore
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - X-Scissor
 - Air Slash
@@ -9762,7 +9762,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 qii-zzz (Dialga)
 Level: 62
 Ability: Pressure
-Ball: Cherish Ball
+Ball: Full Restore
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Earth Power
 - Iron Tail
@@ -9772,7 +9772,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 1Q (Palkia)
 Level: 62
 Ability: Pressure
-Ball: Ultra Ball
+Ball: Full Restore
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Earth Power
 - Aqua Tail
@@ -9782,7 +9782,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 oooz (Golduck)
 Level: 60
 Ability: Cloud Nine
-Ball: Poke Ball
+Ball: Full Restore
 Shiny: Yes
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Aqua Tail
@@ -12272,7 +12272,7 @@ AI: Check Bad Move
 SusCream (Miltank Amogus) (F) @ Kings Rock
 Level: 51
 Ability: Sap Sipper
-Ball: Great Sus Ball
+Ball: Hyper Potion
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Body Slam
 - Iron Tail
@@ -12282,7 +12282,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Neon (Lanturn Amogus) (M) @ Mystic Water
 Level: 52
 Ability: Water Absorb
-Ball: Sus Ball
+Ball: Super Potion
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Thunder
 - Surf
@@ -12292,7 +12292,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Sussynium (Meganium Amogus) (M) @ Miracle Seed
 Level: 53
 Ability: Leaf Guard
-Ball: Sus Ball
+Ball: Super Potion
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Razor Leaf
 - Body Slam
@@ -14127,7 +14127,7 @@ AI: Basic Trainer
 SusCream (Miltank Amogus) (F) @ Kings Rock
 Level: 30
 Ability: Sap Sipper
-Ball: Great Sus Ball
+Ball: Hyper Potion
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 - Stomp
 - Iron Tail
@@ -14137,7 +14137,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Jestah (Sudowoodo Amogus) (F) @ Quick Claw
 Level: 31
 Ability: Rattled
-Ball: Sus Ball
+Ball: Super Potion
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 - Rock Slide
 - Dig
@@ -14147,7 +14147,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 OMELETTE (Togetic Amogus) (M) @ Sharp Beak
 Level: 30
 Ability: Super Luck
-Ball: Sus Ball
+Ball: Super Potion
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 - Fly
 - Rock Smash
@@ -14157,7 +14157,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 LEON (Magmar Amogus) (M) @ Charcoal
 Level: 30
 Ability: Vital Spirit
-Ball: Sus Ball
+Ball: Super Potion
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 - Fire Punch
 - Strength
@@ -14167,7 +14167,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 NEON (Lanturn Amogus) (M) @ Mystic Water
 Level: 30
 Ability: Water Absorb
-Ball: Sus Ball
+Ball: Super Potion
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 - Surf
 - Spark
@@ -14177,7 +14177,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 SUS (Meganium Amogus) (M) @ Miracle Seed
 Level: 30
 Ability: Leaf Guard
-Ball: Sus Ball
+Ball: Super Potion
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 - Razor Leaf
 - Body Slam
