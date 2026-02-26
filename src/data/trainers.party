@@ -9721,21 +9721,74 @@ Level: 48
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_NICOLAS_1 ===
-Name: NICOLAS
-Class: Dragon Tamer
-Pic: Dragon Tamer
+Name: 1qa!?!”’!!
+Class: Survey Corps
+Pic: Rei
 Gender: Male
 Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Altaria
-Level: 37
+yeet (Wyrdeer) (M)
+Level: 60
+Ability: Frisk
+Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Extrasensory
+- Bulldoze
+- Psyshield Bash
+- Calm Mind
 
-Altaria
-Level: 37
+roc (Typhlosion Hisui) (M)
+Level: 61
+Ability: Blaze
+Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Flamethrower
+- Hex
+- Rollout
+- Aerial Ace
+
+wulll (Kleavor) (M)
+Level: 60
+Ability: Sheer Force
+Ball: Great Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- X-Scissor
+- Air Slash
+- Swords Dance
+- Double Hit
+
+qii-zzz (Dialga)
+Level: 62
+Ability: Pressure
+Ball: Cherish Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Earth Power
+- Iron Tail
+- Flash Cannon
+- Roar of Time
+
+1Q (Palkia)
+Level: 62
+Ability: Pressure
+Ball: Ultra Ball
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Earth Power
+- Aqua Tail
+- Hydro Pump
+- Spacial Rend
+
+oooz (Golduck)
+Level: 60
+Ability: Cloud Nine
+Ball: Poke Ball
+Shiny: Yes
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Aqua Tail
+- Zen Headbutt
+- Water Pulse
+- Hypnosis
 
 === TRAINER_NICOLAS_2 ===
 Name: NICOLAS

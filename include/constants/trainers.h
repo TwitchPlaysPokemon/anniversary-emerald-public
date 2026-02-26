@@ -163,8 +163,9 @@
 #define TRAINER_PIC_BRONZE_F             145
 #define TRAINER_PIC_BRENDAN_EM           146
 #define TRAINER_PIC_MAY_EM               147
+#define TRAINER_PIC_REI                  148
 // End Hosts
-#define TRAINER_PIC_COUNT                148
+#define TRAINER_PIC_COUNT                149
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0
@@ -415,6 +416,7 @@ enum TrainerClassID
     TRAINER_CLASS_ELF_COACH,
     TRAINER_CLASS_PKMN_TRAINER_JP,
     TRAINER_CLASS_DREAM_GIRL,
+    TRAINER_CLASS_SURVEY_CORPS,
     TRAINER_CLASS_COUNT,
 };
 
