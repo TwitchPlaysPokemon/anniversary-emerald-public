@@ -184,6 +184,9 @@ static const u16 sDiglettFormSpeciesIdTable[] = {
 #if P_ALOLAN_FORMS
     SPECIES_DIGLETT_ALOLA,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_DIGLETT_ALT,
+#endif
     FORM_SPECIES_END,
 };
 
@@ -1108,6 +1111,7 @@ static const u16 sGroudonFormSpeciesIdTable[] = {
     SPECIES_GROUDON_PRIMAL,
 #endif
 #if P_EXTRA_FORMS
+    SPECIES_GROUDON_ALT,
     SPECIES_GROUDON_PRIMAL_ALT,
 #endif
     FORM_SPECIES_END,
@@ -2562,6 +2566,16 @@ static const u16 sQuagsireFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_WOOPER
 
+#if P_FAMILY_SUDOWOODO
+static const u16 sBonslyFormSpeciesIdTable[] = {
+    SPECIES_BONSLY,
+#if P_EXTRA_FORMS
+    SPECIES_BONSLY_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_SUDOWOODO
+
 #if P_FAMILY_GLIGAR
 static const u16 sGliscorFormSpeciesIdTable[] = {
     SPECIES_GLISCOR,
@@ -2591,6 +2605,16 @@ static const u16 sEnteiFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_ENTEI
+
+#if P_FAMILY_TRAPINCH
+static const u16 sTrapinchFormSpeciesIdTable[] = {
+    SPECIES_TRAPINCH,
+#if P_EXTRA_FORMS
+    SPECIES_TRAPINCH_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_TRAPINCH
 
 #if P_FAMILY_CACNEA
 static const u16 sCacturneFormSpeciesIdTable[] = {
