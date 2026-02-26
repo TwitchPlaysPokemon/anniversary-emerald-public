@@ -157,6 +157,85 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_M
 
+// Brown
+
+#if P_FAMILY_PORYGON
+    [SPECIES_PORYGON_ABNORMAL] =
+    {
+        .baseHP        = 65,
+        .baseAttack    = 60,
+        .baseDefense   = 70,
+        .baseSpeed     = 40,
+        .baseSpAttack  = P_UPDATED_STATS >= GEN_2 ? 85 : 75,
+        .baseSpDefense = 75,
+        .types = MON_TYPES(TYPE_ABNORMAL),
+        .catchRate = 45,
+        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 79 : 130,
+        .evYield_SpAttack = 1,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
+    #if P_UPDATED_ABILITIES >= GEN_4
+        .abilities = { ABILITY_TRACE, ABILITY_DOWNLOAD, ABILITY_ANALYTIC },
+    #else
+        .abilities = { ABILITY_TRACE, ABILITY_NONE, ABILITY_ANALYTIC },
+    #endif
+        .bodyColor = BODY_COLOR_PINK,
+        .speciesName = _("Porygon"),
+        .cryId = CRY_PORYGON,
+        .natDexNum = NATIONAL_DEX_PORYGON,
+        .categoryName = _("Virtual"),
+        .height = 8,
+        .weight = 365,
+        .description = COMPOUND_STRING(
+            "It is capable of reverting itself entirely\n"
+            "back to program data in order to enter\n"
+            "cyberspace. A Porygon is copy-\n"
+            "protected so it cannot be duplicated."),
+        .pokemonScale = 328,
+        .pokemonOffset = 15,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Porygon,
+        .frontPicSize = MON_COORDS_SIZE(40, 40),
+        .frontPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 13 : 14,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_V_JUMPS_SMALL,
+        .backPic = gMonBackPic_Porygon,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(48, 40) : MON_COORDS_SIZE(56, 40),
+        .backPicYOffset = 13,
+        .backAnimId = BACK_ANIM_H_VIBRATE,
+        .palette = gMonPalette_Porygon,
+        .shinyPalette = gMonShinyPalette_Porygon,
+        .iconSprite = gMonIcon_Porygon,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, -2, SHADOW_SIZE_S)
+        FOOTPRINT(Porygon)
+        OVERWORLD(
+            sPicTable_Porygon,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+            gOverworldPalette_Porygon,
+            gShinyOverworldPalette_Porygon
+        )
+        .levelUpLearnset = sPorygonLevelUpLearnset,
+        .teachableLearnset = sPorygonTeachableLearnset,
+        /*.evolutions = EVOLUTION({EVO_TRADE, 0, SPECIES_PORYGON2, CONDITIONS({IF_HOLD_ITEM, ITEM_UPGRADE})},
+                                {EVO_ITEM, ITEM_UPGRADE, SPECIES_PORYGON2}),*/
+        .formSpeciesIdTable = sPorygonFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_PORYGON
+
 // Prism
 
 #if P_FAMILY_TORKOAL

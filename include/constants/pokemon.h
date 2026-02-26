@@ -31,6 +31,7 @@ enum __attribute__((packed)) Type
     TYPE_GAS = 24,
     TYPE_DISEASE = 25,
     TYPE_SHADOW = 26,
+    TYPE_ABNORMAL = 27,
     NUMBER_OF_MON_TYPES
 };
 
