@@ -3581,7 +3581,7 @@ AI: Check Bad Move
 Level: 37
 Ability: Synchronize
 Ball: Poke Ball
-Dynamax Level: 0
+Dynamax Level: 1
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Charm
 - Magical Leaf
@@ -4496,7 +4496,7 @@ Cadie (Pangoro) (F) @ Choice Scarf
 Level: 42
 Ability: Iron Fist
 Ball: Poke Ball
-Dynamax Level: 0
+Dynamax Level: 1
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Beat Up
 - Low Sweep
@@ -4540,7 +4540,7 @@ Arnie (Morpeko) (M) @ Shell Bell
 Level: 43
 Ability: Hunger Switch
 Ball: Great Ball
-Dynamax Level: 0
+Dynamax Level: 1
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Bite
 - Spark
@@ -10690,7 +10690,7 @@ AI: Check Bad Move
 Level: 29
 Ability: Keen Eye
 Ball: Poke Ball
-Dynamax Level: 0
+Dynamax Level: 1
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Fire Punch
 - Drain Punch
@@ -10723,7 +10723,7 @@ shpion (Drizzile) (M) @ Mystic Water
 Level: 29
 Ability: Torrent
 Ball: Poke Ball
-Dynamax Level: 0
+Dynamax Level: 1
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Water Gun
 - Water Pulse
