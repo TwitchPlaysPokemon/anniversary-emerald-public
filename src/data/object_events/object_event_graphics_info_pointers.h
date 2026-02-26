@@ -277,6 +277,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Akari;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Chronya;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Florian;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Evan;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Nate;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ElioUltra;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RedBlue;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Rosa;
@@ -574,6 +575,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_CHRONYA] =                  &gObjectEventGraphicsInfo_Chronya,
     [OBJ_EVENT_GFX_FLORIAN] =                  &gObjectEventGraphicsInfo_Florian,
     [OBJ_EVENT_GFX_EVAN] =                     &gObjectEventGraphicsInfo_Evan,
+    [OBJ_EVENT_GFX_NATE] =                     &gObjectEventGraphicsInfo_Nate,
     [OBJ_EVENT_GFX_ELIO_ULTRA] =               &gObjectEventGraphicsInfo_ElioUltra,
     [OBJ_EVENT_GFX_RED_BLUE] =                 &gObjectEventGraphicsInfo_RedBlue,
     [OBJ_EVENT_GFX_ROSA] =                     &gObjectEventGraphicsInfo_Rosa,
