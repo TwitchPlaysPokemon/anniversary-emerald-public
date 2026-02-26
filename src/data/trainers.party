@@ -9166,17 +9166,73 @@ Level: 37
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_DYLAN_1 ===
-Name: DYLAN
-Class: Triathlete
-Pic: Running Triathlete M
+Name: Paul
+Class: PkMn Trainer 1
+Pic: Paul
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Doduo
-Level: 17
+BKKTTTTTTT (Diglett) (F) @ Oran Berry
+Level: 21
+Ability: Sand Force
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Scratch
+- Growl
+- Mud Slap
+- Dig
+
+-{PK}{PK}{PK}{PK}{PK}{PK}{PK}{EMOJI_RIGHT_PAREN}{EMOJI_LEFT_PAREN} (Golbat) (M) @ Oran Berry
+Level: 21
+Ability: Infiltrator
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Fly
+- Leech Life
+- Swift
+- Bite
+
+{EMOJI_LEFT_PAREN}{EMOJI_LEFT_PAREN}........ (Beedrill) (M) @ Persim Berry
+Level: 22
+Ability: Sniper
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Fury Attack
+- Harden
+- Cut
+- Focus Energy
+
+AAA{EMOJI_LEFT_PAREN}{EMOJI_LEFT_PAREN}{EMOJI_LEFT_PAREN}TRR (Porygon Abnormal) @ Persim Berry
+Level: 21
+Ability: Analytic
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Tackle
+- Sharpen
+- Conversion
+- Mimic
+
+---------- (Ivysaur) (F) @ Persim Berry
+Level: 23
+Ability: Chlorophyll
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Cut
+- Leech Seed
+- Sweet Scent
+- Poison Powder
+
+AJJJJJJaaa (Graveler) (F) @ Oran Berry
+Level: 23
+Ability: Sand Veil
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Harden
+- Tackle
+- Rock Throw
+- Mud Slap
 
 === TRAINER_DYLAN_2 ===
 Name: DYLAN
@@ -9231,17 +9287,53 @@ Level: 37
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_MARIA_1 ===
-Name: MARIA
-Class: Triathlete
-Pic: Running Triathlete F
+Name: aoooo
+Class: PkMn Trainer 1
+Pic: Lyra
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Doduo
-Level: 17
+A (Bonsly Alt) (M) @ Deep Sea Tooth
+Level: 16
+Ability: Water Veil
+Ball: Net Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Rock Slide
+- Barrage
+- Mega Punch
+- Night Shade
+
+Trapinch Alt (F)
+Level: 22
+Ability: Anger Point
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Hammer Arm
+- Natural Gift
+- Trump Card
+- Swift
+
+{EMOJI_HAPPY} {EMOJI_BIGWHEEL} {EMOJI_LEFT_PAREN}{EMOJI_LEFT_PAREN}GG6W (Diglett Alt) (F)
+Level: 21
+Ability: Multitype
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Strength
+- Magnitude
+- Mud-Slap
+- Mud Bomb
+
+Kenya (Groudon Alt) @ TM51
+Level: 23
+Ability: Water Absorb
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Sand Tomb
+- Surf
+- Cut
+- Focus Blast
 
 === TRAINER_MARIA_2 ===
 Name: MARIA
@@ -12863,37 +12955,73 @@ Level: 31
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_ISAAC_1 ===
-Name: ISAAC
-Class: Pkmn Breeder
-Pic: Pokemon Breeder M
+Name: ABBBCC
+Class: PkMn Trainer 1
+Pic: Michael
 Gender: Male
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
-Whismur
-Level: 11
+//z   ppp $ (Spheal) (M) @ Burn Heal
+Level: 23
+Ability: Thick Fat
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Water Gun
+- Body Slam
+- Charm
+- Mud-Slap
 
-Zigzagoon
-Level: 11
+Seedot (M)
+Level: 23
+Ability: Early Bird
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Giga Drain
+- Secret Power
+- Bullet Seed
+- Synthesis
 
-Aron
-Level: 11
+AAAAAAAAAA (Mareep) (F)
+Level: 22
+Ability: Early Bird
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thunder Shock
+- Heal Bell
+- Thunder Wave
+- Body Slam
 
-Poochyena
-Level: 11
+AAAAAAAAAA (Carvanha) (M) @ Black Glasses
+Level: 21
+Ability: Rough Skin
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Bite
+- Refresh
+- Scary Face
+- Water Pulse
 
-Taillow
-Level: 11
+cDddDDDDDD (Baltoy) @ TM03
+Level: 21
+Ability: Levitate
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Rock Tomb
+- Mud-Slap
+- Refresh
+- Psybeam
 
-Makuhita
-Level: 11
+Gulpin (F) @ Poke Ball
+Level: 23
+Ability: Sticky Hold
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Sing
+- Toxic
+- Sludge
+- Shock Wave
 
 === TRAINER_DAVIS ===
 Name: DAVIS
@@ -13066,37 +13194,73 @@ Level: 31
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_LYDIA_1 ===
-Name: LYDIA
-Class: Pkmn Breeder
-Pic: Pokemon Breeder F
+Name: AAQ
+Class: PkMn Trainer 1
+Pic: Hilda
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Wingull
-Level: 11
+qqqqqqqqqq (Misdreavus) (M)
+Level: 21
+Ability: Levitate
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Spite
+- Astonish
+- Confuse Ray
+- Mean Look
 
-Shroomish
-Level: 11
+Petililqz (Petilil) (F) @ Greet Mail
+Level: 21
+Ability: Own Tempo
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Sleep Powder
+- Mega Drain
+- Synthesis
+- Magical Leaf
 
-Marill
-Level: 11
+qwriowy (Croagunk) (M) @ Greet Mail
+Level: 22
+Ability: Dry Skin
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Pursuit
+- Revenge
+- Mud-Slap
+- Faint Attack
 
-Roselia
-Level: 11
+q--------l (Axew) (F) @ Greet Mail
+Level: 22
+Ability: Rivalry
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- False Swipe
+- Dragon Rage
+- Dual Chop
+- Slash
 
-Skitty
-Level: 11
+,,,,,{EMOJI_LEFT_PAREN}{EMOJI_LEFT_PAREN}{EMOJI_LEFT_PAREN}{EMOJI_LEFT_PAREN}% (Musharna) (M) @ Greet Mail
+Level: 23
+Ability: Synchronize
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Zen Headbutt
+- Psybeam
+- Yawn
+- Synchronoise
 
-Goldeen
-Level: 11
+Staravia (M) @ Favored Mail
+Level: 23
+Ability: Intimidate
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Whirlwind
+- Wing Attack
+- Growl
+- Quick Attack
 
 === TRAINER_HALLE ===
 Name: HALLE

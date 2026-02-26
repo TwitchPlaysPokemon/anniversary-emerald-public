@@ -1570,3 +1570,11 @@ static const struct SpriteFrameImage sPicTable_BrendanEm[] = {
 static const struct SpriteFrameImage sPicTable_MayEm[] = {
     overworld_ascending_frames(gObjectEventPic_MayEm, 2, 4),
 };
+
+static const struct SpriteFrameImage sPicTable_Paul[] = {
+    overworld_ascending_frames(gObjectEventPic_Paul, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Lyra[] = {
+    overworld_ascending_frames(gObjectEventPic_Lyra, 2, 4),
+};
