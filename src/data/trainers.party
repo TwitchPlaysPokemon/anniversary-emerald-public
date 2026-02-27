@@ -9986,25 +9986,73 @@ Level: 46
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 === TRAINER_NICOLAS_5 ===
-Name: NICOLAS
-Class: Dragon Tamer
-Pic: Dragon Tamer
+Name: 1qa!?!”’!!
+Class: Survey Corps
+Pic: Rei
 Gender: Male
 Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Altaria
-Level: 49
+Pastry (Cresselia) (F)
+Level: 77
+Ability: Levitate
+Ball: Full Restore
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Calm Mind
+- Psychic
+- Ice Beam
+- Lunar Blessing
 
-Altaria
-Level: 49
+Heatran (M)
+Level: 76
+Ability: Flash Fire
+Ball: Full Restore
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Iron Head
+- Crunch
+- Earth Power
+- Magma Storm
 
-Shelgon @ Dragon Fang
-Level: 49
+Chrysler (Sneasler) (F)
+Level: 76
+Ability: Pressure
+Ball: Full Restore
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Close Combat
+- Dire Claw
+- False Swipe
+- Swords Dance
+
+qii-zzz (Dialga)
+Level: 78
+Ability: Pressure
+Ball: Full Restore
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Earth Power
+- Iron Tail
+- Flash Cannon
+- Roar of Time
+
+1Q (Palkia Origin)
+Level: 78
+Ability: Pressure
+Ball: Full Restore
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Earth Power
+- Aqua Tail
+- Hydro Pump
+- Spacial Rend
+
+Enamorus (F)
+Level: 76
+Ability: Healer
+Ball: Full Restore
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Extrasensory
+- Crunch
+- Moonblast
+- Springtide Storm
 
 === TRAINER_AARON ===
 Name: AARON
