@@ -44,6 +44,7 @@ SUPER_ER    = 2C
 '+'         = 2E
 LV          = 34
 '='         = 35
+EQUAL_SIGN  = 35
 ';'         = 36
 V_D_ARROW   = 38
 NBSP        = 39
