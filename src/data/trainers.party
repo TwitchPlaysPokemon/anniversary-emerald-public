@@ -15331,29 +15331,73 @@ Level: 31
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_JAMES_5 ===
-Name: JAMES
-Class: Bug Catcher
-Pic: Bug Catcher
+Name: KAY
+Class: PkMn Trainer 1
+Pic: Red
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Surskit
-Level: 33
+GHQQNee., (Charizard) (M) @ TM34
+Level: 38
+Ability: Blaze
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Hyper Beam
+- Slash
+- Cut
+- Dig
 
-Ninjask
-Level: 33
+Dkklll (Gyarados) @ Rare Candy
+Level: 39
+Ability: Intimidate
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Splash
+- Surf
+- Thunderbolt
+- Dragon Rage
 
-Dustox
-Level: 33
+AA-×ZZG--♂ (Starmie) @ Hyper Potion
+Level: 38
+Ability: Illuminate
+Ball: Great Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Psychic
+- Water Gun
+- Harden
 
-Ninjask
-Level: 33
+DD{RIGHT_PAREN} (Hitmonlee) (M)
+Level: 39
+Ability: Limber
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Rolling Kick
+- Double Kick
+- Meditate
+- Jump Kick
+
+JJKSS (Raticate) (M)
+Level: 40
+Ability: Run Away
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Water Gun
+- Hyper Beam
+- Tackle
+- Skull Bash
+
+X (Chansey)
+Level: 36
+Ability: Natural Cure
+Ball: Safari Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Strength
+- Ice Beam
+- Growl
+- Softboiled
 
 === TRAINER_BRICE ===
 Name: BRICE
