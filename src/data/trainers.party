@@ -3066,18 +3066,75 @@ Level: 30
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_CINDY_5 ===
-Name: CINDY
-Class: Lady
-Pic: Lady
+Name: BABA
+Class: Elf Coach
+Pic: Kris
 Gender: Female
 Music: Female
 Items: Full Restore
 Double Battle: No
 AI: Check Bad Move
 
-Linoone @ Nugget
-Level: 33
+BEST (Typhlosion) (M) @ Amulet Coin
+Level: 49
+Ability: Flash Fire
+Ball: Poke Ball
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Fire Punch
+- Thunder Punch
+- Strength
+- Earthquake
+
+DONG (Suicune)
+Level: 45
+Ability: Inner Focus
+Ball: Master Ball
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Surf
+- Icy Wind
+- Aurora Beam
+- Gust
+
+EVER (Pidgey) (F)
+Level: 10
+Ability: Big Pecks
+Ball: Poke Ball
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Tackle
+- Sand-Attack
+- Gust
+- Fly
+
+FAKE (Sudowoodo) (F)
+Level: 20
+Ability: Rattled
+Ball: Poke Ball
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Rock Throw
+- Strength
+- Flail
+- Low Kick
+
+DADA (Gyarados) (M)
+Level: 31
+Ability: Moxie
+Ball: Great Ball
+Shiny: Yes
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Thrash
+- Bite
+- Dragon Rage
+- Leer
+
+ORGY (Poliwag) (F)
+Level: 12
+Ability: Swift Swim
+Ball: Poke Ball
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Waterfall
+- Hypnosis
+- Surf
+- Whirlpool
 
 === TRAINER_CINDY_6 ===
 Name: CINDY
@@ -3482,22 +3539,74 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_WINSTON_5 ===
-Name: WINSTON
-Class: Rich Boy
-Pic: Rich Boy
+Name: 3 B1A1 $
+Class: PkMn Trainer 1
+Pic: Nate
 Gender: Male
 Music: Rich
 Items: Full Restore
 Double Battle: No
 AI: Check Bad Move
 
-Linoone @ Nugget
-Level: 36
+Gawain (Escavalier) (M) @ Master Ball
+Level: 39
+Ability: Swarm
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Fury Swipes
-- Mud Sport
-- Odor Sleuth
-- Sand Attack
+- Fury Cutter
+- Iron Head
+- Slash
+- False Swipe
+
+Tutdamar (Cofagrigus) (M)
+Level: 38
+Ability: Mummy
+Ball: Ultra Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Ominous Wind
+- Will-O-Wisp
+- Night Shade
+- Hex
+
+Baldboy (Claydol)
+Level: 40
+Ability: Levitate
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Ancient Power
+- Earth Power
+- Cosmic Power
+- Extrasensory
+
+Meth (Watchog) (M) @ Bright Powder
+Level: 40
+Ability: Keen Eye
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Return
+- Fire Punch
+- Ice Punch
+- Detect
+
+WEED (Simisage) (M) @ Exp Share
+Level: 36
+Ability: Gluttony
+Ball: Ultra Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Acrobatics
+- Leech Seed
+- Bite
+- Seed Bomb
+
+A (Samurott) (M) @ Mystic Water
+Level: 40
+Ability: Torrent
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Strength
+- Surf
+- Aqua Jet
+- Dig
 
 === TRAINER_STEVE_1 ===
 Name: 9'l
@@ -14869,25 +14978,73 @@ Level: 32
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_HALEY_5 ===
-Name: HALEY
-Class: Lass
-Pic: Lass
+Name: aa
+Class: PkMn Trainer 1
+Pic: RS May
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Swellow
-Level: 34
+Fe (Registeel) @ Amulet Coin
+Level: 40
+Ability: Clear Body
+Ball: Master Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Metal Claw
+- Earthquake
+- Ancient Power
+- Curse
 
-Lombre
-Level: 34
+  e   sa (Pelipper) (F) @ Mystic Water
+Level: 39
+Ability: Keen Eye
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Fly
+- Shock Wave
+- Rain Dance
 
-Breloom
-Level: 34
+UUK (Sceptile) (F) @ Miracle Seed
+Level: 40
+Ability: Overgrow
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Cut
+- Leaf Blade
+- Giga Drain
+- Dig
+
+ALLlkkjjj8 (Chimecho) (F) @ Lax Incense
+Level: 46
+Ability: Levitate
+Ball: Great Ball
+IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 4 Spe
+- Psychic
+- Hidden Power
+- Yawn
+- Calm Mind
+
+QQOO (Spinda) (F) @ Quick Claw
+Level: 47
+Ability: Own Tempo
+Ball: Poke Ball
+IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 4 Spe
+- Return
+- Dizzy Punch
+- Shadow Ball
+- Psybeam
+
+BHHJVX    $ (Slaking) (M) @ Silk Scarf
+Level: 38
+Ability: Truant
+Ball: Poke Ball
+IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 4 Spe
+- Strength
+- Hyper Beam
+- Brick Break
+- Slack Off
 
 === TRAINER_SALLY ===
 Name: SALLY
