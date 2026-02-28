@@ -9146,29 +9146,73 @@ Level: 31
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ELLIOT_5 ===
-Name: ELLIOT
-Class: Fisherman
-Pic: Fisherman
+Name: GMYC   $
+Class: PkMn Trainer 1
+Pic: Hilbert
 Gender: Male
 Music: Hiker
 Double Battle: No
 AI: Check Bad Move / Try To Faint
 
-Gyarados
-Level: 33
+     -××× $ (Joltik) (M) @ Paralyze Heal
+Level: 43
+Ability: Unnerve
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Signal Beam
+- Electro Ball
+- Sucker Punch
+- Slash
 
-Sharpedo
-Level: 33
+NONNQWMMSO (Tympole) (F) @ Spell Tag
+Level: 48
+Ability: Swift Swim
+Ball: Great Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Hydro Pump
+- Hyper Voice
+- Surf
+- Muddy Water
 
-Gyarados
-Level: 33
+QQQQ (Tranquill) (M) @ Poison Gem
+Level: 40
+Ability: Super Luck
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Razor Wind
+- Aerial Ace
+- Fly
+- Air Cutter
 
-Tentacruel
-Level: 35
+aMH (Zebstrika) (M)
+Level: 41
+Ability: Lightning Rod
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Wild Charge
+- Flame Charge
+- Discharge
+- Spark
+
+Dru (Druddigon) (M)
+Level: 39
+Ability: Sheer Force
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Slash
+- Crunch
+- Dragon Claw
+- Revenge
+
+ 5 $ (Deerling Summer) (F) @ Max Elixir
+Level: 42
+Ability: Sap Sipper
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Aromatherapy
+- Take Down
+- Leech Seed
+- Jump Kick
 
 === TRAINER_RONALD ===
 Name: RONALD
