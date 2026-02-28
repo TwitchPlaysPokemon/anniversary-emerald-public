@@ -1637,7 +1637,8 @@ static bool32 UpdateRandomTrainerRematches(const struct RematchTrainer *table, u
         if (gSaveBlock1Ptr->trainerRematches[i] != 0)
         {
             // Trainer already wants a rematch. Don't bother updating it.
-            return TRUE;
+            //return TRUE;
+			continue;
         }
         else if (TrainerIsMatchCallRegistered(i) && ((Random() % 100) <= 30))
             // 31% chance of getting a rematch.
