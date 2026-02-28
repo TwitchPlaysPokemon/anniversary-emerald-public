@@ -7264,25 +7264,73 @@ Level: 32
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_JERRY_5 ===
-Name: JERRY
-Class: School Kid
-Pic: School Kid M
+Name: RR ?-{MN}Z
+Class: PkMn Trainer 1
+Pic: Ethan
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Kirlia
+IGF (Weepinbell) (M) @ Miracle Seed
 Level: 34
+Ability: Gluttony
+Ball: Poke Ball
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Cut
+- Sludge Bomb
+- Vine Whip
+- Sleep Powder
 
-Banette
-Level: 34
+kuu::{RIGHT_PAREN}{RIGHT_PAREN}uu (Stantler) (M) @ Pink Bow
+Level: 37
+Ability: Sap Sipper
+Ball: Lure Ball
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Stomp
+- Headbutt
+- Hidden Power
+- Hypnosis
 
-Medicham
-Level: 34
+HDD (Umbreon) (M) @ Quick Claw
+Level: 39
+Ability: Inner Focus
+Ball: Poke Ball
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Bite
+- Headbutt
+- Sleep Talk
+- Rest
+
+y×S (Golem) (M) @ Charcoal
+Level: 36
+Ability: Sand Veil
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Rock Throw
+- Magnitude
+- Fire Punch
+- Rock Smash
+
+JSTSJjjtts (Slowking) (F) @ Mystic Water
+Level: 38
+Ability: Regenerator
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Surf
+- Confusion
+- Ice Punch
+- Strength
+
+JBBLMLLL (Ho-Oh) @ Chesto Berry
+Level: 40
+Ability: Regenerator
+Ball: Master Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Fly
+- Safeguard
+- Sacred Fire
+- Recover
 
 === TRAINER_KAREN_1 ===
 Name: QJv{LEFT_PAREN}
@@ -7408,21 +7456,73 @@ Level: 32
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_KAREN_5 ===
-Name: KAREN
-Class: School Kid
-Pic: School Kid F
+Name: QJv{LEFT_PAREN}
+Class: PkMn Trainer 1
+Pic: Azure
 Gender: Female
 Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Breloom
-Level: 35
+IKLLLLLUUT (Charmeleon) (M)
+Level: 32
+Ability: Solar Power
+Ball: Poke Ball
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Fire Punch
+- Smokescreen
+- Ember
+- Metal Claw
 
-Exploud
-Level: 35
+WORST BORT (Meganium) (M)
+Level: 36
+Ability: Leaf Guard
+Ball: Poke Ball
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Petal Dance
+- Iron Tail
+- Outrage
+- Leech Seed
+
+GGGGGGGGGG (Feraligatr) (F)
+Level: 37
+Ability: Sheer Force
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Outrage
+- Swords Dance
+- Aqua Jet
+- Waterfall
+
+QQHHH (Sneasel) (F)
+Level: 37
+Ability: Pickpocket
+Ball: Ultra Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Ice Punch
+- Moonlight
+- Agility
+- Crunch
+
+OLDEN (Misdreavus) (F)
+Level: 38
+Ability: Levitate
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Shadow Ball
+- Nasty Plot
+- Dazzling Gleam
+- Perish Song
+
+XXXXXXXXXX (Poliwrath) (M)
+Level: 38
+Ability: Swift Swim
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Hydro Pump
+- Dynamic Punch
+- Belly Drum
+- Poison Jab
 
 === TRAINER_KATE_AND_JOY ===
 Name: KATE & JOY
@@ -15349,7 +15449,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Cut
 - Dig
 
-Dkklll (Gyarados) @ Rare Candy
+Dkklll (Gyarados) (F) @ Rare Candy
 Level: 39
 Ability: Intimidate
 Ball: Poke Ball
@@ -15389,7 +15489,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Tackle
 - Skull Bash
 
-X (Chansey)
+X (Chansey) (F)
 Level: 36
 Ability: Natural Cure
 Ball: Safari Ball
