@@ -20873,25 +20873,73 @@ Level: 41
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_PABLO_5 ===
-Name: PABLO
-Class: Triathlete
-Pic: Swimming Triathlete M
+Name: {NBSP}{NBSP}{NBSP}♀Yss
+Class: PkMn Trainer 1
+Pic: Hilbert
 Gender: Male
 Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Pelipper
-Level: 43
+wii (Bisharp) (M) @ Leftovers
+Level: 60
+Ability: Defiant
+Ball: Dusk Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Iron Head
+- Night Slash
+- Swords Dance
+- Rock Polish
 
-Starmie
-Level: 43
+OBR2ERT (Sawk) (M) @ Quick Claw
+Level: 61
+Ability: Sturdy
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Close Combat
+- Retaliate
+- Rock Slide
+- Bulk Up
 
-Starmie
-Level: 43
+jeenee (Thundurus Incarnate) (M) @ Magnet
+Level: 62
+Ability: Prankster
+Ball: Master Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Thunderbolt
+- Fly
+- Psychic
+- Nasty Plot
+
+Hecatia (Krookodile) (F) @ Expert Belt
+Level: 60
+Ability: Intimidate
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Earthquake
+- Crunch
+- Rock Slide
+- Bulk Up
+
+Dome? (Omastar) (M) @ Exp Share
+Level: 62
+Ability: Swift Swim
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Ancient Power
+- Ice Beam
+- Shell Smash
+
+motf (Venomoth) (F) @ Black Sludge
+Level: 60
+Ability: Tinted Lens
+Ball: Ultra Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Bug Buzz
+- Psychic
+- Sleep Powder
+- Quiver Dance
 
 === TRAINER_KOJI_2 ===
 Name: KOJI
