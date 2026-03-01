@@ -4584,7 +4584,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 === TRAINER_FERNANDO_1 ===
 Name: 11sdccvggg
 Class: PkMn Trainer 1
-Pic: Gloria
+Pic: Gloria Fair
 Gender: Female
 Music: Intense
 Double Battle: No
@@ -21121,25 +21121,80 @@ Level: 39
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_FERNANDO_5 ===
-Name: FERNANDO
-Class: Guitarist
-Pic: Guitarist
-Gender: Male
+Name: 11sdccvggg
+Class: PkMn Trainer 1
+Pic: Gloria Fair
+Gender: Female
 Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Manectric
-Level: 41
+Skrelpeaterr (Crawdaunt) (M) @ Choice Band
+Level: 53
+Ability: Hyper Cutter
+Ball: Poke Ball
+Dynamax Level: 0
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Crabhammer
+- Crunch
+- Close Combat
+- Aqua Jet
 
-Manectric
-Level: 41
+”’aaaZzzzzzz (Slowbro Galar) (M) @ Leftovers
+Level: 54
+Ability: Quick Draw
+Ball: Poke Ball
+Dynamax Level: 0
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Shell Side Arm
+- Psychic
+- Calm Mind
+- Slack Off
 
-Exploud
-Level: 41
+Oberon (Grimmsnarl) (M) @ Rocky Helmet
+Level: 54
+Ability: Prankster
+Ball: Dusk Ball
+Dynamax Level: 1
+Gigantamax: Yes
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Darkest Lariat
+- Play Rough
+- Reflect
+- Light Screen
+
+Arnie (Morpeko) (M) @ Life Orb
+Level: 55
+Ability: Hunger Switch
+Ball: Great Ball
+Dynamax Level: 0
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Aura Wheel
+- Crunch
+- Seed Bomb
+- Ice Fang
+
+Lkiuu (Thievul) (M) @ Amulet Coin
+Level: 56
+Ability: Run Away
+Ball: Poke Ball
+Dynamax Level: 0
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dark Pulse
+- Psychic
+- Burning Jealousy
+- Nasty Plot
+
+Black Doom (Moltres Galar) @ Black Glasses
+Level: 56
+Ability: Berserk
+Ball: Ultra Ball
+Dynamax Level: 0
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fiery Wrath
+- Air Slash
+- Ancient Power
+- Nasty Plot
 
 === TRAINER_SAWYER_2 ===
 Name: SAWYER
