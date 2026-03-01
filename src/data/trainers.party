@@ -11285,29 +11285,79 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - Sunny Day
 
 === TRAINER_MADELINE_5 ===
-Name: MADELINE
-Class: Parasol Lady
-Pic: Parasol Lady
+Name: 1qqaaazzzz
+Class: PkMn Trainer 1
+Pic: Gloria Fair Blonde
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Roselia
-Level: 37
+Lab (Dubwool) (F) @ Amulet Coin
+Level: 44
+Ability: Fluffy
+Ball: Premier Ball
+Dynamax Level: 0
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-- Leech Seed
-- Giga Drain
-- Solar Beam
-- Sunny Day
+- Payback
+- Body Press
+- Headbutt
+- Cotton Guard
 
-Camerupt
-Level: 37
+mwwzzz aaaa (Appletun) (M) @ Leftovers
+Level: 45
+Ability: Ripen
+Ball: Poke Ball
+Dynamax Level: 0
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-- Flamethrower
-- Take Down
+- Apple Acid
+- Dragon Pulse
+- Recover
+- Leech Seed
+
+¥¥¥ (Corviknight) (M) @ Shell Bell
+Level: 43
+Ability: Pressure
+Ball: Poke Ball
+Dynamax Level: 0
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Drill Peck
+- Facade
+- Steel Wing
+- Hone Claws
+
+Jimm (Inteleon) (M) @ Mystic Water
+Level: 43
+Ability: Torrent
+Ball: Poke Ball
+Dynamax Level: 1
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Snipe Shot
+- Liquidation
+- U-turn
+- Sucker Punch
+
+çç (Hitmonchan) (M) @ Expert Belt
+Level: 44
+Ability: Iron Fist
+Ball: Poke Ball
+Dynamax Level: 1
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fire Punch
+- Drain Punch
+- Ice Punch
+- Thunder Punch
+
+Mayo (Hippowdon) (F) @ Soft Sand
+Level: 43
+Ability: Sand Stream
+Ball: Poke Ball
+Dynamax Level: 0
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Earthquake
-- Sunny Day
+- Crunch
+- Protect
+- Take Down
 
 === TRAINER_BEVERLY ===
 Name: BEVERLY

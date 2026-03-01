@@ -533,10 +533,10 @@ $(OBJEVENTGFXDIR)/people/hosts/serena.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/hosts/iron.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
-$(OBJEVENTGFXDIR)/people/hosts/gloria_light.4bpp: %.4bpp: %.png
+$(OBJEVENTGFXDIR)/people/hosts/gloria_fair.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
-$(OBJEVENTGFXDIR)/people/hosts/gloria_light_blonde.4bpp: %.4bpp: %.png
+$(OBJEVENTGFXDIR)/people/hosts/gloria_fair_blonde.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
 $(OBJEVENTGFXDIR)/people/hosts/calem.4bpp: %.4bpp: %.png
