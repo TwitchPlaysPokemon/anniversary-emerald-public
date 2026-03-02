@@ -1038,16 +1038,17 @@
 #define ITEM_AUDINITE_DUD 863
 #define ITEM_SILVER_LEAF 864
 #define ITEM_GOLD_LEAF 865
-#define ITEM_FLOWER_MAIL 866
-#define ITEM_EON_MAIL 867
-#define ITEM_AIR_MAIL 868
-#define ITEM_BLOOM_MAIL 869
-#define ITEM_HEART_MAIL 870
-#define ITEM_LIKE_MAIL 871
-#define ITEM_GREET_MAIL 872
-#define ITEM_FAVORED_MAIL 873
+#define ITEM_SLOWPOKE_TAIL 866
+#define ITEM_FLOWER_MAIL 867
+#define ITEM_EON_MAIL 868
+#define ITEM_AIR_MAIL 869
+#define ITEM_BLOOM_MAIL 870
+#define ITEM_HEART_MAIL 871
+#define ITEM_LIKE_MAIL 872
+#define ITEM_GREET_MAIL 873
+#define ITEM_FAVORED_MAIL 874
 
-#define ITEMS_COUNT 874
+#define ITEMS_COUNT 875
 #define ITEM_FIELD_ARROW ITEMS_COUNT
 
 // A special item id associated with "Cancel"/"Exit" etc. in a list of items or decorations
