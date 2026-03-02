@@ -11016,41 +11016,72 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - Sludge
 
 === TRAINER_LAO_5 ===
-Name: LAO
-Class: Ninja Boy
-Pic: Ninja Boy
+Name: AAAAAAA
+Class: PkMn Trainer 1
+Pic: Wes
 Gender: Male
 Music: Suspicious
 Double Battle: No
 
-Koffing
-Level: 33
+Meganium (M) @ Ultra Ball
+Level: 45
+Ability: Overgrow
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-- Poison Gas
-- Tackle
-- Sludge
+- Solar Beam
+- Razor Leaf
+- Synthesis
+- Toxic
 
-Koffing
-Level: 33
+ABLLVVWW♀ (Espeon) (M) @ Poke Ball
+Level: 45
+Ability: Synchronize
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-- Poison Gas
-- Tackle
-- Sludge
-- Self Destruct
+- Psychic
+- Helping Hand
+- Morning Sun
+- Reflect
 
-Koffing
-Level: 33
+AAAAKLV (Jumpluff) (F) @ Spell Tag
+Level: 44
+Ability: Chlorophyll
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-- Poison Gas
-- Tackle
-- Sludge
-- Self Destruct
+- Sleep Powder
+- Synthesis
+- Mega Drain
+- Cotton Spore
 
-Weezing @ Smoke Ball
-Level: 35
+AAAAAAAAAA (Misdreavus) (M) @ Burn Heal
+Level: 46
+Ability: Levitate
+Ball: Great Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-- Tackle
-- Sludge
+- Shadow Ball
+- Confuse Ray
+- Mean Look
+- Psybeam
+
+Umbreon (M) @ TM19
+Level: 44
+Ability: Synchronize
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Secret Power
+- Screech
+- Mean Look
+- Taunt
+
+UUUUV??? (Quagsire) (F) @ TM18
+Level: 44
+Ability: Water Absorb
+Ball: Ultra Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Mud Shot
+- Amnesia
+- Earthquake
 
 === TRAINER_JOCELYN ===
 Name: JOCELYN
