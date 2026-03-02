@@ -12119,14 +12119,11 @@ const struct Item gItemsInfo[] =
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
 	
-    [ITEM_TM_U_TURN] =
+    [ITEM_TM51] =
     {
-        .name = ITEM_NAME("TM89"),
+        .name = ITEM_NAME("TM51"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"Does damage then\n"
-			"switches out the\n"
-			"user."),
+        .description = sQuestionMarksDesc, // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12187,12 +12184,15 @@ const struct Item gItemsInfo[] =
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
-
-    [ITEM_TM57] =
+	
+    [ITEM_TM_CHARGE_BEAM] =
     {
         .name = ITEM_NAME("TM57"),
         .price = 3000,
-        .description = sQuestionMarksDesc, // Todo
+        .description =  COMPOUND_STRING(
+            "Fires a beam of\n"
+			"electricity. May\n"
+            "raise Sp. Atk."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12539,12 +12539,15 @@ const struct Item gItemsInfo[] =
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
-
-    [ITEM_TM89] =
+	
+    [ITEM_TM_U_TURN] =
     {
-        .name = ITEM_NAME("TM51"),
+        .name = ITEM_NAME("TM89"),
         .price = 3000,
-        .description = sQuestionMarksDesc, // Todo
+        .description = COMPOUND_STRING(
+			"Does damage then\n"
+			"switches out the\n"
+			"user."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -15252,6 +15255,24 @@ const struct Item gItemsInfo[] =
         .flingPower = 20,
         .iconPic = gItemIcon_GoldLeaf,
         .iconPalette = gItemIconPalette_GoldLeaf,
+    },
+
+    [ITEM_SLOWPOKE_TAIL] =
+    {
+        .name = ITEM_NAME("Slowpoke Tail"),
+        .pluralName = ITEM_PLURAL_NAME("Slowpoke Tails"),
+        .price = 9800,
+        .description = COMPOUND_STRING(
+            "A very tasty tail.\n"
+            "It sells for a\n"
+			"high price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 20,
+        .iconPic = gItemIcon_SlowpokeTail,
+        .iconPalette = gItemIconPalette_SlowpokeTail,
     },
 
     [ITEM_FLOWER_MAIL] =
