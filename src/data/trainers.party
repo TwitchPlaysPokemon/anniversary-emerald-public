@@ -7972,17 +7972,73 @@ Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MIGUEL_5 ===
-Name: MIGUEL
-Class: Pokefan
-Pic: Pokefan M
+Name: d $
+Class: PkMn Trainer 1
+Pic: Calem
 Gender: Male
 Music: Twins
 Double Battle: No
 AI: Check Bad Move
 
-Delcatty @ Sitrus Berry
-Level: 38
+Lucario (M) @ Lucarionite
+Level: 41
+Ability: Steadfast
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Power-Up Punch
+- Shadow Claw
+- Metal Sound
+- Bone Rush
+
+Hawlucha (F) @ Black Belt
+Level: 41
+Ability: Limber
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Wing Attack
+- Bounce
+- Aerial Ace
+- Flying Press
+
+Oi!oiswhhve! (Doublade) (F) @ Eviolite
+Level: 42
+Ability: No Guard
+Ball: Ultra Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Iron Head
+- Slash
+- Fury Cutter
+- Swords Dance
+
+QQYyy25o6wf7 (Absol) (F)
+Level: 42
+Ability: Super Luck
+Ball: Net Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Night Slash
+- Rock Smash
+- Future Sight
+- Pursuit
+
+!taj11yygaaa (Charizard) (M) @ Charizardite X
+Level: 43
+Ability: Blaze
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Flamethrower
+- Return
+- Slash
+- Strength
+
+! ♀o?04+6eAd (Lapras) (M)
+Level: 41
+Ability: Water Absorb
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thunderbolt
+- Body Slam
+- Rain Dance
+- Surf
 
 === TRAINER_VICTORIA ===
 Name: AAAA
