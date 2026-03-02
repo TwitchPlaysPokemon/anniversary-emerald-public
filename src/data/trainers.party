@@ -14199,22 +14199,74 @@ Level: 37
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_JACKSON_5 ===
-Name: JACKSON
-Class: Pkmn Ranger
-Pic: Pokemon Ranger M
+Name: !12rtyhasz
+Class: PkMn Trainer 1
+Pic: Brendan ORAS
 Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Kecleon
-Level: 39
+w6aa:nn5ek22 (Manectric) (F) @ Great Ball
+Level: 49
+Ability: Lightning Rod
+Ball: Great Ball
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Thunderbolt
+- Flamethrower
+- Strength
+- Volt Switch
 
-Breloom
-Level: 39
+!t44444’’’tu (Azumarill) (F) @ Nugget
+Level: 51
+Ability: Huge Power
+Ball: Great Ball
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Waterfall
+- Superpower
+- Rock Smash
+- Dive
+
+♀2e!0yy5ee2y (Minun) (M) @ Escape Rope
+Level: 50
+Ability: Minus
+Ball: Great Ball
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Volt Switch
+- Thunder
+- Fake Tears
+- Quick Attack
+
+Whismur v (Exploud) (M) @ Carbos
+Level: 50
+Ability: Soundproof
+Ball: Great Ball
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Stomp
+- Echoed Voice
+- Boomburst
+- Flamethrower
+
+Latios (M) @ Heart Scale
+Level: 49
+Ability: Levitate
+Ball: Poke Ball
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Power Split
+- Dragon Claw
+- Luster Purge
+- Psychic
+
+Zigzagoony  $ (Linoone) (F) @ Nugget
+Level: 49
+Ability: Pickup
+Ball: Great Ball
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Belly Drum
+- Surf
+- Rock Smash
+- Cut
 
 === TRAINER_CATHERINE_1 ===
 Name: ACCPPQ
