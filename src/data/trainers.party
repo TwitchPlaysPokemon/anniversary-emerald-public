@@ -1695,21 +1695,73 @@ Level: 32
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_LOLA_5 ===
-Name: LOLA
-Class: Tuber F
-Pic: Tuber F
+Name: A
+Class: PkMn Trainer 1
+Pic: May Em
 Gender: Female
 Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Azumarill
-Level: 35
+M ---/’/’4 (Azumarill) (F) @ Macho Brace
+Level: 57
+Ability: Thick Fat
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Strength
+- Rollout
+- Surf
+- Rock Smash
 
-Azumarill
-Level: 35
+CCC (Minun) (M)
+Level: 30
+Ability: Minus
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Encore
+- Spark
+- Helping Hand
+- Charm
+
+   -5’”7”Y (Graveler) (F) @ Super Potion
+Level: 32
+Ability: Sturdy
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Rock Throw
+- Self-Destruct
+- Magnitude
+- Rollout
+
+Zigzagoon (F) @ Super Potion
+Level: 26
+Ability: Pickup
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Sand-Attack
+- Mud Sport
+- Pin Missile
+- Odor Sleuth
+
+u (Tentacool) (F)
+Level: 30
+Ability: Liquid Ooze
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Constrict
+- Acid
+- Bubble Beam
+- Wrap
+
+ACF (Castform) (F) @ Mystic Water
+Level: 25
+Ability: Forecast
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Sunny Day
+- Rain Dance
+- Powder Snow
+- Hail
 
 === TRAINER_RICKY_1 ===
 Name: AJDNNW
@@ -1856,21 +1908,72 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - Surf
 
 === TRAINER_RICKY_5 ===
-Name: RICKY
-Class: Tuber M
-Pic: Tuber M
+Name: AJDNNW
+Class: PkMn Trainer 1
+Pic: Ethan
 Gender: Male
 Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Linoone
-Level: 36
+AAAS RJ-I (Espeon) (M) @ Poke Ball
+Level: 40
+Ability: Magic Bounce
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-- Sand Attack
-- Pin Missile
-- Tail Whip
+- Bite
+- Sand-Attack
+- Attract
+- Psychic
+
+AAJRR RRR (Steelix) (M) @ Exp Share
+Level: 40
+Ability: Sheer Force
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Strength
+- Rock Throw
+- Earthquake
+- Iron Tail
+
+A (Raticate) (M)
+Level: 39
+Ability: Hustle
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Quick Attack
+- Hyper Fang
+- Scary Face
+- Pursuit
+
+AAAAAtttta (Feraligatr) (M) @ Rawst Berry
+Level: 42
+Ability: Sheer Force
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Surf
+- Cut
+- Icy Wind
+
+KT $ (Dragonair) (F) @ Tiny Mushroom
+Level: 40
+Ability: Marvel Scale
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Waterfall
+- Dragon Breath
+- Twister
+- Safeguard
+
+BBBBBD (Pidgeot) (M) @ Balm Mushroom
+Level: 41
+Ability: Big Pecks
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fly
+- Quick Attack
+- Wing Attack
+- Mirror Move
 
 === TRAINER_RANDALL ===
 Name: RANDALL
