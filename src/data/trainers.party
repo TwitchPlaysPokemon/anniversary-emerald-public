@@ -13750,37 +13750,73 @@ Level: 28
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ISAAC_5 ===
-Name: ISAAC
-Class: Pkmn Breeder
-Pic: Pokemon Breeder M
+Name: ABBBCC
+Class: PkMn Trainer 1
+Pic: Michael
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Loudred
-Level: 31
+AAAAAAAAAA (Ampharos) (F)
+Level: 42
+Ability: Static
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Thunder Wave
+- Thunder
+- Body Slam
+- Light Screen
 
-Linoone
-Level: 31
+Swalot (F) @ Exp Share
+Level: 42
+Ability: Sticky Hold
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Toxic
+- Sludge
+- Shock Wave
+- Sludge Bomb
 
-Lairon
-Level: 31
+cDddDDDDDD (Claydol) @ Ultra Ball
+Level: 42
+Ability: Levitate
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psybeam
+- Cosmic Power
+- Ancient Power
+- Rock Tomb
 
-Mightyena
-Level: 31
+AAAAAAAAAA (Sharpedo) (M) @ Ultra Ball
+Level: 42
+Ability: Rough Skin
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Water Pulse
+- Swagger
+- Skull bash
+- Taunt
 
-Swellow
-Level: 31
+//z   ppp $ (Walrein) (M) @ Ultra Ball
+Level: 43
+Ability: Thick Fat
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Blizzard
+- Sheer Cold
+- Hail
+- Water Gun
 
-Hariyama
-Level: 31
+Shiftry (M) @ PP Up
+Level: 42
+Ability: Early Bird
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Giga Drain
+- Secret Power
+- Torment
+- Bullet Seed
 
 === TRAINER_LYDIA_1 ===
 Name: AAQ
