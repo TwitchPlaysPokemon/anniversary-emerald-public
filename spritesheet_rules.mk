@@ -566,6 +566,9 @@ $(OBJEVENTGFXDIR)/people/hosts/brendan_em.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/hosts/may_em.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+$(OBJEVENTGFXDIR)/people/hosts/rei.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 $(OBJEVENTGFXDIR)/people/hosts/paul.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
