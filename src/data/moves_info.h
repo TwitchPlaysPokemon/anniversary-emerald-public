@@ -23205,6 +23205,32 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_Paleobreath,
     },
 	
+    [MOVE_AQUA_BOLT] =
+    {
+        .name = COMPOUND_STRING("Aqua Bolt"),
+        .description = COMPOUND_STRING(
+            "Shoots electrically-charged\n"
+            "water. May also paralyze."),
+        .effect = EFFECT_HIT,
+        .power = 70,
+        .type = TYPE_WATER,
+        .accuracy = 90,
+        .pp = 20,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_PARALYSIS,
+            .chance = 40,
+        }),
+        .contestEffect = CONTEST_EFFECT_HIGHLY_APPEALING,
+        .contestCategory = CONTEST_CATEGORY_BEAUTY,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_AquaBolt,
+        .validApprenticeMove = TRUE,
+    },
+	
     [MOVE_COVET_FAIRY] =
     {
         .name = COMPOUND_STRING("Covet"),
