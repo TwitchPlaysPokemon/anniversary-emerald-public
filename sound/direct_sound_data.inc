@@ -6177,6 +6177,9 @@ Cry_Kinegasus::
 	.align 2
 Cry_Snalo::
 	.incbin "sound/direct_sound_samples/cries/snalo.bin"
+	.align 2
+Cry_Serplant::
+	.incbin "sound/direct_sound_samples/cries/serplant.bin"
 .endif @ P_FAMILY_SNALO
 
 .if P_FAMILY_GRINDON == TRUE

@@ -1210,6 +1210,77 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .levelUpLearnset = sSnaloLevelUpLearnset,
         .teachableLearnset = sSnaloTeachableLearnset,
         .eggMoveLearnset = sSnaloEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_SERPLANT}),
+    },
+	
+    [SPECIES_SERPLANT] =
+    {
+        .baseHP        = 65,
+        .baseAttack    = 25,
+        .baseDefense   = 120,
+        .baseSpeed     = 80,
+        .baseSpAttack  = 85,
+        .baseSpDefense = 110,
+        .types = MON_TYPES(TYPE_GRASS, TYPE_WATER),
+        .catchRate = 75,
+        .expYield = 184,
+        .evYield_Defense = 1,
+        .evYield_SpDefense = 1,
+        .itemRare = ITEM_MYSTIC_WATER,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 25,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_GRASS),
+        .abilities = { ABILITY_WATER_ABSORB, ABILITY_NATURAL_CURE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Serplant"),
+        .cryId = CRY_SERPLANT,
+        .natDexNum = NATIONAL_DEX_SERPLANT,
+        .categoryName = _("Foliage"),
+        .height = 11,
+        .weight = 245,
+        .description = COMPOUND_STRING(
+			"The leafy body of this Pokémon\n"
+			"constantly releases a sweet smell\n"
+			"with the ability to calm hearts\n"
+			"and clear minds."),
+        .pokemonScale = 335,
+        .pokemonOffset = 4,
+        .trainerScale = 256,
+        .trainerOffset = 254,
+        .frontPic = gMonFrontPic_Serplant,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 40),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_GROW_STUTTER_SLOW,
+        .enemyMonElevation = 1,
+        .backPic = gMonBackPic_Serplant,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 10,
+        .backAnimId = BACK_ANIM_CONCAVE_ARC_LARGE,
+        .palette = gMonPalette_Serplant,
+        .shinyPalette = gMonShinyPalette_Serplant,
+        .iconSprite = gMonIcon_Serplant,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(1, 14, SHADOW_SIZE_L)
+        FOOTPRINT(Serplant)
+        /*OVERWORLD(
+            sPicTable_Machu,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Machu,
+            gShinyOverworldPalette_Machu
+        )*/
+        .levelUpLearnset = sSerplantLevelUpLearnset,
+        .teachableLearnset = sSerplantTeachableLearnset,
     },
 #endif //P_FAMILY_SNALO
 
@@ -1295,6 +1366,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .catchRate = 45,
         .expYield = 218,
         .evYield_SpAttack = 3,
+        .itemRare = ITEM_DRAGON_FANG,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 40,
         .friendship = 35,
