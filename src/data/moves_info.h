@@ -23273,6 +23273,29 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_Typhoon,
     },
 	
+    [MOVE_RAZE_EARTH] =
+    {
+        .name = COMPOUND_STRING("Raze Earth"),
+        .description = COMPOUND_STRING(
+            "The user shakes the ground\n"
+            "to attack. Hurts the user."),
+        .effect = EFFECT_RECOIL,
+        .power = 120,
+        .type = TYPE_GROUND,
+        .accuracy = 100,
+        .pp = 15,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .argument = { .recoilPercentage = 33 },
+        .makesContact = TRUE,
+        .contestEffect = CONTEST_EFFECT_USER_MORE_EASILY_STARTLED,
+        .contestCategory = CONTEST_CATEGORY_TOUGH,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_Eruption,
+    },
+	
     [MOVE_COVET_FAIRY] =
     {
         .name = COMPOUND_STRING("Covet"),
