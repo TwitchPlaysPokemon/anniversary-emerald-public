@@ -23273,6 +23273,32 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_Typhoon,
     },
 	
+    [MOVE_DIAMOND_BLAST] =
+    {
+        .name = COMPOUND_STRING("Diamond Blast"),
+        .description = COMPOUND_STRING(
+            "A sparkling shock wave. May\n"
+            "lower the user's Sp. Def."),
+        .effect = EFFECT_HIT,
+        .power = 100,
+        .type = TYPE_ROCK,
+        .accuracy = 100,
+        .pp = 10,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_SP_DEF_MINUS_2,
+            .self = TRUE,
+            .chance = 20,
+        }),
+        .contestEffect = CONTEST_EFFECT_HIGHLY_APPEALING,
+        .contestCategory = CONTEST_CATEGORY_BEAUTY,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_DiamondBlast,
+    },
+	
     [MOVE_RAZE_EARTH] =
     {
         .name = COMPOUND_STRING("Raze Earth"),

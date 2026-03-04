@@ -38318,6 +38318,69 @@ gBattleAnimMove_Typhoon::
 	playsewithpan SE_M_GUST2, SOUND_PAN_ATTACKER
 	waitforvisualfinish
 	end
+	
+gBattleAnimMove_DiamondBlast::
+	loadspritegfx ANIM_TAG_GLOWY_BLUE_ORB
+	loadspritegfx ANIM_TAG_BLACK_BALL
+	loadspritegfx ANIM_TAG_DUCK
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 0, 6, RGB_BLACK
+	waitforvisualfinish
+	createvisualtask AnimTask_ShakeMon, 5, ANIM_ATTACKER, 0, 2, 25, 1
+	delay 6
+	panse SE_M_BUBBLE_BEAM, SOUND_PAN_ATTACKER, SOUND_PAN_TARGET, +1, 0
+	createvisualtask AnimTask_StartSinAnimTimer, 5, 100
+	call DiamondBlastOrbs
+	call DiamondBlastOrbs
+	call DiamondBlastOrbs
+	call DiamondBlastOrbs
+	call DiamondBlastOrbs
+	call DiamondBlastOrbs
+	createvisualtask AnimTask_ShakeMon, 5, ANIM_TARGET, 3, 0, 25, 1
+	createsprite gComplexPaletteBlendSpriteTemplate, ANIM_ATTACKER, 2, F_PAL_TARGET, 8, 5, RGB_RED, 8, RGB(1, 30, 0), 8
+	call DiamondBlastOrbs
+	call DiamondBlastOrbs
+	call DiamondBlastOrbs
+	call DiamondBlastOrbs
+	call DiamondBlastOrbs
+	call DiamondBlastOrbs
+	call DiamondBlastOrbs
+	call DiamondBlastOrbs
+	call DiamondBlastOrbs
+	call DiamondBlastOrbs
+	call DiamondBlastOrbs
+	call DiamondBlastOrbs
+	call DiamondBlastOrbs
+	call DiamondBlastOrbs
+	call DiamondBlastOrbs
+	call DiamondBlastOrbs
+	call DiamondBlastOrbs
+	waitforvisualfinish
+	createvisualtask AnimTask_SetAnimTargetToBattlerTarget, 2
+	loadspritegfx ANIM_TAG_EXPLOSION
+	createvisualtask AnimTask_ShakeMonInPlace, 2, ANIM_TARGET, 10, 0, 20, 1
+	playsewithpan SE_M_SELF_DESTRUCT, SOUND_PAN_TARGET
+	createsprite gExplosionSpriteTemplate, ANIM_ATTACKER, 3, 0, 0, 1, 1
+	delay 6
+	playsewithpan SE_M_SELF_DESTRUCT, SOUND_PAN_TARGET
+	createsprite gExplosionSpriteTemplate, ANIM_ATTACKER, 3, 24, -24, 1, 1
+	delay 6
+	playsewithpan SE_M_SELF_DESTRUCT, SOUND_PAN_TARGET
+	createsprite gExplosionSpriteTemplate, ANIM_ATTACKER, 3, -16, 16, 1, 1
+	delay 6
+	playsewithpan SE_M_SELF_DESTRUCT, SOUND_PAN_TARGET
+	createsprite gExplosionSpriteTemplate, ANIM_ATTACKER, 3, -24, -12, 1, 1
+	delay 6
+	playsewithpan SE_M_SELF_DESTRUCT, SOUND_PAN_TARGET
+	createsprite gExplosionSpriteTemplate, ANIM_ATTACKER, 3, 16, 16, 1, 1
+	waitforvisualfinish
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 6, 0, RGB_BLACK
+	waitforvisualfinish
+	end
+DiamondBlastOrbs:
+	createsprite gDiamondBlastBlueOrbSpriteTemplate, ANIM_TARGET, 3, 10, 10, 0, 16
+	createsprite gDiamondBlastBlackOrbSpriteTemplate, ANIM_TARGET, 3, 10, 10, 0, -16
+	delay 1
+	return
 
 gBattleAnimMove_GulpMissileMove::
 	choosetwoturnanim GulpMissileSetUp, GulpMissileAttack
