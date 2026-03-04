@@ -1282,6 +1282,75 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_GRINDON
 
+#if P_FAMILY_LAQUAGON
+    [SPECIES_NOSTRATOS] =
+    {
+        .baseHP        = 89,
+        .baseAttack    = 115,
+        .baseDefense   = 80,
+        .baseSpeed     = 101,
+        .baseSpAttack  = 135,
+        .baseSpDefense = 80,
+        .types = MON_TYPES(TYPE_DRAGON, TYPE_FLYING),
+        .catchRate = 45,
+        .expYield = 218,
+        .evYield_SpAttack = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 40,
+        .friendship = 35,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_DRAGON),
+        .abilities = { ABILITY_INTIMIDATE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_YELLOW,
+        .speciesName = _("Nostratos"),
+        .cryId = CRY_NOSTRATOS,
+        .natDexNum = NATIONAL_DEX_NOSTRATOS,
+        .categoryName = _("Regal Dragon"),
+        .height = 69,
+        .weight = 1955,
+        .description = COMPOUND_STRING(
+            "A rare Pokémon that lives high above\n"
+			"the clouds. It is rarely seen anywhere\n"
+			"close to the ground."),
+        .pokemonScale = 288,
+        .pokemonOffset = 0,
+        .trainerScale = 672,
+        .trainerOffset = -240,
+        .frontPic = gMonFrontPic_Nostratos,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 50),
+            ANIMCMD_FRAME(1, 30),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_RISING_WOBBLE,
+        .enemyMonElevation = 1,
+        .backPic = gMonBackPic_Nostratos,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 6,
+        .backAnimId = BACK_ANIM_GROW_STUTTER,
+        .palette = gMonPalette_Nostratos,
+        .shinyPalette = gMonShinyPalette_Nostratos,
+        .iconSprite = gMonIcon_Nostratos,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(2, 13, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Nostratos)
+        /*OVERWORLD(
+            sPicTable_Nostratos,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Nostratos,
+            gShinyOverworldPalette_Nostratos
+        )*/
+        .levelUpLearnset = sNostratosLevelUpLearnset,
+        .teachableLearnset = sNostratosTeachableLearnset,
+    },
+#endif //P_FAMILY_LAQUAGON
+
 // Blazing Emerald
 
 #if P_FAMILY_POOCHYENA

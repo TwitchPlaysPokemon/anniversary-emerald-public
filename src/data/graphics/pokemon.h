@@ -26846,6 +26846,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_GRINDON
 
+#if P_FAMILY_LAQUAGON
+    const u32 gMonFrontPic_Nostratos[] = INCBIN_U32("graphics/pokemon/nostratos/anim_front.4bpp.smol");
+    const u16 gMonPalette_Nostratos[] = INCBIN_U16("graphics/pokemon/nostratos/normal.gbapal");
+    const u32 gMonBackPic_Nostratos[] = INCBIN_U32("graphics/pokemon/nostratos/back.4bpp.smol");
+    const u16 gMonShinyPalette_Nostratos[] = INCBIN_U16("graphics/pokemon/nostratos/shiny.gbapal");
+    const u8 gMonIcon_Nostratos[] = INCBIN_U8("graphics/pokemon/nostratos/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Nostratos[] = INCBIN_U8("graphics/pokemon/nostratos/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Nostratos[] = INCBIN_COMP("graphics/pokemon/nostratos/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Nostratos[] = INCBIN_U16("graphics/pokemon/nostratos/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Nostratos[] = INCBIN_U16("graphics/pokemon/nostratos/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_LAQUAGON
+
 // Extra Pokémon - Blazing Emerald
 
 #if P_FAMILY_TENTACOOL

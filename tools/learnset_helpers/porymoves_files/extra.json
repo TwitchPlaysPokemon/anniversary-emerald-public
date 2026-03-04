@@ -701,6 +701,127 @@
       "MOVE_THUNDERBOLT"
 	  ]
   },
+  "NOSTRATOS": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_HEADBUTT"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_LEER"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_AURORA_BEAM"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_TWISTER"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_DRACO_METEOR"
+      },
+      {
+        "Level": "6",
+        "Move": "MOVE_AIR_CUTTER"
+      },
+      {
+        "Level": "11",
+        "Move": "MOVE_TWISTER"
+      },
+      {
+        "Level": "16",
+        "Move": "MOVE_DRAGON_RAGE"
+      },
+      {
+        "Level": "21",
+        "Move": "MOVE_SAFEGUARD"
+      },
+      {
+        "Level": "26",
+        "Move": "MOVE_DRAGON_PULSE"
+      },
+      {
+        "Level": "33",
+        "Move": "MOVE_DRAGON_DANCE"
+      },
+      {
+        "Level": "40",
+        "Move": "MOVE_AIR_SLASH"
+      },
+      {
+        "Level": "50",
+        "Move": "MOVE_AGILITY"
+      },
+      {
+        "Level": "50",
+        "Move": "MOVE_DRAGON_CLAW"
+      },
+      {
+        "Level": "70",
+        "Move": "MOVE_DRAGON_RUSH"
+      }
+    ],
+    "PreEvoMoves": [
+      "MOVE_WATER_PULSE"
+	],
+    "TMMoves": [
+      "MOVE_AIR_SLASH",
+      "MOVE_THUNDER_WAVE",
+      "MOVE_HEADBUTT",
+      "MOVE_ROCK_SLIDE",
+      "MOVE_DRAGON_RUSH",
+      "MOVE_SHADOW_CLAW",
+      "MOVE_SUBSTITUTE",
+      "MOVE_ICY_WIND",
+      "MOVE_IRON_TAIL",
+      "MOVE_ZAP_CANNON",
+      "MOVE_HAZE",
+      "MOVE_BRICK_BREAK",
+      "MOVE_TRI_ATTACK",
+      "MOVE_BATON_PASS",
+      "MOVE_CONFUSE_RAY",
+      "MOVE_DISCHARGE",
+      "MOVE_WILL_O_WISP",
+      "MOVE_FLY",
+      "MOVE_SURF",
+      "MOVE_STRENGTH",
+      "MOVE_ROCK_SMASH",
+      "MOVE_WATERFALL"
+    ],
+    "TutorMoves": [
+      "MOVE_ICICLE_CRASH",
+      "MOVE_REST",
+      "MOVE_COSMIC_POWER",
+      "MOVE_HIDDEN_POWER",
+      "MOVE_TOXIC",
+      "MOVE_HYDRO_PUMP",
+      "MOVE_NASTY_PLOT"
+	],
+    "EggMoves": [
+      "MOVE_AIR_CUTTER",
+      "MOVE_AURORA_BEAM",
+      "MOVE_DOUBLE_EDGE",
+      "MOVE_DRAGON_BREATH",
+      "MOVE_EARTHQUAKE",
+      "MOVE_FIRE_FANG",
+      "MOVE_GUST",
+      "MOVE_HYPER_BEAM",
+      "MOVE_ICE_FANG",
+      "MOVE_IRON_HEAD",
+      "MOVE_OUTRAGE",
+      "MOVE_RAIN_DANCE",
+      "MOVE_SAFEGUARD",
+      "MOVE_SCALD",
+      "MOVE_SCARY_FACE",
+      "MOVE_SUNNY_DAY",
+      "MOVE_SWAGGER",
+      "MOVE_THUNDER_FANG",
+      "MOVE_WRAP"
+	  ]
+  },
   "TENTACRUEL_HOENN": {
     "LevelMoves": [
       {

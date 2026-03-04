@@ -2441,6 +2441,9 @@ gCryTable::
 .if P_FAMILY_GRINDON == TRUE
 	cry Cry_Scimitooth
 .endif @ P_FAMILY_GRINDON
+.if P_FAMILY_LAQUAGON == TRUE
+	cry Cry_Nostratos
+.endif @ P_FAMILY_LAQUAGON
 
 .if P_FAMILY_TENTACOOL == TRUE
 	cry Cry_TentacruelHoenn
@@ -4920,6 +4923,9 @@ gCryTable_Reverse::
 .if P_FAMILY_GRINDON == TRUE
 	cry_reverse Cry_Scimitooth
 .endif @ P_FAMILY_GRINDON
+.if P_FAMILY_LAQUAGON == TRUE
+	cry_reverse Cry_Nostratos
+.endif @ P_FAMILY_LAQUAGON
 
 .if P_FAMILY_TENTACOOL == TRUE
 	cry_reverse Cry_TentacruelHoenn

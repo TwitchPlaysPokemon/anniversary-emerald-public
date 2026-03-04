@@ -637,6 +637,7 @@ const u16 gPokedexOrder_Alphabetical[] =
     NATIONAL_DEX_NOIBAT,
     NATIONAL_DEX_NOIVERN,
     NATIONAL_DEX_NOSEPASS,
+    NATIONAL_DEX_NOSTRATOS,
     NATIONAL_DEX_NUMEL,
     NATIONAL_DEX_NUZLEAF,
     NATIONAL_DEX_NYMBLE,
@@ -2737,6 +2738,8 @@ const u16 gPokedexOrder_Weight[] =
     NATIONAL_DEX_DRACOZOLT,
     // 429.9 lbs / 195.0 kg
     NATIONAL_DEX_VOLCANION,
+    // 431.0 lbs / 195.5 kg
+	NATIONAL_DEX_NOSTRATOS,
     // 436.5 lbs / 198.0 kg
     NATIONAL_DEX_ENTEI,
     // 438.7 lbs / 199.0 kg
@@ -4330,6 +4333,7 @@ const u16 gPokedexOrder_Height[] =
     //NATIONAL_DEX_HOOPA_UNBOUND,
     // 22'08" / 6.9m
     //NATIONAL_DEX_GIRATINA_ORIGIN,
+	NATIONAL_DEX_NOSTRATOS,
     // 23'00" / 7.0m
     NATIONAL_DEX_RAYQUAZA,
     NATIONAL_DEX_M,

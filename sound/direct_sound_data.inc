@@ -6185,6 +6185,12 @@ Cry_Scimitooth::
 	.incbin "sound/direct_sound_samples/cries/scimitooth.bin"
 .endif @ P_FAMILY_GRINDON
 
+.if P_FAMILY_LAQUAGON == TRUE
+	.align 2
+Cry_Nostratos::
+	.incbin "sound/direct_sound_samples/cries/nostratos.bin"
+.endif @ P_FAMILY_LAQUAGON
+
 .if P_FAMILY_TENTACOOL == TRUE
 	.align 2
 Cry_TentacruelHoenn::
