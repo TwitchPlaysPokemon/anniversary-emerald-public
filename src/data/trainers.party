@@ -21222,25 +21222,73 @@ Level: 35
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ANDRES_5 ===
-Name: ANDRES
-Class: Ruin Maniac
-Pic: Ruin Maniac
-Gender: Male
+Name: .iecbw
+Class: PkMn Trainer 1
+Pic: Dawn
+Gender: Female
 Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Nosepass
-Level: 37
+BFG (Torterra) (M) @ Air Mail
+Level: 49
+Ability: Overgrow
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Rock Climb
+- Synthesis
+- Curse
+- Razor Leaf
 
-Sandslash
-Level: 37
+AACm   neg (Lumineon) (M) @ Sea Incense
+Level: 48
+Ability: Swift Swim
+Ball: Great Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Attract
+- Rain Dance
+- Ice Beam
 
-Sandslash
-Level: 37
+!!    $ (Altaria) (F) @ Air Mail
+Level: 48
+Ability: Natural Cure
+Ball: Great Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dragon Dance
+- Dragon Breath
+- Fire Blast
+- Fly
+
+{EMOJI_HAPPY}{EMOJI_HAPPY}{EMOJI_HAPPY}’{RIGHT_PAREN} ! (Leafeon) (M) @ Air Mail
+Level: 49
+Ability: Leaf Guard
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Bullet Seed
+- Giga Drain
+- Strength
+- Synthesis
+
+GUUEEEEFFn (Probopass) (M) @ Air Mail
+Level: 49
+Ability: Sturdy
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Power Gem
+- Thunder Wave
+- Flash Cannon
+- Rock Smash
+
+AAAL (Weavile) (M) @ Air Mail
+Level: 50
+Ability: Pressure
+Ball: Repeat Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Metal Claw
+- Slash
+- Brick Break
+- Ice Punch
 
 === TRAINER_CORY_2 ===
 Name: CORY
