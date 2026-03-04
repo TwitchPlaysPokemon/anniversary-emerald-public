@@ -1751,9 +1751,9 @@
 #define SPECIES_MIGHTYENA_BLAZING                       1612
 #define SPECIES_SABLEYE_BLAZING                         1613
 #define SPECIES_TENTACRUEL_HOENN                        1614
-#define SPECIES_SHUCKLE_HOENN                           1615
-#define SPECIES_DUNSPARCE_HOENN                         1616
-#define SPECIES_DRASPARATH                              1617
+#define SPECIES_DUNSPARCE_HOENN                         1615
+#define SPECIES_DRASPARATH                              1616
+#define SPECIES_SHUCKLE_HOENN                           1617
 #define SPECIES_MALLARKI                                1618
 #define SPECIES_ZANGARO                                 1619
 #define SPECIES_SILVIPER                                1620

@@ -22517,6 +22517,19 @@ static const struct LevelUpMove sDrasparathLevelUpLearnset[] = {
 };
 #endif //P_FAMILY_DUNSPARCE
 
+#if P_FAMILY_SHUCKLE
+static const struct LevelUpMove sShuckleHoennLevelUpLearnset[] = {
+    LEVEL_UP_MOVE(  1, MOVE_RECYCLE),
+    LEVEL_UP_MOVE(  1, MOVE_SNATCH),
+    LEVEL_UP_MOVE(  9, MOVE_WRAP),
+    LEVEL_UP_MOVE( 14, MOVE_GRASS_WHISTLE),
+    LEVEL_UP_MOVE( 23, MOVE_INGRAIN),
+    LEVEL_UP_MOVE( 28, MOVE_YAWN),
+    LEVEL_UP_MOVE( 37, MOVE_LEECH_SEED),
+    LEVEL_UP_END
+};
+#endif //P_FAMILY_SHUCKLE
+
 #if P_FAMILY_FARFETCHD
 static const struct LevelUpMove sMallarkiLevelUpLearnset[] = {
     LEVEL_UP_MOVE(  1, MOVE_PECK),

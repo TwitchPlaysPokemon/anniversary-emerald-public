@@ -42053,6 +42053,31 @@ static const u16 sDrasparathTeachableLearnset[] = {
 };
 #endif //P_FAMILY_DUNSPARCE
 
+#if P_FAMILY_SHUCKLE
+static const u16 sShuckleHoennTeachableLearnset[] = {
+    MOVE_ATTRACT,
+    MOVE_BULLET_SEED,
+    MOVE_DIG,
+    MOVE_EARTHQUAKE,
+    MOVE_ENERGY_BALL,
+    MOVE_FACADE,
+    MOVE_FLASH,
+    MOVE_PROTECT,
+    MOVE_RECYCLE,
+    MOVE_REST,
+    MOVE_ROCK_SMASH,
+    MOVE_ROCK_TOMB,
+    MOVE_SANDSTORM,
+    MOVE_SLUDGE_BOMB,
+    MOVE_SNATCH,
+    MOVE_SOLAR_BEAM,
+    MOVE_STRENGTH,
+    MOVE_SUNNY_DAY,
+    MOVE_TOXIC,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_SHUCKLE
+
 #if P_FAMILY_FARFETCHD
 static const u16 sMallarkiTeachableLearnset[] = {
     MOVE_ATTRACT,

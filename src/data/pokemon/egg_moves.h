@@ -6343,3 +6343,10 @@ static const u16 sDunsparceHoennEggMoveLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_DUNSPARCE
+
+#if P_FAMILY_SHUCKLE
+static const u16 sShuckleHoennEggMoveLearnset[] = {
+    MOVE_SHELL_SMASH,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_SHUCKLE
