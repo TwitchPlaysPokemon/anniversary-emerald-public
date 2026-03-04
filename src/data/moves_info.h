@@ -23228,7 +23228,49 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboStarterId = 0,
         .contestComboMoves = {0},
         .battleAnimScript = gBattleAnimMove_AquaBolt,
-        .validApprenticeMove = TRUE,
+    },
+	
+    [MOVE_TYPHOON] =
+    {
+        .name = COMPOUND_STRING("Typhoon"),
+        .description = COMPOUND_STRING(
+            "Traps the foe in a fierce\n"
+            "wind. May cause confusion."),
+        .effect = EFFECT_HIT,
+        .power = 120,
+        .type = TYPE_FLYING,
+        .accuracy = 100,
+        .pp = 5,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .windMove = TRUE,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_DEF_PLUS_2,
+			.self = TRUE,
+            .chance = 70,
+        }, {
+            .moveEffect = MOVE_EFFECT_SP_ATK_MINUS_2,
+			.self = TRUE,
+            .chance = 70,
+        },{
+            .moveEffect = MOVE_EFFECT_SP_DEF_PLUS_1,
+			.self = TRUE,
+            .chance = 70,
+        },{
+            .moveEffect = MOVE_EFFECT_SPD_MINUS_1,
+			.self = TRUE,
+            .chance = 70,
+        },{
+            .moveEffect = MOVE_EFFECT_ACC_MINUS_2,
+			.self = TRUE,
+            .chance = 70,
+        }),
+        .contestEffect = CONTEST_EFFECT_BADLY_STARTLE_MONS_WITH_GOOD_APPEALS,
+        .contestCategory = CONTEST_CATEGORY_COOL,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_Typhoon,
     },
 	
     [MOVE_COVET_FAIRY] =
