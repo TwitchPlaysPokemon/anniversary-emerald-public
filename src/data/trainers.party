@@ -8255,21 +8255,72 @@ Level: 32
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ISABEL_5 ===
-Name: ISABEL
-Class: Pokefan
-Pic: Pokefan F
+Name: TERRA
+Class: PkMn Trainer 1
+Pic: RS May
 Gender: Female
 Music: Twins
 Double Battle: No
 AI: Check Bad Move
 
-Plusle @ Sitrus Berry
-Level: 35
+bnnuy (Minun) (M) @ Exp Share
+Level: 38
+Ability: Minus
+Ball: Premier Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Thunder
+- Charge
+- Thunder Wave
+- Charm
 
-Minun @ Sitrus Berry
-Level: 35
+nnut…’’98D (Gorebyss) (F)
+Level: 38
+Ability: Swift Swim
+Ball: Great Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Psychic
+- Ice Beam
+
+IRPWWC (Shiftry) (M) @ Black Glasses
+Level: 42
+Ability: Chlorophyll
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Nature Power
+- Faint Attack
+- Giga Drain
+- Rock Smash
+
+WKKIII (Blaziken) (F)
+Level: 37
+Ability: Blaze
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Overheat
+- Bulk Up
+- Earthquake
+- Fire Blast
+
+reyn (Grumpig) (M)
+Level: 37
+Ability: Thick Fat
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Confuse Ray
+- Shock Wave
+- Psychic
+- Calm Mind
+
+GGGUUvo (Zangoose) (F)
+Level: 40
+Ability: Immunity
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Strength
+- Dig
+- Shadow Ball
+- Swords Dance
 
 === TRAINER_TIMOTHY_1 ===
 Name: tim
@@ -13068,21 +13119,73 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_EDWIN_5 ===
-Name: EDWIN
-Class: Collector
-Pic: Collector
+Name: CHIVTETESE
+Class: PkMn Trainer JP
+Pic: RS Brendan
 Gender: Male
 Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Ludicolo
-Level: 35
+ISHISUHAMA (Lanturn) (M) @ Magnet
+Level: 37
+Ability: Illuminate
+Ball: Great Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Surf
+- Thunderbolt
+- Blizzard
+- Confuse Ray
 
-Shiftry
-Level: 35
+KUIYAFUNI (Donphan) (F) @ Soft Sand
+Level: 39
+Ability: Sturdy
+Ball: Safari Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Earthquake
+- Rollout
+- Secret Power
+- Defense Curl
+
+ESUHAHAFU (Swalot) (F) @ Quick Claw
+Level: 41
+Ability: Sticky Hold
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Sludge
+- Ice Beam
+- Toxic
+- Encore
+
+KUKEKEVt (Blaziken) (M) @ Charcoal
+Level: 41
+Ability: Blaze
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Double Kick
+- Blaze Kick
+- Return
+- Bulk Up
+
+SANZU (Dusclops) (M) @ Lax Incense
+Level: 41
+Ability: Pressure
+Ball: Dive Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Shadow Ball
+- Will-O-Wisp
+- Double Team
+- Rest
+
+OSOMIMAO (Lunatone) @ Never-Melt Ice
+Level: 41
+Ability: Levitate
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Psychic
+- Ice Beam
+- Hypnosis
+- Calm Mind
 
 === TRAINER_WALLY_VR_1 ===
 Name: Teru
