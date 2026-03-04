@@ -1768,12 +1768,12 @@
 #define SPECIES_MAWILE_MINUS_MEGA                       1625
 
 // Extra - Volt White 2 Redux
-#define SPECIES_ELECTIVIRE_FIGHTING                     1626
+#define SPECIES_VOLBEAT_ELECTRIC                        1626
+#define SPECIES_SERPERIOR_DRAGON                        1627
+#define SPECIES_VANILLUXE_FAIRY                         1628
 
-// Extra - Volt White 2 Redux
-#define SPECIES_VOLBEAT_ELECTRIC                        1627
-#define SPECIES_SERPERIOR_DRAGON                        1628
-#define SPECIES_VANILLUXE_FAIRY                         1629
+// Extra - Wilting Y
+#define SPECIES_ELECTIVIRE_FIGHTING                     1629
 
 // Extra - Victory Fire
 #define SPECIES_FRAXURE_FIGHTING                        1630
