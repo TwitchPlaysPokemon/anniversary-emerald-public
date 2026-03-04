@@ -5458,25 +5458,73 @@ Level: 31
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ETHAN_5 ===
-Name: ETHAN
-Class: Camper
-Pic: Camper
+Name: d{PK}
+Class: PkMn Trainer 1
+Pic: Ethan
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Swellow
-Level: 34
+ROCKY (Steelix) (M) @ Hard Stone
+Level: 47
+Ability: Sheer Force
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Earthquake
+- Iron Tail
+- Strength
+- Crunch
 
-Sandslash
-Level: 34
+    ZZZZY (Meganium) (M) @ Aspear Berry
+Level: 45
+Ability: Leaf Guard
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Razor Leaf
+- Body Slam
+- Poison Powder
+- Fury Cutter
 
-Linoone
-Level: 34
+AAAxtux (Politoed) (F) @ Mystic Water
+Level: 46
+Ability: Drizzle
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Attract
+- Waterfall
+- Surf
+- Whirlpool
+
+JJJJSSS??S (Machamp) (M)
+Level: 46
+Ability: Steadfast
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Cross Chop
+- Karate Chop
+- Vital Throw
+- Strength
+
+CA.XX (Ursaring) (M)
+Level: 46
+Ability: Unnerve
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Slash
+- Cut
+- Fury Swipes
+- Strength
+
+Entei @ Great Ball
+Level: 45
+Ability: Inner Focus
+Ball: Master Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Ember
+- Fire Spin
+- Roar
+- Fire Blast
 
 === TRAINER_BRENT ===
 Name: BRENT
