@@ -2418,26 +2418,74 @@ Level: 32
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 === TRAINER_WILTON_5 ===
-Name: WILTON
-Class: Cooltrainer
-Pic: Cooltrainer M
+Name: RED
+Class: PkMn Trainer 1
+Pic: Red Red
 Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Manectric
-Level: 35
+BCCLLMDDML (Electrode) @ Silver Leaf
+Level: 44
+Ability: Aftermath
+Ball: Poke Ball
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Thunderbolt
+- Swift
+- Self-Destruct
+- Explosion
 
-Wailmer
-Level: 35
+AIIIIH (Poliwrath) (F) @ Oran Berry
+Level: 45
+Ability: Swift Swim
+Ball: Poke Ball
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Amnesia
+- Hypnosis
+- Ice Beam
+- Surf
 
-Hariyama
-Level: 35
+J (Rapidash) (M) @ Silver Leaf
+Level: 43
+Ability: Flame Body
+Ball: Poke Ball
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Stomp
+- Fire Blast
+- Body Slam
+- Fire Spin
+
+FJJAA{RIGHT_PAREN} (Dodrio) (M) @ Persim Berry
+Level: 44
+Ability: Tangled Feet
+Ball: Poke Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Fly
+- Peck
+- Fury Attack
+- Tri Attack
+
+---- (Vileplume) (M) @ Persim Berry
+Level: 46
+Ability: Effect Spore
+Ball: Poke Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Petal Dance
+- Toxic
+- Stun Spore
+- Solar Beam
+
+ JJI???UUT (Rhydon) (F) @ Silver Leaf
+Level: 44
+Ability: Reckless
+Ball: Safari Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Strength
+- Rock Slide
+- Stomp
+- Earthquake
 
 === TRAINER_WARREN ===
 Name: WARREN
@@ -2789,26 +2837,74 @@ Level: 32
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 === TRAINER_BROOKE_5 ===
-Name: BROOKE
-Class: Cooltrainer
-Pic: Cooltrainer F
+Name: Etr
+Class: PkMn Trainer 1
+Pic: Serena
 Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Pelipper
-Level: 34
+Moth (Mothim) (M) @ Black Belt
+Level: 44
+Ability: Swarm
+Ball: Poke Ball
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Air Slash
+- Psychic
+- Bug Buzz
+- Quiver Dance
 
-Camerupt
-Level: 34
+!RR9SY6F9MUR (Luvdisc) (M)
+Level: 49
+Ability: Swift Swim
+Ball: Poke Ball
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Surf
+- Hydro Pump
+- Sweet Kiss
+- Take Down
 
-Roselia
-Level: 34
+Herrrdliopr (Heliolisk) (M) @ Zap Plate
+Level: 45
+Ability: Sand Veil
+Ball: Great Ball
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Surf
+- Parabolic Charge
+- Grass Knot
+- Thunderbolt
+
+GJY966yphLIK (Sigilyph) (F)
+Level: 43
+Ability: Magic Guard
+Ball: Poke Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Fly
+- Reflect
+- Air Slash
+- Light Screen
+
+Amééépura2 (Aurorus) (M)
+Level: 44
+Ability: Refrigerate
+Ball: Poke Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Light Screen
+- Ancient Power
+- Nature Power
+- Thunderbolt
+
+R6 (Sliggoo) (M) @ Poke Doll
+Level: 43
+Ability: Sap Sipper
+Ball: Poke Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Muddy Water
+- Body Slam
+- Rain Dance
+- Flail
 
 === TRAINER_PATRICIA ===
 Name: PATRICIA
