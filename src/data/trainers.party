@@ -6836,12 +6836,12 @@ Name: Rrwq:
 Class: Leader
 Pic: Elio Ultra
 Gender: Male
-Music: Male
+Music: Female
 Items: Potion / Potion
 Double Battle: No
 AI: Basic Trainer
 
-Rrzyyeeeyyts (Grimer-Alola) (M)
+Rrzyyeeeyyts (Grimer Alola) (M)
 Ability: Gluttony
 Level: 13
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -6871,7 +6871,7 @@ Ball: Poke Ball
 - Sand Attack
 - Arm Thrust
 
-MeowthIIIIC (Meowth-Alola) (M) @ Escape Rope
+MeowthIIIIC (Meowth Alola) (M) @ Escape Rope
 Ability: Pickup
 Level: 14
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -19625,62 +19625,74 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rock Slide
 
 === TRAINER_ROXANNE_5 ===
-Name: ROXANNE
+Name: Rrwq:
 Class: Leader
-Pic: Leader Roxanne
-Gender: Female
+Pic: Elio Ultra
+Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer
 
-Aerodactyl
-Level: 47
+AYYYYYSS $ (Lycanroc Midnight) (M) @ Lycanium Z
+Level: 83
+Ability: Vital Spirit
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Stone Edge
+- Brick Break
 - Rock Slide
-- Hyper Beam
-- Supersonic
-- Protect
+- Crunch
 
-Golem
-Level: 47
+Tumptump (Trevenant) (M) @ Grassium Z
+Level: 84
+Ability: Natural Cure
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Focus Punch
-- Rollout
+- Shadow Claw
+- Horn Leech
+- X-Scissor
+- Wood Hammer
+
+6667R RB  $ (Vikavolt) (F) @ Electrium Z
+Level: 83
+Ability: Levitate
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Energy Ball
+- Zap Cannon
+- Thunderbolt
+- X-Scissor
+
+!!     443! (Tyranitar) (F) @ Tyranitarite
+Level: 83
+Ability: Sand Stream
+Ball: Great Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Brick Break
 - Earthquake
-- Explosion
-
-Omastar
-Level: 47
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Protect
-- Ice Beam
-- Rock Slide
-- Surf
-
-Kabutops @ Sitrus Berry
-Level: 50
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Swords Dance
-- Ice Beam
-- Surf
+- Dark Pulse
 - Rock Slide
 
-Steelix
-Level: 50
+IS FFQÉ (Muk Alola) (M) @ Darkinium Z
+Level: 83
+Ability: Gluttony
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Iron Tail
-- Explosion
-- Roar
-- Rock Slide
+- Payback
+- Gunk Shot
+- Sludge Bomb
+- Brick Break
 
-Nosepass @ Sitrus Berry
-Level: 52
+NNL4 NNNND  $ (Primarina) (M) @ Primarium Z
+Level: 83
+Ability: Torrent
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Double Team
-- Explosion
-- Protect
-- Rock Slide
+- Scald
+- Dazzling Gleam
+- Shadow Ball
+- Sparkling Aria
 
 === TRAINER_BRAWLY_2 ===
 Name: BRAWLY
