@@ -1237,25 +1237,73 @@ Level: 31
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ROSE_5 ===
-Name: ROSE
-Class: Aroma Lady
-Pic: Aroma Lady
+Name: lthjity55o
+Class: PkMn Trainer 1
+Pic: Serena Pale
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Breloom
-Level: 34
+Magboo (Magmortar Alt) (M) @ Leftovers
+Level: 44
+Ability: Mega Launcher
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Bulldoze
+- Flamethrower
+- Lava Plume
+- Return
 
-Gloom
-Level: 34
+!!iyyéééroff (Greninja) (M) @ Amulet Coin
+Level: 43
+Ability: Protean
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dig
+- Return
+- Dark Pulse
+- Surf
 
-Roselia
-Level: 34
+PiBOAmvox (Pinsir) (F)
+Level: 41
+Ability: Moxie
+Ball: Ultra Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Swords Dance
+- Dig
+- Brick Break
+- Return
+
+EleSHha!A♂♂ (Electivire Fighting) (M) @ Leftovers
+Level: 42
+Ability: Motor Drive
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Power-Up Punch
+- Dig
+- Thunder Punch
+- Thunder Wave
+
+Abyss (Skrelp) (F) @ Eviolite
+Level: 42
+Ability: Adaptability
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Hydro Pump
+- Surf
+- Toxic
+- Sludge Bomb
+
+AMBER6 (Aerodactyl) (M) @ Lucky Egg
+Level: 40
+Ability: Rock Head
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Bulldoze
+- Crunch
+- Fly
+- Ancient Power
 
 === TRAINER_DUSTY_1 ===
 Name: B
@@ -4988,25 +5036,74 @@ Level: 31
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_DALTON_5 ===
-Name: DALTON
-Class: Guitarist
-Pic: Guitarist
+Name: ♀♀R
+Class: PkMn Trainer 1
+Pic: Nate
 Gender: Male
 Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Magneton
-Level: 34
+pe (Tynamo) (M) @ Like Mail
+Level: 30
+Ability: Levitate
+Ball: Dusk Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Tackle
+- Thunder Wave
+- Spark
+- Charge Beam
 
-Exploud
-Level: 34
+ot erbx (Victini) @ Greet Mail
+Level: 40
+Ability: Victory Star
+Ball: Master Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Reversal
+- Incinerate
+- Psyshock
+- Flame Charge
 
-Magneton
-Level: 34
+APSEPIEMG (Porygon2) @ Greet Mail
+Level: 42
+Ability: Analytic
+Ball: Poke Ball
+Shiny: Yes
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Return
+- Recover
+- Discharge
+- Psyshock
+
+Dusclops (M) @ Greet Mail
+Level: 41
+Ability: Pressure
+Ball: Dusk Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Pursuit
+- Earthquake
+- Will-O-Wisp
+- Shadow Punch
+
+TRSNNEAESK (Milotic) (M) @ Greet Mail
+Level: 45
+Ability: Marvel Scale
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Return
+- Aqua Ring
+- Surf
+- Recover
+
+L GGG HGMY (Krookodile) (F) @ Like Mail
+Level: 43
+Ability: Moxie
+Ball: Quick Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Rock Tomb
+- Bulldoze
+- Crunch
+- Earthquake
 
 === TRAINER_COLE ===
 Name: COLE
