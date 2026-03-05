@@ -14301,37 +14301,73 @@ Level: 28
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_LYDIA_5 ===
-Name: LYDIA
-Class: Pkmn Breeder
-Pic: Pokemon Breeder F
+Name: AAQ
+Class: PkMn Trainer 1
+Pic: Hilda
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Pelipper
-Level: 31
+qwriowy (Toxicroak) (M) @ Greet Mail
+Level: 40
+Ability: Dry Skin
+Ball: Heal Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Faint Attack
+- Venoshock
+- Sucker Punch
+- Revenge
 
-Breloom
-Level: 31
+q--------l (Fraxure) (F) @ Greet Mail
+Level: 40
+Ability: Rivalry
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dragon Rage
+- Dragon Claw
+- Dragon Dance
+- Dual Chop
 
-Azumarill
-Level: 31
+♂♂♂♂♂♂♂♂-W (Excadrill) (F) @ Favored Mail
+Level: 43
+Ability: Sand Rush
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Swords Dance
+- Earthquake
+- Rock Slide
+- Dig
 
-Roselia
-Level: 31
+Petililqz (Lilligant) (F) @ Greet Mail
+Level: 43
+Ability: Own Tempo
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Magical Leaf
+- Giga Drain
+- Sleep Powder
+- Quiver Dance
 
-Delcatty
-Level: 31
+Staraptor (M) @ Thanks Mail
+Level: 42
+Ability: Intimidate
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Close Combat
+- Pluck
+- Fly
+- Quick Attack
 
-Seaking
-Level: 31
+,,,,,{LEFT_PAREN}{LEFT_PAREN}{LEFT_PAREN}{LEFT_PAREN}% (Musharna) (M) @ Greet Mail
+Level: 44
+Ability: Synchronize
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Zen Headbutt
+- Psybeam
+- Hidden Power
+- Calm Mind
 
 === TRAINER_JACKSON_1 ===
 Name: !12rtyhasz
