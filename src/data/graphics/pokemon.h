@@ -26826,6 +26826,22 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u16 gShinyOverworldPalette_Snalo[] = INCBIN_U16("graphics/pokemon/snalo/overworld_shiny.gbapal");
 #endif //OW_PKMN_OBJECTS_SHARE_PALETTES
 #endif //OW_POKEMON_OBJECT_EVENTS
+
+    const u32 gMonFrontPic_Serplant[] = INCBIN_U32("graphics/pokemon/serplant/anim_front.4bpp.smol");
+    const u16 gMonPalette_Serplant[] = INCBIN_U16("graphics/pokemon/serplant/normal.gbapal");
+    const u32 gMonBackPic_Serplant[] = INCBIN_U32("graphics/pokemon/serplant/back.4bpp.smol");
+    const u16 gMonShinyPalette_Serplant[] = INCBIN_U16("graphics/pokemon/serplant/shiny.gbapal");
+    const u8 gMonIcon_Serplant[] = INCBIN_U8("graphics/pokemon/serplant/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Serplant[] = INCBIN_U8("graphics/pokemon/serplant/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Serplant[] = INCBIN_COMP("graphics/pokemon/serplant/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Serplant[] = INCBIN_U16("graphics/pokemon/serplant/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Serplant[] = INCBIN_U16("graphics/pokemon/serplant/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_SNALO
 
 #if P_FAMILY_GRINDON
@@ -26845,6 +26861,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_PKMN_OBJECTS_SHARE_PALETTES
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_GRINDON
+
+#if P_FAMILY_LAQUAGON
+    const u32 gMonFrontPic_Nostratos[] = INCBIN_U32("graphics/pokemon/nostratos/anim_front.4bpp.smol");
+    const u16 gMonPalette_Nostratos[] = INCBIN_U16("graphics/pokemon/nostratos/normal.gbapal");
+    const u32 gMonBackPic_Nostratos[] = INCBIN_U32("graphics/pokemon/nostratos/back.4bpp.smol");
+    const u16 gMonShinyPalette_Nostratos[] = INCBIN_U16("graphics/pokemon/nostratos/shiny.gbapal");
+    const u8 gMonIcon_Nostratos[] = INCBIN_U8("graphics/pokemon/nostratos/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Nostratos[] = INCBIN_U8("graphics/pokemon/nostratos/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Nostratos[] = INCBIN_COMP("graphics/pokemon/nostratos/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Nostratos[] = INCBIN_U16("graphics/pokemon/nostratos/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Nostratos[] = INCBIN_U16("graphics/pokemon/nostratos/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_LAQUAGON
 
 // Extra Pokémon - Blazing Emerald
 
@@ -26899,6 +26933,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_PKMN_OBJECTS_SHARE_PALETTES
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_DUNSPARCE
+
+#if P_FAMILY_SHUCKLE
+    const u32 gMonFrontPic_ShuckleHoenn[] = INCBIN_U32("graphics/pokemon/shuckle/hoenn/anim_front.4bpp.smol");
+    const u16 gMonPalette_ShuckleHoenn[] = INCBIN_U16("graphics/pokemon/shuckle/hoenn/normal.gbapal");
+    const u32 gMonBackPic_ShuckleHoenn[] = INCBIN_U32("graphics/pokemon/shuckle/hoenn/back.4bpp.smol");
+    const u16 gMonShinyPalette_ShuckleHoenn[] = INCBIN_U16("graphics/pokemon/shuckle/hoenn/shiny.gbapal");
+    const u8 gMonIcon_ShuckleHoenn[] = INCBIN_U8("graphics/pokemon/shuckle/hoenn/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_ShuckleHoenn[] = INCBIN_U8("graphics/pokemon/shuckle/hoenn/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_ShuckleHoenn[] = INCBIN_COMP("graphics/pokemon/shuckle/hoenn/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_ShuckleHoenn[] = INCBIN_U16("graphics/pokemon/shuckle/hoenn/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_ShuckleHoenn[] = INCBIN_U16("graphics/pokemon/shuckle/hoenn/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_SHUCKLE
 
 #if P_FAMILY_FARFETCHD
     const u32 gMonFrontPic_Mallarki[] = INCBIN_U32("graphics/pokemon/mallarki/anim_front.4bpp.smol");

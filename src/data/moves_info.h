@@ -23205,6 +23205,149 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_Paleobreath,
     },
 	
+    [MOVE_AQUA_BOLT] =
+    {
+        .name = COMPOUND_STRING("Aqua Bolt"),
+        .description = COMPOUND_STRING(
+            "Shoots electrically-charged\n"
+            "water. May also paralyze."),
+        .effect = EFFECT_HIT,
+        .power = 70,
+        .type = TYPE_WATER,
+        .accuracy = 90,
+        .pp = 20,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_PARALYSIS,
+            .chance = 40,
+        }),
+        .contestEffect = CONTEST_EFFECT_HIGHLY_APPEALING,
+        .contestCategory = CONTEST_CATEGORY_BEAUTY,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_AquaBolt,
+    },
+	
+    [MOVE_TYPHOON] =
+    {
+        .name = COMPOUND_STRING("Typhoon"),
+        .description = COMPOUND_STRING(
+            "Traps the foe in a fierce\n"
+            "wind. May cause confusion."),
+        .effect = EFFECT_HIT,
+        .power = 120,
+        .type = TYPE_FLYING,
+        .accuracy = 100,
+        .pp = 5,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .windMove = TRUE,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_DEF_PLUS_2,
+			.self = TRUE,
+            .chance = 70,
+        }, {
+            .moveEffect = MOVE_EFFECT_SP_ATK_MINUS_2,
+			.self = TRUE,
+            .chance = 70,
+        },{
+            .moveEffect = MOVE_EFFECT_SP_DEF_PLUS_1,
+			.self = TRUE,
+            .chance = 70,
+        },{
+            .moveEffect = MOVE_EFFECT_SPD_MINUS_1,
+			.self = TRUE,
+            .chance = 70,
+        },{
+            .moveEffect = MOVE_EFFECT_ACC_MINUS_2,
+			.self = TRUE,
+            .chance = 70,
+        }),
+        .contestEffect = CONTEST_EFFECT_BADLY_STARTLE_MONS_WITH_GOOD_APPEALS,
+        .contestCategory = CONTEST_CATEGORY_COOL,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_Typhoon,
+    },
+	
+    [MOVE_GIGA_SPARK] =
+    {
+        .name = COMPOUND_STRING("Giga Spark"),
+        .description = COMPOUND_STRING(
+            "A high-voltage attack. May\n"
+            "sharply lower user's Def."),
+        .effect = EFFECT_HIT,
+        .power = 120,
+        .type = TYPE_ELECTRIC,
+        .accuracy = 80,
+        .pp = 5,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+		.makesContact = TRUE,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_GIGA_SPARK,
+            .chance = 30,
+        }),
+        .contestEffect = CONTEST_EFFECT_QUALITY_DEPENDS_ON_TIMING,
+        .contestCategory = CONTEST_CATEGORY_COOL,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_GigaSpark,
+    },
+	
+    [MOVE_DIAMOND_BLAST] =
+    {
+        .name = COMPOUND_STRING("Diamond Blast"),
+        .description = COMPOUND_STRING(
+            "A sparkling shock wave. May\n"
+            "lower the user's Sp. Def."),
+        .effect = EFFECT_HIT,
+        .power = 100,
+        .type = TYPE_ROCK,
+        .accuracy = 100,
+        .pp = 10,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_SP_DEF_MINUS_2,
+            .self = TRUE,
+            .chance = 20,
+        }),
+        .contestEffect = CONTEST_EFFECT_HIGHLY_APPEALING,
+        .contestCategory = CONTEST_CATEGORY_BEAUTY,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_DiamondBlast,
+    },
+	
+    [MOVE_RAZE_EARTH] =
+    {
+        .name = COMPOUND_STRING("Raze Earth"),
+        .description = COMPOUND_STRING(
+            "The user shakes the ground\n"
+            "to attack. Hurts the user."),
+        .effect = EFFECT_RECOIL,
+        .power = 120,
+        .type = TYPE_GROUND,
+        .accuracy = 100,
+        .pp = 15,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .argument = { .recoilPercentage = 33 },
+        .makesContact = TRUE,
+        .contestEffect = CONTEST_EFFECT_USER_MORE_EASILY_STARTLED,
+        .contestCategory = CONTEST_CATEGORY_TOUGH,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_Eruption,
+    },
+	
     [MOVE_COVET_FAIRY] =
     {
         .name = COMPOUND_STRING("Covet"),

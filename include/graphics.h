@@ -739,6 +739,8 @@ extern const u32 gItemIcon_GreetMail[];
 extern const u16 gItemIconPalette_GreetMail[];
 extern const u32 gItemIcon_FavoredMail[];
 extern const u16 gItemIconPalette_FavoredMail[];
+extern const u32 gItemIcon_ThanksMail[];
+extern const u16 gItemIconPalette_ThanksMail[];
 // Evolution Items
 extern const u32 gItemIcon_FireStone[];
 extern const u16 gItemIconPalette_FireStone[];

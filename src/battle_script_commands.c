@@ -4113,7 +4113,18 @@ void SetMoveEffect(u32 battler, u32 effectBattler, enum MoveEffect moveEffect, c
         }
         break;
     }
-        default:
+	case MOVE_EFFECT_GIGA_SPARK:
+	{
+		static const u8 sGigaSparkEffects[] =
+		{
+			MOVE_EFFECT_SP_DEF_MINUS_2,
+			MOVE_EFFECT_SP_DEF_MINUS_2,
+			MOVE_EFFECT_PARALYSIS
+		};
+		SetMoveEffect(battler, effectBattler, RandomElement(RNG_TRI_ATTACK, sGigaSparkEffects), battleScript, effectFlags);
+        break;
+	}
+    default:
             break;
     }
 

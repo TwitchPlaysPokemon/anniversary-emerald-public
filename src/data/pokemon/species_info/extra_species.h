@@ -1210,6 +1210,77 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .levelUpLearnset = sSnaloLevelUpLearnset,
         .teachableLearnset = sSnaloTeachableLearnset,
         .eggMoveLearnset = sSnaloEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_SERPLANT}),
+    },
+	
+    [SPECIES_SERPLANT] =
+    {
+        .baseHP        = 65,
+        .baseAttack    = 25,
+        .baseDefense   = 120,
+        .baseSpeed     = 80,
+        .baseSpAttack  = 85,
+        .baseSpDefense = 110,
+        .types = MON_TYPES(TYPE_GRASS, TYPE_WATER),
+        .catchRate = 75,
+        .expYield = 184,
+        .evYield_Defense = 1,
+        .evYield_SpDefense = 1,
+        .itemRare = ITEM_MYSTIC_WATER,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 25,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_GRASS),
+        .abilities = { ABILITY_WATER_ABSORB, ABILITY_NATURAL_CURE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Serplant"),
+        .cryId = CRY_SERPLANT,
+        .natDexNum = NATIONAL_DEX_SERPLANT,
+        .categoryName = _("Foliage"),
+        .height = 11,
+        .weight = 245,
+        .description = COMPOUND_STRING(
+			"The leafy body of this Pokémon\n"
+			"constantly releases a sweet smell\n"
+			"with the ability to calm hearts\n"
+			"and clear minds."),
+        .pokemonScale = 335,
+        .pokemonOffset = 4,
+        .trainerScale = 256,
+        .trainerOffset = 254,
+        .frontPic = gMonFrontPic_Serplant,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 40),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_GROW_STUTTER_SLOW,
+        .enemyMonElevation = 1,
+        .backPic = gMonBackPic_Serplant,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 10,
+        .backAnimId = BACK_ANIM_CONCAVE_ARC_LARGE,
+        .palette = gMonPalette_Serplant,
+        .shinyPalette = gMonShinyPalette_Serplant,
+        .iconSprite = gMonIcon_Serplant,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(1, 14, SHADOW_SIZE_L)
+        FOOTPRINT(Serplant)
+        /*OVERWORLD(
+            sPicTable_Machu,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Machu,
+            gShinyOverworldPalette_Machu
+        )*/
+        .levelUpLearnset = sSerplantLevelUpLearnset,
+        .teachableLearnset = sSerplantTeachableLearnset,
     },
 #endif //P_FAMILY_SNALO
 
@@ -1281,6 +1352,76 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .teachableLearnset = sScimitoothTeachableLearnset,
     },
 #endif //P_FAMILY_GRINDON
+
+#if P_FAMILY_LAQUAGON
+    [SPECIES_NOSTRATOS] =
+    {
+        .baseHP        = 89,
+        .baseAttack    = 115,
+        .baseDefense   = 80,
+        .baseSpeed     = 101,
+        .baseSpAttack  = 135,
+        .baseSpDefense = 80,
+        .types = MON_TYPES(TYPE_DRAGON, TYPE_FLYING),
+        .catchRate = 45,
+        .expYield = 218,
+        .evYield_SpAttack = 3,
+        .itemRare = ITEM_DRAGON_FANG,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 40,
+        .friendship = 35,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_DRAGON),
+        .abilities = { ABILITY_INTIMIDATE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_YELLOW,
+        .speciesName = _("Nostratos"),
+        .cryId = CRY_NOSTRATOS,
+        .natDexNum = NATIONAL_DEX_NOSTRATOS,
+        .categoryName = _("Regal Dragon"),
+        .height = 69,
+        .weight = 1955,
+        .description = COMPOUND_STRING(
+            "A rare Pokémon that lives high above\n"
+			"the clouds. It is rarely seen anywhere\n"
+			"close to the ground."),
+        .pokemonScale = 288,
+        .pokemonOffset = 0,
+        .trainerScale = 672,
+        .trainerOffset = -240,
+        .frontPic = gMonFrontPic_Nostratos,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 50),
+            ANIMCMD_FRAME(1, 30),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_RISING_WOBBLE,
+        .enemyMonElevation = 1,
+        .backPic = gMonBackPic_Nostratos,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 6,
+        .backAnimId = BACK_ANIM_GROW_STUTTER,
+        .palette = gMonPalette_Nostratos,
+        .shinyPalette = gMonShinyPalette_Nostratos,
+        .iconSprite = gMonIcon_Nostratos,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(2, 13, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Nostratos)
+        /*OVERWORLD(
+            sPicTable_Nostratos,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Nostratos,
+            gShinyOverworldPalette_Nostratos
+        )*/
+        .levelUpLearnset = sNostratosLevelUpLearnset,
+        .teachableLearnset = sNostratosTeachableLearnset,
+    },
+#endif //P_FAMILY_LAQUAGON
 
 // Blazing Emerald
 
@@ -1643,6 +1784,78 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .teachableLearnset = sDrasparathTeachableLearnset,
     },
 #endif //P_FAMILY_DUNSPARCE
+
+#if P_FAMILY_SHUCKLE
+    [SPECIES_SHUCKLE_HOENN] =
+    {
+        .baseHP        = 30,
+        .baseAttack    = 10,
+        .baseDefense   = 225,
+        .baseSpeed     = 5,
+        .baseSpAttack  = 10,
+        .baseSpDefense = 225,
+        .types = MON_TYPES(TYPE_GRASS, TYPE_ROCK),
+        .catchRate = 190,
+        .expYield = 80,
+        .evYield_Defense = 1,
+        .evYield_SpDefense = 1,
+        .itemCommon = ITEM_BERRY_JUICE,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
+        .abilities = { ABILITY_EFFECT_SPORE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("Shuckle"),
+        .cryId = CRY_SHUCKLE,
+        .natDexNum = NATIONAL_DEX_SHUCKLE,
+        .categoryName = _("Mold"),
+        .height = 6,
+        .weight = 205,
+        .description = COMPOUND_STRING(
+            "A Shuckle hides under rocks, keeping its\n"
+            "body concealed inside its shell while\n"
+            "eating stored berries. The berries mix with\n"
+            "its body fluids to become a juice."),
+        .pokemonScale = 485,
+        .pokemonOffset = 18,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_ShuckleHoenn,
+        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(48, 48) : MON_COORDS_SIZE(56, 48),
+        .frontPicYOffset = 9,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 50),
+            ANIMCMD_FRAME(1, 30),
+            ANIMCMD_FRAME(0, 30),
+        ),
+        .frontAnimId = ANIM_V_STRETCH,
+        .backPic = gMonBackPic_ShuckleHoenn,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(40, 48) : MON_COORDS_SIZE(48, 48),
+        .backPicYOffset = 7,
+        .backAnimId = BACK_ANIM_DIP_RIGHT_SIDE,
+        .palette = gMonPalette_ShuckleHoenn,
+        .shinyPalette = gMonShinyPalette_ShuckleHoenn,
+        .iconSprite = gMonIcon_ShuckleHoenn,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_SLOW,
+        SHADOW(-1, 1, SHADOW_SIZE_M)
+        FOOTPRINT(ShuckleHoenn)
+        /*OVERWORLD(
+            sPicTable_Shuckle,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Shuckle,
+            gShinyOverworldPalette_Shuckle
+        )*/
+        .levelUpLearnset = sShuckleHoennLevelUpLearnset,
+        .teachableLearnset = sShuckleHoennTeachableLearnset,
+        .eggMoveLearnset = sShuckleHoennEggMoveLearnset,
+    },
+#endif //P_FAMILY_SHUCKLE
 
 #if P_FAMILY_FARFETCHD
     [SPECIES_MALLARKI] =
@@ -2464,6 +2677,86 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .formSpeciesIdTable = sVanilluxeFormSpeciesIdTable,
     },
 #endif //P_FAMILY_VANILLITE
+
+// Wilting Y
+
+#if P_FAMILY_ELECTABUZZ
+#if P_GEN_4_CROSS_EVOS
+    [SPECIES_ELECTIVIRE_FIGHTING] = // Moveset is not accurate
+    {
+        .baseHP        = 75,
+        .baseAttack    = 123,
+        .baseDefense   = 67,
+        .baseSpeed     = 95,
+        .baseSpAttack  = 95,
+        .baseSpDefense = 85,
+        .types = MON_TYPES(TYPE_ELECTRIC, TYPE_FIGHTING),
+        .catchRate = 30,
+    #if P_UPDATED_EXP_YIELDS >= GEN_8
+        .expYield = 270,
+    #elif P_UPDATED_EXP_YIELDS >= GEN_5
+        .expYield = 243,
+    #else
+        .expYield = 199,
+    #endif
+        .evYield_Attack = 3,
+        .itemRare = ITEM_ELECTIRIZER,
+        .genderRatio = PERCENT_FEMALE(25),
+        .eggCycles = 25,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE),
+        .abilities = { ABILITY_MOTOR_DRIVE, ABILITY_NONE, ABILITY_VITAL_SPIRIT },
+        .bodyColor = BODY_COLOR_YELLOW,
+        .speciesName = _("Electivire"),
+        .cryId = CRY_ELECTIVIRE,
+        .natDexNum = NATIONAL_DEX_ELECTIVIRE,
+        .categoryName = _("Thunderbolt"),
+        .height = 18,
+        .weight = 1386,
+        .description = COMPOUND_STRING(
+            "When it gets excited, it thumps its chest.\n"
+            "With every thud, thunder roars, electric\n"
+            "sparks shower all around and blue sparks\n"
+            "begin to crackle between its horns."),
+        .pokemonScale = 267,
+        .pokemonOffset = 2,
+        .trainerScale = 286,
+        .trainerOffset = 1,
+        .frontPic = gMonFrontPic_Electivire,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 50),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_GLOW_YELLOW,
+        .backPic = gMonBackPic_Electivire,
+        .backPicSize = MON_COORDS_SIZE(64, 48),
+        .backPicYOffset = 9,
+        .backAnimId = BACK_ANIM_SHAKE_FLASH_YELLOW,
+        .palette = gMonPalette_Electivire,
+        .shinyPalette = gMonShinyPalette_Electivire,
+        .iconSprite = gMonIcon_Electivire,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-3, 11, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Electivire)
+        OVERWORLD(
+            sPicTable_Electivire,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Electivire,
+            gShinyOverworldPalette_Electivire
+        )
+        .levelUpLearnset = sElectivireLevelUpLearnset,
+        .teachableLearnset = sElectivireTeachableLearnset,
+    },
+#endif //P_GEN_4_CROSS_EVOS
+#endif //P_FAMILY_ELECTABUZZ
 
 // Victory Fire
 

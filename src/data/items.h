@@ -15419,6 +15419,24 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_FavoredMail,
     },
 
+    [ITEM_THANKS_MAIL] =
+    {
+        .name = ITEM_NAME("Thanks Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Thanks Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "Mail used for\n"
+            "thanks that sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_ThanksMail,
+        .iconPalette = gItemIconPalette_ThanksMail,
+    },
+
 };
 
 

@@ -1067,6 +1067,9 @@ static const u16 sMetagrossFormSpeciesIdTable[] = {
 #if P_MEGA_EVOLUTIONS
     SPECIES_METAGROSS_MEGA,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_METAGROSS_ALT,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_BELDUM
@@ -2538,6 +2541,16 @@ static const u16 sWigglytuffFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_JIGGLYPUFF
+
+#if P_FAMILY_MAGMAR
+static const u16 sMagmortarFormSpeciesIdTable[] = {
+    SPECIES_MAGMORTAR,
+#if P_EXTRA_FORMS
+    SPECIES_MAGMORTAR_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_MAGMAR
 
 #if P_FAMILY_EEVEE
 static const u16 sJolteonFormSpeciesIdTable[] = {

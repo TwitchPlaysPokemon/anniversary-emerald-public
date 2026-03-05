@@ -611,6 +611,7 @@
 #define P_FAMILY_PSYCOLT                 P_EXTRA_POKEMON
 #define P_FAMILY_SNALO                   P_EXTRA_POKEMON
 #define P_FAMILY_GRINDON                 P_EXTRA_POKEMON
+#define P_FAMILY_LAQUAGON                P_EXTRA_POKEMON
 #define P_FAMILY_MISSINGNO               P_EXTRA_POKEMON
 #define P_FAMILY_M                       P_EXTRA_POKEMON
 #define P_FAMILY_MADIO                   P_EXTRA_POKEMON

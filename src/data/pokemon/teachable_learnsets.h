@@ -41848,7 +41848,7 @@ static const u16 sKinegasusTeachableLearnset[] = {
 };
 #endif //P_FAMILY_PSYCOLT
 
-#if P_FAMILY_PSYCOLT
+#if P_FAMILY_SNALO
 static const u16 sSnaloTeachableLearnset[] = {
     MOVE_ATTRACT,
     MOVE_BLIZZARD,
@@ -41872,7 +41872,32 @@ static const u16 sSnaloTeachableLearnset[] = {
     MOVE_WATER_PULSE,
     MOVE_UNAVAILABLE,
 };
-#endif //P_FAMILY_PSYCOLT
+static const u16 sSerplantTeachableLearnset[] = {
+    MOVE_ATTRACT,
+    MOVE_BLIZZARD,
+    MOVE_CUT,
+    MOVE_ENERGY_BALL,
+    MOVE_FLASH,
+    MOVE_GIGA_DRAIN,
+    MOVE_GRASS_KNOT,
+    MOVE_ICE_BEAM,
+    MOVE_ICY_WIND,
+    MOVE_LIGHT_SCREEN,
+    MOVE_RAIN_DANCE,
+    MOVE_REFLECT,
+    MOVE_REST,
+    MOVE_SAFEGUARD,
+    MOVE_SOLAR_BEAM,
+    MOVE_STRENGTH,
+    MOVE_SUNNY_DAY,
+    MOVE_SURF,
+    MOVE_SWORDS_DANCE,
+    MOVE_THUNDER_WAVE,
+    MOVE_TOXIC,
+    MOVE_WATER_PULSE,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_SNALO
 
 #if P_FAMILY_GRINDON
 static const u16 sScimitoothTeachableLearnset[] = {
@@ -41905,6 +41930,35 @@ static const u16 sScimitoothTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_GRINDON
+
+#if P_FAMILY_LAQUAGON
+static const u16 sNostratosTeachableLearnset[] = {
+    MOVE_BRICK_BREAK,
+    MOVE_DOUBLE_EDGE,
+    MOVE_DRAGON_CLAW,
+    MOVE_DRAGON_PULSE,
+    MOVE_EARTHQUAKE,
+    MOVE_FLY,
+    MOVE_HYPER_BEAM,
+    MOVE_ICY_WIND,
+    MOVE_IRON_TAIL,
+    MOVE_RAIN_DANCE,
+    MOVE_REST,
+    MOVE_ROCK_SLIDE,
+    MOVE_ROCK_SMASH,
+    MOVE_SAFEGUARD,
+    MOVE_SHADOW_CLAW,
+    MOVE_STRENGTH,
+    MOVE_SUNNY_DAY,
+    MOVE_SURF,
+    MOVE_SWAGGER,
+    MOVE_THUNDER_WAVE,
+    MOVE_TOXIC,
+    MOVE_WATERFALL,
+    MOVE_WILL_O_WISP,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_LAQUAGON
 
 #if P_FAMILY_TENTACOOL
 static const u16 sTentacruelHoennTeachableLearnset[] = {
@@ -41998,6 +42052,31 @@ static const u16 sDrasparathTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_DUNSPARCE
+
+#if P_FAMILY_SHUCKLE
+static const u16 sShuckleHoennTeachableLearnset[] = {
+    MOVE_ATTRACT,
+    MOVE_BULLET_SEED,
+    MOVE_DIG,
+    MOVE_EARTHQUAKE,
+    MOVE_ENERGY_BALL,
+    MOVE_FACADE,
+    MOVE_FLASH,
+    MOVE_PROTECT,
+    MOVE_RECYCLE,
+    MOVE_REST,
+    MOVE_ROCK_SMASH,
+    MOVE_ROCK_TOMB,
+    MOVE_SANDSTORM,
+    MOVE_SLUDGE_BOMB,
+    MOVE_SNATCH,
+    MOVE_SOLAR_BEAM,
+    MOVE_STRENGTH,
+    MOVE_SUNNY_DAY,
+    MOVE_TOXIC,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_SHUCKLE
 
 #if P_FAMILY_FARFETCHD
 static const u16 sMallarkiTeachableLearnset[] = {
