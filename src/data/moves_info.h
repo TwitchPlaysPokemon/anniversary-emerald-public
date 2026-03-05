@@ -23273,6 +23273,32 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_Typhoon,
     },
 	
+    [MOVE_GIGA_SPARK] =
+    {
+        .name = COMPOUND_STRING("Giga Spark"),
+        .description = COMPOUND_STRING(
+            "A high-voltage attack. May\n"
+            "sharply lower user's Def."),
+        .effect = EFFECT_HIT,
+        .power = 120,
+        .type = TYPE_ELECTRIC,
+        .accuracy = 80,
+        .pp = 5,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+		.makesContact = TRUE,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_GIGA_SPARK,
+            .chance = 30,
+        }),
+        .contestEffect = CONTEST_EFFECT_QUALITY_DEPENDS_ON_TIMING,
+        .contestCategory = CONTEST_CATEGORY_COOL,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_GigaSpark,
+    },
+	
     [MOVE_DIAMOND_BLAST] =
     {
         .name = COMPOUND_STRING("Diamond Blast"),
