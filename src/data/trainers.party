@@ -20029,62 +20029,74 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Protect
 
 === TRAINER_WATTSON_5 ===
-Name: WATTSON
+Name: QZO  $
 Class: Leader
-Pic: Leader Wattson
+Pic: Hilbert
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer
 
-Electabuzz
-Level: 50
+Trpuebp (Garbodor) (F) @ Black Sludge
+Level: 84
+Ability: Stench
+Ball: Quick Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Swift
-- Focus Punch
-- Thunder Punch
+- Gunk Shot
+- Rest
+- Stockpile
+- Toxic
+
+ufzbhh♀ddc (Stoutland) (M) @ Choice Band
+Level: 85
+Ability: Intimidate
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Giga Impact
+- Retaliate
+- Crunch
+- Return
+
+Maraco (Maractus) (M) @ Miracle Seed
+Level: 84
+Ability: Water Absorb
+Ball: Heal Ball
+IVs: 31 HP / 30 Atk / 31 Def / 30 SpA / 31 SpD / 30 Spe
+- Petal Dance
+- Giga Drain
+- Hidden Power
+- Acupressure
+
+Cellmadioz (Reuniclus) (M) @ Light Clay
+Level: 84
+Ability: Magic Guard
+Ball: Quick Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Recover
 - Light Screen
+- Reflect
 
-Raichu
-Level: 51
+Cdacho (Beartic) (F) @ Never-Melt Ice
+Level: 83
+Ability: Snow Cloak
+Ball: Premier Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder
-- Slam
-- Rain Dance
-- Protect
+- Brick Break
+- Dig
+- Icicle Crash
+- Shadow Claw
 
-Ampharos
-Level: 51
+Devyr (Carracosta) (M) @ Scope Lens
+Level: 83
+Ability: Solid Rock
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder
-- Protect
-- Thunder Wave
-- Light Screen
-
-Electrode
-Level: 53
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rollout
-- Thunder
-- Explosion
-- Rain Dance
-
-Magneton @ Sitrus Berry
-Level: 53
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Supersonic
-- Protect
-- Thunder
-- Rain Dance
-
-Manectric @ Sitrus Berry
-Level: 55
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Thunder Wave
-- Thunder
-- Protect
+- Waterfall
+- Rock Slide
+- Shell Smash
+- Substitute
 
 === TRAINER_FLANNERY_2 ===
 Name: FLANNERY
