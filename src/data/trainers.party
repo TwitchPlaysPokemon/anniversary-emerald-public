@@ -7373,7 +7373,7 @@ Name: 2
 Class: Leader
 Pic: Akari
 Gender: Female
-Music: Female
+Music: Male
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer
@@ -21137,61 +21137,73 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rest
 
 === TRAINER_JUAN_5 ===
-Name: JUAN
+Name: 2
 Class: Leader
-Pic: Leader Juan
-Gender: Male
+Pic: Akari
+Gender: Female
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer
 
-Lapras
-Level: 61
+kuu::{RIGHT_PAREN}{RIGHT_PAREN}uu (Wyrdeer) (M)
+Level: 88
+Ability: Sap Sipper
+Ball: Lure Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hydro Pump
-- Perish Song
-- Ice Beam
-- Confuse Ray
+- Psychic
+- Megahorn
+- Energy Ball
+- Shadow Ball
 
-Whiscash
-Level: 63
+'liLla (Lilligant Hisui) (F)
+Level: 88
+Ability: Hustle
+Ball: Full Restore
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rain Dance
+- Leaf Blade
+- Drain Punch
+- Poison Jab
+- Victory Dance
+
+BP (Probopass) (M)
+Level: 88
+Ability: Sturdy
+Ball: Great Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flash Cannon
+- Power Gem
+- Thunderbolt
+- Earth Power
+
+ABLOOO (Gastrodon East) (F)
+Level: 88
+Ability: Sticky Hold
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earth Power
 - Water Pulse
-- Double Team
-- Fissure
+- Sludge Bomb
+- Recover
 
-Politoed
-Level: 61
+MQGGQHF (Typhlosion Hisui) (M)
+Level: 88
+Ability: Frisk
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Rain Dance
-- Hydro Pump
-- Perish Song
-
-Walrein
-Level: 63
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Body Slam
-- Protect
-- Sheer Cold
-
-Crawdaunt @ Chesto Berry
-Level: 63
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flamethrower
+- Infernal Parade
+- Calm Mind
 - Rest
-- Guillotine
-- Taunt
-- Double Team
 
-Kingdra @ Chesto Berry
-Level: 66
+Togekiss (M)
+Level: 88
+Ability: Hustle
+Ball: Master Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Double Team
-- Ice Beam
+- Moonblast
+- Air Slash
+- Flamethrower
 - Rest
 
 === TRAINER_ANGELO ===
