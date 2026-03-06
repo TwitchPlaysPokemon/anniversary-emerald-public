@@ -15275,6 +15275,24 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_SlowpokeTail,
     },
 
+    [ITEM_GOLD_DUST] =
+    {
+        .name = ITEM_NAME("Gold Dust"),
+        .pluralName = ITEM_PLURAL_NAME("Gold Dust"),
+        .price = 400,
+        .description = COMPOUND_STRING(
+            "Golden dust that\n"
+            "can be sold for a\n"
+            "low price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 30,
+        .iconPic = gItemIcon_GoldDust,
+        .iconPalette = gItemIconPalette_GoldDust,
+    },
+
     [ITEM_FLOWER_MAIL] =
     {
         .name = ITEM_NAME("Flower Mail"),

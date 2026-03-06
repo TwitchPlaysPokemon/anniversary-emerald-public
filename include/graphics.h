@@ -1795,6 +1795,8 @@ extern const u32 gItemIcon_GoldLeaf[];
 extern const u16 gItemIconPalette_GoldLeaf[];
 extern const u32 gItemIcon_SlowpokeTail[];
 extern const u16 gItemIconPalette_SlowpokeTail[];
+extern const u32 gItemIcon_GoldDust[];
+extern const u16 gItemIconPalette_GoldDust[];
 
 //menu graphics
 extern const u16 gMenuInfoElements1_Pal[16];

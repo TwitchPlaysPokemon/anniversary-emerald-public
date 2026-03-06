@@ -2132,6 +2132,9 @@ const u16 gItemIconPalette_GoldLeaf[] = INCBIN_U16("graphics/items/icon_palettes
 const u32 gItemIcon_SlowpokeTail[] = INCBIN_U32("graphics/items/icons/slowpoke_tail.4bpp.smol");
 const u16 gItemIconPalette_SlowpokeTail[] = INCBIN_U16("graphics/items/icon_palettes/slowpoke_tail.gbapal");
 
+const u32 gItemIcon_GoldDust[] = INCBIN_U32("graphics/items/icons/gold_dust.4bpp.smol");
+const u16 gItemIconPalette_GoldDust[] = INCBIN_U16("graphics/items/icon_palettes/gold_dust.gbapal");
+
 const u32 gItemIcon_FlowerMail[] = INCBIN_U32("graphics/items/icons/flower_mail.4bpp.smol");
 const u16 gItemIconPalette_FlowerMail[] = INCBIN_U16("graphics/items/icon_palettes/flower_mail.gbapal");
 
