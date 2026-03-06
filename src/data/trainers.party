@@ -7180,7 +7180,7 @@ Name: d76o6yttr?
 Class: Leader
 Pic: Elio Blonde
 Gender: Male
-Music: Male
+Music: Female
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Risky
@@ -20673,62 +20673,74 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 
 === TRAINER_WINONA_5 ===
-Name: WINONA
+Name: d76o6yttr?
 Class: Leader
-Pic: Leader Winona
-Gender: Female
+Pic: Elio Blonde
+Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Risky
 
-Noctowl
-Level: 53
+a{CIRCLE_HOLLOW}’{EMOJI_LEAF}lpitoa (Seismitoad) (F) @ Mystic Water
+Level: 86
+Ability: Water Absorb
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
+- Scald
+- Rain Dance
+- Hyper Voice
+- Rock Slide
+
+spe s      , (Lunala) @ Icium Z
+Level: 86
+Ability: Shadow Shield
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Ball
 - Psychic
-- Reflect
-- Dream Eater
-
-Tropius
-Level: 54
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sunny Day
-- Aerial Ace
-- Solar Beam
-- Earthquake
-
-Pelipper
-Level: 55
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Surf
-- Supersonic
-- Protect
-- Aerial Ace
-
-Dragonite @ Sitrus Berry
-Level: 55
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hyper Beam
-- Thunderbolt
-- Earthquake
 - Ice Beam
+- Moongeist Beam
 
-Skarmory
-Level: 58
+Staravia ♀lb (Staraptor) (M) @ Sharp Beak
+Level: 86
+Ability: Intimidate
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Whirlwind
-- Spikes
-- Steel Wing
-- Aerial Ace
+- Fly
+- Endeavor
+- Brave Bird
+- Close Combat
 
-Altaria @ Chesto Berry
-Level: 60
+♂♂♂33Duckl (Swanna) (M) @ Never-Melt Ice
+Level: 87
+Ability: Hydration
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sky Attack
-- Rest
-- Dragon Dance
-- Earthquake
+- Ice Beam
+- Bubble Beam
+- Brave Bird
+- Hurricane
+
+99 ?lsbb?l  $ (Toucannon) (F) @ Sky Plate
+Level: 86
+Ability: Sheer Force
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Brick Break
+- Beak Blast
+- Bullet Seed
+- Drill Peck
+
+Qs3333eess3 (Incineroar) (M) @ Incinium Z
+Level: 86
+Ability: Blaze
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Cross Chop
+- Outrage
+- Flare Blitz
+- Darkest Lariat
 
 === TRAINER_TATE_AND_LIZA_2 ===
 Name: TATE&LIZA
