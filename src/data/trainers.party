@@ -6906,7 +6906,7 @@ Name: Cyan
 Class: Leader
 Pic: Cyan
 Gender: Female
-Music: Female
+Music: Male
 Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer
@@ -19829,62 +19829,75 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 
 === TRAINER_BRAWLY_5 ===
-Name: BRAWLY
+Name: Cyan
 Class: Leader
-Pic: Leader Brawly
-Gender: Male
+Pic: Cyan
+Gender: Female
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer
 
-Hitmonlee
-Level: 46
+FFFEEEF (Ninetales) (F) @ Kings Rock
+Level: 84
+Ability: Flash Fire
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Mega Kick
-- Focus Punch
-- Earthquake
-- Bulk Up
+- Flare Blitz
+- Dark Pulse
+- Tri Attack Tri
+- Flamethrower
 
-Hitmonchan
-Level: 46
+Ampharos (M) @ Stardust
+Level: 83
+Ability: Static
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sky Uppercut
-- Protect
-- Fire Punch
-- Ice Punch
+- Flash
+- Thunderbolt
+- Crystal Bolt
+- Dragon Pulse
 
-Machamp @ Sitrus Berry
-Level: 48
+I!C (Tyranitar) (F) @ Black Glasses
+Level: 84
+Ability: Sand Stream
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Cross Chop
+- Crunch
 - Rock Slide
-- Focus Punch
-- Bulk Up
+- Rock Smash
+- Dragon Claw
 
-Medicham
-Level: 48
+IMmMMLLIR (Gardevoir) (M) @ Damp Rock
+Level: 83
+Ability: Synchronize
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Focus Punch
-- Light Screen
-- Reflect
+- Moonblast
+- Signal Beam
+- Tri Attack Tri
 - Psychic
 
-Hitmontop
-Level: 50
+YYYYXOOOOO (Azumarill) (F) @ Leftovers
+Level: 84
+Ability: Huge Power
+Ball: Poke Ball
+Shiny: Yes
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Pursuit
-- Counter
-- Protect
-- Triple Kick
+- Surf
+- Strength
+- Ice Beam
+- Play Rough
 
-Hariyama @ Sitrus Berry
-Level: 52
+EEEE (Lopunny) (M) @ Pink Bow
+Level: 83
+Ability: Klutz
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Fake Out
-- Focus Punch
-- Belly Drum
-- Earthquake
+- Return
+- Play Rough
+- Metronome
+- Cut
 
 === TRAINER_WATTSON_2 ===
 Name: WATTSON
