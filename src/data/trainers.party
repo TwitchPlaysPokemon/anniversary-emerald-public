@@ -20249,62 +20249,74 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Attract
 
 === TRAINER_FLANNERY_5 ===
-Name: FLANNERY
+Name: AAGMt
 Class: Leader
-Pic: Leader Flannery
+Pic: April
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer
 
-Arcanine
-Level: 51
+P,....ef (Serplant) (M) @ Bright Powder
+Level: 85
+Ability: Water Absorb
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Helping Hand
-- Flamethrower
-- Sunny Day
-- Roar
+- Surf
+- Giga Drain
+- Mud Bomb
+- Shell Smash
 
-Magcargo @ White Herb
-Level: 53
+TGMONNVV (Nostratos) (F) @ Amulet Coin
+Level: 83
+Ability: Intimidate
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Attract
-- Light Screen
-- Rock Slide
+- Dragon Claw
+- Fly
+- Waterfall
+- Dragon Dance
 
-Houndoom
-Level: 51
+BBCVVIIKKL (Togekiss) (M) @ Leftovers
+Level: 84
+Ability: Serene Grace
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Roar
-- Solar Beam
-- Taunt
-- Sunny Day
+- Air Slash
+- Tri Attack
+- Aqua Bolt
+- Metronome
 
-Rapidash
-Level: 51
+ppeeffyz (Kinegasus) (F) @ Twisted Spoon
+Level: 83
+Ability: Run Away
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Flamethrower
-- Attract
-- Solar Beam
-- Bounce
+- Psychic
+- Air Slash
+- Heat Wave
+- Typhoon
 
-Camerupt @ White Herb
-Level: 53
+A Oxxwqw (Machu) (M) @ Choice Band
+Level: 84
+Ability: Static
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Sunny Day
-- Earthquake
-- Attract
+- Giga Spark
+- Thunder Punch
+- Brick Break
+- Bullet Punch
 
-Torkoal @ White Herb
-Level: 55
+AAAAAAAGGG (Scimitooth) (M) @ Kings Rock
+Level: 83
+Ability: Static
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Sunny Day
-- Explosion
-- Attract
+- Diamond Blast
+- Thunderbolt
+- Raze Earth
+- Paleobreath
 
 === TRAINER_NORMAN_2 ===
 Name: NORMAN
