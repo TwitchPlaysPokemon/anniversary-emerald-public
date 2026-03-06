@@ -354,6 +354,7 @@ enum __attribute__((packed)) BattleMoveEffects
     EFFECT_CEASELESS_EDGE, // Same applies to spikes
 	// Extra effects
     EFFECT_LAVA_POOL,
+    EFFECT_EFFECTIVE_ON_ARG,
     NUM_BATTLE_MOVE_EFFECTS,
 };
 

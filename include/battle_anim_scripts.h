@@ -1011,6 +1011,7 @@ extern const u8 gBattleAnimMove_PowerBallad[];
 extern const u8 gBattleAnimMove_BassTremor[];
 extern const u8 gBattleAnimMove_MustardGas[];
 extern const u8 gBattleAnimMove_LavaPool[];
+extern const u8 gBattleAnimMove_CrystalBolt[];
 extern const u8 gBattleAnimMove_FlameOfRage[];
 extern const u8 gBattleAnimMove_ShadowFlame[];
 extern const u8 gBattleAnimMove_Virugait[];

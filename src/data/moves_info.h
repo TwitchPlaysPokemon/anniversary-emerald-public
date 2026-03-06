@@ -22900,6 +22900,28 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_LavaPool,
     },
 	
+    [MOVE_CRYSTAL_BOLT] =
+    {
+        .name = COMPOUND_STRING("Crystal Bolt"),
+        .description = COMPOUND_STRING(
+            "An electric attack that\n"
+            "can hit Ground-types."),
+        .effect = EFFECT_EFFECTIVE_ON_ARG,
+        .power = 70,
+        .type = TYPE_ELECTRIC,
+        .accuracy = 100,
+        .pp = 20,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .argument = { .type = TYPE_GROUND },
+        .contestEffect = CONTEST_EFFECT_REPETITION_NOT_BORING,
+        .contestCategory = CONTEST_CATEGORY_COOL,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_CrystalBolt,
+    },
+	
     [MOVE_TRI_ATTACK_TRI] =
     {
         .name = COMPOUND_STRING("Tri Attack"),
