@@ -15167,6 +15167,27 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_PinkBow,
     },
 	
+    [ITEM_POLKADOT_BOW] =
+    {
+        .name = ITEM_NAME("Polkadot Bow"),
+        .pluralName = ITEM_PLURAL_NAME("Polkadot Bows"),
+        .price = 50,
+        .holdEffect = HOLD_EFFECT_TYPE_POWER,
+        .holdEffectParam = 10,
+        .description = COMPOUND_STRING(
+            "A hold item that\n"
+            "raises the power of\n"
+            "Normal-type moves."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .secondaryId = TYPE_NORMAL,
+        .flingPower = 10,
+        .iconPic = gItemIcon_PolkadotBow,
+        .iconPalette = gItemIconPalette_PolkadotBow,
+    },
+	
     [ITEM_EXTREMINITE] =
     {
         .name = ITEM_NAME("Extreminite"),
@@ -15273,6 +15294,24 @@ const struct Item gItemsInfo[] =
         .flingPower = 20,
         .iconPic = gItemIcon_SlowpokeTail,
         .iconPalette = gItemIconPalette_SlowpokeTail,
+    },
+
+    [ITEM_GOLD_DUST] =
+    {
+        .name = ITEM_NAME("Gold Dust"),
+        .pluralName = ITEM_PLURAL_NAME("Gold Dust"),
+        .price = 400,
+        .description = COMPOUND_STRING(
+            "Golden dust that\n"
+            "can be sold for a\n"
+            "low price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 30,
+        .iconPic = gItemIcon_GoldDust,
+        .iconPalette = gItemIconPalette_GoldDust,
     },
 
     [ITEM_FLOWER_MAIL] =

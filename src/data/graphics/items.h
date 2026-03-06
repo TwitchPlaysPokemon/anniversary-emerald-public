@@ -2120,6 +2120,9 @@ const u16 gItemIconPalette_StrangerBall[] = INCBIN_U16("graphics/items/icon_pale
 const u32 gItemIcon_PinkBow[] = INCBIN_U32("graphics/items/icons/pink_bow.4bpp.smol");
 const u16 gItemIconPalette_PinkBow[] = INCBIN_U16("graphics/items/icon_palettes/pink_bow.gbapal");
 
+const u32 gItemIcon_PolkadotBow[] = INCBIN_U32("graphics/items/icons/polkadot_bow.4bpp.smol");
+const u16 gItemIconPalette_PolkadotBow[] = INCBIN_U16("graphics/items/icon_palettes/polkadot_bow.gbapal");
+
 const u32 gItemIcon_Extreminite[] = INCBIN_U32("graphics/items/icons/extreminite.4bpp.smol");
 const u16 gItemIconPalette_Extreminite[] = INCBIN_U16("graphics/items/icon_palettes/extreminite.gbapal");
 
@@ -2131,6 +2134,9 @@ const u16 gItemIconPalette_GoldLeaf[] = INCBIN_U16("graphics/items/icon_palettes
 
 const u32 gItemIcon_SlowpokeTail[] = INCBIN_U32("graphics/items/icons/slowpoke_tail.4bpp.smol");
 const u16 gItemIconPalette_SlowpokeTail[] = INCBIN_U16("graphics/items/icon_palettes/slowpoke_tail.gbapal");
+
+const u32 gItemIcon_GoldDust[] = INCBIN_U32("graphics/items/icons/gold_dust.4bpp.smol");
+const u16 gItemIconPalette_GoldDust[] = INCBIN_U16("graphics/items/icon_palettes/gold_dust.gbapal");
 
 const u32 gItemIcon_FlowerMail[] = INCBIN_U32("graphics/items/icons/flower_mail.4bpp.smol");
 const u16 gItemIconPalette_FlowerMail[] = INCBIN_U16("graphics/items/icon_palettes/flower_mail.gbapal");
