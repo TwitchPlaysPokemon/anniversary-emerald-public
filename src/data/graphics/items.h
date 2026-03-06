@@ -2120,6 +2120,9 @@ const u16 gItemIconPalette_StrangerBall[] = INCBIN_U16("graphics/items/icon_pale
 const u32 gItemIcon_PinkBow[] = INCBIN_U32("graphics/items/icons/pink_bow.4bpp.smol");
 const u16 gItemIconPalette_PinkBow[] = INCBIN_U16("graphics/items/icon_palettes/pink_bow.gbapal");
 
+const u32 gItemIcon_PolkadotBow[] = INCBIN_U32("graphics/items/icons/polkadot_bow.4bpp.smol");
+const u16 gItemIconPalette_PolkadotBow[] = INCBIN_U16("graphics/items/icon_palettes/polkadot_bow.gbapal");
+
 const u32 gItemIcon_Extreminite[] = INCBIN_U32("graphics/items/icons/extreminite.4bpp.smol");
 const u16 gItemIconPalette_Extreminite[] = INCBIN_U16("graphics/items/icon_palettes/extreminite.gbapal");
 
