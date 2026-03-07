@@ -6,6 +6,7 @@ PetalburgCity_Gym_MapScripts::
 	.byte 0
 
 PetalburgCity_Gym_OnLoad:
+	clearflag FLAG_STARS_STEPPED_IN
 	goto_if_eq VAR_PETALBURG_GYM_STATE, 6, PetalburgCity_Gym_EventScript_OpenUnlockedDoors
 	call_if_ge VAR_PETALBURG_GYM_STATE, 7, PetalburgCity_Gym_EventScript_UnlockAllDoors
 	end
@@ -50,7 +51,7 @@ PetalburgCity_Gym_EventScript_MoveNormanToEntrance::
 	return
 
 PetalburgCity_Gym_EventScript_CheckNormanForRematch::
-	setorcopyvar VAR_TRAINER_BATTLE_OPPONENT_A, TRAINER_NORMAN_1
+	setorcopyvar VAR_TRAINER_BATTLE_OPPONENT_A, TRAINER_NORMAN_2
 	specialvar VAR_RESULT, IsTrainerReadyForRematch
 	goto_if_eq VAR_RESULT, TRUE, PetalburgCity_Gym_EventScript_DontMoveNormanToFront
 	goto_if_eq VAR_PETALBURG_GYM_STATE, 8, PetalburgCity_Gym_EventScript_DontMoveNormanToFront
@@ -340,9 +341,17 @@ PetalburgCity_Gym_EventScript_GiveFacade2::
 	end
 
 PetalburgCity_Gym_EventScript_NormanRematch::
-	trainerbattle_rematch_double TRAINER_NORMAN_2, PetalburgCity_Gym_Text_NormanPreRematch, PetalburgCity_Gym_Text_NormanRematchDefeat, PetalburgCity_Gym_Text_NormanRematchNeedTwoMons
+	call_if_unset FLAG_STARS_STEPPED_IN, PetalburgCity_Gym_EventScript_NormanRematchIntro
+	trainerbattle_rematch_double TRAINER_NORMAN_2, PetalburgCity_Gym_Text_StarsPreRematch, PetalburgCity_Gym_Text_NormanRematchDefeat, PetalburgCity_Gym_Text_NormanRematchNeedTwoMons
+	call_if_defeated TRAINER_NORMAN_5, PetalburgCity_Gym_EventScript_ClearStarsStepFlag
 	msgbox PetalburgCity_Gym_Text_NormanPostRematch, MSGBOX_AUTOCLOSE
 	end
+
+PetalburgCity_Gym_EventScript_NormanRematchIntro::
+	msgbox PetalburgCity_Gym_Text_NormanPreRematch, MSGBOX_DEFAULT
+	waitmessage
+	call_if_unset FLAG_STARS_STEPPED_IN, PetalburgCity_Gym_EventScript_StarsStepsIn
+	setflag FLAG_STARS_STEPPED_IN
 
 PetalburgCity_Gym_EventScript_ShouldGiveEnigmaBerry::
 	specialvar VAR_RESULT, IsEnigmaBerryValid
@@ -370,7 +379,8 @@ PetalburgCity_Gym_EventScript_GiveEnigmaBerry::
 PetalburgCity_Gym_EventScript_NormanBattle::
 	msgbox PetalburgCity_Gym_Text_NormanIntro, MSGBOX_DEFAULT
 	waitmessage
-	call PetalburgCity_Gym_EventScript_StarsStepsIn
+	call_if_unset FLAG_STARS_STEPPED_IN, PetalburgCity_Gym_EventScript_StarsStepsIn
+	setflag FLAG_STARS_STEPPED_IN
 	trainerbattle_double TRAINER_NORMAN_1, PetalburgCity_Gym_Text_StarsIntro, PetalburgCity_Gym_Text_NormanDefeat, PetalburgCity_Gym_Text_NormanNeedTwoMons, PetalburgCity_Gym_EventScript_NormanDefeated, NO_MUSIC
 	end
 
@@ -410,6 +420,10 @@ PetalburgCity_Gym_EventScript_NormanDefeated::
 PetalburgCity_Gym_EventScript_StarsIdle::
 	msgbox PetalburgCity_Gym_Text_StarsIdle, MSGBOX_NPC
 	end
+	
+PetalburgCity_Gym_EventScript_ClearStarsStepFlag::
+	clearflag FLAG_STARS_STEPPED_IN
+	return
 	
 PetalburgCity_Gym_EventScript_StarsStepsIn::
 	switch VAR_FACING
@@ -1603,20 +1617,22 @@ PetalburgCity_Gym_Text_GymStatueCertified:
 	.string "Stars' CERTIFIED TRAINERS:\n"
 	.string "{PLAYER}$"
 
-@@ changes still needed in dialogues below
-
 PetalburgCity_Gym_Text_NormanPreRematch:
 	.string "DAD: {PLAYER}…\n"
 	.string "I had a feeling that you would come.\p"
-	.string "I would never refuse to accept\n"
-	.string "a challenge from you.\p"
+	.string "I would never miss a chance to see\n"
+	.string "the both of you in battle.\p"
 	.string "You do understand, don't you?\p"
 	.string "Inside a GYM, it doesn't matter that\n"
-	.string "we are a parent and child.\p"
-	.string "…No, because we are parent and child,\n"
-	.string "we owe it to each other to do the best\l"
-	.string "we can. Isn't that right, {PLAYER}?$"
+	.string "you are my child.\p"
+	.string "…No, the only thing that matters is\n"
+	.string "that you always aim to do the best\l"
+	.string "you can. Isn't that right, {PLAYER}?$"
 
+PetalburgCity_Gym_Text_StarsPreRematch:
+	.string "Stars: I hope I don't get haxed.\n"
+	.string "Good luck! Have fun!$"
+	
 PetalburgCity_Gym_Text_NormanRematchDefeat:
 	.string "Uh… Haha…\n"
 	.string "Maybe that was going too hard…$"
@@ -1636,13 +1652,6 @@ PetalburgCity_Gym_Text_NormanNeedTwoMons:
 	.string "with at least two POKéMON.$"
 
 PetalburgCity_Gym_Text_NormanRematchNeedTwoMons:
-	.string "DAD: {PLAYER}…\n"
-	.string "I had a feeling that you would come.\p"
-	.string "I would never refuse to accept\n"
-	.string "a challenge from you.\p"
-	.string "You do understand, don't you?\p"
-	.string "Inside a GYM, it doesn't matter that\n"
-	.string "we are a parent and child.\p"
 	.string "Hm? Wait a second, {PLAYER}.\p"
 	.string "Do you only have one POKéMON that is\n"
 	.string "capable of battle?\p"

@@ -671,7 +671,8 @@
 #define DEBUG_NO_COLLISION                   0x26B // Previously Unused Flag
 #define DEBUG_NO_TRAINER_SEE                 0x26C // Previously Unused Flag
 
-#define FLAG_UNUSED_0x26D  0x26D // Unused Flag
+#define FLAG_STARS_STEPPED_IN                0x26D // Unused Flag
+
 #define FLAG_UNUSED_0x26E  0x26E // Unused Flag
 #define FLAG_UNUSED_0x26F  0x26F // Unused Flag
 #define FLAG_UNUSED_0x270  0x270 // Unused Flag

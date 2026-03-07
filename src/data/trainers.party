@@ -20474,62 +20474,74 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 
 === TRAINER_NORMAN_5 ===
-Name: NORMAN
+Name: Stars
 Class: Leader
-Pic: Leader Norman
+Pic: Michael
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer
 
-Slaking @ Sitrus Berry
-Level: 57
+CCC    / (Sceptile Dragon) (M) @ Wise Glasses
+Level: 85
+Ability: Lightning Rod
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Blizzard
-- Shadow Ball
-- Double Edge
-- Fire Blast
+- Giga Drain
+- Draco Meteor
+- Earthquake
+- Stun Spore
 
-Blissey
-Level: 57
+ABJJJJJJ (Lugia) @ Leftovers
+Level: 85
+Ability: Multiscale
+Ball: Master Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Protect
-- Sing
-- Skill Swap
-- Focus Punch
+- Psycho Boost
+- Aeroblast
+- Roost
+- Calm Mind
 
-Kangaskhan
-Level: 55
+AB- (Swampert) (M) @ Leftovers
+Level: 86
+Ability: Damp
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Fake Out
-- Dizzy Punch
-- Endure
-- Reversal
+- Waterfall
+- Hammer Arm
+- Earthquake
+- Ice Hammer
 
-Tauros
-Level: 57
+Salamence (M) @ Draco Plate
+Level: 85
+Ability: Intimidate
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Take Down
-- Protect
-- Fire Blast
+- Outrage
+- Earthquake
+- Hurricane
+- Crunch
+
+BCCMMW   $ (Metagross Alt) @ Assault Vest
+Level: 85
+Ability: Tough Claws
+Ball: Great Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Meteor Mash
+- Psycho Cut
+- Bullet Punch
 - Earthquake
 
-Spinda
-Level: 58
+ABBBBBBBQ (Blaziken) (M) @ Muscle Band
+Level: 85
+Ability: Speed Boost
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Teeter Dance
-- Skill Swap
-- Facade
-- Hypnosis
-
-Slaking @ Sitrus Berry
-Level: 60
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hyper Beam
-- Flamethrower
-- Thunderbolt
-- Shadow Ball
+- Stone Edge
+- Hi-Jump Kick
+- Earthquake
+- Blaze Kick
 
 === TRAINER_WINONA_2 ===
 Name: WINONA
