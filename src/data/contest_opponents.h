@@ -157,7 +157,7 @@ const struct ContestPokemon gContestOpponents[] =
         .species = SPECIES_VILEPLUME,
         .nickname = _("VILEPLUME"),
         .trainerName = _("A"),
-        .trainerGfxId = OBJ_EVENT_GFX_MAY,
+        .trainerGfxId = OBJ_EVENT_GFX_MAY_EM,
         .aiFlags = CONTEST_AI_SET_9,
         .whichRank = CONTEST_RANK_NORMAL,
         .aiPool_Cool = TRUE,
@@ -180,9 +180,9 @@ const struct ContestPokemon gContestOpponents[] =
         .sheen = 0,
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
-    }
+    },
     [CONTEST_OPPONENT_FLORA_GALLADE] = {
-        .filter = CONTEST_FILTER_POSTGAME_ONLY,
+        .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_GALLADE,
         .nickname = _("AAAGGGAAAA"),
         .trainerName = _("..hnv"),
@@ -209,7 +209,7 @@ const struct ContestPokemon gContestOpponents[] =
         .sheen = 57,
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
-    }
+    },
     [CONTEST_OPPONENT_RISING_LILLIGANT_COOL] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_LILLIGANT,
@@ -238,7 +238,7 @@ const struct ContestPokemon gContestOpponents[] =
         .sheen = 50, // Buffed from 0
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
-    }
+    },
     [CONTEST_OPPONENT_RISING_LILLIGANT_BEAUTY] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_LILLIGANT,
@@ -267,13 +267,13 @@ const struct ContestPokemon gContestOpponents[] =
         .sheen = 50, // Buffed from 0
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
-    }
+    },
 	[CONTEST_OPPONENT_JPSAPPHIRE_LANTURN] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_LANTURN,
         .nickname = _("イシスハマ"),
         .trainerName = _("チvテテセ"),
-        .trainerGfxId = OBJ_EVENT_GFX_BRENDAN,
+        .trainerGfxId = OBJ_EVENT_GFX_LINK_RS_BRENDAN,
         .aiFlags = CONTEST_AI_SET_9,
         .whichRank = CONTEST_RANK_NORMAL,
         .aiPool_Cool = FALSE,
@@ -296,13 +296,13 @@ const struct ContestPokemon gContestOpponents[] =
         .sheen = 0,
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
-    }
+    },
 	[CONTEST_OPPONENT_SGSAPPHIRE_CHIMECHO] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_CHIMECHO,
         .nickname = _("ALLlkkjjj8"),
         .trainerName = _("aa"),
-        .trainerGfxId = OBJ_EVENT_GFX_MAY,
+        .trainerGfxId = OBJ_EVENT_GFX_LINK_RS_MAY,
         .aiFlags = CONTEST_AI_SET_9,
         .whichRank = CONTEST_RANK_NORMAL,
         .aiPool_Cool = FALSE,
@@ -325,7 +325,7 @@ const struct ContestPokemon gContestOpponents[] =
         .sheen = 0,
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
-    }
+    },
 	[CONTEST_OPPONENT_SGDIAMOND_GIRAFARIG_SET1] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_GIRAFARIG,
@@ -354,7 +354,7 @@ const struct ContestPokemon gContestOpponents[] =
         .sheen = 40,
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
-    }
+    },
 	[CONTEST_OPPONENT_SGDIAMOND_GIRAFARIG_SET2] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_GIRAFARIG,
@@ -383,7 +383,7 @@ const struct ContestPokemon gContestOpponents[] =
         .sheen = 40,
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
-    }
+    },
     [CONTEST_OPPONENT_SHANE] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_BRONZOR,
@@ -412,12 +412,12 @@ const struct ContestPokemon gContestOpponents[] =
         .sheen = 0,
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
-    }
+    },
 
 // Super Rank
 
     [CONTEST_OPPONENT_FLORA_GARCHOMP] = {
-        .filter = CONTEST_FILTER_POSTGAME_ONLY,
+        .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_GARCHOMP,
         .nickname = _("NODEEWe9"),
         .trainerName = _("..hnv"),
@@ -444,7 +444,7 @@ const struct ContestPokemon gContestOpponents[] =
         .sheen = 170, // Nerfed from 255
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
-    }
+    },
 	[CONTEST_OPPONENT_INVPLATINUM_ROSERADE] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_ROSERADE,
@@ -473,13 +473,13 @@ const struct ContestPokemon gContestOpponents[] =
         .sheen = 170, // Nerfed from 255
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
-    }
+    },
 	[CONTEST_OPPONENT_MULTIWORLD_JIGGLYPUFF] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_JIGGLYPUFF,
         .nickname = _("Pudding"),
         .trainerName = _("C"),
-        .trainerGfxId = OBJ_EVENT_GFX_BRENDAN,
+        .trainerGfxId = OBJ_EVENT_GFX_BRENDAN_EM,
         .aiFlags = CONTEST_AI_SET_9,
         .whichRank = CONTEST_RANK_SUPER,
         .aiPool_Cool = FALSE,
@@ -502,7 +502,7 @@ const struct ContestPokemon gContestOpponents[] =
         .sheen = 60, // Buffed from 0
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
-    }
+    },
     [CONTEST_OPPONENT_CHAZ_SUPER] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_MACHOKE,
@@ -531,7 +531,7 @@ const struct ContestPokemon gContestOpponents[] =
         .sheen = 180,
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
-    }
+    },
 
 // Hyper Rank
 
@@ -563,7 +563,7 @@ const struct ContestPokemon gContestOpponents[] =
         .sheen = 180,
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
-    }
+    },
 	
 // Master Rank
 	
@@ -595,7 +595,7 @@ const struct ContestPokemon gContestOpponents[] =
         .sheen = 255, // Buffed from 0
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
-    }
+    },
     [CONTEST_OPPONENT_RISING_CRADILY] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_CRADILY,
@@ -624,13 +624,13 @@ const struct ContestPokemon gContestOpponents[] =
         .sheen = 255,  // Buffed from 0
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
-    }
+    },
     [CONTEST_OPPONENT_SGSAPPHIRE_CASTFORM] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_CASTFORM,
         .nickname = _("CASTFORM"),
         .trainerName = _("aa"),
-        .trainerGfxId = OBJ_EVENT_GFX_MAY,
+        .trainerGfxId = OBJ_EVENT_GFX_LINK_RS_MAY,
         .aiFlags = CONTEST_AI_SET_9,
         .whichRank = CONTEST_RANK_MASTER,
         .aiPool_Cool = FALSE,
@@ -653,7 +653,7 @@ const struct ContestPokemon gContestOpponents[] =
         .sheen = 255,
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
-    }
+    },
     [CONTEST_OPPONENT_LISIA_COOL] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_ALTARIA,
@@ -682,7 +682,7 @@ const struct ContestPokemon gContestOpponents[] =
         .sheen = 255,
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
-    }
+    },
     [CONTEST_OPPONENT_LISIA_BEAUTY] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_ALTARIA,
@@ -711,7 +711,7 @@ const struct ContestPokemon gContestOpponents[] =
         .sheen = 255,
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
-    }
+    },
     [CONTEST_OPPONENT_LISIA_CUTE] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_ALTARIA,
@@ -740,7 +740,7 @@ const struct ContestPokemon gContestOpponents[] =
         .sheen = 255,
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
-    }
+    },
     [CONTEST_OPPONENT_LISIA_SMART] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_ALTARIA,
@@ -769,7 +769,7 @@ const struct ContestPokemon gContestOpponents[] =
         .sheen = 255,
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
-    }
+    },
     [CONTEST_OPPONENT_LISIA_TOUGH] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_ALTARIA,
@@ -798,7 +798,7 @@ const struct ContestPokemon gContestOpponents[] =
         .sheen = 255,
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
-    }
+    },
 	[CONTEST_OPPONENT_WALLACE] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_MILOTIC,
