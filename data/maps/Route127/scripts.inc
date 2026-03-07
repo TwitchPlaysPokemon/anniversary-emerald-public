@@ -76,3 +76,23 @@ Route127_EventScript_RematchKoji::
 	msgbox Route127_Text_KojiPostRematch, MSGBOX_AUTOCLOSE
 	end
 
+Route127_EventScript_GraysonTrainer::
+	msgbox Route127_Text_GraysonTrainer, MSGBOX_NPC
+	waitmessage
+	applymovement LOCALID_GRAYSON_TRAINER, Common_Movement_FaceRight
+	end
+
+Route127_EventScript_Grayson::
+	applymovement LOCALID_GRAYSON, Common_Movement_QuestionMark
+	playse SE_M_TAIL_WHIP
+	waitse
+	msgbox Route127_Text_Grayson, MSGBOX_SIGN
+	end
+	
+Route127_Text_GraysonTrainer:
+	.string "I'm trying to teach my POKéMON\n"
+	.string "how to become a TRAINER!\p"
+	.string "…It's not going great.$"
+
+Route127_Text_Grayson:
+	.string "GRAYSON: …glublub??$"
