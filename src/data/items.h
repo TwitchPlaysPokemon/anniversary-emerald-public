@@ -12118,7 +12118,7 @@ const struct Item gItemsInfo[] =
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
-
+	
     [ITEM_TM51] =
     {
         .name = ITEM_NAME("TM51"),
@@ -12184,12 +12184,15 @@ const struct Item gItemsInfo[] =
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
-
-    [ITEM_TM57] =
+	
+    [ITEM_TM_CHARGE_BEAM] =
     {
         .name = ITEM_NAME("TM57"),
         .price = 3000,
-        .description = sQuestionMarksDesc, // Todo
+        .description =  COMPOUND_STRING(
+            "Fires a beam of\n"
+			"electricity. May\n"
+            "raise Sp. Atk."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12536,12 +12539,15 @@ const struct Item gItemsInfo[] =
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
-
-    [ITEM_TM89] =
+	
+    [ITEM_TM_U_TURN] =
     {
         .name = ITEM_NAME("TM89"),
         .price = 3000,
-        .description = sQuestionMarksDesc, // Todo
+        .description = COMPOUND_STRING(
+			"Does damage then\n"
+			"switches out the\n"
+			"user."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -15057,7 +15063,421 @@ const struct Item gItemsInfo[] =
         .iconPic = gItemIcon_PokeshiDoll,
         .iconPalette = gItemIconPalette_PokeshiDoll,
     },
+	
+// Extra items
+
+    [ITEM_PARK_BALL_GS] =
+    {
+        .name = ITEM_NAME("Park Ball"),
+        .price = 300,
+        .description = COMPOUND_STRING(
+            "A discontinued Ball\n"
+            "once used in Bug-\n"
+            "Catching Contests."),
+        .pocket = POCKET_POKE_BALLS,
+        .type = ITEM_USE_BAG_MENU,
+        .battleUsage = EFFECT_ITEM_THROW_BALL,
+        .secondaryId = BALL_PARK_GS,
+        .iconPic = gItemIcon_ParkBallGS,
+        .iconPalette = gItemIconPalette_ParkBallGS,
+    },
+	
+    [ITEM_SUS_BALL] =
+    {
+        .name = ITEM_NAME("Sus Ball"),
+        .price = 200,
+        .description = COMPOUND_STRING(
+            "A tool used for\n"
+            "catching wild\n"
+            "Amogus."),
+        .pocket = POCKET_POKE_BALLS,
+        .type = ITEM_USE_BAG_MENU,
+        .battleUsage = EFFECT_ITEM_THROW_BALL,
+        .secondaryId = BALL_SUS,
+        .iconPic = gItemIcon_SusBall,
+        .iconPalette = gItemIconPalette_SusBall,
+    },
+
+    [ITEM_GREAT_SUS_BALL] =
+    {
+        .name = ITEM_NAME("Great Ball"),
+        .price = 600,
+        .description = COMPOUND_STRING(
+            "A good Ball with a\n"
+            "higher catch rate\n"
+            "than a Sus Ball."),
+        .pocket = POCKET_POKE_BALLS,
+        .type = ITEM_USE_BAG_MENU,
+        .battleUsage = EFFECT_ITEM_THROW_BALL,
+        .secondaryId = BALL_GREAT_SUS,
+        .iconPic = gItemIcon_GreatSusBall,
+        .iconPalette = gItemIconPalette_GreatSusBall,
+    },
+
+    [ITEM_ULTRA_SUS_BALL] =
+    {
+        .name = ITEM_NAME("Ultra Ball"),
+        .price = (I_PRICE >= GEN_7) ? 800 : 1200,
+        .description = COMPOUND_STRING(
+            "A better Ball with\n"
+            "a higher catch rate\n"
+            "than a Great Ball."),
+        .pocket = POCKET_POKE_BALLS,
+        .type = ITEM_USE_BAG_MENU,
+        .battleUsage = EFFECT_ITEM_THROW_BALL,
+        .secondaryId = BALL_ULTRA_SUS,
+        .iconPic = gItemIcon_UltraSusBall,
+        .iconPalette = gItemIconPalette_UltraSusBall,
+    },
+
+    [ITEM_STRANGER_BALL] =
+    {
+        .name = ITEM_NAME("Strange Ball"),
+        .price = 0,
+        .description = COMPOUND_STRING(
+            "An unusual Ball\n"
+            "warped through\n"
+            "space and time."),
+        .pocket = POCKET_POKE_BALLS,
+        .type = ITEM_USE_BAG_MENU,
+        .battleUsage = EFFECT_ITEM_THROW_BALL,
+        .secondaryId = BALL_STRANGER,
+        .iconPic = gItemIcon_StrangerBall,
+        .iconPalette = gItemIconPalette_StrangerBall,
+    },
+	
+    [ITEM_PINK_BOW] =
+    {
+        .name = ITEM_NAME("Pink Bow"),
+        .pluralName = ITEM_PLURAL_NAME("Pink Bows"),
+        .price = 50,
+        .holdEffect = HOLD_EFFECT_TYPE_POWER,
+        .holdEffectParam = 10,
+        .description = COMPOUND_STRING(
+            "A hold item that\n"
+            "raises the power of\n"
+            "Normal-type moves."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .secondaryId = TYPE_NORMAL,
+        .flingPower = 10,
+        .iconPic = gItemIcon_PinkBow,
+        .iconPalette = gItemIconPalette_PinkBow,
+    },
+	
+    [ITEM_POLKADOT_BOW] =
+    {
+        .name = ITEM_NAME("Polkadot Bow"),
+        .pluralName = ITEM_PLURAL_NAME("Polkadot Bows"),
+        .price = 50,
+        .holdEffect = HOLD_EFFECT_TYPE_POWER,
+        .holdEffectParam = 10,
+        .description = COMPOUND_STRING(
+            "A hold item that\n"
+            "raises the power of\n"
+            "Normal-type moves."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .secondaryId = TYPE_NORMAL,
+        .flingPower = 10,
+        .iconPic = gItemIcon_PolkadotBow,
+        .iconPalette = gItemIconPalette_PolkadotBow,
+    },
+	
+    [ITEM_EXTREMINITE] =
+    {
+        .name = ITEM_NAME("Extreminite"),
+        .price = 0,
+        .holdEffect = HOLD_EFFECT_MEGA_STONE,
+        .description = COMPOUND_STRING(
+            "Allows Chronya's\n"
+            "Lopunny to Extreme\n"
+            "Evolve in battle."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_MEGA_STONE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 80,
+        .iconPic = gItemIcon_Extreminite,
+        .iconPalette = gItemIconPalette_Extreminite,
+    },
+	
+    [ITEM_SAPPHIRE_MEGA] =
+    {
+        .name = ITEM_NAME("Sapphire"),
+        .price = 0,
+        .holdEffect = HOLD_EFFECT_MEGA_STONE,
+        .description = COMPOUND_STRING(
+            "This stone enables\n"
+            "Wooper to Mega\n"
+            "Evolve in battle."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_MEGA_STONE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 80,
+        .iconPic = gItemIcon_Gem,
+        .iconPalette = gItemIconPalette_Sapphire,
+    },
+
+    [ITEM_AUDINITE_DUD] =
+    {
+        .name = ITEM_NAME("Audinite"),
+        .price = 1000,
+        //.holdEffect = HOLD_EFFECT_MEGA_STONE,
+        .description = COMPOUND_STRING(
+            "This stone enables\n"
+            "Audino to Mega\n"
+            "Evolve in battle(?)"),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 80,
+        .iconPic = gItemIcon_Audinite,
+        .iconPalette = gItemIconPalette_Audinite,
+    },
+
+    [ITEM_SILVER_LEAF] =
+    {
+        .name = ITEM_NAME("Silver Leaf"),
+        .pluralName = ITEM_PLURAL_NAME("Silver Leaves"),
+        .price = 500,
+        .description = COMPOUND_STRING(
+            "A mysterious,\n"
+            "silver-colored\n"
+			"leaf."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 20,
+        .iconPic = gItemIcon_SilverLeaf,
+        .iconPalette = gItemIconPalette_SilverLeaf,
+    },
+
+    [ITEM_GOLD_LEAF] =
+    {
+        .name = ITEM_NAME("Gold Leaf"),
+        .pluralName = ITEM_PLURAL_NAME("Gold Leaves"),
+        .price = 1000,
+        .description = COMPOUND_STRING(
+            "A mysterious,\n"
+            "gold-colored\n"
+			"leaf."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 20,
+        .iconPic = gItemIcon_GoldLeaf,
+        .iconPalette = gItemIconPalette_GoldLeaf,
+    },
+
+    [ITEM_SLOWPOKE_TAIL] =
+    {
+        .name = ITEM_NAME("Slowpoke Tail"),
+        .pluralName = ITEM_PLURAL_NAME("Slowpoke Tails"),
+        .price = 9800,
+        .description = COMPOUND_STRING(
+            "A very tasty tail.\n"
+            "It sells for a\n"
+			"high price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 20,
+        .iconPic = gItemIcon_SlowpokeTail,
+        .iconPalette = gItemIconPalette_SlowpokeTail,
+    },
+
+    [ITEM_GOLD_DUST] =
+    {
+        .name = ITEM_NAME("Gold Dust"),
+        .pluralName = ITEM_PLURAL_NAME("Gold Dust"),
+        .price = 400,
+        .description = COMPOUND_STRING(
+            "Golden dust that\n"
+            "can be sold for a\n"
+            "low price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 30,
+        .iconPic = gItemIcon_GoldDust,
+        .iconPalette = gItemIconPalette_GoldDust,
+    },
+
+    [ITEM_FLOWER_MAIL] =
+    {
+        .name = ITEM_NAME("Flower Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Flower Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "A Flower-print\n"
+            "Mail that sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_FlowerMail,
+        .iconPalette = gItemIconPalette_FlowerMail,
+    },
+
+    [ITEM_EON_MAIL] =
+    {
+        .name = ITEM_NAME("Eon Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Eon Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "An Eevee-print\n"
+            "Mail that sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_EonMail,
+        .iconPalette = gItemIconPalette_EonMail,
+    },
+
+    [ITEM_AIR_MAIL] =
+    {
+        .name = ITEM_NAME("Air Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Air Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "A colorful-print\n"
+            "Mail that sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_AirMail,
+        .iconPalette = gItemIconPalette_AirMail,
+    },
+
+    [ITEM_BLOOM_MAIL] =
+    {
+        .name = ITEM_NAME("Bloom Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Bloom Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "A floral-pattern\n"
+            "Mail that sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_BloomMail,
+        .iconPalette = gItemIconPalette_BloomMail,
+    },
+
+    [ITEM_HEART_MAIL] =
+    {
+        .name = ITEM_NAME("Heart Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Heart Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "A heart-pattern\n"
+            "Mail that sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_HeartMail,
+        .iconPalette = gItemIconPalette_HeartMail,
+    },
+
+    [ITEM_LIKE_MAIL] =
+    {
+        .name = ITEM_NAME("Like Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Like Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "Mail used for\n"
+            "praise that sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_LikeMail,
+        .iconPalette = gItemIconPalette_LikeMail,
+    },
+
+    [ITEM_GREET_MAIL] =
+    {
+        .name = ITEM_NAME("Greet Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Greet Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "Mail used for\n"
+            "lead-ins. Sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_GreetMail,
+        .iconPalette = gItemIconPalette_GreetMail,
+    },
+
+    [ITEM_FAVORED_MAIL] =
+    {
+        .name = ITEM_NAME("Favored Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Favored Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "Mail used for\n"
+            "gushing. Sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_FavoredMail,
+        .iconPalette = gItemIconPalette_FavoredMail,
+    },
+
+    [ITEM_THANKS_MAIL] =
+    {
+        .name = ITEM_NAME("Thanks Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Thanks Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "Mail used for\n"
+            "thanks that sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_ThanksMail,
+        .iconPalette = gItemIconPalette_ThanksMail,
+    },
+
 };
+
 
 #undef ITEM_NAME
 #undef ITEM_PLURAL_NAME

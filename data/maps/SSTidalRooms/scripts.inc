@@ -22,10 +22,36 @@ SSTidalRooms_EventScript_Bed::
 	lockall
 	msgbox SSTidalRooms_Text_TakeRestOnBed, MSGBOX_DEFAULT
 	closemessage
-	call Common_EventScript_OutOfCenterPartyHeal
-	call SSTidalRooms_EventScript_ProgessCruiseAfterBed
+	call_if_set FLAG_BATTLED_DREAM_GIRL, Common_EventScript_OutOfCenterPartyHeal
+	call_if_set FLAG_BATTLED_DREAM_GIRL, SSTidalRooms_EventScript_ProgessCruiseAfterBed
+	call_if_unset FLAG_BATTLED_DREAM_GIRL, SSTidalRooms_EventScript_DreamBattle
 	releaseall
 	end
+	
+SSTidalRooms_EventScript_DreamBattle::	
+	fadescreen FADE_TO_BLACK
+	special HealPlayerParty
+	setflag FLAG_NO_WHITEOUT
+	trainerbattle_single TRAINER_DREAM_BATTLE, SSTidalRooms_Text_BeganToDream, SSTidalRooms_Text_WakeUp, SSTidalRooms_EventScript_AfterDreamBattle, FALSE
+	call_if_defeated TRAINER_DREAM_BATTLE SSTidalRooms_EventScript_HealAndFadeBack
+	return
+	
+SSTidalRooms_EventScript_AfterDreamBattle::
+	setflag FLAG_BATTLED_DREAM_GIRL
+	clearflag FLAG_NO_WHITEOUT
+	special HealPlayerParty
+	msgbox SSTidalRooms_Text_WhatAStrangeDream, MSGBOX_AUTOCLOSE
+	call SSTidalRooms_EventScript_ProgessCruiseAfterBed
+	return
+	
+SSTidalRooms_EventScript_FadeBack::
+	fadescreen FADE_FROM_BLACK
+	return
+	
+SSTidalRooms_EventScript_HealAndFadeBack::
+	call Common_EventScript_OutOfCenterPartyHeal
+	fadescreen FADE_FROM_BLACK
+	return
 
 SSTidalRooms_EventScript_Colton::
 	trainerbattle_single TRAINER_COLTON, SSTidalRooms_Text_ColtonIntro, SSTidalRooms_Text_ColtonDefeat
@@ -173,3 +199,11 @@ SSTidalRooms_Text_ExplainSnatch:
 	.string "of certain moves before they can be\l"
 	.string "used by a foe or ally.$"
 
+SSTidalRooms_Text_BeganToDream:
+	.string "{PLAYER} began to dream…$"
+
+SSTidalRooms_Text_WhatAStrangeDream:
+	.string "What a strange dream…$"
+
+SSTidalRooms_Text_WakeUp:
+	.string "Wake up…$"

@@ -177,6 +177,13 @@ const union AnimCmd *const sSpriteAnimTable_TypeIcons[] =
     [TYPE_DARK] =       sSpriteAnim_TypeIcon_Dark,
     [TYPE_FAIRY] =      sSpriteAnim_TypeIcon_Fairy,
     [TYPE_STELLAR] =    sSpriteAnim_TypeIcon_Mystery,
+    [TYPE_SOUND] =      sSpriteAnim_TypeIcon_Mystery,
+    [TYPE_TRI] =        sSpriteAnim_TypeIcon_Mystery,
+    [TYPE_BIRD] =       sSpriteAnim_TypeIcon_Mystery,
+    [TYPE_GAS] =        sSpriteAnim_TypeIcon_Mystery,
+    [TYPE_DISEASE] =    sSpriteAnim_TypeIcon_Mystery,
+    [TYPE_SHADOW] =     sSpriteAnim_TypeIcon_Mystery,
+    [TYPE_ABNORMAL] =   sSpriteAnim_TypeIcon_Mystery,
 };
 
 const struct SpritePalette sTypeIconPal1 =

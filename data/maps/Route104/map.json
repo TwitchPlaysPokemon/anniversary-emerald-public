@@ -57,7 +57,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_LASS",
+      "graphics_id": "OBJ_EVENT_GFX_LINK_RS_MAY",
       "x": 31,
       "y": 24,
       "elevation": 3,
@@ -345,7 +345,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_RICH_BOY",
+      "graphics_id": "OBJ_EVENT_GFX_NATE",
       "x": 21,
       "y": 25,
       "elevation": 3,
@@ -358,7 +358,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_WOMAN_2",
+      "graphics_id": "OBJ_EVENT_GFX_KRIS",
       "x": 11,
       "y": 44,
       "elevation": 3,

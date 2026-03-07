@@ -206,8 +206,8 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_WOMAN_2",
-      "x": 7,
+      "graphics_id": "OBJ_EVENT_GFX_SERENA_PALE",
+      "x": 8,
       "y": 12,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_UP",
@@ -258,7 +258,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_MAN_5",
+      "graphics_id": "OBJ_EVENT_GFX_NATE",
       "x": 17,
       "y": 11,
       "elevation": 3,
@@ -272,7 +272,7 @@
     },
     {
       "local_id": "LOCALID_ROUTE118_STEVEN",
-      "graphics_id": "OBJ_EVENT_GFX_STEVEN",
+      "graphics_id": "OBJ_EVENT_GFX_MAY_FLORA_SKY",
       "x": 44,
       "y": 7,
       "elevation": 3,

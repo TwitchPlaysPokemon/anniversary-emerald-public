@@ -2409,4 +2409,74 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .cantBeSwapped = TRUE,
         .cantBeTraced = TRUE,
     },
+	
+	// Extra
+	
+    [ABILITY_NALJO_FURY] =
+    {
+        .name = _("Naljo Fury"),
+        .description = COMPOUND_STRING("Boosts Power in Naljo."), // Does nothing
+        .aiRating = 3,
+    },
+	
+    [ABILITY_EARTH_RISE] =
+    {
+        .name = _("Earth Rise"),
+        .description = COMPOUND_STRING("Raises above water."),
+        .aiRating = 7,
+        .breakable = TRUE,
+    },
+	
+    [ABILITY_LEVIN_SKIN] =
+    {
+        .name = _("Levin Skin"),
+        .description = COMPOUND_STRING("Saps Electric moves."),
+        .aiRating = 6,
+        .breakable = TRUE,
+    },
+	
+    [ABILITY_NEFARIOUS] =
+    {
+        .name = _("Nefarious"),
+        .description = COMPOUND_STRING("Ups status moves priority."),
+        .aiRating = 8,
+    },
+
+    [ABILITY_AIR_CONTROL] =
+    {
+        .name = _("Air Control"),
+        .description = COMPOUND_STRING("Converts Normal to Flying."),
+        .aiRating = 8,
+    },
+	
+    [ABILITY_LITHE] =
+    {
+        .name = _("Quick Feet"),
+        .description = COMPOUND_STRING("Ups Speed if suffering."),
+        .aiRating = 5,
+    },
+	
+    [ABILITY_RESOLUTE] =
+    {
+        .name = _("Resolute"),
+        .description = COMPOUND_STRING("Can never be OHKO'd."),
+        .aiRating = 6,
+        .breakable = TRUE,
+    },
+	
+    [ABILITY_TENACIOUS] =
+    {
+        .name = _("Tenacious"),
+        .description = COMPOUND_STRING("Ups Defense."),
+        .aiRating = 7,
+        .breakable = TRUE,
+    },
+	
+    [ABILITY_AMBUSH] =
+    {
+        .name = _("Ambush"),
+        .description = COMPOUND_STRING("Ups Accuracy in an eclipse."), // Currently does nothing
+        .aiRating = 3,
+    },
+
 };

@@ -47,7 +47,42 @@ VictoryRoad_1F_EventScript_WallyEntranceBattle::
 	copyvar VAR_VICTORY_ROAD_1F_STATE, VAR_0x8008
 	releaseall
 	end
+	
+VictoryRoad_1F_EventScript_RivalBattleTrigger1::
+	lockall
+	addobject LOCALID_VICTORY_ROAD_RIVAL
+	msgbox VictoryRoad_1F_Text_RivalHoldOn, MSGBOX_DEFAULT
+	waitmessage
+	applymovement LOCALID_VICTORY_ROAD_RIVAL, VictoryRoad_1F_Movement_RivalApproachPlayer1
+	waitmovement 0
+	goto VictoryRoad_1F_EventScript_RivalBattle
+	end
+	
+VictoryRoad_1F_EventScript_RivalBattleTrigger2::
+	lockall
+	addobject LOCALID_VICTORY_ROAD_RIVAL
+	msgbox VictoryRoad_1F_Text_RivalHoldOn, MSGBOX_DEFAULT
+	waitmessage
+	applymovement LOCALID_VICTORY_ROAD_RIVAL, VictoryRoad_1F_Movement_RivalApproachPlayer2
+	waitmovement 0
+	goto VictoryRoad_1F_EventScript_RivalBattle
+	end
 
+VictoryRoad_1F_EventScript_RivalBattle::
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	waitmovement 0
+	msgbox VictoryRoad_1F_Text_RivalDidYouThink, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_MAY_VICTORY_ROAD, VictoryRoad_1F_Text_RivalDefeat
+	setvar VAR_VICTORY_ROAD_RIVAL_STATE, 1
+	goto VictoryRoad_1F_EventScript_RivalPostBattle
+	releaseall
+	end
+
+VictoryRoad_1F_EventScript_RivalPostBattle::
+	msgbox VictoryRoad_1F_Text_RivalPostBattle, MSGBOX_DEFAULT
+	releaseall
+	end
+	
 VictoryRoad_1F_Movement_WallyApproachPlayer1:
 	walk_left
 	walk_left
@@ -73,6 +108,34 @@ VictoryRoad_1F_Movement_WallyApproachPlayer2:
 	walk_left
 	walk_left
 	walk_up
+	step_end
+
+VictoryRoad_1F_Movement_RivalApproachPlayer1:
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+VictoryRoad_1F_Movement_RivalApproachPlayer2:
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
 	step_end
 
 @ This Wally appears near the entrance once his battle is triggered and remains there until the Hall of Fame is entered
@@ -154,6 +217,23 @@ VictoryRoad_1F_Text_WallyPostBattle:
 	.string "too… But one of these days, {PLAYER},\l"
 	.string "I'm going to catch up to you…\p"
 	.string "And challenge the POKéMON LEAGUE!$"
+
+VictoryRoad_1F_Text_RivalHoldOn:
+	.string "Hold on!$"
+	
+VictoryRoad_1F_Text_RivalDidYouThink:
+	.string "MAY: Did you think you were going\n"
+	.string "to get away without one last battle?\p"
+	.string "Come on… One last time!$"
+
+VictoryRoad_1F_Text_RivalDefeat:
+	.string "Incredible!$"
+
+VictoryRoad_1F_Text_RivalPostBattle:
+	.string "MAY: I'm proud to have you as my\n"
+	.string "rival, but even more to have you as\l"
+	.string "a friend.\p"
+	.string "Go on now! To the POKéMON LEAGUE!$"
 
 VictoryRoad_1F_Text_EdgarIntro:
 	.string "I've made it this far a couple times,\n"

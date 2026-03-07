@@ -229,9 +229,10 @@ LilycoveCity_EventScript_AquaGrunt4::
 LilycoveCity_EventScript_Rival::
 	lock
 	faceplayer
-	checkplayergender
-	goto_if_eq VAR_RESULT, MALE, LilycoveCity_EventScript_May
-	goto_if_eq VAR_RESULT, FEMALE, LilycoveCity_EventScript_Brendan
+	@checkplayergender
+	@goto_if_eq VAR_RESULT, MALE, LilycoveCity_EventScript_May
+	@goto_if_eq VAR_RESULT, FEMALE, LilycoveCity_EventScript_Brendan
+	goto LilycoveCity_EventScript_May
 	end
 
 LilycoveCity_EventScript_May::
@@ -240,10 +241,11 @@ LilycoveCity_EventScript_May::
 	call_if_unset FLAG_DECLINED_RIVAL_BATTLE_LILYCOVE, LilycoveCity_EventScript_MayAskToBattle
 	goto_if_eq VAR_RESULT, NO, LilycoveCity_EventScript_DeclineMayBattle
 	msgbox LilycoveCity_Text_MayWontBeBeaten, MSGBOX_DEFAULT
-	switch VAR_STARTER_MON
-	case 0, LilycoveCity_EventScript_BattleMayTreecko
-	case 1, LilycoveCity_EventScript_BattleMayTorchic
-	case 2, LilycoveCity_EventScript_BattleMayMudkip
+	@switch VAR_STARTER_MON
+	@case 0, LilycoveCity_EventScript_BattleMayTreecko
+	@case 1, LilycoveCity_EventScript_BattleMayTorchic
+	@case 2, LilycoveCity_EventScript_BattleMayMudkip
+	goto LilycoveCity_EventScript_BattleMayMudkip
 	end
 
 LilycoveCity_EventScript_MayAskToBattleAgain::

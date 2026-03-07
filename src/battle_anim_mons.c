@@ -147,25 +147,31 @@ u8 GetBattlerYDelta(u8 battler, u16 species)
 
     if (IsContest())
     {
-        if (species == SPECIES_UNOWN)
+        if (species == SPECIES_UNOWN || species == SPECIES_KECLEON)
         {
             if (gContestResources->moveAnim->hasTargetAnim)
                 personality = gContestResources->moveAnim->targetPersonality;
             else
                 personality = gContestResources->moveAnim->personality;
-            species = GetUnownSpeciesId(personality);
+			if (species == SPECIES_KECLEON)
+				species = GetKecleonSpeciesId(personality);
+			else
+				species = GetUnownSpeciesId(personality);
         }
     }
     else
     {
-        if (species == SPECIES_UNOWN)
+        if (species == SPECIES_UNOWN || species == SPECIES_KECLEON)
         {
             spriteInfo = gBattleSpritesDataPtr->battlerData;
             if (!spriteInfo[battler].transformSpecies)
                 personality = GetMonData(GetBattlerMon(battler), MON_DATA_PERSONALITY);
             else
                 personality = gTransformedPersonalities[battler];
-            species = GetUnownSpeciesId(personality);
+            if (species == SPECIES_KECLEON)
+				species = GetKecleonSpeciesId(personality);
+			else
+				species = GetUnownSpeciesId(personality);
         }
     }
 
@@ -2107,6 +2113,8 @@ s16 GetBattlerSpriteCoordAttr(u8 battler, u8 attr)
         species = SanitizeSpeciesId(species);
         if (species == SPECIES_UNOWN)
             species = GetUnownSpeciesId(personality);
+        if (species == SPECIES_KECLEON)
+            species = GetKecleonSpeciesId(personality);
         size = gSpeciesInfo[species].backPicSize;
         y_offset = gSpeciesInfo[species].backPicYOffset;
     }
@@ -2129,6 +2137,8 @@ s16 GetBattlerSpriteCoordAttr(u8 battler, u8 attr)
         species = SanitizeSpeciesId(species);
         if (species == SPECIES_UNOWN)
             species = GetUnownSpeciesId(personality);
+		if (species == SPECIES_KECLEON)
+                species = GetKecleonSpeciesId(personality);
 
         if (IsOnPlayerSide(battler))
         {

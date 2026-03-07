@@ -18,6 +18,7 @@
 #define P_GEN_7_POKEMON                  TRUE // Generation 7 Pokémon (SM, USUM, LGPE)
 #define P_GEN_8_POKEMON                  TRUE // Generation 8 Pokémon (SwSh, BDSP, LA)
 #define P_GEN_9_POKEMON                  TRUE // Generation 9 Pokémon (SV)
+#define P_EXTRA_POKEMON                  TRUE // Extra Pokémon
 
 // Setting this to TRUE will add the new evolutions to the Regional Dex.
 #define P_NEW_EVOS_IN_REGIONAL_DEX       TRUE
@@ -605,5 +606,16 @@
 #define P_FAMILY_IRON_CROWN              P_GEN_9_POKEMON
 #define P_FAMILY_TERAPAGOS               P_GEN_9_POKEMON
 #define P_FAMILY_PECHARUNT               P_GEN_9_POKEMON
+
+#define P_FAMILY_LIBABEEL                P_EXTRA_POKEMON
+#define P_FAMILY_PSYCOLT                 P_EXTRA_POKEMON
+#define P_FAMILY_SNALO                   P_EXTRA_POKEMON
+#define P_FAMILY_GRINDON                 P_EXTRA_POKEMON
+#define P_FAMILY_LAQUAGON                P_EXTRA_POKEMON
+#define P_FAMILY_MISSINGNO               P_EXTRA_POKEMON
+#define P_FAMILY_M                       P_EXTRA_POKEMON
+#define P_FAMILY_MADIO                   P_EXTRA_POKEMON
+
+#define P_EXTRA_FORMS                    TRUE
 
 #endif // GUARD_CONFIG_SPECIES_ENABLED_H
