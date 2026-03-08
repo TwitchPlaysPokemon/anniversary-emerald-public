@@ -5,6 +5,8 @@
 enum {
 	// Normal Rank
 	CONTEST_OPPONENT_EMERALD_VILEPLUME,
+	CONTEST_OPPONENT_ALPHA_GOTHORITA,
+	CONTEST_OPPONENT_ALPHA_GLACEON,
 	CONTEST_OPPONENT_FLORA_GALLADE,
     CONTEST_OPPONENT_RISING_LILLIGANT_COOL,
     CONTEST_OPPONENT_RISING_LILLIGANT_BEAUTY,
@@ -14,14 +16,18 @@ enum {
 	CONTEST_OPPONENT_SGDIAMOND_GIRAFARIG_SET2,
 	CONTEST_OPPONENT_SHANE,
 	// Super Rank
+	CONTEST_OPPONENT_ALPHA_CACTURNE,
+	CONTEST_OPPONENT_ALPHA_RAYQUAZA_BEAUTY,
 	CONTEST_OPPONENT_FLORA_GARCHOMP,
 	CONTEST_OPPONENT_INVPLATINUM_ROSERADE,
 	CONTEST_OPPONENT_MULTIWORLD_JIGGLYPUFF,
 	CONTEST_OPPONENT_CHAZ_SUPER,
 	// Hyper Rank
+	CONTEST_OPPONENT_ALPHA_RAYQUAZA_COOL,
 	CONTEST_OPPONENT_CHAZ_HYPER,
 	// Master Rank
     CONTEST_OPPONENT_OMEGA_RAYQUAZA,
+    CONTEST_OPPONENT_ALPHA_LANTURN,
     CONTEST_OPPONENT_RISING_DELCATTY,
     CONTEST_OPPONENT_RISING_CRADILY,
 	CONTEST_OPPONENT_SGSAPPHIRE_CASTFORM,
@@ -173,6 +179,66 @@ const struct ContestPokemon gContestOpponents[] =
             MOVE_PETAL_DANCE,
             MOVE_SLEEP_POWDER,
             MOVE_GIGA_DRAIN
+        },
+        .cool = 0,
+        .beauty = 0,
+        .cute = 0,
+        .smart = 0,
+        .tough = 0,
+        .sheen = 0,
+        .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    },
+    [CONTEST_OPPONENT_ALPHA_GOTHORITA] = {
+        .filter = CONTEST_FILTER_NONE,
+        .species = SPECIES_GOTHORITA,
+        .nickname = _("Wynaut8uuutg"),
+        .trainerName = _("!!!0999"),
+        .fullTrainerName = _("!!!0999 qq"),
+        .trainerGfxId = OBJ_EVENT_GFX_MAY_ORAS,
+        .aiFlags = CONTEST_AI_SET_9,
+        .whichRank = CONTEST_RANK_NORMAL,
+        .aiPool_Cool = TRUE,
+        .aiPool_Beauty = FALSE,
+        .aiPool_Cute = FALSE,
+        .aiPool_Smart = FALSE,
+        .aiPool_Tough = FALSE,
+        .moves =
+        {
+            MOVE_SPARK,
+            MOVE_THUNDERBOLT,
+            MOVE_TWISTER,
+            MOVE_ELECTROWEB
+        },
+        .cool = 0,
+        .beauty = 0,
+        .cute = 0,
+        .smart = 0,
+        .tough = 0,
+        .sheen = 0,
+        .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    },
+    [CONTEST_OPPONENT_ALPHA_GLACEON] = {
+        .filter = CONTEST_FILTER_NONE,
+        .species = SPECIES_GLACEON,
+        .nickname = _("Glaceonhfeer"),
+        .trainerName = _("!!!0999"),
+        .fullTrainerName = _("!!!0999 qq"),
+        .trainerGfxId = OBJ_EVENT_GFX_MAY_ORAS,
+        .aiFlags = CONTEST_AI_SET_9,
+        .whichRank = CONTEST_RANK_NORMAL,
+        .aiPool_Cool = FALSE,
+        .aiPool_Beauty = TRUE,
+        .aiPool_Cute = FALSE,
+        .aiPool_Smart = FALSE,
+        .aiPool_Tough = FALSE,
+        .moves =
+        {
+            MOVE_DAZZLING_GLEAM,
+            MOVE_STRENGTH,
+            MOVE_SHADOW_BALL,
+            MOVE_ICE_BEAM
         },
         .cool = 0,
         .beauty = 0,
@@ -425,7 +491,67 @@ const struct ContestPokemon gContestOpponents[] =
     },
 
 // Super Rank
-
+	
+    [CONTEST_OPPONENT_ALPHA_CACTURNE] = {
+        .filter = CONTEST_FILTER_NONE,
+        .species = SPECIES_CACTURNE,
+        .nickname = _("r"),
+        .trainerName = _("!!!0999"),
+        .fullTrainerName = _("!!!0999 qq"),
+        .trainerGfxId = OBJ_EVENT_GFX_MAY_ORAS,
+        .aiFlags = CONTEST_AI_SET_9,
+        .whichRank = CONTEST_RANK_SUPER,
+        .aiPool_Cool = TRUE,
+        .aiPool_Beauty = FALSE,
+        .aiPool_Cute = FALSE,
+        .aiPool_Smart = FALSE,
+        .aiPool_Tough = FALSE,
+        .moves =
+        {
+            MOVE_ICICLE_SPEAR,
+            MOVE_OVERHEAT,
+            MOVE_GLARE,
+            MOVE_SHADOW_BALL
+        },
+        .cool = 30, // Buffed from 0
+        .beauty = 0,
+        .cute = 0,
+        .smart = 0,
+        .tough = 0,
+        .sheen = 60, // Buffed from 0
+        .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    },
+    [CONTEST_OPPONENT_ALPHA_RAYQUAZA_BEAUTY] = {
+        .filter = CONTEST_FILTER_NONE,
+        .species = SPECIES_RAYQUAZA,
+        .nickname = _("999"),
+        .trainerName = _("!!!0999"),
+        .fullTrainerName = _("!!!0999 qq"),
+        .trainerGfxId = OBJ_EVENT_GFX_MAY_ORAS,
+        .aiFlags = CONTEST_AI_SET_9,
+        .whichRank = CONTEST_RANK_SUPER,
+        .aiPool_Cool = FALSE,
+        .aiPool_Beauty = TRUE,
+        .aiPool_Cute = FALSE,
+        .aiPool_Smart = FALSE,
+        .aiPool_Tough = FALSE,
+        .moves =
+        {
+            MOVE_DRAGON_ASCENT,
+            MOVE_SHADOW_FORCE,
+            MOVE_EARTHQUAKE,
+            MOVE_BRICK_BREAK
+        },
+        .cool = 0,
+        .beauty = 30, // Buffed from 0
+        .cute = 0,
+        .smart = 0,
+        .tough = 0,
+        .sheen = 60, // Buffed from 0
+        .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    },
     [CONTEST_OPPONENT_FLORA_GARCHOMP] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_GARCHOMP,
@@ -549,6 +675,36 @@ const struct ContestPokemon gContestOpponents[] =
 
 // Hyper Rank
 
+    [CONTEST_OPPONENT_ALPHA_RAYQUAZA_COOL] = {
+        .filter = CONTEST_FILTER_NONE,
+        .species = SPECIES_RAYQUAZA,
+        .nickname = _("999"),
+        .trainerName = _("!!!0999"),
+        .fullTrainerName = _("!!!0999 qq"),
+        .trainerGfxId = OBJ_EVENT_GFX_MAY_ORAS,
+        .aiFlags = CONTEST_AI_SET_9,
+        .whichRank = CONTEST_RANK_HYPER,
+        .aiPool_Cool = TRUE,
+        .aiPool_Beauty = FALSE,
+        .aiPool_Cute = FALSE,
+        .aiPool_Smart = FALSE,
+        .aiPool_Tough = FALSE,
+        .moves =
+        {
+            MOVE_DRAGON_ASCENT,
+            MOVE_SUBSTITUTE,
+            MOVE_FIRE_SPIN,
+            MOVE_SHADOW_FORCE
+        },
+        .cool = 70, // Buffed from 0
+        .beauty = 0,
+        .cute = 0,
+        .smart = 0,
+        .tough = 0,
+        .sheen = 180, // Buffed from 0
+        .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    },
     [CONTEST_OPPONENT_CHAZ_HYPER] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_MACHOKE,
@@ -605,6 +761,36 @@ const struct ContestPokemon gContestOpponents[] =
         },
         .cool = 100, // Buffed from 48
         .beauty = 80, // Buffed from 32
+        .cute = 0,
+        .smart = 0,
+        .tough = 0,
+        .sheen = 220, // Buffed from 0
+        .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    },
+    [CONTEST_OPPONENT_ALPHA_LANTURN] = {
+        .filter = CONTEST_FILTER_NONE,
+        .species = SPECIES_LANTURN,
+        .nickname = _(",,222"),
+        .trainerName = _("!!!0999"),
+        .fullTrainerName = _("!!!0999 qq"),
+        .trainerGfxId = OBJ_EVENT_GFX_MAY_ORAS,
+        .aiFlags = CONTEST_AI_SET_9,
+        .whichRank = CONTEST_RANK_MASTER,
+        .aiPool_Cool = TRUE,
+        .aiPool_Beauty = FALSE,
+        .aiPool_Cute = FALSE,
+        .aiPool_Smart = FALSE,
+        .aiPool_Tough = FALSE,
+        .moves =
+        {
+            MOVE_PSYCHIC,
+            MOVE_WATERFALL,
+            MOVE_OBLIVION_WING,
+            MOVE_THUNDERBOLT
+        },
+        .cool = 120, // Buffed from 0
+        .beauty = 0,
         .cute = 0,
         .smart = 0,
         .tough = 0,
