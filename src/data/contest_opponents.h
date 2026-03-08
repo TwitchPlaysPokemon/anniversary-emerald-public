@@ -25,6 +25,7 @@ enum {
 	CONTEST_OPPONENT_FLORA_GARCHOMP,
 	CONTEST_OPPONENT_INVPLATINUM_ROSERADE,
 	CONTEST_OPPONENT_MULTIWORLD_JIGGLYPUFF,
+	CONTEST_OPPONENT_TEALA,
 	CONTEST_OPPONENT_CHAZ_SUPER,
 	// Hyper Rank
 	CONTEST_OPPONENT_ALPHA_RAYQUAZA_COOL,
@@ -764,6 +765,35 @@ const struct ContestPokemon gContestOpponents[] =
         .smart = 0,
         .tough = 0,
         .sheen = 60, // Buffed from 0
+        .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    },
+    [CONTEST_OPPONENT_TEALA] = {
+        .filter = CONTEST_FILTER_NONE,
+        .species = SPECIES_BLISSEY,
+        .nickname = _("BLISS"),
+        .trainerName = _("TEALA"),
+        .trainerGfxId = OBJ_EVENT_GFX_TEALA,
+        .aiFlags = CONTEST_AI_SET_6,
+        .whichRank = CONTEST_RANK_SUPER,
+        .aiPool_Cool = FALSE,
+        .aiPool_Beauty = TRUE,
+        .aiPool_Cute = TRUE,
+        .aiPool_Smart = FALSE,
+        .aiPool_Tough = TRUE,
+        .moves =
+        {
+            MOVE_SING,
+            MOVE_SOFT_BOILED,
+            MOVE_EGG_BOMB,
+            MOVE_DOUBLE_EDGE
+        },
+        .cool = 20,
+        .beauty = 35,
+        .cute = 40,
+        .smart = 20,
+        .tough = 20,
+        .sheen = 150,
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
     },
