@@ -4,6 +4,7 @@ Route110_TrickHousePuzzle2_MapScripts::
 	.byte 0
 
 Route110_TrickHousePuzzle2_OnResume:
+	setstepcallback STEP_CB_HIDDEN_WALLS
 	end
 
 Route110_TrickHousePuzzle2_OnTransition:
@@ -47,15 +48,16 @@ Route110_TrickHousePuzzle2_Text_WroteSecretCodeLockOpened:
 	.string "The lock clicked open!$"
 
 Route110_TrickHousePuzzle2_Text_TedIntro:
-	.string "Which switch closes which hole?$"
+	.string "I keep running into walls!\n"
+	.string "Which way do I go?$"
 
 Route110_TrickHousePuzzle2_Text_TedDefeat:
 	.string "After that battle, I'm even more\n"
 	.string "confused!$"
 
 Route110_TrickHousePuzzle2_Text_TedPostBattle:
-	.string "Can I get you to push all the buttons\n"
-	.string "for me?$"
+	.string "I'd turn around and leave, but I don't\n"
+	.string "know the way back either.$"
 
 Route110_TrickHousePuzzle2_Text_PaulIntro:
 	.string "Oh! You're on your second TRICK HOUSE\n"

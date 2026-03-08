@@ -491,7 +491,7 @@ Route110_TrickHouseEntrance_EventScript_EnterPuzzleRoom1::
 	end
 
 Route110_TrickHouseEntrance_EventScript_EnterPuzzleRoom2::
-	warp MAP_ROUTE110_TRICK_HOUSE_PUZZLE2, 0, 21
+	warp MAP_ROUTE110_TRICK_HOUSE_PUZZLE2, 10, 29
 	waitstate
 	releaseall
 	end
@@ -576,7 +576,7 @@ Route110_TrickHousePuzzle2_EventScript_Door::
 	msgbox Route110_TrickHousePuzzle2_Text_WroteSecretCodeLockOpened, MSGBOX_DEFAULT
 	playse SE_PIN
 	setvar VAR_TRICK_HOUSE_PUZZLE_2_STATE, 2
-	setmetatile 13, 1, METATILE_TrickHousePuzzle_Stairs_Down, FALSE
+	setmetatile 15, 19, METATILE_TrickHousePuzzle_Stairs_Down, FALSE
 	special DrawWholeMapView
 	releaseall
 	end
