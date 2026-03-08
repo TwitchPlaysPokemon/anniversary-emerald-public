@@ -10,6 +10,7 @@ enum {
 	CONTEST_OPPONENT_FLORA_GALLADE,
     CONTEST_OPPONENT_RISING_LILLIGANT_COOL,
     CONTEST_OPPONENT_RISING_LILLIGANT_BEAUTY,
+    CONTEST_OPPONENT_GPLATINUM_GIRATINA,
 	CONTEST_OPPONENT_JPSAPPHIRE_LANTURN,
 	CONTEST_OPPONENT_SGSAPPHIRE_CHIMECHO,
 	CONTEST_OPPONENT_SGDIAMOND_GIRAFARIG_SET1,
@@ -336,6 +337,36 @@ const struct ContestPokemon gContestOpponents[] =
         .smart = 0,
         .tough = 9,
         .sheen = 50, // Buffed from 0
+        .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    },
+	[CONTEST_OPPONENT_GPLATINUM_GIRATINA] = {
+        .filter = CONTEST_FILTER_NONE,
+        .species = SPECIES_GIRATINA,
+        .nickname = _("AK"),
+        .trainerName = _(".iecbw "),
+        .fullTrainerName = _(".iecbw "),
+        .trainerGfxId = OBJ_EVENT_GFX_DAWN,
+        .aiFlags = CONTEST_AI_SET_9,
+        .whichRank = CONTEST_RANK_NORMAL,
+        .aiPool_Cool = TRUE,
+        .aiPool_Beauty = FALSE,
+        .aiPool_Cute = FALSE,
+        .aiPool_Smart = FALSE,
+        .aiPool_Tough = FALSE,
+        .moves =
+        {
+            MOVE_ROCK_CLIMB,
+            MOVE_ANCIENT_POWER,
+            MOVE_DRAGON_CLAW,
+            MOVE_SHADOW_FORCE
+        },
+        .cool = 40, // Nerfed from 55
+        .beauty = 32,
+        .cute = 30,
+        .smart = 33,
+        .tough = 32,
+        .sheen = 60, // Nerfed from 64
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
     },
