@@ -30945,12 +30945,17 @@ ConfusionEffect:
 	return
 
 SetPsychicBackground:
+	@jumpifcontest SetPsychicBgContest
 	fadetobg BG_PSYCHIC
 	waitbgfadeout
 	createvisualtask AnimTask_SetPsychicBackground, 5
 	waitbgfadein
 	return
-
+SetPsychicBgContest:
+	fadetobg BG_GHOST
+	waitbgfadein
+	return
+	
 UnsetPsychicBg:
 	restorebg
 	waitbgfadeout
