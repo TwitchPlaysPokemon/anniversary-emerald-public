@@ -5643,8 +5643,8 @@ bool8 SaveContestWinner(u8 rank)
         gSaveBlock1Ptr->contestWinners[id].personality = gContestMons[i].personality;
         gSaveBlock1Ptr->contestWinners[id].species = gContestMons[i].species;
         gSaveBlock1Ptr->contestWinners[id].trainerId = gContestMons[i].otId;
-        StringCopyN(gSaveBlock1Ptr->contestWinners[id].monName, gContestMons[i].nickname, VANILLA_POKEMON_NAME_LENGTH);
-        StringCopy(gSaveBlock1Ptr->contestWinners[id].trainerName, gContestMons[i].trainerName);
+        StringCopyN(gSaveBlock1Ptr->contestWinners[id].monName, gContestMons[i].nickname, POKEMON_NAME_LENGTH+1);
+        StringCopy(gSaveBlock1Ptr->contestWinners[id].trainerName, gContestMons[i].fullTrainerName);
         if(gLinkContestFlags & LINK_CONTEST_FLAG_IS_LINK)
             gSaveBlock1Ptr->contestWinners[id].contestRank = CONTEST_RANK_LINK;
         else
@@ -5662,8 +5662,8 @@ bool8 SaveContestWinner(u8 rank)
         gCurContestWinner.isShiny = gContestMons[i].isShiny;
         gCurContestWinner.trainerId = gContestMons[i].otId;
         gCurContestWinner.species = gContestMons[i].species;
-        StringCopyN(gCurContestWinner.monName, gContestMons[i].nickname, VANILLA_POKEMON_NAME_LENGTH);
-        StringCopy(gCurContestWinner.trainerName, gContestMons[i].trainerName);
+        StringCopyN(gCurContestWinner.monName, gContestMons[i].nickname, POKEMON_NAME_LENGTH+1);
+        StringCopy(gCurContestWinner.trainerName, gContestMons[i].fullTrainerName);
         gCurContestWinner.contestCategory = captionId;
     }
     return TRUE;
