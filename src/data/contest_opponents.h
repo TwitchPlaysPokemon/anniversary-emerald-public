@@ -11,6 +11,7 @@ enum {
     CONTEST_OPPONENT_RISING_LILLIGANT_COOL,
     CONTEST_OPPONENT_RISING_LILLIGANT_BEAUTY,
     CONTEST_OPPONENT_GPLATINUM_GIRATINA,
+    CONTEST_OPPONENT_BLAZING_SHUCKLE,
 	CONTEST_OPPONENT_JPSAPPHIRE_LANTURN,
 	CONTEST_OPPONENT_SGSAPPHIRE_CHIMECHO,
 	CONTEST_OPPONENT_SGDIAMOND_GIRAFARIG_SET1,
@@ -367,6 +368,36 @@ const struct ContestPokemon gContestOpponents[] =
         .smart = 33,
         .tough = 32,
         .sheen = 60, // Nerfed from 64
+        .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    },
+	[CONTEST_OPPONENT_BLAZING_SHUCKLE] = {
+        .filter = CONTEST_FILTER_NONE,
+        .species = SPECIES_SHUCKLE_HOENN,
+        .nickname = _("GGNN"),
+        .trainerName = _("AGGGNNV"),
+        .fullTrainerName = _("AGGGNNV"),
+        .trainerGfxId = OBJ_EVENT_GFX_BRENDAN_SEAFOAM,
+        .aiFlags = CONTEST_AI_SET_9,
+        .whichRank = CONTEST_RANK_NORMAL,
+        .aiPool_Cool = FALSE,
+        .aiPool_Beauty = FALSE,
+        .aiPool_Cute = FALSE,
+        .aiPool_Smart = TRUE,
+        .aiPool_Tough = FALSE,
+        .moves =
+        {
+            MOVE_LEECH_SEED,
+            MOVE_TOXIC,
+            MOVE_PROTECT,
+            MOVE_REST
+        },
+        .cool = 0, 
+        .beauty = 0,
+        .cute = 11,
+        .smart = 40, // Nerfed from 55
+        .tough = 0,
+        .sheen = 65, // Nerfed from 126
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
     },
