@@ -21,6 +21,7 @@ enum {
 	// Hyper Rank
 	CONTEST_OPPONENT_CHAZ_HYPER,
 	// Master Rank
+    CONTEST_OPPONENT_OMEGA_RAYQUAZA,
     CONTEST_OPPONENT_RISING_DELCATTY,
     CONTEST_OPPONENT_RISING_CRADILY,
 	CONTEST_OPPONENT_SGSAPPHIRE_CASTFORM,
@@ -271,8 +272,8 @@ const struct ContestPokemon gContestOpponents[] =
 	[CONTEST_OPPONENT_JPSAPPHIRE_LANTURN] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_LANTURN,
-        .nickname = _("イシスハマ"),
-        .trainerName = _("チvテテセ"),
+        .nickname = _("ISHISUHAMA"),
+        .trainerName = _("CHIvTE"),
         .trainerGfxId = OBJ_EVENT_GFX_LINK_RS_BRENDAN,
         .aiFlags = CONTEST_AI_SET_9,
         .whichRank = CONTEST_RANK_NORMAL,
@@ -567,6 +568,35 @@ const struct ContestPokemon gContestOpponents[] =
 	
 // Master Rank
 	
+    [CONTEST_OPPONENT_OMEGA_RAYQUAZA] = {
+        .filter = CONTEST_FILTER_NONE,
+        .species = SPECIES_RAYQUAZA,
+        .nickname = _("’strssss2stt"),
+        .trainerName = _("!12rtyh"),
+        .trainerGfxId = OBJ_EVENT_GFX_BRENDAN_ORAS,
+        .aiFlags = CONTEST_AI_SET_9,
+        .whichRank = CONTEST_RANK_MASTER,
+        .aiPool_Cool = TRUE,
+        .aiPool_Beauty = FALSE,
+        .aiPool_Cute = FALSE,
+        .aiPool_Smart = FALSE,
+        .aiPool_Tough = FALSE,
+        .moves =
+        {
+            MOVE_OUTRAGE,
+            MOVE_DRAGON_ASCENT,
+            MOVE_DRAGON_DANCE,
+            MOVE_DRAGON_PULSE
+        },
+        .cool = 100, // Buffed from 48
+        .beauty = 80, // Buffed from 32
+        .cute = 0,
+        .smart = 0,
+        .tough = 0,
+        .sheen = 220, // Buffed from 0
+        .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    },
     [CONTEST_OPPONENT_RISING_DELCATTY] = {
         .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_DELCATTY,
