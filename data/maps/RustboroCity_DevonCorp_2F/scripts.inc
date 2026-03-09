@@ -49,8 +49,78 @@ RustboroCity_DevonCorp_2F_EventScript_HasPokenav::
 RustboroCity_DevonCorp_2F_EventScript_PokemonDreamsScientist::
 	lock
 	faceplayer
-	call_if_eq VAR_FOSSIL_RESURRECTION_STATE, 1, RustboroCity_DevonCorp_2F_EventScript_SetFossilReady
+	goto_if_set FLAG_RECEIVED_PORYGON, RustboroCity_DevonCorp_2F_EventScript_DreamWorldReturn
 	msgbox RustboroCity_DevonCorp_2F_Text_DeviceToVisualizePokemonDreams, MSGBOX_DEFAULT
+	goto_if_set FLAG_RECEIVED_POKENAV, RustboroCity_DevonCorp_2F_EventScript_DreamWorldPorygon
+	release
+	end
+
+RustboroCity_DevonCorp_2F_EventScript_DreamWorldReturn::
+	msgbox RustboroCity_DevonCorp_2F_Text_DreamWorldReturn, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_DevonCorp_2F_EventScript_DreamWorldPorygon::
+	msgbox RustboroCity_DevonCorp_2F_Text_OfferPorygon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, RustboroCity_DevonCorp_2F_DeclinePorygon
+	goto RustboroCity_DevonCorp_2F_EventScript_ReceivePorygon
+	release
+	end
+
+RustboroCity_DevonCorp_2F_DeclinePorygon::
+	msgbox RustboroCity_DevonCorp_2F_Text_DeclinePorygon, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_DevonCorp_2F_EventScript_ReceivePorygon::
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_PORYGON
+	givemon SPECIES_PORYGON, 10, ITEM_SWEET_HEART, ITEM_DREAM_BALL, abilityNum=2, move1=MOVE_TACKLE, move2=MOVE_CONVERSION, move3=MOVE_SHARPEN, move4=MOVE_PSYBEAM
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, RustboroCity_DevonCorp_2F_EventScript_ReceivePorygonParty
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, RustboroCity_DevonCorp_2F_EventScript_ReceivePorygonPC
+	goto Common_EventScript_NoMoreRoomForPokemon
+	end
+
+RustboroCity_DevonCorp_2F_EventScript_ReceivePorygonParty::
+	call RustboroCity_DevonCorp_2F_EventScript_ReceivedPorygonFanfare
+	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, RustboroCity_DevonCorp_2F_EventScript_FinishReceivingPorygon
+	call Common_EventScript_GetGiftMonPartySlot
+	call Common_EventScript_NameReceivedPartyMon
+	goto RustboroCity_DevonCorp_2F_EventScript_FinishReceivingPorygon
+	end
+
+RustboroCity_DevonCorp_2F_EventScript_ReceivePorygonPC::
+	call RustboroCity_DevonCorp_2F_EventScript_ReceivedPorygonFanfare
+	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, RustboroCity_DevonCorp_2F_EventScript_TransferPorygonToPC
+	call Common_EventScript_NameReceivedBoxMon
+	goto RustboroCity_DevonCorp_2F_EventScript_TransferPorygonToPC
+	end
+
+RustboroCity_DevonCorp_2F_EventScript_TransferPorygonToPC::
+	call Common_EventScript_TransferredToPC
+	goto RustboroCity_DevonCorp_2F_EventScript_FinishReceivingPorygon
+	end
+
+RustboroCity_DevonCorp_2F_EventScript_ReceivedPorygonFanfare::
+	bufferspeciesname STR_VAR_2, SPECIES_PORYGON
+	playfanfare MUS_OBTAIN_ITEM
+	message RustboroCity_DevonCorp_2F_Text_ReceivedMonFromResearcher
+	waitmessage
+	waitfanfare
+	bufferspeciesname STR_VAR_1, SPECIES_PORYGON
+	return
+
+RustboroCity_DevonCorp_2F_EventScript_FinishReceivingPorygon::
+	setflag FLAG_RECEIVED_PORYGON
+	removeobject LOCAL_ID_PORYGON
+	release
+	end
+
+RustboroCity_DevonCorp_2F_EventScript_TalkToPorygon::
+	lock
+	faceplayer
+	msgbox RustboroCity_DevonCorp_2F_Text_Porygon, MSGBOX_DEFAULT
 	release
 	end
 
@@ -306,10 +376,38 @@ RustboroCity_DevonCorp_2F_Text_WowThatsAPokenav:
 	.string "trying the POKéNAV out.$"
 
 RustboroCity_DevonCorp_2F_Text_DeviceToVisualizePokemonDreams:
-	.string "I'm trying to develop a device that\n"
-	.string "visually reproduces the dreams of\l"
-	.string "POKéMON…\p"
-	.string "But it's not going well.$"
+	.string "I was working on a device that\n"
+	.string "visually reproduced the dreams of\l"
+	.string "POKéMON with someone in UNOVA…\p"
+	.string "But it's been shut down.\p"
+	.string "I still have one of the research\n"
+	.string "PORYGON here, but it hasn't been very\l"
+	.string "happy since it lost it's position.$"
+
+RustboroCity_DevonCorp_2F_Text_OfferPorygon:
+	.string "Oh, did you receive that POKéNAV\n"
+	.string "from the PRESIDENT? If he trusts\l"
+	.string "you, can I ask you another favor?\p"
+	.string "Can you take this PORYGON with you?\p"
+	.string "It would be happier doing something\n"
+	.string "like travelling with a trainer.\p"
+	.string "What do you say?$"
+
+RustboroCity_DevonCorp_2F_Text_DeclinePorygon:
+	.string "I suppose I can see if any other\n"
+	.string "research projects around here need\l"
+	.string "a PORYGON again, but do come back\l"
+	.string "if you change your mind.$"
+
+RustboroCity_DevonCorp_2F_Text_Porygon:
+	.string "PORYGON: Pory…$"
+
+RustboroCity_DevonCorp_2F_Text_DreamWorldReturn:
+	.string "Oh! It's you! How is PORYGON doing?\n"
+	.string "You know, when I think about it,\l"
+	.string "I sometimes wonder if people would\p"
+	.string "still be interested if we got the\n"
+	.string "DREAM WORLD up and running again…$"
 
 RustboroCity_DevonCorp_2F_Text_DevelopDeviceToResurrectFossils:
 	.string "I've been trying to develop a device\n"
