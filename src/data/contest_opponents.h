@@ -30,6 +30,7 @@ enum {
 	CONTEST_OPPONENT_CHAZ_SUPER,
 	// Hyper Rank
 	CONTEST_OPPONENT_ALPHA_RAYQUAZA_COOL,
+	CONTEST_OPPONENT_DAISY,
 	CONTEST_OPPONENT_COURTNEY,
 	CONTEST_OPPONENT_CHAZ_HYPER,
 	// Master Rank
@@ -891,6 +892,36 @@ const struct ContestPokemon gContestOpponents[] =
         .smart = 0,
         .tough = 0,
         .sheen = 180, // Buffed from 0
+        .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    },
+    [CONTEST_OPPONENT_DAISY] = {
+        .filter = CONTEST_FILTER_NONE,
+        .species = SPECIES_CLEFAIRY,
+        .nickname = _("RYCLEF"),
+        .trainerName = _("DAISY"),
+        .fullTrainerName = _("DAISY"),
+        .trainerGfxId = OBJ_EVENT_GFX_DAISY,
+        .aiFlags = CONTEST_AI_SET_9,
+        .whichRank = CONTEST_RANK_HYPER,
+        .aiPool_Cool = FALSE,
+        .aiPool_Beauty = TRUE,
+        .aiPool_Cute = TRUE,
+        .aiPool_Smart = FALSE,
+        .aiPool_Tough = FALSE,
+        .moves =
+        {
+            MOVE_FOLLOW_ME,
+            MOVE_MOONLIGHT,
+            MOVE_DAZZLING_GLEAM,
+            MOVE_LUCKY_CHANT
+        },
+        .cool = 60,
+        .beauty = 80,
+        .cute = 90,
+        .smart = 25,
+        .tough = 40,
+        .sheen = 200,
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
     },
