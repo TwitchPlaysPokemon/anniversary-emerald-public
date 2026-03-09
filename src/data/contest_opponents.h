@@ -25,6 +25,7 @@ enum {
 	CONTEST_OPPONENT_FLORA_GARCHOMP,
 	CONTEST_OPPONENT_INVPLATINUM_ROSERADE,
 	CONTEST_OPPONENT_MULTIWORLD_JIGGLYPUFF,
+	CONTEST_OPPONENT_JIMMY,
 	CONTEST_OPPONENT_TEALA,
 	CONTEST_OPPONENT_CHAZ_SUPER,
 	// Hyper Rank
@@ -767,6 +768,35 @@ const struct ContestPokemon gContestOpponents[] =
         .smart = 0,
         .tough = 0,
         .sheen = 60, // Buffed from 0
+        .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    },
+    [CONTEST_OPPONENT_JIMMY] = {
+        .filter = CONTEST_FILTER_NONE,
+        .species = SPECIES_PAWNIARD,
+        .nickname = _("POOCHY"),
+        .trainerName = _("JIMMY"),
+        .trainerGfxId = OBJ_EVENT_GFX_BOY_1,
+        .aiFlags = CONTEST_AI_SET_1,
+        .whichRank = CONTEST_RANK_SUPER,
+        .aiPool_Cool = TRUE,
+        .aiPool_Beauty = FALSE,
+        .aiPool_Cute = FALSE,
+        .aiPool_Smart = FALSE,
+        .aiPool_Tough = TRUE,
+        .moves =
+        {
+            MOVE_ROAR,
+            MOVE_BITE,
+            MOVE_TAKE_DOWN,
+            MOVE_HOWL
+        },
+        .cool = 20,
+        .beauty = 8,
+        .cute = 20,
+        .smart = 6,
+        .tough = 8,
+        .sheen = 70,
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
     },
