@@ -581,6 +581,9 @@ $(OBJEVENTGFXDIR)/people/hosts/hilda.4bpp: %.4bpp: %.png
 
 $(OBJEVENTGFXDIR)/people/contestants/lisia.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
+	
+$(OBJEVENTGFXDIR)/people/contestants/jasmine.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
 
 
 $(OBJEVENTGFXDIR)/pokemon_old/azumarill.4bpp: %.4bpp: %.png
