@@ -264,8 +264,8 @@ Route110_TrickHouseEnd_Text_AllNightToMakeMaze:
 	.string "one, two, three, four, five places!$"
 
 Route110_TrickHouseEnd_Text_AllNightToPreparePanels:
-	.string "It took me all night to prepare\n"
-	.string "the wall panels…\p"
+	.string "It took me all night to get that RESET\n"
+	.string "lever working…\p"
 	.string "You're almost my equal in greatness by\n"
 	.string "one, two, three, four places!$"
 
