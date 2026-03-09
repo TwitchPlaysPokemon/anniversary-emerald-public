@@ -247,7 +247,7 @@
 #define OBJ_EVENT_GFX_OW_MON                     240
 #define OBJ_EVENT_GFX_LIGHT_SPRITE               241
 #define OBJ_EVENT_GFX_APRICORN_TREE              242
-// Extra
+// Hosts
 #define OBJ_EVENT_GFX_MAY_FLORA_SKY              243
 #define OBJ_EVENT_GFX_CREWMATE                   244
 #define OBJ_EVENT_GFX_ROCKET                     245
@@ -306,11 +306,13 @@
 #define OBJ_EVENT_GFX_PAUL                       298
 #define OBJ_EVENT_GFX_LYRA                       299
 #define OBJ_EVENT_GFX_HILDA                      300
+// Extra NPCs
+#define OBJ_EVENT_GFX_LISIA                      301
 
 // NOTE: The maximum amount of object events has been expanded from 255 to 65535.
 // Since dynamic graphics ids still require at least 16 free values, the actual limit
 // is 65519, but even considering follower Pokémon, this should be more than enough :)
-#define NUM_OBJ_EVENT_GFX                        301
+#define NUM_OBJ_EVENT_GFX                        302
 
 
 // These are dynamic object gfx ids.
@@ -495,6 +497,8 @@
 #define OBJ_EVENT_PAL_TAG_PAUL                    0x1158
 #define OBJ_EVENT_PAL_TAG_LYRA                    0x1159
 #define OBJ_EVENT_PAL_TAG_HILDA                   0x1160
+// Extra NPCs
+#define OBJ_EVENT_PAL_TAG_LISIA                   0x1180
 
 #if OW_FOLLOWERS_POKEBALLS
 // Vanilla

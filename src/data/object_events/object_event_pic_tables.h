@@ -1586,3 +1586,9 @@ static const struct SpriteFrameImage sPicTable_Lyra[] = {
 static const struct SpriteFrameImage sPicTable_Hilda[] = {
     overworld_ascending_frames(gObjectEventPic_Hilda, 2, 4),
 };
+
+// Extra NPCs
+
+static const struct SpriteFrameImage sPicTable_Lisia[] = {
+    overworld_ascending_frames(gObjectEventPic_Lisia, 2, 4),
+};

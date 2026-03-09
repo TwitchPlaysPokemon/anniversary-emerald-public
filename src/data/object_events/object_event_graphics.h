@@ -471,6 +471,9 @@ const u32 gObjectEventPic_Lyra[] = INCBIN_U32("graphics/object_events/pics/peopl
 const u16 gObjectEventPal_Lyra[] = INCBIN_U16("graphics/object_events/palettes/lyra.gbapal");
 const u32 gObjectEventPic_Hilda[] = INCBIN_U32("graphics/object_events/pics/people/hosts/hilda.4bpp");
 const u16 gObjectEventPal_Hilda[] = INCBIN_U16("graphics/object_events/palettes/hilda.gbapal");
+// Extra NPCs
+const u32 gObjectEventPic_Lisia[] = INCBIN_U32("graphics/object_events/pics/people/contestants/lisia.4bpp");
+const u16 gObjectEventPal_Lisia[] = INCBIN_U16("graphics/object_events/palettes/lisia.gbapal");
 
 const u32 gObjectEventPic_DeoxysOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/deoxys.4bpp");
 const u32 gObjectEventPic_MewOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/mew.4bpp");
