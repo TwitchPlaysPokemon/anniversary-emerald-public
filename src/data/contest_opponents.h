@@ -42,7 +42,8 @@ enum {
     CONTEST_OPPONENT_LISIA_CUTE,
     CONTEST_OPPONENT_LISIA_SMART,
     CONTEST_OPPONENT_LISIA_TOUGH,
-    CONTEST_OPPONENT_WALLACE
+    CONTEST_OPPONENT_WALLACE,
+    CONTEST_OPPONENT_JUAN
 };
 
 // All contest opponents have a common set of AI flags (which contains all of the actually
@@ -1243,11 +1244,41 @@ const struct ContestPokemon gContestOpponents[] =
             MOVE_BLIZZARD,
             MOVE_ROUND
         },
-        .cool = 0,
+        .cool = 80,
         .beauty = 160,
-        .cute = 0,
-        .smart = 0,
-        .tough = 0,
+        .cute = 80,
+        .smart = 20,
+        .tough = 20,
+        .sheen = 255,
+        .personality = 0,
+        .otId = CONTEST_AI_TRAINER_ID,
+    },
+	[CONTEST_OPPONENT_JUAN] = {
+        .filter = CONTEST_FILTER_NONE,
+        .species = SPECIES_MILOTIC,
+        .nickname = _("VENUS"),
+        .trainerName = _("JUAN"),
+        .fullTrainerName = _("JUAN"),
+        .trainerGfxId = OBJ_EVENT_GFX_JUAN,
+        .aiFlags = CONTEST_AI_SET_9,
+        .whichRank = CONTEST_RANK_MASTER,
+        .aiPool_Cool = TRUE,
+        .aiPool_Beauty = TRUE,
+        .aiPool_Cute = TRUE,
+        .aiPool_Smart = TRUE,
+        .aiPool_Tough = TRUE,
+        .moves =
+        {
+            MOVE_TWISTER,
+            MOVE_HYDRO_PUMP,
+            MOVE_IRON_TAIL,
+            MOVE_RECOVER
+        },
+        .cool = 108,
+        .beauty = 124,
+        .cute = 94,
+        .smart = 108,
+        .tough = 94,
         .sheen = 255,
         .personality = 0,
         .otId = CONTEST_AI_TRAINER_ID,
