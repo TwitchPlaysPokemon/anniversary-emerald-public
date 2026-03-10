@@ -484,6 +484,7 @@ const u32 gObjectEventPic_Naomi[] = INCBIN_U32("graphics/object_events/pics/peop
 const u16 gObjectEventPal_Naomi[] = INCBIN_U16("graphics/object_events/palettes/naomi.gbapal");
 const u32 gObjectEventPic_Johanna[] = INCBIN_U32("graphics/object_events/pics/people/contestants/johanna.4bpp");
 const u16 gObjectEventPal_Johanna[] = INCBIN_U16("graphics/object_events/palettes/johanna.gbapal");
+const u32 gObjectEventPic_Casey[] = INCBIN_U32("graphics/object_events/pics/people/contestants/casey.4bpp");
 
 const u32 gObjectEventPic_DeoxysOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/deoxys.4bpp");
 const u32 gObjectEventPic_MewOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/mew.4bpp");
