@@ -1,11 +1,16 @@
 Route110_TrickHousePuzzle1_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, Route110_TrickHousePuzzle1_OnLoad
+	map_script MAP_SCRIPT_ON_RESUME, Route110_TrickHousePuzzle1_OnResume
 	.byte 0
 
 Route110_TrickHousePuzzle1_OnLoad:
 	setvar VAR_TEMP_F, 0
 	setflag FLAG_SYS_FAST_BONK
 	goto_if_eq VAR_TRICK_HOUSE_PUZZLE_1_STATE, 2, Route110_TrickHousePuzzle1_EventScript_OpenDoor
+	end
+
+Route110_TrickHousePuzzle1_OnResume:
+	call_if_ge VAR_TRICK_HOUSE_PUZZLE_1_STATE, 1, Route110_TrickHousePuzzle1_EventScript_ParkRacc
 	end
 
 Route110_TrickHousePuzzle1_EventScript_OpenDoor::
@@ -34,13 +39,17 @@ Route110_TrickHousePuzzle1_EventScript_TalkToRacc::
 	releaseall
 	return
 
+Route110_TrickHousePuzzle1_EventScript_ParkRacc::
+	setobjectmovementtype 4, MOVEMENT_TYPE_WANDER_AROUND
+	return
+
 Route110_TrickHousePuzzle1_EventScript_RaccGivesScroll:
 	playfanfare MUS_OBTAIN_ITEM
 	message Route110_TrickHousePuzzle1_Text_ZiggyFound
 	waitfanfare
 	msgbox Route110_TrickHousePuzzle1_Text_ZiggyHandOverScroll
 	setvar VAR_TRICK_HOUSE_PUZZLE_1_STATE, 1
-	setobjectmovementtype 4, MOVEMENT_TYPE_WANDER_AROUND
+	call Route110_TrickHousePuzzle1_EventScript_ParkRacc
 	goto Route110_TrickHousePuzzle_EventScript_FoundScroll
 	end
 
