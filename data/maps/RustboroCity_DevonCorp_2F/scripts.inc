@@ -113,14 +113,18 @@ RustboroCity_DevonCorp_2F_EventScript_ReceivedPorygonFanfare::
 
 RustboroCity_DevonCorp_2F_EventScript_FinishReceivingPorygon::
 	setflag FLAG_RECEIVED_PORYGON
+	fadescreenswapbuffers(FADE_TO_BLACK)
 	removeobject LOCAL_ID_PORYGON
+	fadescreenswapbuffers(FADE_FROM_BLACK)
 	release
 	end
 
 RustboroCity_DevonCorp_2F_EventScript_TalkToPorygon::
 	lock
-	faceplayer
+	faceplayer	
+	playmoncry SPECIES_PORYGON, CRY_MODE_WEAK
 	msgbox RustboroCity_DevonCorp_2F_Text_Porygon, MSGBOX_DEFAULT
+	waitmoncry
 	release
 	end
 
