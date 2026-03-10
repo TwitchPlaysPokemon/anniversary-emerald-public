@@ -1604,3 +1604,7 @@ static const struct SpriteFrameImage sPicTable_Daisy[] = {
 static const struct SpriteFrameImage sPicTable_Fantina[] = {
     overworld_ascending_frames(gObjectEventPic_Fantina, 2, 4),
 };
+
+static const struct SpriteFrameImage sPicTable_Naomi[] = {
+    overworld_ascending_frames(gObjectEventPic_Naomi, 2, 4),
+};

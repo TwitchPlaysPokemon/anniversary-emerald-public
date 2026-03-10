@@ -590,6 +590,9 @@ $(OBJEVENTGFXDIR)/people/contestants/daisy.4bpp: %.4bpp: %.png
 	
 $(OBJEVENTGFXDIR)/people/contestants/fantina.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
+	
+$(OBJEVENTGFXDIR)/people/contestants/naomi.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
 
 
 $(OBJEVENTGFXDIR)/pokemon_old/azumarill.4bpp: %.4bpp: %.png
