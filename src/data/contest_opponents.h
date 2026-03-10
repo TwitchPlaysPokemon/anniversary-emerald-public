@@ -731,7 +731,7 @@ const struct ContestPokemon gContestOpponents[] =
         .otId = CONTEST_AI_TRAINER_ID,
     },
     [CONTEST_OPPONENT_FILLER_AGATHA] = {
-        .filter = CONTEST_FILTER_ONLY_POSTGAME,
+        .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_BULBASAUR,
         .nickname = _("BULBY"),
         .trainerName = _("AGATHA"),
@@ -1002,7 +1002,7 @@ const struct ContestPokemon gContestOpponents[] =
         .otId = CONTEST_AI_TRAINER_ID,
     },
     [CONTEST_OPPONENT_FILLER_ZEEK] = {
-        .filter = CONTEST_FILTER_ONLY_POSTGAME,
+        .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_DROWZEE,
         .nickname = _("DROWZIN"),
         .trainerName = _("ZEEK"),
@@ -1515,7 +1515,7 @@ const struct ContestPokemon gContestOpponents[] =
         .otId = CONTEST_AI_TRAINER_ID,
     },
     [CONTEST_OPPONENT_FILLER_BRYCE] = {
-        .filter = CONTEST_FILTER_ONLY_POSTGAME,
+        .filter = CONTEST_FILTER_NONE,
         .species = SPECIES_PINECO,
         .nickname = _("PINOC"),
         .trainerName = _("BRYCE"),
