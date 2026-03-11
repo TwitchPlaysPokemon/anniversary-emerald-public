@@ -1002,8 +1002,8 @@ ContestHall_EventScript_VObjectAudienceLookAround::
 
 ContestHall_EventScript_GiveWinnerPrize::
 	goto_if_eq VAR_CONTEST_TYPE, CONTEST_TYPE_LINK, ContestHall_EventScript_EndLinkContest
-	call ContestHall_EventScript_CheckShouldSkipPrize
-	goto_if_set FLAG_TEMP_2, ContestHall_EventScript_SkipPrize
+	@call ContestHall_EventScript_CheckShouldSkipPrize
+	@goto_if_set FLAG_TEMP_2, ContestHall_EventScript_SkipPrize
 	lockall
 	msgbox ContestHall_Text_AcceptYourPrize, MSGBOX_DEFAULT
 	releaseall
@@ -1119,7 +1119,50 @@ ContestHall_EventScript_GiveContestPrizes::
 	call_if_eq VAR_CONTEST_TYPE, CONTEST_TYPE_NPC_SUPER, ContestHall_EventScript_SetSketchFlag
 	specialvar VAR_RESULT, HasMonWonThisContestBefore
 	goto_if_eq VAR_RESULT, FALSE, ContestHall_EventScript_ReceiveContestRibbon
-	goto_if_eq VAR_CONTEST_RANK, CONTEST_RANK_MASTER, ContestHall_EventScript_GiveLuxuryBall
+	goto_if_eq VAR_CONTEST_RANK, CONTEST_RANK_NORMAL, ContestHall_EventScript_GiveNormalRankPrize
+	goto_if_eq VAR_CONTEST_RANK, CONTEST_RANK_SUPER, ContestHall_EventScript_GiveSuperRankPrize
+	goto_if_eq VAR_CONTEST_RANK, CONTEST_RANK_HYPER, ContestHall_EventScript_GiveHyperRankPrize
+	goto_if_eq VAR_CONTEST_RANK, CONTEST_RANK_MASTER, ContestHall_EventScript_GiveMasterRankPrize
+	lockall
+	msgbox ContestHall_Text_CongratsPleaseCompeteAgain, MSGBOX_DEFAULT
+	releaseall
+	return
+
+ContestHall_EventScript_GiveNormalRankPrize::
+	setvar VAR_0x8007, 0
+	specialvar VAR_0x8007, NormalRankGetPrize
+	giveitem VAR_0x8007
+	call_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
+	lockall
+	msgbox ContestHall_Text_CongratsPleaseCompeteAgain, MSGBOX_DEFAULT
+	releaseall
+	return
+
+ContestHall_EventScript_GiveSuperRankPrize::
+	setvar VAR_0x8007, 0
+	specialvar VAR_0x8007, SuperRankGetPrize
+	giveitem VAR_0x8007
+	call_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
+	lockall
+	msgbox ContestHall_Text_CongratsPleaseCompeteAgain, MSGBOX_DEFAULT
+	releaseall
+	return
+
+ContestHall_EventScript_GiveHyperRankPrize::
+	setvar VAR_0x8007, 0
+	specialvar VAR_0x8007, HyperRankGetPrize
+	giveitem VAR_0x8007
+	call_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
+	lockall
+	msgbox ContestHall_Text_CongratsPleaseCompeteAgain, MSGBOX_DEFAULT
+	releaseall
+	return
+
+ContestHall_EventScript_GiveMasterRankPrize::
+	setvar VAR_0x8007, 0
+	specialvar VAR_0x8007, MasterRankGetPrize
+	giveitem VAR_0x8007
+	call_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
 	lockall
 	msgbox ContestHall_Text_CongratsPleaseCompeteAgain, MSGBOX_DEFAULT
 	releaseall

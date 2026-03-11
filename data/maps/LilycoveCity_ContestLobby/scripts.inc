@@ -473,7 +473,7 @@ LilycoveCity_ContestLobby_Movement_ReceptionistFacePlayer:
 	step_end
 
 LilycoveCity_ContestLobby_EventScript_BlackBelt::
-	msgbox LilycoveCity_ContestLobby_Text_MasterRankHereICome, MSGBOX_NPC
+	msgbox LilycoveCity_ContestLobby_Text_OnlyEarnOneRibbon, MSGBOX_NPC
 	end
 
 LilycoveCity_ContestLobby_EventScript_Girl::
@@ -1064,6 +1064,13 @@ LilycoveCity_ContestLobby_Text_FineThatsTheWayItIs:
 	.string "I'll just have to try harder next time.\n"
 	.string "Well, be seeing you.$"
 
+LilycoveCity_ContestLobby_Text_OnlyEarnOneRibbon:
+	.string "A POKéMON can only earn one RIBBON for\n"
+	.string "each rank and category.\p"
+	.string "Thankfully, there's a whole selection\n"
+	.string "of extra prizes for those who win the\l"
+	.string "same CONTEST more than once!$"
+	
 LilycoveCity_ContestLobby_Text_MasterRankHereICome:
 	.string "Hoo, boy… Master Rank CONTESTS,\n"
 	.string "here I come.\p"
