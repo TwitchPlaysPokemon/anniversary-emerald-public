@@ -15313,6 +15313,23 @@ const struct Item gItemsInfo[] =
         .iconPic = gItemIcon_GoldDust,
         .iconPalette = gItemIconPalette_GoldDust,
     },
+	
+    [ITEM_RANCID_POKEBLOCK] =
+    {
+        .name = ITEM_NAME("Rancid {POKEBLOCK}"),
+        .price = 100,
+        .description = COMPOUND_STRING(
+            "A foul {POKEBLOCK}\n"
+            "that nullifies a\n"
+            "Pokémon's sheen."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_STAT_BOOST_MOCHI,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_RancidPokeblock,
+        .flingPower = 30,
+        .iconPic = gItemIcon_RancidPokeblock,
+        .iconPalette = gItemIconPalette_RancidPokeblock,
+    },
 
     [ITEM_FLOWER_MAIL] =
     {
