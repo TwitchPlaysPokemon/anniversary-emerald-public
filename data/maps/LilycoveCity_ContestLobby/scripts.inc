@@ -999,6 +999,25 @@ LilycoveCity_ContestLobby_EventScript_NotEnoughSpace::
 	msgbox gText_TooBadBagIsFull, MSGBOX_DEFAULT
 	release
 	end
+	
+LilycoveCity_ContestLobby_EventScript_Lisia::
+	lock
+	faceplayer
+	goto_if_unset FLAG_RECEIVED_EON_TICKET, LilycoveCity_ContestLobby_EventScript_LisiaGiveEonTicket
+	msgbox LilycoveCity_ContestLobby_Text_KeepBeingDazzling, MSGBOX_DEFAULT
+	release
+	end
+	
+LilycoveCity_ContestLobby_EventScript_LisiaGiveEonTicket::
+	msgbox LilycoveCity_ContestLobby_Text_YouWereIncredible, MSGBOX_DEFAULT
+	checkitemspace ITEM_EON_TICKET
+	goto_if_eq VAR_RESULT, FALSE, LilycoveCity_ContestLobby_EventScript_NotEnoughSpace
+	giveitem ITEM_EON_TICKET
+	setflag FLAG_RECEIVED_EON_TICKET
+	setflag FLAG_HIDE_CONTEST_HALL_LISIA
+	msgbox LilycoveCity_ContestLobby_Text_KeepBeingDazzling, MSGBOX_DEFAULT
+	release
+	end
 
 LilycoveCity_ContestLobby_Text_LadyGaveMePokeblockCase:
 	.string "Yippee!\p"
@@ -1124,3 +1143,15 @@ LilycoveCity_ContestLobby_Text_DontBlameMe:
 	
 LilycoveCity_ContestLobby_Text_GoodCall:
 	.string "Yeah, good call.$"
+	
+LilycoveCity_ContestLobby_Text_YouWereIncredible:
+	.string "{PLAYER}! You were incredible!\p"
+	.string "Your performance in that CONTEST…\n"
+	.string "I couldn't tear my eyes away!\p"
+	.string "As a veteran IDOL CONTEST STAR,\n"
+	.string "I want to encourage spectacular\l"
+	.string "talent such as yours!\p"
+	.string "Here! I want you to have this!$"
+
+LilycoveCity_ContestLobby_Text_KeepBeingDazzling:
+	.string "Keep being dazzling!$"

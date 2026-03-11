@@ -1117,6 +1117,7 @@ ContestHall_EventScript_GivePrizeIfWinner::
 
 ContestHall_EventScript_GiveContestPrizes::
 	call_if_eq VAR_CONTEST_TYPE, CONTEST_TYPE_NPC_SUPER, ContestHall_EventScript_SetSketchFlag
+	call_if_unset FLAG_RECEIVED_EON_TICKET, ContestHall_EventScript_TrySetLisiaVisible
 	specialvar VAR_RESULT, HasMonWonThisContestBefore
 	goto_if_eq VAR_RESULT, FALSE, ContestHall_EventScript_ReceiveContestRibbon
 	goto_if_eq VAR_CONTEST_RANK, CONTEST_RANK_NORMAL, ContestHall_EventScript_GiveNormalRankPrize
@@ -1197,7 +1198,15 @@ ContestHall_EventScript_ReceiveContestRibbon::
 	msgbox ContestHall_Text_PutRibbonOnMon, MSGBOX_DEFAULT
 	releaseall
 	return
+	
+ContestHall_EventScript_TrySetLisiaVisible::
+	goto_if_eq VAR_CONTEST_RANK, CONTEST_RANK_NORMAL, ContestHall_EventScript_SetLisiaVisible
+	return
 
+ContestHall_EventScript_SetLisiaVisible::
+	clearflag FLAG_HIDE_CONTEST_HALL_LISIA
+	return
+	
 ContestHall_Movement_MCWalkDown:
 	walk_down
 	step_end
