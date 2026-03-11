@@ -979,6 +979,26 @@ LilycoveCity_ContestLobby_EventScript_LittleGirlHaveCase::
 	msgbox LilycoveCity_ContestLobby_Text_MakePokeblocksDifferentBerries, MSGBOX_DEFAULT
 	release
 	end
+	
+LilycoveCity_ContestLobby_EventScript_RancidPokeblockSeller::
+	msgbox LilycoveCity_ContestLobby_Text_ThereWasThisGirl, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, LilycoveCity_ContestLobby_EventScript_GetRancidPokeblock
+	msgbox LilycoveCity_ContestLobby_Text_GoodCall, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_ContestLobby_EventScript_GetRancidPokeblock::
+	checkitemspace ITEM_RANCID_POKEBLOCK
+	goto_if_eq VAR_RESULT, FALSE, LilycoveCity_ContestLobby_EventScript_NotEnoughSpace
+	msgbox LilycoveCity_ContestLobby_Text_DontBlameMe, MSGBOX_DEFAULT
+	giveitem ITEM_RANCID_POKEBLOCK
+	release
+	end
+
+LilycoveCity_ContestLobby_EventScript_NotEnoughSpace::
+	msgbox gText_TooBadBagIsFull, MSGBOX_DEFAULT
+	release
+	end
 
 LilycoveCity_ContestLobby_Text_LadyGaveMePokeblockCase:
 	.string "Yippee!\p"
@@ -1082,3 +1102,18 @@ LilycoveCity_ContestLobby_Text_MadePokeblocksWithFamily:
 	.string "I bet you can make smoother, better\n"
 	.string "{POKEBLOCK}S if you have more people.$"
 
+LilycoveCity_ContestLobby_Text_ThereWasThisGirl:
+	.string "There was a girl wearing a bandana here\n"
+	.string "earlier… She was trying to blend some\l"
+	.string "{POKEBLOCK}S, but the result turned out\l"
+	.string "absolutely horrible.\p"
+	.string "She didn't want to keep them, so I took\n"
+	.string "them off her hands.\p"
+	.string "Want to try one?$"
+	
+LilycoveCity_ContestLobby_Text_DontBlameMe:
+	.string "Well, alright… But don't blame me if\n"
+	.string "your POKéMON gets a tummyache!$"
+	
+LilycoveCity_ContestLobby_Text_GoodCall:
+	.string "Yeah, good call.$"
