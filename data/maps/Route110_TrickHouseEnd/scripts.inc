@@ -278,8 +278,8 @@ Route110_TrickHouseEnd_Text_AllNightToShoveBoulders:
 Route110_TrickHouseEnd_Text_AllNightToMakeMechadolls:
 	.string "It took me all night to make MECHADOLLS\n"
 	.string "and another to think up the quiz…\p"
-	.string "Let alone all the candy those trainers\n"
-	.string "wanted…\p"
+	.string "and another to get all the candy those\n"
+	.string "trainers wanted…\p"
 	.string "You're almost my equal in greatness by\n"
 	.string "one, two places!$"
 
