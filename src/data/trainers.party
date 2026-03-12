@@ -16677,21 +16677,73 @@ Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KIRA_AND_DAN_1 ===
-Name: KIRA & DAN
-Class: Young Couple
-Pic: Young Couple
-Gender: Male
+Name: F48
+Class: PkMn Trainer 1
+Pic: TriHard F4
+Gender: Female
 Music: Girl
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move
 
-Volbeat
-Level: 25
+Piiiv (Flygon) (M) @ Amulet Coin
+Level: 38
+Ability: Levitate
+Ball: Great Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Bite
+- Faint Attack
+- Sand Tomb
+- Dragon Breath
 
-Illumise
-Level: 25
+Wu””2 (Wailord) (M) @ Exp Share
+Level: 38
+Ability: Water Veil
+Ball: Ultra Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Water Spout
+- Rest
+- Rollout
+- Surf
+
+Eeedjjllfn (Sableye) (F) @ Exp Share
+Level: 37
+Ability: Keen Eye
+Ball: Ultra Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Shadow Ball
+- Knock Off
+- Fury Swipes
+- Night Shade
+
+Zzzzzz mmg (Blaziken) (M) @ Big Malasada
+Level: 39
+Ability: Blaze
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Slash
+- Rock Tomb
+- Blaze Kick
+- Double Kick
+
+b  syro .g (Manectric) (F) @ Poke Ball
+Level: 38
+Ability: Static
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thunderbolt
+- Bite
+- Howl
+- Thunder
+
+Dddd (Duskull) (M)
+Level: 27
+Ability: Levitate
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Shadow Ball
+- Astonish
+- Confuse Ray
+- Pursuit
 
 === TRAINER_KIRA_AND_DAN_2 ===
 Name: KIRA & DAN
