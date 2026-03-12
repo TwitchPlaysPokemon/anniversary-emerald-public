@@ -18000,21 +18000,73 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LILA_AND_ROY_1 ===
-Name: LILA & ROY
-Class: Sis And Bro
-Pic: Sis And Bro
-Gender: Male
+Name: 112
+Class: PkMn Trainer 1
+Pic: Harmony
+Gender: Female
 Music: Swimmer
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move
 
-Chinchou
-Level: 34
+Seto (Furfrou La Reine) (M) @ Rocky Helmet
+Level: 46
+Ability: Fur Coat
+Ball: Ultra Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thunder Wave
+- Crunch
+- Hyper Voice
+- Rock Smash
 
-Carvanha
-Level: 33
+Atemu (Furfrou Pharaoh) (F) @ Rocky Helmet
+Level: 47
+Ability: Fur Coat
+Ball: Dusk Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Crunch
+- Ice Fang
+- Charm
+- Rock Smash
+
+FurFûHôôji (Furfrou Dandy) (M) @ Rocky Helmet
+Level: 46
+Ability: Fur Coat
+Ball: Timer Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Charm
+- Thunder Wave
+- Crunch
+- Rock Smash
+
+Lillie (Furfrou Debutante) (F) @ Rocky Helmet
+Level: 48
+Ability: Fur Coat
+Ball: Ultra Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Charm
+- Cotton Guard
+- Crunch
+- Rock Smash
+
+Grace (Furfrou Matron) (M) @ Rocky Helmet
+Level: 48
+Ability: Fur Coat
+Ball: Quick Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Ice Fang
+- Charm
+- Fire Fang
+- Rock Smash
+
+Edgeworth (Furfrou Kabuki) (M) @ Rocky Helmet
+Level: 48
+Ability: Fur Coat
+Ball: Quick Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Zen Headbutt
+- Thunder Wave
+- Dark Pulse
+- Rock Smash
 
 === TRAINER_LILA_AND_ROY_2 ===
 Name: LILA & ROY
