@@ -12587,21 +12587,48 @@ Level: 40
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_AMY_AND_LIV_1 ===
-Name: AMY & LIV
-Class: Twins
-Pic: Twins
+Name: B
+Class: PkMn Trainer 1
+Pic: Red Green
 Gender: Male
 Music: Twins
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move
 
-Plusle
-Level: 15
+B!♂ (Diglett) (M) @ Oran Berry
+Level: 21
+Ability: Sand Force
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Dig
+- Growl
+- Scratch
 
-Minun
-Level: 15
+AAAAII (Meowth) (M) @ Oran Berry
+Level: 10
+Ability: Unnerve
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Scratch
+- Growl
+
+ABAAABBBBK (Ivysaur) (M) @ Persim Berry
+Level: 22
+Ability: Chlorophyll
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Cut
+- Poison Powder
+- Leech Seed
+- Razor Leaf
+
+UaabB (Spearow) (F) @ Oran Berry
+Level: 7
+Ability: Sniper
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Peck
+- Growl
 
 === TRAINER_AMY_AND_LIV_2 ===
 Name: AMY & LIV
