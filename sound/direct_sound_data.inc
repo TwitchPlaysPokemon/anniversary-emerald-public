@@ -6809,3 +6809,7 @@ DirectSoundWaveData_shamisen::
 	.align 2
 DirectSoundWaveData_synthbrass2::
 	.incbin "sound/direct_sound_samples/synthbrass2.bin"
+
+	.align 2
+DirectSoundWaveData_chiff::
+	.incbin "sound/direct_sound_samples/chiff.bin"
