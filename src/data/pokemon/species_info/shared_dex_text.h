@@ -44,6 +44,12 @@ const u8 gUnownPokedexText[] = _(
     "the ancient writings or the various Unown.");
 
 // Gen 3 families
+const u8 gKecleonPokedexText[] = _(
+    "A Pokémon that has the ability to alter its\n"
+    "body colors to match its surroundings.\n"
+    "A Kecleon reverts to its original colors if\n"
+    "it is startled.");
+
 const u8 gDeoxysNormalPokedexText[] = _(
     "Deoxys emerged from a virus that came\n"
     "from space. It is highly intelligent and\n"

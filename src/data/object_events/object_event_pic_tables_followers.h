@@ -2394,6 +2394,9 @@ static const struct SpriteFrameImage sPicTable_Ninjask[] = {
 static const struct SpriteFrameImage sPicTable_Shedinja[] = {
     overworld_ascending_frames(gObjectEventPic_Shedinja, 4, 4),
 };
+static const struct SpriteFrameImage sPicTable_ShedinjaAmogus[] = {
+    overworld_ascending_frames(gObjectEventPic_ShedinjaAmogus, 4, 4),
+};
 #endif //P_FAMILY_NINCADA
 
 #if P_FAMILY_WHISMUR

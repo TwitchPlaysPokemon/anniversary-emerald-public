@@ -15,8 +15,14 @@ SootopolisCity_Gym_1F_OnResume:
 
 SootopolisCity_Gym_1F_OnLoad:
 	call SootopolisCity_Gym_1F_EventScript_CheckSetStairMetatiles
+	call_if_unset FLAG_BADGE08_GET, SootopolisCity_Gym_1F_ResetJuanAndWallace
 	special SetSootopolisGymCrackedIceMetatiles
 	end
+	
+SootopolisCity_Gym_1F_ResetJuanAndWallace:
+	setflag FLAG_HIDE_WALLACE_GYM
+	cleartrainerflag TRAINER_JUAN_1
+	return
 
 SootopolisCity_Gym_1F_EventScript_CheckSetStairMetatiles::
 	goto_if_lt VAR_ICE_STEP_COUNT, 8, SootopolisCity_Gym_1F_EventScript_StopCheckingStairs  @ All stairs ice
@@ -80,6 +86,7 @@ SootopolisCity_Gym_1F_Movement_FallThroughIce:
 	step_end
 
 SootopolisCity_Gym_1F_EventScript_Juan::
+	call_if_unset FLAG_BADGE08_GET, SootopolisCity_Gym_1F_EventScript_PlayerStepDown
 	trainerbattle_single TRAINER_JUAN_1, SootopolisCity_Gym_1F_Text_JuanIntro, SootopolisCity_Gym_1F_Text_JuanDefeat, SootopolisCity_Gym_1F_EventScript_JuanDefeated, NO_MUSIC
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, SootopolisCity_Gym_1F_EventScript_JuanRematch
@@ -89,7 +96,74 @@ SootopolisCity_Gym_1F_EventScript_Juan::
 	release
 	end
 
+SootopolisCity_Gym_1F_EventScript_PlayerStepDown::
+	switch VAR_FACING
+	case DIR_WEST, SootopolisCity_Gym_1F_EventScript_PlayerDownLeft
+	case DIR_EAST, SootopolisCity_Gym_1F_EventScript_PlayerDownRight
+	return
+	
+SootopolisCity_Gym_1F_EventScript_PlayerDownLeft::
+	applymovement LOCALID_PLAYER, SootopolisCity_Gym_1F_Movement_DownLeft
+	waitmovement 0
+	return
+	
+SootopolisCity_Gym_1F_EventScript_PlayerDownRight::
+	applymovement LOCALID_PLAYER, SootopolisCity_Gym_1F_Movement_DownRight
+	waitmovement 0
+	return
+	
+SootopolisCity_Gym_1F_Movement_DownLeft::
+	walk_down
+	walk_left
+	face_up
+	step_end
+	
+SootopolisCity_Gym_1F_Movement_DownRight::
+	walk_down
+	walk_right
+	face_up
+	step_end
+	
 SootopolisCity_Gym_1F_EventScript_JuanDefeated::
+	lockall
+	playse SE_M_DIVE
+	addobject LOCALID_GYMLEADER_WALLACE
+	setobjectxy LOCALID_GYMLEADER_WALLACE, 12, 2
+	applymovement LOCALID_GYMLEADER_WALLACE, Common_Movement_FaceDown
+	waitmovement 0
+	applymovement LOCALID_GYMLEADER_JUAN, Common_Movement_WalkLeft
+	waitmovement 0
+	applymovement LOCALID_GYMLEADER_JUAN, Common_Movement_FaceDown
+	waitmovement 0
+	applymovement LOCALID_GYMLEADER_WALLACE, SootopolisCity_Gym_1F_Movement_WallaceWalk
+	waitmovement 0
+	applymovement LOCALID_GYMLEADER_WALLACE, Common_Movement_FaceDown
+	waitmovement 0
+	goto SootopolisCity_Gym_1F_EventScript_Wallace
+	end
+	
+SootopolisCity_Gym_1F_EventScript_Wallace::
+	setflag FLAG_INVERSE_BATTLE
+	trainerbattle_single TRAINER_WALLACE_GYM, SootopolisCity_Gym_1F_Text_JuanIntro, SootopolisCity_Gym_1F_Text_JuanDefeat, SootopolisCity_Gym_1F_EventScript_WallaceDefeated, NO_MUSIC
+	@specialvar VAR_RESULT, ShouldTryRematchBattle
+	@goto_if_eq VAR_RESULT, TRUE, SootopolisCity_Gym_1F_EventScript_JuanRematch
+	@goto_if_unset FLAG_RECEIVED_TM_WATER_PULSE, SootopolisCity_Gym_1F_EventScript_GiveWaterPulse2
+	@goto_if_unset FLAG_BADGE06_GET, SootopolisCity_Gym_1F_EventScript_GoGetFortreeBadge
+	msgbox SootopolisCity_Gym_1F_Text_WallacePostBattle, MSGBOX_DEFAULT
+	clearflag FLAG_INVERSE_BATTLE
+	release
+	end
+	
+SootopolisCity_Gym_1F_Movement_WallaceWalk::
+	walk_down
+	walk_left
+	walk_left
+	walk_up
+	walk_left
+	walk_left
+	step_end
+
+SootopolisCity_Gym_1F_EventScript_WallaceDefeated::
 	message SootopolisCity_Gym_1F_Text_ReceivedRainBadge
 	waitmessage
 	call Common_EventScript_PlayGymBadgeFanfare
@@ -102,6 +176,8 @@ SootopolisCity_Gym_1F_EventScript_JuanDefeated::
 	setvar VAR_SOOTOPOLIS_CITY_STATE, 6
 	clearflag FLAG_HIDE_SOOTOPOLIS_CITY_MAN_1
 	setvar VAR_0x8008, 8
+	setobjectxyperm LOCALID_GYMLEADER_WALLACE, 9, 2
+	clearflag FLAG_HIDE_WALLACE_GYM
 	call Common_EventScript_SetGymTrainers
 	call SootopolisCity_Gym_1F_EventScript_GiveWaterPulse
 	closemessage
@@ -112,6 +188,7 @@ SootopolisCity_Gym_1F_EventScript_JuanDefeated::
 	closemessage
 	delay 30
 	setflag FLAG_ENABLE_JUAN_MATCH_CALL
+	clearflag FLAG_INVERSE_BATTLE
 	release
 	end
 
@@ -178,9 +255,9 @@ SootopolisCity_Gym_1F_EventScript_GymStatue::
 SootopolisCity_Gym_1F_Text_GymGuideAdvice:
 	.string "Yo! How's it going, CHAMPION-\n"
 	.string "bound {PLAYER}?\p"
-	.string "SOOTOPOLIS's GYM LEADER JUAN is\n"
-	.string "a master of WATER-type POKéMON.\p"
-	.string "And, to get to JUAN, an icy floor\n"
+	.string "SOOTOPOLIS's GYM Trainers are\n"
+	.string "masters of WATER-type POKéMON.\p"
+	.string "And, to get to the end, an icy floor\n"
 	.string "will hamper your progress…\p"
 	.string "Listen, I'm sorry, but that's all the\n"
 	.string "advice that I have for you.\p"
@@ -188,8 +265,8 @@ SootopolisCity_Gym_1F_Text_GymGuideAdvice:
 	.string "go for it yourself!$"
 
 SootopolisCity_Gym_1F_Text_GymGuidePostVictory:
-	.string "Yow! You've beaten even JUAN, who\n"
-	.string "was supposedly the best in all HOENN!\p"
+	.string "Yow! You've beaten even those who\n"
+	.string "were supposedly the best in all HOENN!\p"
 	.string "Okay! Check out your TRAINER CARD.\p"
 	.string "If you've gotten all the BADGES, you're\n"
 	.string "set for the POKéMON LEAGUE challenge!$"
@@ -234,7 +311,7 @@ SootopolisCity_Gym_1F_Text_JuanDefeat:
 
 SootopolisCity_Gym_1F_Text_ReceivedRainBadge:
 	.string "{PLAYER} received the RAIN BADGE\n"
-	.string "from JUAN.$"
+	.string "from 2 and .      .$"
 
 SootopolisCity_Gym_1F_Text_ExplainRainBadgeTakeThis:
 	.string "Having the RAIN BADGE shall assure you\n"
@@ -254,10 +331,20 @@ SootopolisCity_Gym_1F_Text_ExplainWaterPulse:
 	.string "… … … … … …$"
 
 SootopolisCity_Gym_1F_Text_RegisteredJuan:
-	.string "Registered GYM LEADER JUAN\n"
+	.string "Registered GYM LEADER 2\n"
 	.string "in the POKéNAV.$"
 
 SootopolisCity_Gym_1F_Text_JuanPostBattle:
+	.string "The TRAINERS who have gathered all\n"
+	.string "the GYM BADGES of HOENN should make\l"
+	.string "way to the ultimate destination.\p"
+	.string "The POKéMON LEAGUE.\p"
+	.string "Travel to the easternmost reaches\n"
+	.string "of HOENN, to the island EVER GRANDE.\p"
+	.string "There, you shall find the POKéMON\n"
+	.string "LEAGUE.$"
+
+SootopolisCity_Gym_1F_Text_WallacePostBattle:
 	.string "The TRAINERS who have gathered all\n"
 	.string "the GYM BADGES of HOENN should make\l"
 	.string "way to the ultimate destination.\p"
@@ -279,7 +366,7 @@ SootopolisCity_Gym_1F_Text_GymStatue:
 
 SootopolisCity_Gym_1F_Text_GymStatueCertified:
 	.string "SOOTOPOLIS CITY POKéMON GYM\p"
-	.string "JUAN'S CERTIFIED TRAINERS:\n"
+	.string "2'S CERTIFIED TRAINERS:\n"
 	.string "{PLAYER}$"
 
 SootopolisCity_Gym_1F_Text_JuanPreRematch:

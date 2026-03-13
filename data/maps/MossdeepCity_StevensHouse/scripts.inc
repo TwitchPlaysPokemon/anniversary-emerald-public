@@ -148,7 +148,9 @@ MossdeepCity_StevensHouse_EventScript_DiveItemBall::
 	end
 
 MossdeepCity_StevensHouse_Text_YouveEarnedHMDive:
-	.string "STEVEN: {PLAYER}{KUN}…\p"
+	.string "STEVEN: Ah, {PLAYER}{KUN}!\p"
+	.string "Your friend told me about what\n"
+	.string "happened earlier at the Space Center.\p"
 	.string "As you can see, there's not much here,\n"
 	.string "but this is my home.\p"
 	.string "Thank you for all that you've done.\p"

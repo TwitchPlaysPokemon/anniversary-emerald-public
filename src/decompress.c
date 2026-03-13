@@ -1129,6 +1129,9 @@ void LoadSpecialPokePic(void *dest, s32 species, u32 personality, bool8 isFrontP
     species = SanitizeSpeciesId(species);
     if (species == SPECIES_UNOWN)
         species = GetUnownSpeciesId(personality);
+	
+    if (species == SPECIES_KECLEON)
+        species = GetKecleonSpeciesId(personality);
 
     if (isFrontPic)
     {

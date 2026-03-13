@@ -3574,6 +3574,14 @@ bool32 CanAbilityAbsorbMove(u32 battlerAtk, u32 battlerDef, enum Ability ability
         if (moveType == TYPE_FIRE && (B_FLASH_FIRE_FROZEN >= GEN_5 || !(gBattleMons[battlerDef].status1 & STATUS1_FREEZE)))
             effect = MOVE_ABSORBED_BY_BOOST_FLASH_FIRE;
         break;
+    case ABILITY_LEVIN_SKIN:
+        if (moveType == TYPE_ELECTRIC && GetBattlerMoveTargetType(battlerAtk, move) != MOVE_TARGET_ALL_BATTLERS)
+        {
+            effect = MOVE_ABSORBED_BY_STAT_INCREASE_ABILITY;
+            statAmount = 2;
+            statId = STAT_ATK;
+        }
+        break;
     }
 
     if (effect == MOVE_ABSORBED_BY_NO_ABILITY || option != RUN_SCRIPT)
@@ -7377,6 +7385,7 @@ static inline u32 CalcMoveBasePowerAfterModifiers(struct DamageContext *ctx)
             modifier = uq4_12_multiply(modifier, UQ_4_12(GetGenConfig(GEN_CONFIG_ATE_MULTIPLIER) >= GEN_7 ? 1.2 : 1.3));
         break;
     case ABILITY_AERILATE:
+    case ABILITY_AIR_CONTROL:
         if (moveType == TYPE_FLYING && gBattleStruct->battlerState[battlerAtk].ateBoost)
             modifier = uq4_12_multiply(modifier, UQ_4_12(GetGenConfig(GEN_CONFIG_ATE_MULTIPLIER) >= GEN_7 ? 1.2 : 1.3));
         break;
@@ -7954,10 +7963,13 @@ static inline u32 CalcDefenseStat(struct DamageContext *ctx)
         }
         break;
     case ABILITY_FUR_COAT:
+    case ABILITY_TENACIOUS:
         if (usesDefStat)
         {
             modifier = uq4_12_multiply_half_down(modifier, UQ_4_12(2.0));
-            if (ctx->updateFlags)
+            if (ctx->updateFlags && ctx->abilityDef == ABILITY_FUR_COAT)
+                RecordAbilityBattle(battlerDef, ABILITY_FUR_COAT);
+			else if (ctx->updateFlags && ctx->abilityDef == ABILITY_TENACIOUS)
                 RecordAbilityBattle(battlerDef, ABILITY_FUR_COAT);
         }
         break;
@@ -8633,6 +8645,8 @@ static inline void MulByTypeEffectiveness(struct DamageContext *ctx, uq4_12_t *m
         mod = UQ_4_12(1.0);
     if (GetMoveEffect(ctx->move) == EFFECT_SUPER_EFFECTIVE_ON_ARG && defType == GetMoveArgType(ctx->move) && !ctx->isAnticipation)
         mod = UQ_4_12(2.0);
+    if (GetMoveEffect(ctx->move) == EFFECT_EFFECTIVE_ON_ARG && defType == GetMoveArgType(ctx->move) && !ctx->isAnticipation)
+        mod = UQ_4_12(1.0);
     if (ctx->moveType == TYPE_GROUND && defType == TYPE_FLYING && IsBattlerGrounded(ctx->battlerDef, ctx->abilityDef, ctx->holdEffectDef) && mod == UQ_4_12(0.0))
         mod = UQ_4_12(1.0);
     if (ctx->moveType == TYPE_STELLAR && GetActiveGimmick(ctx->battlerDef) == GIMMICK_TERA)
@@ -8746,6 +8760,19 @@ static inline uq4_12_t CalcTypeEffectivenessMultiplierInternal(struct DamageCont
     {
         modifier = UQ_4_12(0.0);
     }
+	
+    else if (ctx->moveType == TYPE_WATER && ctx->abilityDef == ABILITY_EARTH_RISE)
+    {
+        modifier = UQ_4_12(0.0);
+        if (ctx->updateFlags && ctx->abilityDef == ABILITY_EARTH_RISE)
+        {
+            gBattleStruct->moveResultFlags[ctx->battlerDef] |= (MOVE_RESULT_MISSED | MOVE_RESULT_DOESNT_AFFECT_FOE);
+            gLastUsedAbility = ABILITY_EARTH_RISE;
+            gLastLandedMoves[ctx->battlerDef] = 0;
+            gBattleStruct->missStringId[ctx->battlerDef] = B_MSG_WATER_MISS;
+            RecordAbilityBattle(ctx->battlerDef, ABILITY_EARTH_RISE);
+        }
+    }
 
     // Thousand Arrows ignores type modifiers for flying mons
     if (MoveIgnoresTypeIfFlyingAndUngrounded(ctx->move)
@@ -8790,16 +8817,20 @@ static inline uq4_12_t CalcTypeEffectivenessMultiplierInternal(struct DamageCont
 uq4_12_t CalcTypeEffectivenessMultiplier(struct DamageContext *ctx)
 {
     uq4_12_t modifier = UQ_4_12(1.0);
-
-    if (ctx->move != MOVE_STRUGGLE && ctx->moveType != TYPE_MYSTERY)
-    {
-        modifier = CalcTypeEffectivenessMultiplierInternal(ctx, modifier);
-        if (GetMoveEffect(ctx->move) == EFFECT_TWO_TYPED_MOVE && !ctx->isAnticipation)
-        {
-            ctx->moveType = GetMoveArgType(ctx->move);
-            modifier = CalcTypeEffectivenessMultiplierInternal(ctx, modifier);
-        }
-    }
+	
+	if(!IsShadowMove(ctx->move)) {
+		if (ctx->move != MOVE_STRUGGLE && ctx->moveType != TYPE_MYSTERY)
+		{
+			modifier = CalcTypeEffectivenessMultiplierInternal(ctx, modifier);
+			if (GetMoveEffect(ctx->move) == EFFECT_TWO_TYPED_MOVE && !ctx->isAnticipation)
+			{
+				ctx->moveType = GetMoveArgType(ctx->move);
+				modifier = CalcTypeEffectivenessMultiplierInternal(ctx, modifier);
+			}
+		}
+	} else {
+		modifier = UQ_4_12(2.0);
+	}
 
     if (ctx->updateFlags)
         UpdateMoveResultFlags(modifier, &gBattleStruct->moveResultFlags[ctx->battlerDef]);

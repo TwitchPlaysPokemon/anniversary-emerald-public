@@ -2883,6 +2883,7 @@ void CreateContestMonFromParty(u8 partyIndex)
     if (gLinkContestFlags & LINK_CONTEST_FLAG_IS_LINK)
         StripPlayerNameForLinkContest(name);
     memcpy(gContestMons[gContestPlayerMonIndex].trainerName, name, PLAYER_NAME_LENGTH + 1);
+    memcpy(gContestMons[gContestPlayerMonIndex].fullTrainerName, name, PLAYER_NAME_LENGTH + 1);
     if (gSaveBlock2Ptr->playerGender == MALE)
         gContestMons[gContestPlayerMonIndex].trainerGfxId = OBJ_EVENT_GFX_LINK_BRENDAN;
     else
@@ -5642,8 +5643,8 @@ bool8 SaveContestWinner(u8 rank)
         gSaveBlock1Ptr->contestWinners[id].personality = gContestMons[i].personality;
         gSaveBlock1Ptr->contestWinners[id].species = gContestMons[i].species;
         gSaveBlock1Ptr->contestWinners[id].trainerId = gContestMons[i].otId;
-        StringCopyN(gSaveBlock1Ptr->contestWinners[id].monName, gContestMons[i].nickname, VANILLA_POKEMON_NAME_LENGTH);
-        StringCopy(gSaveBlock1Ptr->contestWinners[id].trainerName, gContestMons[i].trainerName);
+        StringCopyN(gSaveBlock1Ptr->contestWinners[id].monName, gContestMons[i].nickname, POKEMON_NAME_LENGTH+1);
+        StringCopy(gSaveBlock1Ptr->contestWinners[id].trainerName, gContestMons[i].fullTrainerName);
         if(gLinkContestFlags & LINK_CONTEST_FLAG_IS_LINK)
             gSaveBlock1Ptr->contestWinners[id].contestRank = CONTEST_RANK_LINK;
         else
@@ -5661,8 +5662,8 @@ bool8 SaveContestWinner(u8 rank)
         gCurContestWinner.isShiny = gContestMons[i].isShiny;
         gCurContestWinner.trainerId = gContestMons[i].otId;
         gCurContestWinner.species = gContestMons[i].species;
-        StringCopyN(gCurContestWinner.monName, gContestMons[i].nickname, VANILLA_POKEMON_NAME_LENGTH);
-        StringCopy(gCurContestWinner.trainerName, gContestMons[i].trainerName);
+        StringCopyN(gCurContestWinner.monName, gContestMons[i].nickname, POKEMON_NAME_LENGTH+1);
+        StringCopy(gCurContestWinner.trainerName, gContestMons[i].fullTrainerName);
         gCurContestWinner.contestCategory = captionId;
     }
     return TRUE;
@@ -6202,4 +6203,94 @@ void StripPlayerAndMonNamesForLinkContest(struct ContestPokemon *mon, s32 langua
         name[5] = name[PLAYER_NAME_LENGTH];
         name[PLAYER_NAME_LENGTH] = EOS;
     }
+}
+
+static const u16 sNormalRankPrizes[] =
+{
+    ITEM_LUM_BERRY,
+    ITEM_SITRUS_BERRY,
+    ITEM_FIGY_BERRY,
+    ITEM_WIKI_BERRY,
+    ITEM_MAGO_BERRY,
+    ITEM_AGUAV_BERRY,
+    ITEM_IAPAPA_BERRY,
+    ITEM_BLUE_SHARD,
+    ITEM_RED_SHARD,
+    ITEM_GREEN_SHARD,
+    ITEM_YELLOW_SHARD
+};
+
+static const u16 sSuperRankPrizes[] =
+{
+    ITEM_NUGGET,
+    ITEM_BIG_PEARL,
+    ITEM_LUXURY_BALL,
+    ITEM_FAST_BALL,
+    ITEM_LEVEL_BALL,
+    ITEM_LURE_BALL,
+    ITEM_HEAVY_BALL,
+    ITEM_LOVE_BALL,
+    ITEM_FRIEND_BALL,
+    ITEM_MOON_BALL,
+    ITEM_PARK_BALL_GS
+};
+
+static const u16 sHyperRankPrizes[] =
+{
+    ITEM_BIG_NUGGET,
+    ITEM_HEART_SCALE,
+    ITEM_DUSK_BALL,
+    ITEM_HEAL_BALL,
+    ITEM_QUICK_BALL,
+    ITEM_DREAM_BALL,
+    ITEM_DEEP_SEA_SCALE,
+    ITEM_DEEP_SEA_TOOTH,
+    ITEM_BLACK_AUGURITE,
+    ITEM_PEAT_BLOCK
+};
+
+static const u16 sMasterRankPrizes[] =
+{
+    ITEM_RARE_CANDY,
+    ITEM_CHOICE_BAND,
+    ITEM_CHOICE_SCARF,
+    ITEM_CHOICE_SPECS,
+    ITEM_MUSCLE_BAND,
+    ITEM_WISE_GLASSES,
+    ITEM_KINGS_ROCK,
+    ITEM_LUCKY_EGG,
+    ITEM_STARF_BERRY,
+    ITEM_ENIGMA_BERRY
+};
+
+u16 NormalRankGetPrize(void)
+{
+    u16 prize;
+
+    prize = sNormalRankPrizes[Random() % ARRAY_COUNT(sNormalRankPrizes)];
+    return prize;
+}
+
+u16 SuperRankGetPrize(void)
+{
+    u16 prize;
+
+    prize = sNormalRankPrizes[Random() % ARRAY_COUNT(sSuperRankPrizes)];
+    return prize;
+}
+
+u16 HyperRankGetPrize(void)
+{
+    u16 prize;
+
+    prize = sNormalRankPrizes[Random() % ARRAY_COUNT(sHyperRankPrizes)];
+    return prize;
+}
+
+u16 MasterRankGetPrize(void)
+{
+    u16 prize;
+
+    prize = sNormalRankPrizes[Random() % ARRAY_COUNT(sMasterRankPrizes)];
+    return prize;
 }

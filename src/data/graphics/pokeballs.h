@@ -83,3 +83,18 @@ const u32 gBallGfx_Cherish[] = INCBIN_U32("graphics/balls/cherish.4bpp.smol");
 const u16 gBallPal_Cherish[] = INCBIN_U16("graphics/balls/cherish.gbapal");
 
 const u32 gOpenPokeballGfx[] = INCBIN_U32("graphics/balls/open.4bpp.smol");
+
+const u32 gBallGfx_Park_GS[] = INCBIN_U32("graphics/balls/park_gs.4bpp.smol");
+const u16 gBallPal_Park_GS[] = INCBIN_U16("graphics/balls/park_gs.gbapal");
+
+const u32 gBallGfx_Sus[] = INCBIN_U32("graphics/balls/sus.4bpp.smol");
+const u16 gBallPal_Sus[] = INCBIN_U16("graphics/balls/sus.gbapal");
+
+const u32 gBallGfx_GreatSus[] = INCBIN_U32("graphics/balls/greatsus.4bpp.smol");
+const u16 gBallPal_GreatSus[] = INCBIN_U16("graphics/balls/greatsus.gbapal");
+
+const u32 gBallGfx_UltraSus[] = INCBIN_U32("graphics/balls/ultrasus.4bpp.smol");
+const u16 gBallPal_UltraSus[] = INCBIN_U16("graphics/balls/ultrasus.gbapal");
+
+const u32 gBallGfx_Stranger[] = INCBIN_U32("graphics/balls/strange.4bpp.smol");
+const u16 gBallPal_Stranger[] = INCBIN_U16("graphics/balls/strange.gbapal");

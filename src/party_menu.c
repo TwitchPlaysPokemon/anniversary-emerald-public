@@ -5165,6 +5165,108 @@ void ItemUseCB_Mint(u8 taskId, TaskFunc task)
 #undef tNewNature
 #undef tOldFunc
 
+#define tState      data[0]
+#define tMonId      data[1]
+#define tOldSheen   data[2]
+#define tNewSheen   data[3]
+#define tOldFunc    4
+
+void Task_RancidPokeblock(u8 taskId)
+{
+    static const u8 askText[] = _("This will reset {STR_VAR_1}'s condition.\nAre you sure you want to use it?");
+    static const u8 doneText[] = _("{STR_VAR_1}'s condition has reverted\nto its initial state.{PAUSE_UNTIL_PRESS}");
+    s16 *data = gTasks[taskId].data;
+
+    switch (tState)
+    {
+    case 0:
+        // Can't use.
+        if (tOldSheen <= 0)
+        {
+            gPartyMenuUseExitCallback = FALSE;
+            PlaySE(SE_SELECT);
+            DisplayPartyMenuMessage(gText_WontHaveEffect, 1);
+            ScheduleBgCopyTilemapToVram(2);
+            gTasks[taskId].func = Task_ClosePartyMenuAfterText;
+            return;
+        }
+        gPartyMenuUseExitCallback = TRUE;
+        GetMonNickname(&gPlayerParty[tMonId], gStringVar1);
+        CopyItemName(gSpecialVar_ItemId, gStringVar2);
+        StringExpandPlaceholders(gStringVar4, askText);
+        PlaySE(SE_SELECT);
+        DisplayPartyMenuMessage(gStringVar4, 1);
+        ScheduleBgCopyTilemapToVram(2);
+        tState++;
+        break;
+    case 1:
+        if (!IsPartyMenuTextPrinterActive())
+        {
+            PartyMenuDisplayYesNoMenu();
+            tState++;
+        }
+        break;
+    case 2:
+        switch (Menu_ProcessInputNoWrapClearOnChoose())
+        {
+        case 0:
+            tState++;
+            break;
+        case 1:
+        case MENU_B_PRESSED:
+            gPartyMenuUseExitCallback = FALSE;
+            PlaySE(SE_SELECT);
+            ScheduleBgCopyTilemapToVram(2);
+            // Don't exit party selections screen, return to choosing a mon.
+            ClearStdWindowAndFrameToTransparent(6, 0);
+            ClearWindowTilemap(6);
+            DisplayPartyMenuStdMessage(5);
+            gTasks[taskId].func = (void *)GetWordTaskArg(taskId, tOldFunc);
+            return;
+        }
+        break;
+    case 3:
+        PlaySE(SE_USE_ITEM);
+        StringExpandPlaceholders(gStringVar4, doneText);
+        DisplayPartyMenuMessage(gStringVar4, 1);
+        ScheduleBgCopyTilemapToVram(2);
+        tState++;
+        break;
+    case 4:
+        if (!IsPartyMenuTextPrinterActive())
+            tState++;
+        break;
+    case 5:
+		tNewSheen = 0;
+		SetMonData(&gPlayerParty[tMonId], MON_DATA_COOL, &tNewSheen);
+		SetMonData(&gPlayerParty[tMonId], MON_DATA_BEAUTY, &tNewSheen);
+		SetMonData(&gPlayerParty[tMonId], MON_DATA_CUTE, &tNewSheen);
+		SetMonData(&gPlayerParty[tMonId], MON_DATA_SMART, &tNewSheen);
+		SetMonData(&gPlayerParty[tMonId], MON_DATA_TOUGH, &tNewSheen);
+		SetMonData(&gPlayerParty[tMonId], MON_DATA_SHEEN, &tNewSheen);
+        RemoveBagItem(gSpecialVar_ItemId, 1);
+        gTasks[taskId].func = Task_ClosePartyMenu;
+        break;
+    }
+}
+
+void ItemUseCB_RancidPokeblock(u8 taskId, TaskFunc task)
+{
+    s16 *data = gTasks[taskId].data;
+
+    tState = 0;
+    tMonId = gPartyMenu.slotId;
+    tOldSheen = GetMonData(&gPlayerParty[tMonId], MON_DATA_SHEEN);
+    SetWordTaskArg(taskId, tOldFunc, (uintptr_t)(gTasks[taskId].func));
+    gTasks[taskId].func = Task_RancidPokeblock;
+}
+
+#undef tState
+#undef tMonId
+#undef tOldSheen
+#undef tNewSheen
+#undef tOldFunc
+
 static void Task_DisplayHPRestoredMessage(u8 taskId)
 {
     GetMonNickname(&gPlayerParty[gPartyMenu.slotId], gStringVar1);
@@ -5263,7 +5365,8 @@ static u16 ItemEffectToMonEv(struct Pokemon *mon, u8 effectType)
     switch (effectType)
     {
     case ITEM_EFFECT_HP_EV:
-        if (GetMonData(mon, MON_DATA_SPECIES) != SPECIES_SHEDINJA)
+        if (GetMonData(mon, MON_DATA_SPECIES) != SPECIES_SHEDINJA || 
+			GetMonData(mon, MON_DATA_SPECIES) != SPECIES_SHEDINJA_AMOGUS)
             return GetMonData(mon, MON_DATA_HP_EV);
         break;
     case ITEM_EFFECT_ATK_EV:

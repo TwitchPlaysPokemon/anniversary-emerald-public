@@ -25,6 +25,13 @@ enum __attribute__((packed)) Type
     TYPE_DARK = 18,
     TYPE_FAIRY = 19,
     TYPE_STELLAR = 20,
+    TYPE_SOUND = 21,
+    TYPE_TRI = 22,
+    TYPE_BIRD = 23,
+    TYPE_GAS = 24,
+    TYPE_DISEASE = 25,
+    TYPE_SHADOW = 26,
+    TYPE_ABNORMAL = 27,
     NUMBER_OF_MON_TYPES
 };
 

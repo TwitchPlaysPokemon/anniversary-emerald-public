@@ -32,7 +32,7 @@
   "object_events": [
     {
       "local_id": "LOCALID_ROUTE111_VICTOR",
-      "graphics_id": "OBJ_EVENT_GFX_MAN_1",
+      "graphics_id": "OBJ_EVENT_GFX_RED_RED",
       "x": 13,
       "y": 114,
       "elevation": 3,
@@ -46,7 +46,7 @@
     },
     {
       "local_id": "LOCALID_ROUTE111_VICTORIA",
-      "graphics_id": "OBJ_EVENT_GFX_POKEFAN_F",
+      "graphics_id": "OBJ_EVENT_GFX_RED_BLUE",
       "x": 13,
       "y": 113,
       "elevation": 0,
@@ -60,7 +60,7 @@
     },
     {
       "local_id": "LOCALID_ROUTE111_VIVI",
-      "graphics_id": "OBJ_EVENT_GFX_LASS",
+      "graphics_id": "OBJ_EVENT_GFX_BRENDAN_NORMAL",
       "x": 13,
       "y": 113,
       "elevation": 0,
@@ -74,7 +74,7 @@
     },
     {
       "local_id": "LOCALID_ROUTE111_VICKY",
-      "graphics_id": "OBJ_EVENT_GFX_EXPERT_F",
+      "graphics_id": "OBJ_EVENT_GFX_BRENDAN_NORMAL",
       "x": 13,
       "y": 113,
       "elevation": 0,
@@ -152,7 +152,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_HIKER",
+      "graphics_id": "OBJ_EVENT_GFX_IRON",
       "x": 27,
       "y": 69,
       "elevation": 3,
@@ -431,7 +431,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_WOMAN_5",
+      "graphics_id": "OBJ_EVENT_GFX_SERENA",
       "x": 11,
       "y": 11,
       "elevation": 3,
@@ -444,7 +444,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_MAN_3",
+      "graphics_id": "OBJ_EVENT_GFX_RED_RED",
       "x": 9,
       "y": 27,
       "elevation": 3,

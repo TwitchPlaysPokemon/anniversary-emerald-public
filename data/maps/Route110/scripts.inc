@@ -370,9 +370,10 @@ Route110_EventScript_RivalTrigger3::
 
 Route110_EventScript_RivalScene::
 	lockall
-	checkplayergender
-	call_if_eq VAR_RESULT, MALE, Route110_EventScript_PlayMayMusic
-	call_if_eq VAR_RESULT, FEMALE, Route110_EventScript_PlayBrendanMusic
+	@checkplayergender
+	@call_if_eq VAR_RESULT, MALE, Route110_EventScript_PlayMayMusic
+	@call_if_eq VAR_RESULT, FEMALE, Route110_EventScript_PlayBrendanMusic
+	call Route110_EventScript_PlayMayMusic
 	applymovement LOCALID_ROUTE110_RIVAL, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
 	applymovement LOCALID_ROUTE110_RIVAL, Common_Movement_ExclamationMark
@@ -383,9 +384,10 @@ Route110_EventScript_RivalScene::
 	call_if_eq VAR_0x8008, 1, Route110_EventScript_RivalApproachPlayer1
 	call_if_eq VAR_0x8008, 2, Route110_EventScript_RivalApproachPlayer2
 	call_if_eq VAR_0x8008, 3, Route110_EventScript_RivalApproachPlayer3
-	checkplayergender
-	goto_if_eq VAR_RESULT, MALE, Route110_EventScript_MayBattle
-	goto_if_eq VAR_RESULT, FEMALE, Route110_EventScript_BrendanBattle
+	@checkplayergender
+	@goto_if_eq VAR_RESULT, MALE, Route110_EventScript_MayBattle
+	@goto_if_eq VAR_RESULT, FEMALE, Route110_EventScript_BrendanBattle
+	call Route110_EventScript_MayBattle
 	releaseall
 	end
 
@@ -399,10 +401,11 @@ Route110_EventScript_PlayBrendanMusic::
 
 Route110_EventScript_MayBattle::
 	msgbox Route110_Text_MayLetsBattle, MSGBOX_DEFAULT
-	switch VAR_STARTER_MON
-	case 0, Route110_EventScript_MayBattleTreecko
-	case 1, Route110_EventScript_MayBattleTorchic
-	case 2, Route110_EventScript_MayBattleMudkip
+	@switch VAR_STARTER_MON
+	@case 0, Route110_EventScript_MayBattleTreecko
+	@case 1, Route110_EventScript_MayBattleTorchic
+	@case 2, Route110_EventScript_MayBattleMudkip
+	call Route110_EventScript_MayBattleMudkip
 	end
 
 Route110_EventScript_MayBattleTreecko::
@@ -962,7 +965,7 @@ Route110_Text_ThereIsNoRecord:
 Route110_Text_ImagineSeeingYouHere:
 	.string "PROF. BIRCH: Oh, {PLAYER}{KUN}!\n"
 	.string "Imagine seeing you here!\p"
-	.string "And where might my {RIVAL} be?$"
+	.string "And where might my assistant be?$"
 
 Route110_Text_HeardYouInstallMatchCall:
 	.string "Oh, I see!\n"
@@ -982,7 +985,8 @@ Route110_Text_RegisteredBirchInPokenav:
 
 Route110_Text_KeepAnEyeOutForRival:
 	.string "PROF. BIRCH: {PLAYER}{KUN}…\p"
-	.string "Please keep an eye out for my {RIVAL}.\n"
+	.string "Please keep an eye out for my\n"
+	.string "assistant.\p"
 	.string "… … … … … …\p"
 	.string "Well, I had better get going.\n"
 	.string "See you again, {PLAYER}{KUN}!$"

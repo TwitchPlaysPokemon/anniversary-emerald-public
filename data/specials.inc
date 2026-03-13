@@ -567,3 +567,8 @@ gSpecials::
 	def_special SetAbility
 	def_special ObjectEventInteractionGetApricornTreeData
 	def_special ObjectEventInteractionPickApricornTree
+	@@ Extra
+	def_special NormalRankGetPrize
+	def_special SuperRankGetPrize
+	def_special HyperRankGetPrize
+	def_special MasterRankGetPrize

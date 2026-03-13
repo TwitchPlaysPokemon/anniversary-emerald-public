@@ -904,10 +904,10 @@ MatchCall_PersonalizedText24::
 MatchCall_PersonalizedText25::
 	.string "Snivel… It's… {STR_VAR_1}…\n"
 	.string "…Sob…\p"
-	.string "ROXANNE chewed me out in class\n"
+	.string "Rrwq: chewed me out in class\n"
 	.string "today.\p"
-	.string "But I don't dislike her or anything.\p"
-	.string "ROXANNE tells me exactly what\n"
+	.string "But I don't dislike him or anything.\p"
+	.string "Rrwq: tells me exactly what\n"
 	.string "I did wrong so I can learn from it.\p"
 	.string "You bet I'll be going to\n"
 	.string "the TRAINER'S SCHOOL tomorrow!\p"
@@ -915,14 +915,14 @@ MatchCall_PersonalizedText25::
 
 MatchCall_PersonalizedText26::
 	.string "It's {STR_VAR_1}!\p"
-	.string "ROXANNE let me battle with her\n"
+	.string "Rrwq: let me battle with him\n"
 	.string "yesterday.\p"
 	.string "The results…\n"
 	.string "Terrible, like you needed to ask.\p"
-	.string "But I was delighted that ROXANNE\n"
-	.string "would even let me challenge her!\p"
+	.string "But I was delighted that Rrwq:\n"
+	.string "would even let me challenge him!\p"
 	.string "You wouldn't believe how much\n"
-	.string "more I admire her!\p"
+	.string "more I admire him!\p"
 	.string "I'm going to really focus and work!\n"
 	.string "I'd better go!$"
 
@@ -2729,9 +2729,9 @@ MatchCall_Text_Norman3::
 	.string "DAD: I see…\n"
 	.string "You've collected four GYM BADGES…\p"
 	.string "There's no avoiding it now.\n"
-	.string "We will battle like I promised.\p"
+	.string "I promised you a battle.\p"
 	.string "Come anytime.\n"
-	.string "We'll all be waiting for you!$"
+	.string "We'll be waiting for you!$"
 
 MatchCall_Text_Norman4::
 	.string "DAD: {PLAYER}! You'd better go visit\n"
@@ -2764,10 +2764,10 @@ MatchCall_Text_Norman7::
 MatchCall_Text_Norman8::
 	.string "DAD: Hm? {PLAYER}?\n"
 	.string "What good timing!\p"
-	.string "This time, I'm going to challenge\n"
-	.string "you to battle.\p"
-	.string "I'm waiting in the PETALBURG GYM.\n"
-	.string "Accept my challenge anytime!$"
+	.string "Stars wanted to challenge you to\n"
+	.string "battle.\p"
+	.string "We're waiting in the PETALBURG GYM.\n"
+	.string "Accept the challenge anytime!$"
 
 MatchCall_Text_Norman9::
 	.string "DAD: …You amaze me, {PLAYER}.\n"

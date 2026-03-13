@@ -689,7 +689,9 @@ const struct NatureInfo gNaturesInfo[NUM_NATURES] =
 #include "data/pokemon/trainer_class_lookups.h"
 #include "data/pokemon/experience_tables.h"
 
-#if P_LVL_UP_LEARNSETS >= GEN_9
+#if P_LVL_UP_LEARNSETS >= GEN_EXTRA
+#include "data/pokemon/level_up_learnsets/extra.h" // Extra
+#elif P_LVL_UP_LEARNSETS >= GEN_9
 #include "data/pokemon/level_up_learnsets/gen_9.h" // Scarlet/Violet
 #elif P_LVL_UP_LEARNSETS >= GEN_8
 #include "data/pokemon/level_up_learnsets/gen_8.h" // Sword/Shield
@@ -1741,7 +1743,7 @@ void CalculateMonStats(struct Pokemon *mon)
         return;
 #endif
 
-    if (species == SPECIES_SHEDINJA)
+    if (species == SPECIES_SHEDINJA || species == SPECIES_SHEDINJA_AMOGUS)
     {
         newMaxHP = 1;
     }
@@ -2154,6 +2156,15 @@ u32 GetUnownSpeciesId(u32 personality)
     if (unownLetter == 0)
         return SPECIES_UNOWN;
     return unownLetter + SPECIES_UNOWN_B - 1;
+}
+
+u32 GetKecleonSpeciesId(u32 personality)
+{
+    u16 kecleonForm = GetKecleonFormByPersonality(personality);
+
+    if (kecleonForm == 0)
+        return SPECIES_KECLEON_GREEN;
+    return kecleonForm + SPECIES_KECLEON_RED - 1;
 }
 
 void SetMultiuseSpriteTemplateToPokemon(u16 speciesTag, u8 battlerPosition)
@@ -6068,6 +6079,7 @@ u16 GetBattleBGM(void)
         case TRAINER_CLASS_TEAM_MAGMA:
         case TRAINER_CLASS_AQUA_ADMIN:
         case TRAINER_CLASS_MAGMA_ADMIN:
+        case TRAINER_CLASS_SUS:
             return MUS_VS_AQUA_MAGMA;
         case TRAINER_CLASS_LEADER:
             return MUS_VS_GYM_LEADER;
@@ -6151,6 +6163,10 @@ const u16 *GetMonFrontSpritePal(struct Pokemon *mon)
 
 const u16 *GetMonSpritePalFromSpeciesAndPersonality(u16 species, bool32 isShiny, u32 personality)
 {
+	species = SanitizeSpeciesId(species);
+    if (species == SPECIES_KECLEON)
+        species = GetKecleonSpeciesId(personality);
+	
     return GetMonSpritePalFromSpecies(species, isShiny, IsPersonalityFemale(species, personality));
 }
 

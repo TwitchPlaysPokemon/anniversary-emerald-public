@@ -227,7 +227,7 @@ static const struct MailGraphics sMailGraphics[] = {
         .unused = 0x520,
         .textColor = RGB(10, 10, 10),
         .textShadow = RGB(25, 25, 25),
-    }
+    },
 };
 
 static const struct MailLineLayout sLineLayouts_Wide[] = {

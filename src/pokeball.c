@@ -77,6 +77,11 @@ static u16 GetBattlerPokeballItemId(u8 battler);
 #define GFX_TAG_PARK_BALL    55025
 #define GFX_TAG_BEAST_BALL   55026
 #define GFX_TAG_CHERISH_BALL 55027
+#define GFX_TAG_PARK_BALL_GS 55028
+#define GFX_TAG_SUS_BALL       55029
+#define GFX_TAG_GREAT_SUS_BALL 55030
+#define GFX_TAG_ULTRA_SUS_BALL 55031
+#define GFX_TAG_STRANGER_BALL 55032
 
 const struct CompressedSpriteSheet gBallSpriteSheets[POKEBALL_COUNT] =
 {
@@ -108,6 +113,11 @@ const struct CompressedSpriteSheet gBallSpriteSheets[POKEBALL_COUNT] =
     [BALL_PARK]    = {gBallGfx_Park,    384, GFX_TAG_PARK_BALL},
     [BALL_BEAST]   = {gBallGfx_Beast,   384, GFX_TAG_BEAST_BALL},
     [BALL_CHERISH] = {gBallGfx_Cherish, 384, GFX_TAG_CHERISH_BALL},
+    [BALL_PARK_GS] = {gBallGfx_Park_GS, 384, GFX_TAG_PARK_BALL_GS},
+    [BALL_SUS]       = {gBallGfx_Sus,    384, GFX_TAG_SUS_BALL},
+    [BALL_GREAT_SUS] = {gBallGfx_GreatSus,   384, GFX_TAG_GREAT_SUS_BALL},
+    [BALL_ULTRA_SUS] = {gBallGfx_UltraSus,   384, GFX_TAG_ULTRA_SUS_BALL},
+    [BALL_STRANGER] = {gBallGfx_Stranger,   384, GFX_TAG_STRANGER_BALL},
 };
 
 const struct SpritePalette gBallSpritePalettes[POKEBALL_COUNT] =
@@ -140,6 +150,11 @@ const struct SpritePalette gBallSpritePalettes[POKEBALL_COUNT] =
     [BALL_PARK]    = {gBallPal_Park,    GFX_TAG_PARK_BALL},
     [BALL_BEAST]   = {gBallPal_Beast,   GFX_TAG_BEAST_BALL},
     [BALL_CHERISH] = {gBallPal_Cherish, GFX_TAG_CHERISH_BALL},
+    [BALL_PARK_GS] = {gBallPal_Park_GS, GFX_TAG_PARK_BALL_GS},
+    [BALL_SUS]       = {gBallPal_Sus,      GFX_TAG_SUS_BALL},
+    [BALL_GREAT_SUS] = {gBallPal_GreatSus, GFX_TAG_GREAT_SUS_BALL},
+    [BALL_ULTRA_SUS] = {gBallPal_UltraSus, GFX_TAG_ULTRA_SUS_BALL},
+    [BALL_STRANGER] = {gBallPal_Stranger, GFX_TAG_STRANGER_BALL},
 };
 
 static const struct OamData sBallOamData =
@@ -537,6 +552,57 @@ const struct SpriteTemplate gBallSpriteTemplates[POKEBALL_COUNT] =
         .affineAnims = sAffineAnim_BallRotate,
         .callback = SpriteCB_BallThrow,
     },
+	// Extra Balls
+    [BALL_PARK_GS] =
+    {
+        .tileTag = GFX_TAG_PARK_BALL_GS,
+        .paletteTag = GFX_TAG_PARK_BALL_GS,
+        .oam = &sBallOamData,
+        .anims = sBallAnimSequences,
+        .images = NULL,
+        .affineAnims = sAffineAnim_BallRotate,
+        .callback = SpriteCB_BallThrow,
+    },
+    [BALL_SUS] =
+    {
+        .tileTag = GFX_TAG_SUS_BALL,
+        .paletteTag = GFX_TAG_SUS_BALL,
+        .oam = &sBallOamData,
+        .anims = sBallAnimSequences,
+        .images = NULL,
+        .affineAnims = sAffineAnim_BallRotate,
+        .callback = SpriteCB_BallThrow,
+    },
+    [BALL_GREAT_SUS] =
+    {
+        .tileTag = GFX_TAG_GREAT_SUS_BALL,
+        .paletteTag = GFX_TAG_GREAT_SUS_BALL,
+        .oam = &sBallOamData,
+        .anims = sBallAnimSequences,
+        .images = NULL,
+        .affineAnims = sAffineAnim_BallRotate,
+        .callback = SpriteCB_BallThrow,
+    },
+    [BALL_ULTRA_SUS] =
+    {
+        .tileTag = GFX_TAG_ULTRA_SUS_BALL,
+        .paletteTag = GFX_TAG_ULTRA_SUS_BALL,
+        .oam = &sBallOamData,
+        .anims = sBallAnimSequences,
+        .images = NULL,
+        .affineAnims = sAffineAnim_BallRotate,
+        .callback = SpriteCB_BallThrow,
+    },
+    [BALL_STRANGER] =
+    {
+        .tileTag = GFX_TAG_STRANGER_BALL,
+        .paletteTag = GFX_TAG_STRANGER_BALL,
+        .oam = &sBallOamData,
+        .anims = sBallAnimSequences,
+        .images = NULL,
+        .affineAnims = sAffineAnim_BallRotate,
+        .callback = SpriteCB_BallThrow,
+    },
 };
 
 #define tFrames          data[0]
@@ -575,6 +641,11 @@ const u16 gBallItemIds[POKEBALL_COUNT] =
     [BALL_PARK]    = ITEM_PARK_BALL,
     [BALL_BEAST]   = ITEM_BEAST_BALL,
     [BALL_CHERISH] = ITEM_CHERISH_BALL,
+    [BALL_PARK_GS] = ITEM_PARK_BALL_GS,
+    [BALL_SUS]       = ITEM_SUS_BALL,
+    [BALL_GREAT_SUS] = ITEM_GREAT_SUS_BALL,
+    [BALL_ULTRA_SUS] = ITEM_ULTRA_SUS_BALL,
+    [BALL_STRANGER] = ITEM_STRANGER_BALL,
 };
 
 u8 DoPokeballSendOutAnimation(u32 battler, s16 pan, u8 kindOfThrow)

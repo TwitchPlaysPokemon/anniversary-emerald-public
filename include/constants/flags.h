@@ -656,18 +656,25 @@
 #define FLAG_HIDDEN_ITEM_ROUTE_123_RARE_CANDY                (FLAG_HIDDEN_ITEMS_START + 0x6E)
 #define FLAG_HIDDEN_ITEM_ROUTE_105_BIG_PEARL                 (FLAG_HIDDEN_ITEMS_START + 0x6F)
 
-#define FLAG_UNUSED_0x264  0x264 // Unused Flag
-#define FLAG_UNUSED_0x265  0x265 // Unused Flag
-#define FLAG_UNUSED_0x266  0x266 // Unused Flag
-#define FLAG_UNUSED_0x267  0x267 // Unused Flag
-#define FLAG_UNUSED_0x268  0x268 // Unused Flag
-#define FLAG_UNUSED_0x269  0x269 // Unused Flag
-#define FLAG_UNUSED_0x26A  0x26A // Unused Flag
-#define FLAG_UNUSED_0x26B  0x26B // Unused Flag
-#define FLAG_UNUSED_0x26C  0x26C // Unused Flag
-#define FLAG_UNUSED_0x26D  0x26D // Unused Flag
-#define FLAG_UNUSED_0x26E  0x26E // Unused Flag
-#define FLAG_UNUSED_0x26F  0x26F // Unused Flag
+#define FLAG_INVERSE_BATTLE                  0x264 // Previously Unused Flag
+
+#define FLAG_HIDE_WALLACE_GYM                0x265 // Previously Unused Flag
+#define FLAG_HIDE_VICTORY_ROAD_RIVAL         0x266 // Previously Unused Flag
+#define FLAG_DEFEATED_MAGMA_HIDEOUT_TABITHA  0x267 // Previously Unused Flag
+
+#define FLAG_NO_WHITEOUT                     0x268 // Previously Unused Flag
+
+#define FLAG_BATTLED_DREAM_GIRL              0x269 // Previously Unused Flag
+
+#define FLAG_DYNAMAX_BATTLE                  0x26A // Previously Unused Flag
+
+#define DEBUG_NO_COLLISION                   0x26B // Previously Unused Flag
+#define DEBUG_NO_TRAINER_SEE                 0x26C // Previously Unused Flag
+
+#define FLAG_STARS_STEPPED_IN                0x26D // Previously Unused Flag
+#define FLAG_HIDE_CONTEST_HALL_LISIA         0x26E // Previously Unused Flag
+#define FLAG_RECEIVED_EON_TICKET             0x26F // Previously Unused Flag
+
 #define FLAG_UNUSED_0x270  0x270 // Unused Flag
 #define FLAG_UNUSED_0x271  0x271 // Unused Flag
 #define FLAG_UNUSED_0x272  0x272 // Unused Flag
@@ -1222,9 +1229,10 @@
 #define FLAG_ITEM_SAFARI_ZONE_NORTH_EAST_NUGGET                     0x491
 #define FLAG_ITEM_SAFARI_ZONE_SOUTH_EAST_BIG_PEARL                  0x492
 
-#define FLAG_UNUSED_0x493                                           0x493 // Unused Flag
-#define FLAG_UNUSED_0x494                                           0x494 // Unused Flag
-#define FLAG_UNUSED_0x495                                           0x495 // Unused Flag
+#define FLAG_ITEM_VICTORY_ROAD_B2F_HONEY1                           0x493 // Previously Unused Flag
+#define FLAG_ITEM_VICTORY_ROAD_B2F_HONEY2                           0x494 // Previously Unused Flag
+#define FLAG_ITEM_VICTORY_ROAD_B2F_HONEY3                           0x495 // Previously Unused Flag
+
 #define FLAG_UNUSED_0x496                                           0x496 // Unused Flag
 #define FLAG_UNUSED_0x497                                           0x497 // Unused Flag
 #define FLAG_UNUSED_0x498                                           0x498 // Unused Flag

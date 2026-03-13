@@ -102,40 +102,40 @@ VerdanturfTown_WandasHouse_Text_StrongerSpeechShort:
 
 VerdanturfTown_WandasHouse_Text_WallysNextDoor:
 	.string "UNCLE: Oh! {PLAYER}{KUN}!\n"
-	.string "WALLY's next door.\p"
+	.string "Teru's next door.\p"
 	.string "But, boy, there's something I have to\n"
 	.string "tell you.\p"
 	.string "This natural environment is doing\n"
-	.string "wonders for WALLY's health.\p"
+	.string "wonders for Teru's health.\p"
 	.string "Maybe it's not just the environment.\n"
 	.string "It could be POKéMON that are giving\l"
 	.string "the boy hope.$"
 
 VerdanturfTown_WandasHouse_Text_WallySlippedOff:
-	.string "WALLY's gone away…\n"
+	.string "Teru's gone away…\n"
 	.string "He slipped off on his own…$"
 
 VerdanturfTown_WandasHouse_Text_WallyGoneThatFar:
 	.string "UNCLE: Is that right?\n"
-	.string "WALLY's gone away that far all by\l"
+	.string "Teru's gone away that far all by\l"
 	.string "himself…\p"
 	.string "Well, I have to give him credit--he is\n"
-	.string "my little brother's son.$"
+	.string "exceeding all expectations.$"
 
 VerdanturfTown_WandasHouse_Text_MeetWanda:
 	.string "WANDA: You are?\n"
 	.string "Oh, right, I get it!\p"
-	.string "You're the {PLAYER} who WALLY was\n"
+	.string "You're the {PLAYER} who Teru was\n"
 	.string "telling me about.\p"
-	.string "I'm WALLY's cousin.\n"
+	.string "I'm Teru's best friend.\n"
 	.string "Glad to meet you!\p"
-	.string "I think WALLY's become a lot more lively\n"
+	.string "I think Teru's become a lot more lively\n"
 	.string "and healthy since he came here.$"
 
 VerdanturfTown_WandasHouse_Text_DontWorryAboutWally:
-	.string "WANDA: Don't worry about WALLY.\n"
+	.string "WANDA: Don't worry about Teru.\n"
 	.string "He'll be just fine.\p"
-	.string "I know my little cousin, and he has\n"
+	.string "I know my best friend, and he has\n"
 	.string "POKéMON with him, too.$"
 
 VerdanturfTown_WandasHouse_Text_CanSeeGirlfriendEveryDay:
@@ -157,12 +157,12 @@ VerdanturfTown_WandasHouse_Text_DaughtersBoyfriendWasDigging:
 	.string "It's so incredible!$"
 
 VerdanturfTown_WandasHouse_Text_IfAnythingHappenedToWally:
-	.string "If anything were to happen to WALLY,\n"
+	.string "If anything were to happen to Teru,\n"
 	.string "I would never be able to look his\l"
 	.string "parents in PETALBURG in the eye…$"
 
 VerdanturfTown_WandasHouse_Text_WallyWasInEverGrande:
-	.string "WALLY was in EVER GRANDE?\p"
-	.string "His parents in PETALBURG would be\n"
-	.string "astonished to hear that!$"
+	.string "Teru was in EVER GRANDE?\p"
+	.string "His caretakers in PETALBURG would\n"
+	.string "be astonished to hear that!$"
 

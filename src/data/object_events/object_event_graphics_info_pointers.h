@@ -250,6 +250,75 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_UnusedMauvi
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_UnusedMauvilleOldMan2;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ApricornTree;
 
+// Hosts
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_MayFloraSky;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanTwilight;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Crewmate;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Rocket;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Cyan;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RedGreen;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TriHardF3;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TriHardF4;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TriHardF5;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Hilbert;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Neil;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Tyra;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanSeafoam;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Wes;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Impostor;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_April;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Michael;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Elio;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ElioBlonde;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Ethan;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Kris;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lucas;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Akari;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Chronya;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Florian;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Evan;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Nate;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ElioUltra;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RedBlue;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Rosa;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LucasDP;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DawnDP;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanORAS;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_MayORAS;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Gloria;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Honey;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Green;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Adam;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RedRed;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RedYellow;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Serena;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Iron;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_GloriaFair;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_GloriaFairBlonde;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Calem;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Stiles;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Dawn;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Juliana;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_JulianaUva;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SerenaFair;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SerenaPale;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanEm;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_MayEm;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Rei;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Paul;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lyra;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Hilda;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Alma;
+// Extra NPCs
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lisia;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jasmine;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Daisy;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Fantina;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Naomi;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Johanna;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Casey;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lydia;
+
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
     [OBJ_EVENT_GFX_BRENDAN_MACH_BIKE] =        &gObjectEventGraphicsInfo_BrendanMachBike,
@@ -386,7 +455,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_TATE] =                     &gObjectEventGraphicsInfo_Tate,
     [OBJ_EVENT_GFX_WALLACE] =                  &gObjectEventGraphicsInfo_Wallace,
     [OBJ_EVENT_GFX_STEVEN] =                   &gObjectEventGraphicsInfo_Steven,
-    [OBJ_EVENT_GFX_WALLY] =                    &gObjectEventGraphicsInfo_Wally,
+    [OBJ_EVENT_GFX_WALLY] =                    &gObjectEventGraphicsInfo_Wally, // Replaced with Twilight Brendan
     [OBJ_EVENT_GFX_LITTLE_BOY_3] =             &gObjectEventGraphicsInfo_RubySapphireLittleBoy,
     [OBJ_EVENT_GFX_BRENDAN_FISHING] =          &gObjectEventGraphicsInfo_BrendanFishing,
     [OBJ_EVENT_GFX_MAY_FISHING] =              &gObjectEventGraphicsInfo_MayFishing,
@@ -494,6 +563,73 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_OW_MON] =                   &gObjectEventGraphicsInfo_Follower,
     [OBJ_EVENT_GFX_LIGHT_SPRITE] =             &gObjectEventGraphicsInfo_BallLight,
     [OBJ_EVENT_GFX_APRICORN_TREE] =            &gObjectEventGraphicsInfo_ApricornTree,
+	// Extra
+    [OBJ_EVENT_GFX_MAY_FLORA_SKY] =            &gObjectEventGraphicsInfo_MayFloraSky,
+    [OBJ_EVENT_GFX_CREWMATE] =                 &gObjectEventGraphicsInfo_Crewmate,
+    [OBJ_EVENT_GFX_ROCKET] =                   &gObjectEventGraphicsInfo_Rocket,
+    [OBJ_EVENT_GFX_CYAN] =                     &gObjectEventGraphicsInfo_Cyan,
+    [OBJ_EVENT_GFX_RED_GREEN] =                &gObjectEventGraphicsInfo_RedGreen,
+    [OBJ_EVENT_GFX_TRIHARD_F3] =               &gObjectEventGraphicsInfo_TriHardF3,
+    [OBJ_EVENT_GFX_TRIHARD_F4] =               &gObjectEventGraphicsInfo_TriHardF4,
+    [OBJ_EVENT_GFX_TRIHARD_F5] =               &gObjectEventGraphicsInfo_TriHardF5,
+    [OBJ_EVENT_GFX_HILBERT] =                  &gObjectEventGraphicsInfo_Hilbert,
+    [OBJ_EVENT_GFX_NEIL] =                     &gObjectEventGraphicsInfo_Neil,
+    [OBJ_EVENT_GFX_TYRA] =                     &gObjectEventGraphicsInfo_Tyra,
+    [OBJ_EVENT_GFX_BRENDAN_SEAFOAM] =          &gObjectEventGraphicsInfo_BrendanSeafoam,
+    [OBJ_EVENT_GFX_WES] =                      &gObjectEventGraphicsInfo_Wes,
+    [OBJ_EVENT_GFX_IMPOSTOR] =                 &gObjectEventGraphicsInfo_Impostor,
+    [OBJ_EVENT_GFX_APRIL] =                    &gObjectEventGraphicsInfo_April,
+    [OBJ_EVENT_GFX_MICHAEL] =                  &gObjectEventGraphicsInfo_Michael,
+    [OBJ_EVENT_GFX_ELIO] =                     &gObjectEventGraphicsInfo_Elio,
+    [OBJ_EVENT_GFX_ELIO_BLONDE] =              &gObjectEventGraphicsInfo_ElioBlonde,
+    [OBJ_EVENT_GFX_ETHAN] =                    &gObjectEventGraphicsInfo_Ethan,
+    [OBJ_EVENT_GFX_KRIS] =                     &gObjectEventGraphicsInfo_Kris,
+    [OBJ_EVENT_GFX_LUCAS] =                    &gObjectEventGraphicsInfo_Lucas,
+    [OBJ_EVENT_GFX_AKARI] =                    &gObjectEventGraphicsInfo_Akari,
+    [OBJ_EVENT_GFX_CHRONYA] =                  &gObjectEventGraphicsInfo_Chronya,
+    [OBJ_EVENT_GFX_FLORIAN] =                  &gObjectEventGraphicsInfo_Florian,
+    [OBJ_EVENT_GFX_EVAN] =                     &gObjectEventGraphicsInfo_Evan,
+    [OBJ_EVENT_GFX_NATE] =                     &gObjectEventGraphicsInfo_Nate,
+    [OBJ_EVENT_GFX_ELIO_ULTRA] =               &gObjectEventGraphicsInfo_ElioUltra,
+    [OBJ_EVENT_GFX_RED_BLUE] =                 &gObjectEventGraphicsInfo_RedBlue,
+    [OBJ_EVENT_GFX_ROSA] =                     &gObjectEventGraphicsInfo_Rosa,
+    [OBJ_EVENT_GFX_LUCAS_DP] =                 &gObjectEventGraphicsInfo_LucasDP,
+    [OBJ_EVENT_GFX_DAWN_DP] =                  &gObjectEventGraphicsInfo_DawnDP,
+    [OBJ_EVENT_GFX_BRENDAN_ORAS] =             &gObjectEventGraphicsInfo_BrendanORAS,
+    [OBJ_EVENT_GFX_MAY_ORAS] =                 &gObjectEventGraphicsInfo_MayORAS,
+    [OBJ_EVENT_GFX_GLORIA] =                   &gObjectEventGraphicsInfo_Gloria,
+    [OBJ_EVENT_GFX_HONEY] =                    &gObjectEventGraphicsInfo_Honey,
+    [OBJ_EVENT_GFX_GREEN] =                    &gObjectEventGraphicsInfo_Green,
+    [OBJ_EVENT_GFX_ADAM] =                     &gObjectEventGraphicsInfo_Adam,
+    [OBJ_EVENT_GFX_RED_RED] =                  &gObjectEventGraphicsInfo_RedRed,
+    [OBJ_EVENT_GFX_RED_YELLOW] =               &gObjectEventGraphicsInfo_RedYellow,
+    [OBJ_EVENT_GFX_SERENA] =                   &gObjectEventGraphicsInfo_Serena,
+    [OBJ_EVENT_GFX_IRON] =                     &gObjectEventGraphicsInfo_Iron,
+    [OBJ_EVENT_GFX_GLORIA_FAIR] =              &gObjectEventGraphicsInfo_GloriaFair,
+    [OBJ_EVENT_GFX_GLORIA_FAIR_BLONDE] =       &gObjectEventGraphicsInfo_GloriaFairBlonde,
+    [OBJ_EVENT_GFX_CALEM] =                    &gObjectEventGraphicsInfo_Calem,
+    [OBJ_EVENT_GFX_STILES] =                   &gObjectEventGraphicsInfo_Stiles,
+    [OBJ_EVENT_GFX_DAWN] =                     &gObjectEventGraphicsInfo_Dawn,
+    [OBJ_EVENT_GFX_JULIANA] =                  &gObjectEventGraphicsInfo_Juliana,
+    [OBJ_EVENT_GFX_JULIANA_UVA] =              &gObjectEventGraphicsInfo_JulianaUva,
+    [OBJ_EVENT_GFX_SERENA_FAIR] =              &gObjectEventGraphicsInfo_SerenaFair,
+    [OBJ_EVENT_GFX_SERENA_PALE] =              &gObjectEventGraphicsInfo_SerenaPale,
+    [OBJ_EVENT_GFX_BRENDAN_EM] =               &gObjectEventGraphicsInfo_BrendanEm,
+    [OBJ_EVENT_GFX_MAY_EM] =                   &gObjectEventGraphicsInfo_MayEm,
+    [OBJ_EVENT_GFX_REI] =                      &gObjectEventGraphicsInfo_Rei,
+    [OBJ_EVENT_GFX_PAUL] =                     &gObjectEventGraphicsInfo_Paul,
+    [OBJ_EVENT_GFX_LYRA] =                     &gObjectEventGraphicsInfo_Lyra,
+    [OBJ_EVENT_GFX_HILDA] =                    &gObjectEventGraphicsInfo_Hilda,
+    [OBJ_EVENT_GFX_ALMA] =                     &gObjectEventGraphicsInfo_Alma,
+	// Extra NPCs
+    [OBJ_EVENT_GFX_LISIA] =                    &gObjectEventGraphicsInfo_Lisia,
+    [OBJ_EVENT_GFX_JASMINE] =                  &gObjectEventGraphicsInfo_Jasmine,
+    [OBJ_EVENT_GFX_DAISY] =                    &gObjectEventGraphicsInfo_Daisy,
+    [OBJ_EVENT_GFX_FANTINA] =                  &gObjectEventGraphicsInfo_Fantina,
+    [OBJ_EVENT_GFX_NAOMI] =                    &gObjectEventGraphicsInfo_Naomi,
+    [OBJ_EVENT_GFX_JOHANNA] =                  &gObjectEventGraphicsInfo_Johanna,
+    [OBJ_EVENT_GFX_CASEY] =                    &gObjectEventGraphicsInfo_Casey,
+    [OBJ_EVENT_GFX_LYDIA] =                    &gObjectEventGraphicsInfo_Lydia,
 };
 
 const struct ObjectEventGraphicsInfo *const gMauvilleOldManGraphicsInfoPointers[] = {
