@@ -12102,17 +12102,73 @@ Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JENNY_1 ===
-Name: JENNY
-Class: Swimmer F
-Pic: Swimmer F
-Gender: Female
+Name: AAEFFFF
+Class: PkMn Trainer 1
+Pic: Ethan
+Gender: Male
 Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Wailmer
-Level: 34
+ALLlmMOm{CIRCLE_DOT}V (Aggron) (F) @ Air Mail
+Level: 46
+Ability: Sturdy
+Ball: Heal Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Iron Defense
+- Strength
+- Take Down
+- Iron Head
+
+F2P (Skuntank) (F) @ Air Mail
+Level: 46
+Ability: Aftermath
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Poison Jab
+- Memento
+- Cut Grass
+- Fury Swipes
+
+0011hIqU (Farfetch'd) (F) @ Air Mail
+Level: 46
+Ability: Inner Focus
+Ball: Heal Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Swords Dance
+- Fly
+- Close Combat
+- Night Slash
+
+00      UU (Froslass Alt) (F) @ Amulet Coin
+Level: 47
+Ability: Levitate
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Ice Beam
+- Wake-Up Slap
+- Bite
+- Ice Shard
+
+AAAAAAAAA (Gastrodon West) (M) @ Bloom Mail
+Level: 47
+Ability: Storm Drain
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Rain Dance
+- Surf
+- Body Slam
+- Waterfall
+
+222 (Typhlosion) (M) @ Air Mail
+Level: 48
+Ability: Flash Fire
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Flamethrower
+- Ember
+- Double-Edge
+- Rollout
 
 === TRAINER_GRACE ===
 Name: GRACE
