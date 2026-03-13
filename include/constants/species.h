@@ -1710,8 +1710,8 @@
 #define SPECIES_BASTIODON_ALT                           1591
 #define SPECIES_LOPUNNY_MEGA_ALT                        1592
 #define SPECIES_ABOMASNOW_MEGA_ALT                      1593
-#define SPECIES_ROTOM_FAN_ALT                           1594
-#define SPECIES_ROTOM_FROST_ALT                         1595
+#define SPECIES_ROTOM_FROST_ALT                         1594
+#define SPECIES_ROTOM_FAN_ALT                           1595
 #define SPECIES_VICTINI_ALT                             1596
 #define SPECIES_SWOOBAT_ALT                             1597
 #define SPECIES_AUDINO_ALT                              1598

@@ -1244,6 +1244,10 @@ static const u16 sRotomFormSpeciesIdTable[] = {
     SPECIES_ROTOM_FROST,
     SPECIES_ROTOM_FAN,
     SPECIES_ROTOM_MOW,
+#if P_EXTRA_FORMS
+    SPECIES_ROTOM_FROST_ALT,
+    SPECIES_ROTOM_FAN_ALT,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_ROTOM
@@ -2601,6 +2605,16 @@ static const u16 sGliscorFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_GLIGAR
+
+#if P_FAMILY_SLUGMA
+static const u16 sMagcargoFormSpeciesIdTable[] = {
+    SPECIES_MAGCARGO,
+#if P_EXTRA_FORMS
+    SPECIES_MAGCARGO_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_SLUGMA
 
 #if P_FAMILY_PHANPY
 static const u16 sDonphanFormSpeciesIdTable[] = {
