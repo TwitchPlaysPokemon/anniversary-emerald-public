@@ -143,10 +143,10 @@ const u8 gText_MatchCallSchoolKid_Jerry_Pokemon[] = _("Any smart POKéMON!");
 const u8 gText_MatchCallSchoolKid_Jerry_Intro1[] = _("I want to be a POKéMON");
 const u8 gText_MatchCallSchoolKid_Jerry_Intro2[] = _("researcher in the future.");
 
-const u8 gText_MatchCallSrAndJr_AnnaAndMeg_Strategy[] = _("We talk it over first.");
-const u8 gText_MatchCallSrAndJr_AnnaAndMeg_Pokemon[] = _("POKéMON that we both like.");
-const u8 gText_MatchCallSrAndJr_AnnaAndMeg_Intro1[] = _("We're senior and junior");
-const u8 gText_MatchCallSrAndJr_AnnaAndMeg_Intro2[] = _("students into POKéMON!");
+const u8 gText_MatchCallSrAndJr_AnnaAndMeg_Strategy[] = _("I talk it over first.");
+const u8 gText_MatchCallSrAndJr_AnnaAndMeg_Pokemon[] = _("POKéMON that I like.");
+const u8 gText_MatchCallSrAndJr_AnnaAndMeg_Intro1[] = _("I'm a senior student");
+const u8 gText_MatchCallSrAndJr_AnnaAndMeg_Intro2[] = _("into POKéMON!");
 
 const u8 gText_MatchCallPokefan_Isabel_Strategy[] = _("Go for it, my dears!");
 const u8 gText_MatchCallPokefan_Isabel_Pokemon[] = _("I have no likes or dislikes.");

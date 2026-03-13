@@ -7930,28 +7930,72 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Feint Attack
 
 === TRAINER_ANNA_AND_MEG_1 ===
-Name: ANNA & MEG
-Class: Sr And Jr
-Pic: Sr And Jr
-Gender: Male
+Name: OONAt $
+Class: PkMn Trainer 1
+Pic: Alma
+Gender: Female
 Music: Twins
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move
 
-Zigzagoon
-Level: 15
+-0 (Noibat Alt) (M)
+Level: 21
+Ability: Shed Skin
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Growl
-- Tail Whip
-- Headbutt
-- Odor Sleuth
+- Gust
+- Cut
+- Aerial Ace
+- Bite
 
-Makuhita
-Level: 17
+IHHIBCUTE (Roggenrola) (F)
+Level: 23
+Ability: Sturdy
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
-- Focus Energy
-- Arm Thrust
+- Harden
+- Sand-Attack
+- Headbutt
+- Rock Blast
+
+ADDWXXXYYU (Vikavolt) (M)
+Level: 22
+Ability: Levitate
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thunder Shock
+- Vice Grip
+- Spark
+- Crunch
+
+AAA (Shelmet) (M)
+Level: 13
+Ability: Shell Armor
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Acid
+- Leech Life
+- Bide
+- Curse
+
+Karrablast (M)
+Level: 14
+Ability: Shed Skin
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Leer
+- Peck
+- Endure
+
+Mienfoo (M)
+Level: 23
+Ability: Inner Focus
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Meditate
+- Jump Kick
+- Karate Chop
+- Fake Out
 
 === TRAINER_ANNA_AND_MEG_2 ===
 Name: ANNA & MEG

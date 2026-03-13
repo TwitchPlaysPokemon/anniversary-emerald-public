@@ -307,20 +307,21 @@
 #define OBJ_EVENT_GFX_LYRA                       299
 #define OBJ_EVENT_GFX_HILDA                      300
 #define OBJ_EVENT_GFX_HARMONY                    301
+#define OBJ_EVENT_GFX_ALMA                       302
 // Extra NPCs
-#define OBJ_EVENT_GFX_LISIA                      302
-#define OBJ_EVENT_GFX_JASMINE                    303
-#define OBJ_EVENT_GFX_DAISY                      304
-#define OBJ_EVENT_GFX_FANTINA                    305
-#define OBJ_EVENT_GFX_NAOMI                      306
-#define OBJ_EVENT_GFX_JOHANNA                    307
-#define OBJ_EVENT_GFX_CASEY                      308
-#define OBJ_EVENT_GFX_LYDIA                      309
+#define OBJ_EVENT_GFX_LISIA                      303
+#define OBJ_EVENT_GFX_JASMINE                    304
+#define OBJ_EVENT_GFX_DAISY                      305
+#define OBJ_EVENT_GFX_FANTINA                    306
+#define OBJ_EVENT_GFX_NAOMI                      307
+#define OBJ_EVENT_GFX_JOHANNA                    308
+#define OBJ_EVENT_GFX_CASEY                      309
+#define OBJ_EVENT_GFX_LYDIA                      310
 
 // NOTE: The maximum amount of object events has been expanded from 255 to 65535.
 // Since dynamic graphics ids still require at least 16 free values, the actual limit
 // is 65519, but even considering follower Pokémon, this should be more than enough :)
-#define NUM_OBJ_EVENT_GFX                        310
+#define NUM_OBJ_EVENT_GFX                        311
 
 
 // These are dynamic object gfx ids.
@@ -506,6 +507,7 @@
 #define OBJ_EVENT_PAL_TAG_LYRA                    0x1159
 #define OBJ_EVENT_PAL_TAG_HILDA                   0x115A
 #define OBJ_EVENT_PAL_TAG_HARMONY                 0x115B
+#define OBJ_EVENT_PAL_TAG_ALMA                    0x115C
 // Extra NPCs
 #define OBJ_EVENT_PAL_TAG_LISIA                   0x1180
 #define OBJ_EVENT_PAL_TAG_JASMINE                 0x1181
