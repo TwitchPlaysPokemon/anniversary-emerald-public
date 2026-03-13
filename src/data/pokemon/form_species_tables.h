@@ -2679,6 +2679,24 @@ static const u16 sPangoroFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_PANCHAM
 
+#if P_FAMILY_NOIBAT
+static const u16 sNoibatFormSpeciesIdTable[] = {
+    SPECIES_NOIBAT,
+#if P_EXTRA_FORMS
+    SPECIES_NOIBAT_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+
+static const u16 sNoivernFormSpeciesIdTable[] = {
+    SPECIES_NOIVERN,
+#if P_EXTRA_FORMS
+    SPECIES_NOIVERN_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_NOIBAT
+
 #if P_FAMILY_BOUNSWEET
 static const u16 sTsareenaFormSpeciesIdTable[] = {
     SPECIES_TSAREENA,
