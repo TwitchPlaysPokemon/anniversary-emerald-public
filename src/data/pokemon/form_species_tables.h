@@ -146,6 +146,9 @@ static const u16 sSandslashFormSpeciesIdTable[] = {
 #if P_ALOLAN_FORMS
     SPECIES_SANDSLASH_ALOLA,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_SANDSLASH_ALT,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_SANDSHREW
@@ -2539,6 +2542,16 @@ static const u16 sTerapagosFormSpeciesIdTable[] = {
 
 // Extra forms - Abilities
 
+#if P_FAMILY_SQUIRTLE
+static const u16 sWartortleFormSpeciesIdTable[] = {
+    SPECIES_WARTORTLE,
+#if P_EXTRA_FORMS
+    SPECIES_WARTORTLE_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_SQUIRTLE
+
 #if P_FAMILY_JIGGLYPUFF
 static const u16 sWigglytuffFormSpeciesIdTable[] = {
     SPECIES_WIGGLYTUFF,
@@ -2575,6 +2588,16 @@ static const u16 sGlaceonFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_EEVEE
+
+#if P_FAMILY_MEW
+static const u16 sMewFormSpeciesIdTable[] = {
+    SPECIES_MEW,
+#if P_EXTRA_FORMS
+    SPECIES_MEW_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_MEW
 
 #if P_FAMILY_WOOPER
 static const u16 sQuagsireFormSpeciesIdTable[] = {
@@ -2636,6 +2659,16 @@ static const u16 sEnteiFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_ENTEI
 
+#if P_FAMILY_SURSKIT
+static const u16 sMasquerainFormSpeciesIdTable[] = {
+    SPECIES_MASQUERAIN,
+#if P_EXTRA_FORMS
+    SPECIES_MASQUERAIN_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_SURSKIT
+
 #if P_FAMILY_TRAPINCH
 static const u16 sTrapinchFormSpeciesIdTable[] = {
     SPECIES_TRAPINCH,
@@ -2655,6 +2688,16 @@ static const u16 sCacturneFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_CACNEA
+
+#if P_FAMILY_SWABLU
+static const u16 sSwabluFormSpeciesIdTable[] = {
+    SPECIES_SWABLU,
+#if P_EXTRA_FORMS
+    SPECIES_SWABLU_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_SWABLU
 
 #if P_FAMILY_TROPIUS
 static const u16 sTropiusFormSpeciesIdTable[] = {
@@ -3070,6 +3113,7 @@ static const u16 sKirliaFormSpeciesIdTable[] = {
 static const u16 sVigorothFormSpeciesIdTable[] = {
     SPECIES_VIGOROTH,
 #if P_EXTRA_FORMS
+    SPECIES_VIGOROTH_ALT,
     SPECIES_VIGOROTH_STEEL,
 #endif
     FORM_SPECIES_END,
