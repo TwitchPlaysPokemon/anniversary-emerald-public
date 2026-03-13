@@ -624,6 +624,7 @@ gSongTable::
 	song mus_vs_ube4, MUSIC_PLAYER_BGM, 0
 	song mus_vs_asv_gym_leader, MUSIC_PLAYER_BGM, 0
 	song mus_vs_orre_r3, MUSIC_PLAYER_BGM, 0
+	song mus_vs_champ_hgss, MUSIC_PLAYER_BGM, 0
 
 	.align 2
 dummy_song_header:

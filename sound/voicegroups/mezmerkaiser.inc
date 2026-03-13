@@ -31,7 +31,7 @@ voice_group mezmerkaiser
 	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_overdrive_guitar, 255, 0, 255, 226
 	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_distortion_guitar_high, 255, 0, 255, 195
 	voice_directsound 60, 0, DirectSoundWaveData_sd90_special_scream_drive, 255, 0, 255, 195
-	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_fretless_bass, 255, 253, 0, 149
+	voice_keysplit voicegroup_dp_distortion_guitar, keysplit_dp_distortion_guitar
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_fretless_bass, 255, 253, 0, 188
@@ -51,10 +51,10 @@ voice_group mezmerkaiser
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 60, 0, DirectSoundWaveData_classical_choir_voice_ahhs, 255, 0, 255, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
-	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
-	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 60, 0, DirectSoundWaveData_sc88_55_orchhit72, 255, 0, 255, 127
 	voice_keysplit voicegroup_trumpet_keysplit, keysplit_trumpet
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_keysplit voicegroup_tuba_keysplit, keysplit_tuba
@@ -79,33 +79,33 @@ voice_group mezmerkaiser
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+		voice_square_1_alt 60, 0, 0, 1, 0, 1, 9, 0
+	voice_square_2_alt 60, 0, 3, 0, 1, 10, 1
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_5, 0, 7, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_1, 0, 7, 15, 0
 	voice_directsound 60, 0, DirectSoundWaveData_chiff, 255, 127, 231, 127
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_22, 0, 7, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_4, 0, 7, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_5, 0, 7, 15, 0
 	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_6, 0, 7, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_7, 0, 7, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_8, 0, 7, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_9, 0, 7, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_10, 0, 7, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_11, 0, 7, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_12, 0, 7, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_13, 0, 7, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_14, 0, 7, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_15, 0, 7, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_16, 0, 7, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_17, 0, 7, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_18, 0, 7, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_19, 0, 7, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_20, 0, 7, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_21, 0, 7, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_22, 0, 7, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_23, 0, 7, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_24, 0, 7, 15, 0
-	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_25, 0, 7, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_4, 0, 0, 12, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_directsound 60, 0, DirectSoundWaveData_unknown_koto_low, 255, 0, 206, 242
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -118,13 +118,13 @@ voice_group mezmerkaiser
 	voice_directsound 63, 64, DirectSoundWaveData_sc88pro_taiko, 255, 0, 255, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 63, 64, DirectSoundWaveData_dp_ridecynbal, 255, 0, 255, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
-	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
-	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
-	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
-	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
-	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0                          @ dummy
+	voice_keysplit_all voicegroup_drum1_bw2				 @ drum set 1
+	voice_keysplit_all voicegroup_drum2_bw2				 @ drum set 2
+	voice_keysplit_all voicegroup_drum3_bw2				 @ drum set 3 (addictive drums)
 	voice_noise_alt 60, 0, 0, 0, 1, 7, 1
 	voice_noise_alt 60, 0, 0, 0, 2, 6, 1
 
