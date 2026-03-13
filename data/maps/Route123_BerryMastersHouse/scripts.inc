@@ -128,3 +128,12 @@ Route123_BerryMastersHouse_EventScript_GaveBerry::
 	release
 	end
 
+Route123_BerryMastersHouse_EventScript_Pumbloom::
+	lock
+	faceplayer
+	msgbox Route123_BerryMastersHouse_Text_Grrmp, MSGBOX_DEFAULT
+	release
+	end
+
+Route123_BerryMastersHouse_Text_Grrmp:
+	.string "PUMBLOOM: Grrmp?$"
