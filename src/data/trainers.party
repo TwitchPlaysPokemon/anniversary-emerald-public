@@ -4154,17 +4154,73 @@ Level: 24
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_TONY_1 ===
-Name: TONY
-Class: Swimmer M
-Pic: Swimmer M
-Gender: Male
+Name: A
+Class: PkMn Trainer 1
+Pic: Leaf
+Gender: Female
 Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Carvanha
-Level: 26
+MARC (Mew Alt)
+Level: 37
+Ability: Magnet Pull
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Smelling Salts
+- Trick
+- Body Slam
+- Self-Destruct
+
+CCCDJCCCC5 (Vigoroth Alt) (M) @ Super Potion
+Level: 38
+Ability: Insomnia
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Growth
+- Strength
+- Return
+- Tri Attack
+
+Sandslash Alt (F) @ Bright Powder
+Level: 39
+Ability: Flame Body
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Bone Club
+- Safeguard
+- Tackle
+- Take Down
+
+TTABCIJIJD (Wartortle Alt) (M) @ Super Potion
+Level: 38
+Ability: Guts
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Water Pulse
+- Cut
+- Water Gun
+- Surf
+
+AATUUUUNN (Masquerain Alt) (M) @ Great Ball
+Level: 39
+Ability: Insomnia
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Mirror Move
+- Hyper Beam
+- Leech Life
+- Fly
+
+Swablu Alt (F) @ Star Piece
+Level: 35
+Ability: Overgrow
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Return
+- Quick Attack
+- Drill Peck
+- Cut
 
 === TRAINER_JEROME ===
 Name: JEROME
