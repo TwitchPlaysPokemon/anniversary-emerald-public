@@ -2156,6 +2156,9 @@ const u16 gItemIconPalette_BloomMail[] = INCBIN_U16("graphics/items/icon_palette
 const u32 gItemIcon_HeartMail[] = INCBIN_U32("graphics/items/icons/heart_mail.4bpp.smol");
 const u16 gItemIconPalette_HeartMail[] = INCBIN_U16("graphics/items/icon_palettes/heart_mail.gbapal");
 
+const u32 gItemIcon_TunnelMail[] = INCBIN_U32("graphics/items/icons/tunnel_mail.4bpp.smol");
+const u16 gItemIconPalette_TunnelMail[] = INCBIN_U16("graphics/items/icon_palettes/tunnel_mail.gbapal");
+
 const u32 gItemIcon_LikeMail[] = INCBIN_U32("graphics/items/icons/like_mail.4bpp.smol");
 const u16 gItemIconPalette_LikeMail[] = INCBIN_U16("graphics/items/icon_palettes/like_mail.gbapal");
 

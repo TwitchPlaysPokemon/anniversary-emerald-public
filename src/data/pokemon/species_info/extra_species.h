@@ -466,7 +466,6 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 
 // Flora Sky
 
-
 #if P_FAMILY_SHAYMIN
 #if P_UPDATED_EXP_YIELDS >= GEN_8
     #define SHAYMIN_EXP_YIELD 300
