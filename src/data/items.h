@@ -15404,6 +15404,24 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_HeartMail,
     },
 
+    [ITEM_TUNNEL_MAIL] =
+    {
+        .name = ITEM_NAME("Tunnel Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Tunnel Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "A coalmine-pattern\n"
+            "Mail that sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_TunnelMail,
+        .iconPalette = gItemIconPalette_TunnelMail,
+    },
+
     [ITEM_LIKE_MAIL] =
     {
         .name = ITEM_NAME("Like Mail"),

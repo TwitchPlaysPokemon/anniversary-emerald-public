@@ -733,6 +733,8 @@ extern const u32 gItemIcon_BloomMail[];
 extern const u16 gItemIconPalette_BloomMail[];
 extern const u32 gItemIcon_HeartMail[];
 extern const u16 gItemIconPalette_HeartMail[];
+extern const u32 gItemIcon_TunnelMail[];
+extern const u16 gItemIconPalette_TunnelMail[];
 extern const u32 gItemIcon_LikeMail[];
 extern const u16 gItemIconPalette_LikeMail[];
 extern const u32 gItemIcon_GreetMail[];
