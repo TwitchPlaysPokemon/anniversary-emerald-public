@@ -646,6 +646,7 @@ static const u16 sMeganiumFormSpeciesIdTable[] = {
     SPECIES_MEGANIUM_MEGA,
 #endif
 #if P_EXTRA_FORMS
+    SPECIES_MEGANIUM_FAIRY,
     SPECIES_MEGANIUM_AMOGUS,
 #endif
     FORM_SPECIES_END,
