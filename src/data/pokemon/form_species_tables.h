@@ -1047,6 +1047,9 @@ static const u16 sFroslassFormSpeciesIdTable[] = {
 #if P_GEN_9_MEGA_EVOLUTIONS
     SPECIES_FROSLASS_MEGA,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_FROSLASS_ALT,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_SNORUNT
