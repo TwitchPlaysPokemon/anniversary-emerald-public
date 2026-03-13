@@ -18014,29 +18014,73 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Stun Spore
 
 === TRAINER_JOHN_AND_JAY_1 ===
-Name: JOHN & JAY
-Class: Old Couple
-Pic: Old Couple
+Name: Kr $
+Class: PkMn Trainer 1
+Pic: Lucas
 Gender: Male
 Music: Intense
-Double Battle: Yes
+Double Battle: No
 AI: Basic Trainer
 
-Medicham
-Level: 39
+oouooobbc $ (Magcargo Alt) (F) @ Heart Mail
+Level: 61
+Ability: Solid Rock
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Will-O-Wisp
+- Rock Throw
+- Stealth Rock
+- Flamethrower
+
+GPWWERZ!: $ (Metagross) @ Heart Mail
+Level: 61
+Ability: Clear Body
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Earthquake
+- Zen Headbutt
+- Meteor Mash
+- Fly
+
+JOmJFrOIDe (Rotom Fan Alt) @ Eon Mail
+Level: 60
+Ability: Motor Drive
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Shadow Ball
+- Reflect
+- Discharge
+- Air Slash
+
+STPPBWG (Meganium Fairy) (M) @ Eon Mail
+Level: 60
+Ability: Serene Grace
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Rock Climb
+- Draining Kiss
+- Giga Drain
+- Moonblast
+
+GAMYPI SSB (Manaphy) @ Eon Mail
+Level: 62
+Ability: Hydration
+Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Psychic
-- Fire Punch
-- Psych Up
-- Protect
+- Signal Beam
+- Surf
+- Tail Glow
 
-Hariyama
-Level: 39
+MONKE (Infernape) (M) @ Eon Mail
+Level: 62
+Ability: Blaze
+Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Focus Punch
-- Rock Tomb
-- Rest
-- Belly Drum
+- Close Combat
+- Thunder Punch
+- Return
+- Flare Blitz
 
 === TRAINER_JOHN_AND_JAY_2 ===
 Name: JOHN & JAY
