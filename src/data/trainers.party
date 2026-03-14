@@ -12893,29 +12893,72 @@ Level: 30
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_AMY_AND_LIV_5 ===
-Name: AMY & LIV
-Class: Twins
-Pic: Twins
+Name: B
+Class: PkMn Trainer 1
+Pic: Red Green
 Gender: Male
 Music: Twins
 Double Battle: Yes
 AI: Check Bad Move
 
-Plusle
-Level: 33
+HECTOR (Gengar) (M) @ Persim Berry
+Level: 44
+Ability: Cursed Body
+Ball: Poke Ball
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-- Spark
-- Charge
-- Fake Tears
-- Helping Hand
+- Psychic
+- Night Slash
+- Metronome
+- Thunderbolt
 
-Minun
-Level: 33
+ABAAABBBBK (Venusaur) (M) @ Persim Berry
+Level: 43
+Ability: Chlorophyll
+Ball: Poke Ball
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-- Spark
-- Charge
-- Charm
-- Helping Hand
+- Cut
+- Poison Powder
+- Leech Seed
+- Razor Leaf
+
+B!♂ (Dugtrio) (M) @ Sitrus Berry
+Level: 43
+Ability: Sand Force
+Ball: Poke Ball
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Earthquake
+- Slash
+- Dig
+- Sand-Attack
+
+UaabB (Spearow) (F) @ Oran Berry
+Level: 9
+Ability: Sniper
+Ball: Poke Ball
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Peck
+- Growl
+- Fly
+- Leer
+
+AAAAII (Meowth) (M) @ Oran Berry
+Level: 13
+Ability: Unnerve
+Ball: Poke Ball
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Scratch
+- Growl
+- Bite
+
+BB (Lapras) (M) @ Persim Berry
+Level: 15
+Ability: Hydration
+Ball: Poke Ball
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Water Gun
+- Growl
+- Surf
+- Strength
 
 === TRAINER_AMY_AND_LIV_6 ===
 Name: AMY & LIV
@@ -20662,6 +20705,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Raze Earth
 - Paleobreath
 
+/* DO NOT REPLACE - This serves to display Norman properly in the DexNav */
 === TRAINER_NORMAN_2 ===
 Name: NORMAN
 Class: Leader
