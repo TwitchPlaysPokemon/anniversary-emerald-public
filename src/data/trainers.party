@@ -4746,29 +4746,73 @@ Level: 31
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 === TRAINER_NOB_5 ===
-Name: NOB
-Class: Black Belt
-Pic: Black Belt
+Name: pqoj99
+Class: PkMn Trainer 1
+Pic: Calem
 Gender: Male
 Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Machop
-Level: 33
+Ookwee (Dedenne) (F)
+Level: 46
+Ability: Cheek Pouch
+Ball: Timer Ball
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Thunderbolt
+- Play Rough
+- Grass Knot
+- Nuzzle
 
-Machoke
-Level: 33
+eRra!!y (Aromatisse) (M) @ Leftovers
+Level: 45
+Ability: Healer
+Ball: Poke Ball
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Moonblast
+- Thunderbolt
+- Draining Kiss
+- Calm Mind
 
-Machoke
-Level: 33
+Shania (Mawile) (F) @ Mawilite
+Level: 47
+Ability: Intimidate
+Ball: Luxury Ball
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Iron Head
+- Play Rough
+- Sucker Punch
+- Swords Dance
 
-Machamp @ Black Belt
-Level: 33
+AA77N25?? {EQUAL_SIGN}o (Granbull) (M) @ Quick Claw
+Level: 46
+Ability: Quick Feet
+Ball: Poke Ball
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Play Rough
+- Close Combat
+- Earthquake
+- Fire Fang
+
+TR (Sylveon) (M) @ Expert Belt
+Level: 46
+Ability: Cute Charm
+Ball: Poke Ball
+IVs: 17 HP / 17 Atk / 17 Def / 18 SpA / 18 SpD / 18 Spe
+- Moonblast
+- Shadow Ball
+- Psyshock
+- Hidden Power
+
+Wondy (Slurpuff) (F) @ Shell Bell
+Level: 45
+Ability: Sweet Veil
+Ball: Poke Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Play Rough
+- Return
+- Belly Drum
+- Cotton Guard
 
 === TRAINER_YUJI ===
 Name: YUJI
@@ -8784,21 +8828,73 @@ IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 - Dig
 
 === TRAINER_TIMOTHY_5 ===
-Name: TIMOTHY
-Class: Expert
-Pic: Expert M
+Name: tim
+Class: PkMn Trainer 1
+Pic: RS Brendan
 Gender: Male
 Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-Hariyama
-Level: 42
+NOT HELIX (Armaldo) (F) @ Hard Stone
+Level: 49
+Ability: Battle Armor
+Ball: Poke Ball
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
-- Arm Thrust
-- Belly Drum
-- Sand Attack
-- Dig
+- Ancient Power
+- Rock Tomb
+- Earthquake
+- Brick Break
+
+AYA (Swellow) (F) @ Silk Scarf
+Level: 49
+Ability: Guts
+Ball: Poke Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Return
+- Fly
+- Steel Wing
+- Quick Attack
+
+GEORGE (Manectric) (M) @ Magnet
+Level: 49
+Ability: Static
+Ball: Poke Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Thunderbolt
+- Strength
+- Bite
+- Thunder Wave
+
+ALICE (Gardevoir) (F) @ Shell Bell
+Level: 49
+Ability: Synchronize
+Ball: Poke Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Psychic
+- Shock Wave
+- Calm Mind
+- Light Screen
+
+lif (Swampert) (M) @ Mystic Water
+Level: 50
+Ability: Torrent
+Ball: Poke Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Earthquake
+- Surf
+- Waterfall
+- Ice Beam
+
+EXCALIBUR (Ninjask) (F) @ Lax Incense
+Level: 49
+Ability: Speed Boost
+Ball: Poke Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Aerial Ace
+- Swords Dance
+- Protect
+- Baton Pass
 
 === TRAINER_VICKY ===
 Name: MILTON
@@ -11720,21 +11816,73 @@ Level: 32
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 === TRAINER_CYNDY_5 ===
-Name: CYNDY
-Class: Battle Girl
-Pic: Battle Girl
+Name: Lkhcxloons
+Class: PkMn Trainer 1
+Pic: Serena
 Gender: Female
 Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Medicham
-Level: 35
+Luca (Hawlucha) (F) @ Sharp Beak
+Level: 46
+Ability: Limber
+Ball: Great Ball
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Fly
+- Brick Break
+- Encore
+- Swords Dance
 
-Hariyama
-Level: 35
+oScaiugo (Vivillon Modern) (F) @ Wide Lens
+Level: 45
+Ability: Compound Eyes
+Ball: Poke Ball
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Hurricane
+- Bug Buzz
+- Sleep Powder
+- Quiver Dance
+
+! orrofacc (Furfrou Kabuki) (M) @ Splash Plate
+Level: 45
+Ability: Fur Coat
+Ball: Poke Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Surf
+- Return
+- Sucker Punch
+- Cotton Guard
+
+Bowen (Gourgeist Small) (M) @ Spooky Plate
+Level: 45
+Ability: Pickup
+Ball: Great Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Seed Bomb
+- Shadow Sneak
+- Will-O-Wisp
+- Leech Seed
+
+Binny (Barbaracle) (F) @ Expert Belt
+Level: 45
+Ability: Sniper
+Ball: Great Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Razor Shell
+- Rock Slide
+- Shell Smash
+- Earthquake
+
+Tsuku (Rotom Heat) @ Leftovers
+Level: 46
+Ability: Levitate
+Ball: Great Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Overheat
+- Thunderbolt
+- Will-O-Wisp
+- Protect
 
 === TRAINER_MADELINE_1 ===
 Name: 1qqaaazzzz
@@ -13430,7 +13578,7 @@ Level: 33
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_EDWIN_1 ===
-Name: CHIVTETESE
+Name: CHIvTETESE
 Class: PkMn Trainer JP
 Pic: RS Brendan
 Gender: Male
@@ -13586,7 +13734,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_EDWIN_5 ===
-Name: CHIVTETESE
+Name: CHIvTETESE
 Class: PkMn Trainer JP
 Pic: RS Brendan
 Gender: Male
