@@ -5932,33 +5932,70 @@ Level: 36
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_JEFFREY_5 ===
-Name: JEFFREY
-Class: Bug Maniac
-Pic: Bug Maniac
+Name: ASH
+Class: PkMn Trainer 1
+Pic: Red Red
 Gender: Male
 Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Surskit
-Level: 38
+BBFNOOpf- (Alakazam) (M) @ Focus Band
+Level: 51
+Ability: Magic Guard
+Ball: Great Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psychic
+- Ice Punch
+- Fire Punch
+- Thunder Punch
 
-Dustox
-Level: 38
+aaaajjjjt (Mewtwo) @ Bright Powder
+Level: 52
+Ability: Unnerve
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Amnesia
+- Recover
+- Psychic
+- Blizzard
 
-Surskit
-Level: 38
+bkkkttTW; (Ditto) @ Quick Claw
+Level: 100
+Ability: Imposter
+Ball: Master Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Transform
 
-Masquerain @ Silver Powder
-Level: 38
+VNT---×{RIGHT_PAREN}{RIGHT_PAREN}? (Vileplume) (M) @ Miracle Seed
+Level: 51
+Ability: Effect Spore
+Ball: Great Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Petal Dance
+- Sleep Powder
+- Absorb
+- Cut
 
-Beautifly
-Level: 38
+AAAJA (Steelix) (M) @ Leftovers
+Level: 51
+Ability: Sheer Force
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dig
+- Explosion
+- Rock Slide
+- Curse
+
+--?{PK}z (Gyarados) (F) @ Mystic Water
+Level: 51
+Ability: Moxie
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Body Slam
+- Thunderbolt
+- Ice Beam
 
 === TRAINER_EDWARD ===
 Name: EDWARD
@@ -11294,21 +11331,73 @@ Level: 38
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ROBERT_5 ===
-Name: ROBERT
-Class: Bird Keeper
-Pic: Bird Keeper
+Name: RITCHIE
+Class: PkMn Trainer 1
+Pic: Red Yellow
 Gender: Male
 Music: Cool
 Double Battle: No
 AI: Check Bad Move
 
-Altaria
-Level: 41
+FRIDGO (Articuno) @ Bright Powder
+Level: 52
+Ability: Snow Cloak
+Ball: Master Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Blizzard
+- Ice Beam
+- Fly
+- Water Gun
 
-Xatu
-Level: 41
+KIRBY (Snorlax) (M) @ Leftovers
+Level: 50
+Ability: Gluttony
+Ball: Great Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Strength
+- Blizzard
+- Fire Blast
+- Amnesia
+
+SPLATOON (Tentacruel) (F) @ Silver Leaf
+Level: 50
+Ability: Rain Dish
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Ice Beam
+- Mega Drain
+- Reflect
+
+PunOko (Primeape) (F) @ Gold Leaf
+Level: 50
+Ability: Defiant
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Low Kick
+- Dig
+- Rock Slide
+- Double Team
+
+MILES (Mr. Mime) (F) @ Persim Berry
+Level: 51
+Ability: Technician
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psychic
+- Reflect
+- Light Screen
+- Substitute
+
+SPARKY (Pikachu) (M) @ Light Ball
+Level: 51
+Ability: Lightning Rod
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Thunderbolt
+- Toxic
+- Light Screen
+- Double Team
 
 === TRAINER_ALEX ===
 Name: ALEX
