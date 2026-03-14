@@ -17235,21 +17235,72 @@ Level: 36
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_KIRA_AND_DAN_5 ===
-Name: KIRA & DAN
-Class: Young Couple
-Pic: Young Couple
-Gender: Male
+Name: F48
+Class: PkMn Trainer 1
+Pic: TriHard F4
+Gender: Female
 Music: Girl
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move
 
-Volbeat
-Level: 39
+Piiiv (Flygon) (M) @ Exp Share
+Level: 51
+Ability: Levitate
+Ball: Great Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dragon Claw
+- Return
+- Giga Drain
+- Earthquake
 
-Illumise
-Level: 39
+Vnnnmmmhht (Regice) @ Never-Melt Ice
+Level: 50
+Ability: Clear Body
+Ball: Master Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Ancient Power
+- Ice Beam
+- Thunderbolt
+- Explosion
+
+b  syro .g (Manectric) (F) @ Magnet
+Level: 52
+Ability: Static
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Thunderbolt
+- Return
+- Bite
+- Thunder
+
+Srrrrrr (Wailord) (M) @ Mystic Water
+Level: 51
+Ability: Water Veil
+Ball: Ultra Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Water Pulse
+- Ice Beam
+- Water Spout
+- Rest
+
+tttttt (Tentacool) (F)
+Level: 17
+Ability: Liquid Ooze
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Poison Sting
+- Supersonic
+- Constrict
+
+Zzzzzz mmg (Blaziken) (M) @ Bright Powder
+Level: 51
+Ability: Blaze
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Brick Break
+- Flamethrower
+- Earthquake
+- Return
 
 === TRAINER_JOHANNA ===
 Name: JOHANNA
@@ -23053,25 +23104,79 @@ Level: 38
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_THALIA_5 ===
-Name: THALIA
-Class: Beauty
-Pic: Beauty
+Name: ::?89977re
+Class: PkMn Trainer 1
+Pic: Gloria
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Luvdisc
-Level: 40
+Eternatus
+Level: 49
+Ability: Pressure
+Ball: Poke Ball
+Dynamax Level: 0
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Cross Poison
+- Dragon Pulse
+- Flamethrower
+- Dynamax Cannon
 
-Wailord
-Level: 40
+Golurk @ Muscle Band
+Level: 49
+Ability: Klutz
+Ball: Repeat Ball
+Dynamax Level: 0
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Earthquake
+- Heavy Slam
+- Phantom Force
+- Hammer Arm
 
-Kingdra
-Level: 40
+1 (Hatterene) (F) @ Revive
+Level: 50
+Ability: Healer
+Ball: Poke Ball
+Dynamax Level: 0
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psychic
+- Psybeam
+- Heal Pulse
+- Dazzling Gleam
+
+Flapple (F) @ Choice Scarf
+Level: 51
+Ability: Ripen
+Ball: Great Ball
+Dynamax Level: 0
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dragon Rush
+- Astonish
+- Protect
+- Wing Attack
+
+1111 (Mew) @ Wise Glasses
+Level: 50
+Ability: Synchronize
+Ball: Poke Ball
+Dynamax Level: 1
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Draining Kiss
+- Magical Leaf
+- Ancient Power
+- Pay Day
+
+Obstagoon (F) @ Choice Band
+Level: 50
+Ability: Reckless
+Ball: Poke Ball
+Dynamax Level: 0
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dig
+- Fury Swipes
+- Rest
+- Take Down
 
 === TRAINER_MARIELA ===
 Name: MARIELA
