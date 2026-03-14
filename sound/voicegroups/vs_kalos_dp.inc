@@ -72,5 +72,5 @@ voice_group vs_kalos_dp @ cut down for just the kalos e4
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0			 @ dummy
 	voice_directsound 60, 0, DirectSoundWaveData_dp_sy_clarinet_c3_16, 255, 243, 159, 216
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0			 @ dummy
-	voice_keysplit voicegroup_dp_flute, keysplit_dp_flute    @ flute
+	voice_keysplit voicegroup_strings_keysplit, keysplit_strings
 
