@@ -2474,8 +2474,8 @@
     {
       "id": "LAYOUT_ROUTE110_TRICK_HOUSE_PUZZLE2",
       "name": "Route110_TrickHousePuzzle2_Layout",
-      "width": 28,
-      "height": 30,
+      "width": 15,
+      "height": 22,
       "primary_tileset": "gTileset_Building",
       "secondary_tileset": "gTileset_TrickHousePuzzle",
       "border_filepath": "data/layouts/Route110_TrickHousePuzzle2/border.bin",

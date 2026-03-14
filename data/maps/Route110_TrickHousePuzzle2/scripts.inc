@@ -56,8 +56,8 @@ Route110_TrickHousePuzzle2_Text_TedDefeat:
 	.string "confused!$"
 
 Route110_TrickHousePuzzle2_Text_TedPostBattle:
-	.string "I'd turn around and leave, but I don't\n"
-	.string "know the way back either.$"
+	.string "No no, I'm just going to stay right here.\n"
+	.string "The TRICK MASTER will come find me.$"
 
 Route110_TrickHousePuzzle2_Text_PaulIntro:
 	.string "Oh! You're on your second TRICK HOUSE\n"
