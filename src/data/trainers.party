@@ -3139,25 +3139,73 @@ Level: 40
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_VALERIE_5 ===
-Name: VALERIE
-Class: Hex Maniac
-Pic: Hex Maniac
+Name: !!!0999 qq
+Class: PkMn Trainer 1
+Pic: May ORAS
 Gender: Female
 Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Duskull
-Level: 42
+r (Cacturne Alt) (F)
+Level: 53
+Ability: Sweet Veil
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Icicle Spear
+- Overheat
+- Glare
+- Shadow Ball
 
-Sableye
-Level: 42
+Wingull9xx88 (Jellicent Alt) (F)
+Level: 54
+Ability: Aroma Veil
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Shadow Ball
+- Dive
+- Mud Shot
+- Toxic
 
-Grumpig
-Level: 42
+Glaceonhfeer (Glaceon Alt) (F) @ Aerodactylite
+Level: 53
+Ability: Tough Claws
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dazzling Gleam
+- Strength
+- Shadow Ball
+- Ice Beam
+
+Duskugbe (Jellicent Alt) (M) @ Medichamite
+Level: 54
+Ability: Flame Body
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Shadow Ball
+- Skill Swap
+- Surf
+- Brick Break
+
+Chansey (Wigglytuff Alt) (F) @ Metal Coat
+Level: 55
+Ability: Skill Link
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Ice Beam
+- Rock Smash
+- Dazzling Gleam
+- Strength
+
+Swinu   1xcc (Lanturn Alt) (F) @ Heracronite
+Level: 53
+Ability: Frisk
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Waterfall
+- Psychic
+- Oblivion Wing
+- Thunderbolt
 
 === TRAINER_CINDY_1 ===
 Name: BABA
@@ -23145,37 +23193,73 @@ Level: 35
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_GABRIELLE_5 ===
-Name: GABRIELLE
-Class: Pkmn Breeder
-Pic: Pokemon Breeder F
+Name: EWWYPPP
+Class: PkMn Trainer 1
+Pic: Kris
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Delcatty
-Level: 37
+YZZZQQQC (Feraligatr) (M) @ Mystic Water
+Level: 54
+Ability: Sheer Force
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Crunch
+- Earthquake
+- Ice Punch
 
-Mightyena
-Level: 37
+OOOOOOPOOO (Exeggutor) (F) @ Miracle Seed
+Level: 54
+Ability: Harvest
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Confusion
+- Leech Seed
+- Solar Beam
+- Giga Drain
 
-Linoone
-Level: 37
+HHHIIIIHGH (Furret) (F) @ Pink Bow
+Level: 54
+Ability: Frisk
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Return
+- Headbutt
+- Strength
+- Shadow Ball
 
-Ludicolo
-Level: 37
+WWww y (Dewgong) (M) @ Never-Melt Ice
+Level: 54
+Ability: Ice Body
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Ice Beam
+- Surf
+- Aurora Beam
+- Waterfall
 
-Shiftry
-Level: 37
+::::;n;;{PK}- (Magneton) @ Quick Claw
+Level: 54
+Ability: Analytic
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Thunderbolt
+- Zap Cannon
+- Swift
+- Thunder Shock
 
-Swellow
-Level: 37
+- (Magmar) (F) @ Charcoal
+Level: 54
+Ability: Vital Spirit
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Flamethrower
+- Thunder Punch
+- Fire Punch
+- Fire Blast
 
 === TRAINER_THALIA_2 ===
 Name: THALIA
