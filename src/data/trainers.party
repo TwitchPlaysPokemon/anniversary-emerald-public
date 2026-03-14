@@ -12870,25 +12870,74 @@ Level: 31
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_DIANA_5 ===
-Name: DIANA
-Class: Picnicker
-Pic: Picnicker
+Name: FEEFFr $
+Class: PkMn Trainer 1
+Pic: Bronze F
 Gender: Female
 Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Breloom
-Level: 40
+RRRRRRRRRR (Arcanine) (M) @ Flower Mail
+Level: 46
+Ability: Justified
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fire Blast
+- Dig
+- Extreme Speed
+- Bite
 
-Vileplume
-Level: 40
+IHH{MN}{MN}{MN}gghg (Jumpluff) (F) @ Flower Mail
+Level: 44
+Ability: Infiltrator
+Ball: Poke Ball
+Shiny: Yes
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Flash
+- Toxic
+- Synthesis
+- Sleep Powder
 
-Altaria
-Level: 40
+LLLLLLLCCC (MissingNo Bronze) @ Flower Mail
+Level: 47
+Ability: Inner Focus
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fly
+- Bubble Beam
+- Mirror Move
+- Surf
+
+VVMNOO--- $ (Vaporeon) (M) @ Flower Mail
+Level: 46
+Ability: Hydration
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Tail Whip
+- Surf
+- Hydro Pump
+- Whirlpool
+
+PPPYY SSSK (Furret) (M) @ Flower Mail
+Level: 45
+Ability: Frisk
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Strength
+- Cut
+- Thunder Punch
+- Surf
+
+DDDDDEOOPS (Pidgeot) (F) @ Flower Mail
+Level: 45
+Ability: Big Pecks
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fly
+- Thief
+- Swagger
+- Steel Wing
 
 === TRAINER_AMY_AND_LIV_1 ===
 Name: B
