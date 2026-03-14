@@ -16817,29 +16817,71 @@ Level: 30
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_TRENT_5 ===
-Name: TRENT
-Class: Hiker
-Pic: Hiker
+Name: TA
+Class: PkMn Trainer 1
+Pic: Stiles
 Gender: Male
 Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Graveler
-Level: 33
+GGGOpp (Delphox) (M) @ Salac Berry
+Level: 45
+Ability: Blaze
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Flamethrower
+- Psychic
+- Light Screen
+- Sunny Day
 
-Graveler
-Level: 33
+BIG BINGUS (Dugtrio) (M) @ Liechi Berry
+Level: 43
+Ability: Sand Veil
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Magnitude
+- Tri Attack
+- Astonish
 
-Graveler
-Level: 33
+twitch (Gardevoir) (F) @ Lansat Berry
+Level: 43
+Ability: Trace
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psychic
+- Draining Kiss
+- Magical Leaf
+- Teleport
 
-Golem
-Level: 33
+Bagel (Latios) (M) @ Petaya Berry
+Level: 45
+Ability: Levitate
+Ball: Master Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psychic
+- Dragon Breath
+- Dragon Dance
+- Recover
+
+W (Vileplume) (F) @ Lum Berry
+Level: 44
+Ability: Chlorophyll
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Giga Drain
+- Acid
+- Stun Spore
+- Moonlight
+
+FEESH (Gyarados) (M) @ Lum Berry
+Level: 43
+Ability: Intimidate
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Crunch
+- Flail
+- Rain Dance
 
 === TRAINER_DEZ_AND_LUKE ===
 Name: DEZ & LUKE
