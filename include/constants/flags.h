@@ -217,7 +217,7 @@
 #define FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_2   0xC3
 #define FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_3   0xC4
 #define FLAG_TRICK_HOUSE_PUZZLE_8_MOVED_VINCENT    0xC5
-#define FLAG_TRICK_HOUSE_PUZZLE_8_BEAT_VINCENT     0xC6 
+#define FLAG_TRICK_HOUSE_PUZZLE_8_UNUSED     0xC6 
 #define FLAG_RUSTURF_TUNNEL_OPENED           0xC7
 #define FLAG_RECEIVED_RED_SCARF              0xC8
 #define FLAG_RECEIVED_BLUE_SCARF             0xC9
@@ -1650,6 +1650,8 @@
 #define FLAG_STORING_ITEMS_IN_PYRAMID_BAG       (SPECIAL_FLAGS_START + 0x4)
 #define FLAG_SAFE_FOLLOWER_MOVEMENT             (SPECIAL_FLAGS_START + 0x5) // When set, applymovement does not put the follower inside a pokeball
                                                                             // Also, scripted movements on the player will move follower(s), too
+#define FLAG_IS_BUMP_INTERACTION                (SPECIAL_FLAGS_START + 0x6)
+                                            
 // FLAG_SPECIAL_FLAG_0x4005 - 0x407F also exist and are unused
 #define SPECIAL_FLAGS_END                       (SPECIAL_FLAGS_START + 0x7F)
 #define NUM_SPECIAL_FLAGS                       (SPECIAL_FLAGS_END - SPECIAL_FLAGS_START + 1)

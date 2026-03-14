@@ -9,7 +9,6 @@ Route110_TrickHousePuzzle8_OnTransition:
 Route110_TrickHousePuzzle8_OnLoad:
 	call Route110_TrickHousePuzzle8_EventScript_HideScrolls
 	goto_if_unset FLAG_TRICK_HOUSE_PUZZLE_8_MOVED_VINCENT, Route110_TrickHousePuzzle8_EventScript_InitializeVincent
-	setmetatile 6, 11, METATILE_TrickHousePuzzle_Polished_Floor_Pot, TRUE
 	end
 
 Route110_TrickHousePuzzle8_EventScript_FoundScroll1::
@@ -109,7 +108,7 @@ Route110_TrickHousePuzzle8_EventScript_FinishedShowHideScrolls:
 
 Route110_TrickHousePuzzle8_EventScript_InitializeVincent:
 	setobjectxyperm 1, 7, 11
-	setobjectmovementtype 1, MOVEMENT_TYPE_FACE_LEFT
+	setobjectmovementtype 1, MOVEMENT_TYPE_FACE_RIGHT
 	end
 
 Route110_TrickHousePuzzle8_EventScript_CollideWithVincent::
@@ -136,6 +135,8 @@ Route110_TrickHousePuzzle8_Movement_VincentSlidesAway:
 
 Route110_TrickHousePuzzle8_EventScript_CollideWithVincentAgain::
 	lockall
+	applymovement 1, Common_Movement_FacePlayer
+	goto_if_eq VAR_TEMP_8, 1, Route110_TrickHousePuzzle8_EventScript_VincentRageBuilding
 	addvar VAR_TEMP_7, 1
 	switch VAR_TEMP_7
 	case 1, Route110_TrickHousePuzzle8_EventScript_Vincent1
@@ -149,88 +150,61 @@ Route110_TrickHousePuzzle8_EventScript_CollideWithVincentAgain::
 	case 9, Route110_TrickHousePuzzle8_EventScript_Vincent9
 	setvar VAR_TEMP_8, 1	
 	setvar VAR_TEMP_7, 0
-	clearflag FLAG_TRICK_HOUSE_PUZZLE_8_BEAT_VINCENT
+Route110_TrickHousePuzzle8_EventScript_VincentRageBuilding:
+	cleartrainerflag TRAINER_VINCENT
 	releaseall
 	end
 
 Route110_TrickHousePuzzle8_EventScript_Vincent1:
 	msgbox Route110_TrickHousePuzzle8_Text_Vincent1, MSGBOX_AUTOCLOSE
-	goto Route110_TrickHousePuzzle8_ShovedByVincent
 	end
 
 Route110_TrickHousePuzzle8_EventScript_Vincent2:
 	msgbox Route110_TrickHousePuzzle8_Text_Vincent2, MSGBOX_AUTOCLOSE
-	goto Route110_TrickHousePuzzle8_ShovedByVincent
+	end
 
 Route110_TrickHousePuzzle8_EventScript_Vincent3:
 	msgbox Route110_TrickHousePuzzle8_Text_Vincent3, MSGBOX_AUTOCLOSE
-	goto Route110_TrickHousePuzzle8_ShovedByVincent
+	end
 
 Route110_TrickHousePuzzle8_EventScript_Vincent4:
 	msgbox Route110_TrickHousePuzzle8_Text_Vincent4, MSGBOX_AUTOCLOSE
-	goto Route110_TrickHousePuzzle8_ShovedByVincent
+	end
 
 Route110_TrickHousePuzzle8_EventScript_Vincent5:
 	msgbox Route110_TrickHousePuzzle8_Text_Vincent5, MSGBOX_AUTOCLOSE
-	goto Route110_TrickHousePuzzle8_ShovedByVincent
+	end
 
 Route110_TrickHousePuzzle8_EventScript_Vincent6:
 	msgbox Route110_TrickHousePuzzle8_Text_Vincent6, MSGBOX_AUTOCLOSE
-	goto Route110_TrickHousePuzzle8_ShovedByVincent
+	end
 
 Route110_TrickHousePuzzle8_EventScript_Vincent7:
 	msgbox Route110_TrickHousePuzzle8_Text_Vincent7, MSGBOX_AUTOCLOSE
-	goto Route110_TrickHousePuzzle8_ShovedByVincent
+	end
 
 Route110_TrickHousePuzzle8_EventScript_Vincent8::
 	msgbox Route110_TrickHousePuzzle8_Text_Vincent8, MSGBOX_AUTOCLOSE
-	goto Route110_TrickHousePuzzle8_ShovedByVincent
+	end
 
 Route110_TrickHousePuzzle8_EventScript_Vincent9:
 	msgbox Route110_TrickHousePuzzle8_Text_Vincent9, MSGBOX_AUTOCLOSE
-	goto Route110_TrickHousePuzzle8_ShovedByVincent
+	end
 
 Route110_TrickHousePuzzle8_EventScript_Vincent::
 	goto_if_unset FLAG_TRICK_HOUSE_PUZZLE_8_MOVED_VINCENT, Route110_TrickHousePuzzle8_EventScript_CollideWithVincent
-	goto_if_set FLAG_TRICK_HOUSE_PUZZLE_8_BEAT_VINCENT, Route110_TrickHousePuzzle8_EventScript_CollideWithVincentAgain
+	goto_if_not_defeated TRAINER_VINCENT, Route110_TrickHousePuzzle8_EventScript_BattleVincent
+	goto_if_set FLAG_IS_BUMP_INTERACTION, Route110_TrickHousePuzzle8_EventScript_CollideWithVincentAgain
+Route110_TrickHousePuzzle8_EventScript_BattleVincent:
 	goto_if_eq VAR_TEMP_8, 1, Route110_TrickHousePuzzle8_EventScript_VincentMad
-	msgbox Route110_TrickHousePuzzle8_Text_VincentIntro, MSGBOX_DEFAULT
-	trainerbattle_no_intro TRAINER_VINCENT, Route110_TrickHousePuzzle8_Text_VincentDefeat
+	trainerbattle_single TRAINER_VINCENT, Route110_TrickHousePuzzle8_Text_VincentIntro, Route110_TrickHousePuzzle8_Text_VincentDefeat
 	msgbox Route110_TrickHousePuzzle8_Text_VincentPostBattle, MSGBOX_AUTOCLOSE
-	applymovement 1, Common_Movement_FaceDown
-	waitmovement 0
-	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceDown
-	waitmovement 0
-	applymovement OBJ_EVENT_ID_PLAYER, Route110_TrickHousePuzzle8_Movement_VincentShovesPlayerDown
-	waitmovement 0
-	setobjectmovementtype 1, MOVEMENT_TYPE_FACE_DOWN
-	cleartrainerflag TRAINER_VINCENT
 	end
 
 Route110_TrickHousePuzzle8_EventScript_VincentMad::
-	msgbox Route110_TrickHousePuzzle8_Text_VincentRematch, MSGBOX_DEFAULT
-	trainerbattle_no_intro TRAINER_VINCENT, Route110_TrickHousePuzzle8_Text_VincentRematchWin
+	trainerbattle_single TRAINER_VINCENT, Route110_TrickHousePuzzle8_Text_VincentRematch, Route110_TrickHousePuzzle8_Text_VincentRematchWin
 	msgbox Route110_TrickHousePuzzle8_Text_VincentDone, MSGBOX_AUTOCLOSE
-	
-Route110_TrickHousePuzzle8_ShovedByVincent:
-	applymovement 1, Common_Movement_FaceLeft
-	waitmovement 0
-	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceLeft
-	waitmovement 0
-	applymovement OBJ_EVENT_ID_PLAYER, Route110_TrickHousePuzzle8_Movement_VincentShovesPlayerLeft
-	waitmovement 0
-	applymovement 1, Common_Movement_FaceDown
-	waitmovement 0
-	cleartrainerflag TRAINER_VINCENT
 	end
-
-Route110_TrickHousePuzzle8_Movement_VincentShovesPlayerDown:
-	slide_down
-	step_end
-
-Route110_TrickHousePuzzle8_Movement_VincentShovesPlayerLeft:
-	slide_left
-	step_end
 
 Route110_TrickHousePuzzle8_EventScript_Keira::
 	trainerbattle_single TRAINER_KEIRA, Route110_TrickHousePuzzle8_Text_KeiraIntro, Route110_TrickHousePuzzle8_Text_KeiraDefeat
@@ -282,8 +256,7 @@ Route110_TrickHousePuzzle8_Text_VincentDefeat:
 
 Route110_TrickHousePuzzle8_Text_VincentPostBattle:
 	.string "You really shouldn't slam into people\n"
-	.string "like that. Someone could get hurt.\p"
-	.string "Now get outta here!$"
+	.string "like that. Someone could get hurt.$"
 
 Route110_TrickHousePuzzle8_Text_Vincent1:
 	.string "Ouch!$"
@@ -310,10 +283,9 @@ Route110_TrickHousePuzzle8_Text_Vincent7:
 	.string "Stop it and leave me alone!$"
 
 Route110_TrickHousePuzzle8_Text_Vincent8:
-	.string "I don't know who you are, or\n"
-	.string "why you keep being mean to me,\p"
-	.string "but you need to be nice to me\n"
-	.string "right now!$"
+	.string "I don't know who you are,\n"
+	.string "or why you keep being mean to me,\p"
+	.string "but you need to be nice to me right now!$"
 
 Route110_TrickHousePuzzle8_Text_Vincent9:
 	.string "Look pal, last warning.\n"

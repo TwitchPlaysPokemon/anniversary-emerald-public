@@ -40,6 +40,7 @@
 #include "constants/field_poison.h"
 #include "constants/metatile_behaviors.h"
 #include "constants/songs.h"
+#include "constants/trainer_types.h"
 #include "constants/trainer_hill.h"
 
 static EWRAM_DATA u8 sWildEncounterImmunitySteps = 0;
@@ -51,8 +52,10 @@ static void GetPlayerPosition(struct MapPosition *);
 static void GetInFrontOfPlayerPosition(struct MapPosition *);
 static u16 GetPlayerCurMetatileBehavior(int);
 static bool8 TryStartInteractionScript(struct MapPosition *, u16, u8);
+static bool8 TryStartBumpInteractionScript(struct MapPosition*, u16, u8);
 static const u8 *GetInteractionScript(struct MapPosition *, u8, u8);
 static const u8 *GetInteractedObjectEventScript(struct MapPosition *, u8, u8);
+static const u8 *GetBumpInteractObjectEventScript(struct MapPosition *, u8, u8);
 static const u8 *GetInteractedBackgroundEventScript(struct MapPosition *, u8, u8);
 static const u8 *GetInteractedMetatileScript(struct MapPosition *, u8, u8);
 static const u8 *GetInteractedWaterScript(struct MapPosition *, u8, u8);
@@ -83,6 +86,21 @@ static void SetMsgSignPostAndVarFacing(u32 playerDirection);
 static void SetUpWalkIntoSignScript(const u8 *script, u32 playerDirection);
 static u32 GetFacingSignpostType(u16 metatileBehvaior, u32 direction);
 static const u8 *GetSignpostScriptAtMapPosition(struct MapPosition * position);
+
+bool8 DoForcedMovementScriptTriggers()
+{
+    struct MapPosition position;
+    u8 playerDirection;
+    u16 metatileBehavior;
+        
+    FlagClear(FLAG_IS_BUMP_INTERACTION);
+    playerDirection = GetPlayerFacingDirection();
+    GetPlayerPosition(&position);
+    metatileBehavior = MapGridGetMetatileBehaviorAt(position.x, position.y);
+    if (TryStartBumpInteractionScript(&position, metatileBehavior, playerDirection) == TRUE)
+        return TRUE;
+    return TryStartStepBasedScript(&position, metatileBehavior, playerDirection);
+}
 
 void FieldClearPlayerInput(struct FieldInput *input)
 {
@@ -167,6 +185,7 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
     gSelectedObjectEvent = 0;
 
     gMsgIsSignPost = FALSE;
+    FlagClear(FLAG_IS_BUMP_INTERACTION);
     playerDirection = GetPlayerFacingDirection();
     GetPlayerPosition(&position);
     metatileBehavior = MapGridGetMetatileBehaviorAt(position.x, position.y);
@@ -279,6 +298,16 @@ static u16 GetPlayerCurMetatileBehavior(int runningState)
 
     PlayerGetDestCoords(&x, &y);
     return MapGridGetMetatileBehaviorAt(x, y);
+}
+
+static bool8 TryStartBumpInteractionScript(struct MapPosition *position, u16 metatileBehavior, u8 direction)
+{
+    const u8 *script = GetBumpInteractObjectEventScript(position, metatileBehavior, direction);
+    if (script == NULL)
+        return FALSE;
+    
+    ScriptContext_SetupScript(script);
+    return TRUE;
 }
 
 static bool8 TryStartInteractionScript(struct MapPosition *position, u16 metatileBehavior, u8 direction)
@@ -398,6 +427,7 @@ static const u8 *GetInteractedObjectEventScript(struct MapPosition *position, u8
     gSelectedObjectEvent = objectEventId;
     gSpecialVar_LastTalked = gObjectEvents[objectEventId].localId;
     gSpecialVar_Facing = direction;
+    FlagClear(FLAG_IS_BUMP_INTERACTION);
 
     if (InTrainerHill() == TRUE)
         script = GetTrainerHillTrainerScript();
@@ -405,6 +435,30 @@ static const u8 *GetInteractedObjectEventScript(struct MapPosition *position, u8
         script = GetFollowerNPCScriptPointer();
     else
         script = GetObjectEventScriptPointerByObjectEventId(objectEventId);
+
+    script = GetRamScript(gSpecialVar_LastTalked, script);
+    return script;
+}
+
+static const u8 *GetBumpInteractObjectEventScript(struct MapPosition *position, u8 metatileBehavior, u8 direction)
+{
+    u8 objectEventId;
+    const u8 *script;
+    struct UCoords32 vector = gDirectionToVectors[direction];
+
+    objectEventId = GetObjectEventIdByPosition(position->x + vector.x, position->y + vector.y, position->elevation);
+    if (objectEventId == OBJECT_EVENTS_COUNT || gObjectEvents[objectEventId].localId == OBJ_EVENT_ID_PLAYER)
+        return NULL;
+    
+    if (gObjectEvents[objectEventId].trainerType != TRAINER_TYPE_BUMP_TO_INTERACT)
+        return NULL;
+
+    gSelectedObjectEvent = objectEventId;
+    gSpecialVar_LastTalked = gObjectEvents[objectEventId].localId;
+    gSpecialVar_Facing = direction;
+    FlagSet(FLAG_IS_BUMP_INTERACTION);
+
+    script = GetObjectEventScriptPointerByObjectEventId(objectEventId);
 
     script = GetRamScript(gSpecialVar_LastTalked, script);
     return script;
