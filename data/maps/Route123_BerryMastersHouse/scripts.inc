@@ -131,9 +131,48 @@ Route123_BerryMastersHouse_EventScript_GaveBerry::
 Route123_BerryMastersHouse_EventScript_Pumbloom::
 	lock
 	faceplayer
-	msgbox Route123_BerryMastersHouse_Text_Grrmp, MSGBOX_DEFAULT
+	dotimebasedevents
+	goto_if_set FLAG_DAILY_PUMBLOOM_BERRY, Route123_BerryMastersHouse_EventScript_PumbloomGrrmpf
+	msgbox Route123_BerryMastersHouse_Text_HandedSomethingToYou, MSGBOX_DEFAULT
+	random NUM_PUMBLOOM_BERRIES
+	addvar VAR_RESULT, NUM_PUMBLOOM_BERRIES_SKIPPED
+	addvar VAR_RESULT, FIRST_BERRY_INDEX
+	giveitem VAR_RESULT
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_DAILY_PUMBLOOM_BERRY
+	random 2
+	call_if_eq VAR_RESULT, 1, Route123_BerryMastersHouse_EventScript_Pumbloom2
+	msgbox Route123_BerryMastersHouse_Text_Grrmpf, MSGBOX_DEFAULT
 	release
 	end
 
-Route123_BerryMastersHouse_Text_Grrmp:
-	.string "PUMBLOOM: Grrmp?$"
+Route123_BerryMastersHouse_EventScript_Pumbloom2::	
+	random NUM_PUMBLOOM_BERRIES
+	addvar VAR_RESULT, NUM_PUMBLOOM_BERRIES_SKIPPED
+	addvar VAR_RESULT, FIRST_BERRY_INDEX
+	giveitem VAR_RESULT
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	random 3
+	call_if_eq VAR_RESULT, 1, Route123_BerryMastersHouse_EventScript_Pumbloom3
+	return
+
+Route123_BerryMastersHouse_EventScript_Pumbloom3::	
+	random NUM_PUMBLOOM_RARE_BERRIES
+	addvar VAR_RESULT, NUM_PUMBLOOM_RARE_BERRIES_SKIPPED
+	addvar VAR_RESULT, FIRST_BERRY_INDEX
+	giveitem VAR_RESULT
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	return
+
+Route123_BerryMastersHouse_EventScript_PumbloomGrrmpf::
+	msgbox Route123_BerryMastersHouse_Text_Grrmpf, MSGBOX_DEFAULT
+	release
+	end
+
+
+Route123_BerryMastersHouse_Text_HandedSomethingToYou:
+	.string "PUMBLOOM: …Grrmp?\p"
+	.string "PUMBLOOM handed something to you!$"
+
+Route123_BerryMastersHouse_Text_Grrmpf:
+	.string "PUMBLOOM: Grrmpf!$"
