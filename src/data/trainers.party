@@ -11601,7 +11601,7 @@ Class: PkMn Trainer 1
 Pic: Wes
 Gender: Male
 Music: Suspicious
-Double Battle: No
+Double Battle: Yes
 
 Meganium (M) @ Ultra Ball
 Level: 45
@@ -13095,7 +13095,7 @@ Class: PkMn Trainer 1
 Pic: Red Green
 Gender: Male
 Music: Twins
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move
 
 HECTOR (Gengar) (M) @ Persim Berry
@@ -14558,7 +14558,7 @@ Class: PkMn Trainer 1
 Pic: Michael
 Gender: Male
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 AAAAAAAAAA (Ampharos) (F)
@@ -22234,25 +22234,73 @@ Level: 34
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_CORY_5 ===
-Name: CORY
-Class: Sailor
-Pic: Sailor
+Name: NEEKO
+Class: PkMn Trainer 1
+Pic: Ethan
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Pelipper
-Level: 36
+ASUS (Celebi) @ TM17
+Level: 50
+Ability: Natural Cure
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psychic
+- Giga Drain
+- Rock Slide
+- Mimic
 
-Machoke
-Level: 36
+SUNNY (Espeon) (M) @ King's Rock
+Level: 51
+Ability: Magic Bounce
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psychic
+- Bite
+- Flash
+- Morning Sun
 
-Tentacruel
-Level: 36
+YUUGI (Heracross) (F) @ Focus Band
+Level: 51
+Ability: Moxie
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Megahorn
+- Earthquake
+- Reversal
+- Endure
+
+LUMINARY (Ampharos) (M) @ Magnet
+Level: 50
+Ability: Plus
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Thunder Punch
+- Fire Punch
+- Light Screen
+- Thunder Wave
+
+JAVELIN (Skarmory) (M) @ Leftovers
+Level: 50
+Ability: Weak Armor
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fly
+- Curse
+- Sleep Talk
+- Rest
+
+CROC (Feraligatr) (M) @ Quick Claw
+Level: 52
+Ability: Sheer Force
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Ice Punch
+- Slash
+- Bite
 
 === TRAINER_PABLO_2 ===
 Name: PABLO
