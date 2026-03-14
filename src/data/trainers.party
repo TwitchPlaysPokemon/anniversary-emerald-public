@@ -3660,29 +3660,73 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - Crunch
 
 === TRAINER_JESSICA_5 ===
-Name: JESSICA
-Class: Beauty
-Pic: Beauty
+Name: AHUNIgg
+Class: PkMn Trainer 1
+Pic: Honey
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Kecleon
-Level: 44
+.  yz ,hgg (Scolipede) (F) @ Harbor Mail
+Level: 54
+Ability: Speed Boost
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-- Bind
-- Lick
-- Fury Swipes
-- Feint Attack
+- Megahorn
+- Rock Smash
+- Rock Climb
+- Poison Jab
 
-Seviper
-Level: 44
+Torterra (M) @ Harbor Mail
+Level: 53
+Ability: Overgrow
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-- Poison Tail
-- Screech
-- Glare
+- Earthquake
 - Crunch
+- Wood hammer
+- Rock Climb
+
+AAATTTTTTT (Houndoom) (F) @ Wave Mail
+Level: 52
+Ability: Flash Fire
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Flamethrower
+- Sludge Bomb
+- Nasty Plot
+- Thunder Fang
+
+MGNNNNGGSC (Samurott) (M) @ Harbor Mail
+Level: 52
+Ability: Torrent
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Ice Beam
+- Waterfall
+- Hydro Pump
+
+AAAAATMAAA (Salamence) (M) @ Wave Mail
+Level: 54
+Ability: Intimidate
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dragon Claw
+- Fly
+- Brick Break
+- Zen Headbutt
+
+AT (Mamoswine) (F) @ Harbor Mail
+Level: 53
+Ability: Oblivious
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Ice Fang
+- Ice Beam
+- Earthquake
+- Strength
 
 === TRAINER_WINSTON_1 ===
 Name: 3 B1A1 $
