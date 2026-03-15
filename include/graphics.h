@@ -1018,6 +1018,8 @@ extern const u32 gItemIcon_Audinite[];
 extern const u16 gItemIconPalette_Audinite[];
 extern const u32 gItemIcon_Diancite[];
 extern const u16 gItemIconPalette_Diancite[];
+extern const u32 gItemIcon_Emboarite[];
+extern const u16 gItemIconPalette_Emboarite[];
 // Gems
 extern const u32 gItemIcon_NormalGem[];
 extern const u16 gItemIconPalette_NormalGem[];

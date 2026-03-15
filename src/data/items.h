@@ -15241,6 +15241,24 @@ const struct Item gItemsInfo[] =
         .iconPic = gItemIcon_Audinite,
         .iconPalette = gItemIconPalette_Audinite,
     },
+	
+    [ITEM_EMBOARITE_DUD] =
+    {
+        .name = ITEM_NAME("Emboarite"),
+        .price = 1000,
+        //.holdEffect = HOLD_EFFECT_MEGA_STONE,
+        .description = COMPOUND_STRING(
+            "This stone enables\n"
+            "Emboar to Mega\n"
+            "Evolve in battle(?)."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 80,
+        .iconPic = gItemIcon_Emboarite,
+        .iconPalette = gItemIconPalette_Emboarite,
+    },
 
     [ITEM_SILVER_LEAF] =
     {
