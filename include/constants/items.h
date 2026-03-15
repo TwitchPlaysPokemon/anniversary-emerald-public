@@ -1048,12 +1048,13 @@
 #define ITEM_BLOOM_MAIL 873
 #define ITEM_HEART_MAIL 874
 #define ITEM_TUNNEL_MAIL 875
-#define ITEM_LIKE_MAIL 876
-#define ITEM_GREET_MAIL 877
-#define ITEM_FAVORED_MAIL 878
-#define ITEM_THANKS_MAIL 879
+#define ITEM_BUBBLE_MAIL 876
+#define ITEM_LIKE_MAIL 877
+#define ITEM_GREET_MAIL 878
+#define ITEM_FAVORED_MAIL 879
+#define ITEM_THANKS_MAIL 880
 
-#define ITEMS_COUNT 880
+#define ITEMS_COUNT 881
 #define ITEM_FIELD_ARROW ITEMS_COUNT
 
 // A special item id associated with "Cancel"/"Exit" etc. in a list of items or decorations

@@ -15439,6 +15439,24 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_TunnelMail,
     },
 
+    [ITEM_BUBBLE_MAIL] =
+    {
+        .name = ITEM_NAME("Bubble Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Bubble Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "A blueworld-print\n"
+            "Mail that sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_BubbleMail,
+        .iconPalette = gItemIconPalette_BubbleMail,
+    },
+
     [ITEM_LIKE_MAIL] =
     {
         .name = ITEM_NAME("Like Mail"),
