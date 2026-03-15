@@ -8403,28 +8403,73 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - Arm Thrust
 
 === TRAINER_ANNA_AND_MEG_5 ===
-Name: ANNA & MEG
-Class: Sr And Jr
-Pic: Sr And Jr
-Gender: Male
+Name: OONAt $
+Class: PkMn Trainer 1
+Pic: Alma
+Gender: Female
 Music: Twins
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move
 
-Linoone
-Level: 36
+IHHIBCUTE (Gigalith) (F) @ Choice Band
+Level: 41
+Ability: Sturdy
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-- Growl
-- Tail Whip
-- Headbutt
-- Odor Sleuth
+- Rock Slide
+- Earthquake
+- Rock Smash
+- Strength
 
-Hariyama
-Level: 38
+ADDWXXXYYU (Vikavolt) (M) @ Lucky Egg
+Level: 41
+Ability: Levitate
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-- Tackle
-- Focus Energy
-- Arm Thrust
+- Signal Beam
+- Thunderbolt
+- Crunch
+- Thunder
+
+D WE  661B (Samurott) (F) @ Lucky Egg
+Level: 40
+Ability: Torrent
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Slash
+- Revenge
+- Encore
+
+-0 (Noivern Alt) (M) @ Lucky Egg
+Level: 40
+Ability: Natural Cure
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fly
+- Dragon Pulse
+- Air Cutter
+- Cut
+
+fep‘‘‘‘'/- (Mienshao) (M) @ Quick Claw
+Level: 42
+Ability: Inner Focus
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Superpower
+- Brick Break
+- Aerial Ace
+- Fake Out
+
+Crawler (Carnivine) (M) @ Quick Claw
+Level: 41
+Ability: Levitate
+Ball: Premier Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Giga Drain
+- Sludge Bomb
+- Dig
+- Growth
 
 === TRAINER_VICTOR ===
 Name: AAAAAAA
@@ -10491,17 +10536,73 @@ Level: 34
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_DYLAN_5 ===
-Name: DYLAN
-Class: Triathlete
-Pic: Running Triathlete M
+Name: Paul
+Class: PkMn Trainer 1
+Pic: Paul
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Dodrio
-Level: 37
+AAAAAAAAFF (Golduck) (F) @ Gold Leaf
+Level: 43
+Ability: Swift Swim
+Ball: Great Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Strength
+- Psybeam
+- Ice Beam
+
+{LEFT_PAREN}{LEFT_PAREN}........ (Beedrill) (M) @ Persim Berry
+Level: 41
+Ability: Sniper
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Harden
+- Swords Dance
+- Cut
+- Hyper Beam
+
+BBbkkkkk (Sylveon) (F)
+Level: 42
+Ability: Pixilate
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Tackle
+- Draining Kiss
+- Fairy Wind
+- Swift
+
+---------- (Venusaur) (F) @ Persim Berry
+Level: 43
+Ability: Chlorophyll
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Cut
+- Leech Seed
+- Giga Drain
+- Wood Hammer
+
+AJJJJJJaaa (Golem) (F) @ Persim Berry
+Level: 43
+Ability: Sand Veil
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Strength
+- Tackle
+- Rock Throw
+- Earthquake
+
+-{PK}{PK}{PK}{PK}{PK}{PK}{PK}{RIGHT_PAREN}{LEFT_PAREN} (Crobat) (M)
+Level: 44
+Ability: Infiltrator
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fly
+- Hyper Beam
+- Swift
+- Wing Attack
 
 === TRAINER_MARIA_1 ===
 Name: aoooo
@@ -10592,17 +10693,63 @@ Level: 34
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_MARIA_5 ===
-Name: MARIA
-Class: Triathlete
-Pic: Running Triathlete F
+Name: aoooo
+Class: PkMn Trainer 1
+Pic: Lyra
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Dodrio
-Level: 37
+A (Sudowoodo Alt) (M) @ Heart Mail
+Level: 43
+Ability: Sniper
+Ball: Net Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Strength
+- Surf
+- Cut
+- Rock Wrecker
+
+6  {EMOJI_CIRCLE}‘j  (Cranidos Alt) (M)
+Level: 42
+Ability: Hydration
+Ball: Master Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Waterfall
+- Rock Polish
+- Double Hit
+- Magnitude
+
+Bastiodon (M) @ Eon Mail
+Level: 43
+Ability: Soundproof
+Ball: Ultra Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Meteor Mash
+- Magnet Bomb
+- Stealth Rock
+- Flash Cannon
+
+, (Vibrava Alt) (F) @ Tunnel Mail
+Level: 43
+Ability: Arena Trap
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Trump Card
+- Magnitude
+- Bone Club
+- Hammer Arm
+
+xrr♂  {EMOJI_CIRCLE} $ (Xatu Alt) (F)
+Level: 44
+Ability: Hustle
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fly
+- Whirlpool
+- Amnesia
+- Mist Ball
 
 === TRAINER_CAMDEN ===
 Name: CAMDEN
