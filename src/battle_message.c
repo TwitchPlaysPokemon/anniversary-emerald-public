@@ -878,6 +878,7 @@ const u8 *const gBattleStringsTable[STRINGID_COUNT] =
 	[STRINGID_GULPEDUPAFISH]                       = COMPOUND_STRING("{B_ATK_NAME_WITH_PREFIX} gulped up a fish!"),
     [STRINGID_LAVAPOOLEDAROUND]                    = COMPOUND_STRING("Lava pooled around {B_DEF_TEAM2} team!"),
     [STRINGID_LAVAPOOLBURNED]                      = COMPOUND_STRING("{B_SCR_NAME_WITH_PREFIX} was burned!"),
+    [STRINGID_PKMNCUTSATTACKWITHITEM]              = COMPOUND_STRING("{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} cuts {B_DEF_NAME_WITH_PREFIX2}'s Attack!"),
 };
 
 const u16 gTrainerUsedItemStringIds[] =
