@@ -13389,25 +13389,73 @@ Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JENNY_5 ===
-Name: JENNY
-Class: Swimmer F
-Pic: Swimmer F
-Gender: Female
+Name: AAEFFFF
+Class: PkMn Trainer 1
+Pic: Ethan
+Gender: Male
 Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Luvdisc
-Level: 45
+F2P (Skuntank) (F) @ Air Mail
+Level: 55
+Ability: Aftermath
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Cut Grass
+- Dark Pulse
+- Sucker Punch
+- Sludge Bomb
 
-Wailmer
-Level: 45
+0011hIqU (Farfetch'd) (F) @ Tunnel Mail
+Level: 55
+Ability: Inner Focus
+Ball: Heal Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Night Slash
+- Close Combat
+- Fly
+- Brave Bird
 
-Starmie
-Level: 45
+r (Lugia) @ Air Mail
+Level: 55
+Ability: Pressure
+Ball: Master Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Ancient Power
+- Hydro Pump
+- Aeroblast
+- Punishment
+
+AAAAAAAAA (Gastrodon West) (M) @ Bloom Mail
+Level: 55
+Ability: Storm Drain
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Whirlpool
+- Surf
+- Earthquake
+- Waterfall
+
+00      UU (Froslass Alt) (F) @ Never-Melt Ice
+Level: 56
+Ability: Levitate
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Bite
+- Ice Beam
+- Shadow Ball
+- Ice Shard
+
+222 (Typhlosion) (M) @ Air Mail
+Level: 57
+Ability: Flash Fire
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Strength
+- Flamethrower
+- Rollout
+- Double-Edge
 
 === TRAINER_HEIDI ===
 Name: HEIDI
