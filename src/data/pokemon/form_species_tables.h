@@ -2610,6 +2610,16 @@ static const u16 sQuagsireFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_WOOPER
 
+#if P_FAMILY_NATU
+static const u16 sXatuFormSpeciesIdTable[] = {
+    SPECIES_XATU,
+#if P_EXTRA_FORMS
+    SPECIES_XATU_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_NATU
+
 #if P_FAMILY_SUDOWOODO
 static const u16 sBonslyFormSpeciesIdTable[] = {
     SPECIES_BONSLY,
@@ -2678,6 +2688,14 @@ static const u16 sTrapinchFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
+
+static const u16 sVibravaFormSpeciesIdTable[] = {
+    SPECIES_VIBRAVA,
+#if P_EXTRA_FORMS
+    SPECIES_VIBRAVA_ALT,
+#endif
+    FORM_SPECIES_END,
+};
 #endif //P_FAMILY_TRAPINCH
 
 #if P_FAMILY_CACNEA
@@ -2709,6 +2727,16 @@ static const u16 sTropiusFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_TROPIUS
+
+#if P_FAMILY_CRANIDOS
+static const u16 sCranidosFormSpeciesIdTable[] = {
+    SPECIES_CRANIDOS,
+#if P_EXTRA_FORMS
+    SPECIES_CRANIDOS_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_CRANIDOS
 
 #if P_FAMILY_WOOBAT
 static const u16 sSwoobatFormSpeciesIdTable[] = {
@@ -3002,6 +3030,7 @@ static const u16 sSudowoodoFormSpeciesIdTable[] = {
     SPECIES_SUDOWOODO,
 #if P_EXTRA_FORMS
     SPECIES_SUDOWOODO_AMOGUS,
+    SPECIES_SUDOWOODO_ALT,
 #endif
     FORM_SPECIES_END,
 };
