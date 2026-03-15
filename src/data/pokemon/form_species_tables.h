@@ -34,6 +34,9 @@ static const u16 sBlastoiseFormSpeciesIdTable[] = {
 #if P_GIGANTAMAX_FORMS
     SPECIES_BLASTOISE_GMAX,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_BLASTOISE_ALT,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_SQUIRTLE
@@ -1005,6 +1008,9 @@ static const u16 sAltariaFormSpeciesIdTable[] = {
     SPECIES_ALTARIA,
 #if P_MEGA_EVOLUTIONS
     SPECIES_ALTARIA_MEGA,
+#endif
+#if P_EXTRA_FORMS
+    SPECIES_ALTARIA_ALT,
 #endif
     FORM_SPECIES_END,
 };
@@ -2936,6 +2942,7 @@ static const u16 sDunsparceFormSpeciesIdTable[] = {
     SPECIES_DUNSPARCE,
 #if P_EXTRA_FORMS
     SPECIES_DUNSPARCE_HOENN,
+    SPECIES_DUNSPARCE_FAIRY,
 #endif
     FORM_SPECIES_END,
 };
@@ -3161,6 +3168,14 @@ static const u16 sVigorothFormSpeciesIdTable[] = {
 #if P_EXTRA_FORMS
     SPECIES_VIGOROTH_ALT,
     SPECIES_VIGOROTH_STEEL,
+#endif
+    FORM_SPECIES_END,
+};
+
+static const u16 sSlakingFormSpeciesIdTable[] = {
+    SPECIES_SLAKING,
+#if P_EXTRA_FORMS
+    SPECIES_SLAKING_ALT,
 #endif
     FORM_SPECIES_END,
 };
