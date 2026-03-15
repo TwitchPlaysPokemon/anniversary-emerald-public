@@ -3002,6 +3002,14 @@ static const u16 sFraxureFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
+
+static const u16 sHaxorusFormSpeciesIdTable[] = {
+    SPECIES_HAXORUS,
+#if P_EXTRA_FORMS
+    SPECIES_HAXORUS_FIGHTING,
+#endif
+    FORM_SPECIES_END,
+};
 #endif //P_FAMILY_AXEW
 
 // Extra forms - PokéSus
