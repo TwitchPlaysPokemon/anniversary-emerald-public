@@ -10843,9 +10843,67 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Starmie
-Level: 48
+Glimmer (Glimmora) (F) @ Power Herb
+Level: 61
+Ability: Toxic Debris
+Ball: Great Ball
+Tera Type: Grass
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Meteor Beam
+- Sludge Wave
+- Earth Power
+- Toxic Spikes
+
+Orthuiwm (Orthworm) (F) @ Leftovers
+Level: 60
+Ability: Earth Eater
+Ball: Net Ball
+Shiny: Yes
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Iron Tail
+- Body Press
+- Coil
+- Rest
+
+Belbo (Bellibolt) (M) @ Air Balloon
+Level: 60
+Ability: Electromorphosis
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Thunderbolt
+- Parabolic Charge
+- Water Pulse
+- Slack Off
+
+RekooIor (Rabsca) (M) @ Amulet Coin
+Level: 61
+Ability: Synchronize
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psychic
+- Bug Buzz
+- Calm Mind
+- Revival Blessing
+
+Meowscarada (F) @ Life Orb
+Level: 61
+Ability: Overgrow
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Flower Trick
+- Night Slash
+- Play Rough
+- Hone Claws
+
+T333d (Maushold Four) @ Wide Lens
+Level: 62
+Ability: Technician
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Population Bomb
+- Play Rough
+- Bullet Seed
+- Tidy Up
 
 === TRAINER_ISOBEL ===
 Name: ISOBEL
@@ -11017,17 +11075,75 @@ Level: 45
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_KATELYN_5 ===
-Name: KATELYN
-Class: Triathlete
-Pic: Swimming Triathlete F
+Name: qqq//////?
+Class: PkMn Trainer 1
+Pic: Juliana Uva
 Gender: Female
 Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Starmie
-Level: 48
+eepy (Dragapult) (M) @ Amulet Coin
+Level: 61
+Ability: Clear Body
+Ball: Quick Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dragon Darts
+- Phantom Force
+- U-turn
+- Dragon Dance
+
+Billy (Toxtricity Low Key) (M) @ Lucky Egg
+Level: 60
+Ability: Punk Rock
+Ball: Ultra Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Overdrive
+- Belch
+- Nuzzle
+- Boomburst
+
+Glovian (Flamigo) (F) @ Expert Belt
+Level: 61
+Ability: Scrappy
+Ball: Poke Ball
+Tera Type: Fighting
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Brave Bird
+- Close Combat
+- Throat Chop
+- Roost
+
+Mikroc (Skeledirge) (M) @ Throat Spray
+Level: 61
+Ability: Blaze
+Ball: Poke Ball
+Tera Type: Fire
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Torch Song
+- Shadow Ball
+- Yawn
+- Slack Off
+
+Toe (Toedscruel) (M) @ Big Root
+Level: 62
+Ability: Mycelium Might
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Earth Power
+- Giga Drain
+- Sludge Bomb
+- Spore
+
+gamba (Bisharp) (F) @ Leaders Crest
+Level: 60
+Ability: Defiant
+Ball: Ultra Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Low Sweep
+- Iron Head
+- Swords Dance
+- Aerial Ace
 
 === TRAINER_NICOLAS_1 ===
 Name: 1qa!?!”’!!
@@ -13706,25 +13822,73 @@ Level: 42
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ERNEST_5 ===
-Name: ERNEST
-Class: Sailor
-Pic: Sailor
+Name: ASH
+Class: PkMn Trainer 1
+Pic: Red Yellow
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Pelipper
-Level: 45
+P..{RIGHT_PAREN}XXMMJJ (Weezing) (F) @ Silver Leaf
+Level: 56
+Ability: Stench
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Sludge
+- Thunderbolt
+- Double Team
+- Rest
 
-Machoke
-Level: 45
+DVKBDDMNEF (Barraskewda) (M)
+Level: 55
+Ability: Propeller Tail
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Blizzard
+- Agility
+- Super Fang
 
-Tentacruel
-Level: 45
+BB{LEFT_PAREN}?------ (Clefable) (F) @ Leftovers
+Level: 55
+Ability: Unaware
+Ball: Safari Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Tri Attack
+- Ice Beam
+- Psychic
+- Bubblebeam
+
+BOOBER (Magmar) (M) @ Persim Berry
+Level: 55
+Ability: Vital Spirit
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fire Punch
+- Hyper Beam
+- Psywave
+- Metronome
+
+AL (Golem) (F) @ Persim Berry
+Level: 55
+Ability: Sand Veil
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Earthquake
+- Rock Slide
+- Fire Blast
+- Body Slam
+
+BCDEFaa (Cramorant) (M)
+Level: 57
+Ability: Gulp Missile
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Fly
+- Amnesia
+- Gulp Missile
 
 === TRAINER_ELI ===
 Name: ELI
@@ -22826,25 +22990,73 @@ Level: 41
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_KOJI_5 ===
-Name: KOJI
-Class: Black Belt
-Pic: Black Belt
+Name: a;;;/{RIGHT_PAREN}{RIGHT_PAREN}%
+Class: PkMn Trainer 1
+Pic: Lucas DP
 Gender: Male
 Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Hariyama
-Level: 43
+¥¥puuuuyyn $ (Houndoom) (M) @ Metronome
+Level: 60
+Ability: Early Bird
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Flamethrower
+- Fire Blast
+- Payback
+- Snarl
 
-Machamp
-Level: 43
+112drfic (Manaphy) @ Leftovers
+Level: 59
+Ability: Hydration
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Scald
+- Ice Beam
+- Tail Glow
+- Grass Knot
 
-Machamp
-Level: 43
+1 (Drapion) (F) @ Razor Claw
+Level: 58
+Ability: Battle Armor
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Poison Jab
+- Bug Bite
+- Venoshock
+- Night Slash
+
+Gardevoir (F) @ Mind Plate
+Level: 59
+Ability: Trace
+Ball: Heal Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dazzling Gleam
+- Psychic
+- Thunderbolt
+- Focus Blast
+
+Toxicroak (F) @ Black Glasses
+Level: 61
+Ability: Dry Skin
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Drain Punch
+- Sludge Bomb
+- Sucker Punch
+- Rock Smash
+
+?¿{LEFT_PAREN}{LEFT_PAREN} (Garchomp) (M)
+Level: 58
+Ability: Sand Veil
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dig
+- Dragon Claw
+- Bulldoze
+- Dragon Breath
 
 === TRAINER_CRISTIN_2 ===
 Name: CRISTIN
