@@ -19653,21 +19653,74 @@ Level: 46
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LILA_AND_ROY_5 ===
-Name: LILA & ROY
-Class: Sis And Bro
-Pic: Sis And Bro
-Gender: Male
+Name: 112
+Class: PkMn Trainer 1
+Pic: Harmony
+Gender: Female
 Music: Swimmer
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move
 
-Lanturn
-Level: 51
+XchYyhaaggnu (Scolipede) (F) @ Bright Powder
+Level: 55
+Ability: Swarm
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Megahorn
+- Iron Tail
+- Poison Jab
+- Rollout
 
-Sharpedo
-Level: 49
+Aurumm (Pidgeot) (M) @ Pidgeotite
+Level: 55
+Ability: Tangled Feet
+Ball: Great Ball
+Shiny: Yes
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Hurricane
+- Air Slash
+- Heat Wave
+- U-turn
+
+Blwdvbnj (Blastoise) (M) @ Blastoisinite
+Level: 55
+Ability: Torrent
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Hydro Pump
+- Flash Cannon
+- Ice Beam
+- Whirlpool
+
+Pigni'a (Emboar) (M) @ Emboarite Dud
+Level: 57
+Ability: Blaze
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Flamethrower
+- Fire Punch
+- Brick break
+- Rollout
+
+Bee (Chesnaught) (F) @ Quick Claw
+Level: 56
+Ability: Overgrow
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Wood hammer
+- Thunder Punch
+- Brick break
+- Rollout
+
+Ty (Tyrantrum) (M)
+Level: 55
+Ability: Strong Jaw
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Rock Slide
+- Earthquake
+- Dragon Claw
+- Thunder Fang
 
 === TRAINER_LISA_AND_RAY ===
 Name: LISA & RAY
