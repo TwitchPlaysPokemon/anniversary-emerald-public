@@ -2147,6 +2147,9 @@ const u16 gItemIconPalette_RancidPokeblock[] = INCBIN_U16("graphics/items/icon_p
 const u32 gItemIcon_Pretzel[] = INCBIN_U32("graphics/items/icons/pretzel.4bpp.smol");
 const u16 gItemIconPalette_Pretzel[] = INCBIN_U16("graphics/items/icon_palettes/pretzel.gbapal");
 
+const u32 gItemIcon_ChocolateSlab[] = INCBIN_U32("graphics/items/icons/chocolate_slab.4bpp.smol");
+const u16 gItemIconPalette_ChocolateSlab[] = INCBIN_U16("graphics/items/icon_palettes/chocolate_slab.gbapal");
+
 
 const u32 gItemIcon_FlowerMail[] = INCBIN_U32("graphics/items/icons/flower_mail.4bpp.smol");
 const u16 gItemIconPalette_FlowerMail[] = INCBIN_U16("graphics/items/icon_palettes/flower_mail.gbapal");

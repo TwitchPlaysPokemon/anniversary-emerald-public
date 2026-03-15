@@ -15368,6 +15368,24 @@ const struct Item gItemsInfo[] =
         .iconPic = gItemIcon_Pretzel,
         .iconPalette = gItemIconPalette_Pretzel,
     },
+	
+    [ITEM_CHOCOLATE_SLAB] =
+    {
+        .name = ITEM_NAME("Chocolate Slab"),
+        .pluralName = ITEM_PLURAL_NAME("Chocolate Slabs"),
+        .price = 2000,
+        .holdEffect = HOLD_EFFECT_INTIMIDATE,
+        .description = COMPOUND_STRING(
+            "450 gr. Hold;\n"
+			"Intimidates enemy.\n"
+			"Very heavy."),
+        .pocket = POCKET_ITEMS,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_ChocolateSlab,
+        .iconPalette = gItemIconPalette_ChocolateSlab,
+    },
 
     [ITEM_FLOWER_MAIL] =
     {
