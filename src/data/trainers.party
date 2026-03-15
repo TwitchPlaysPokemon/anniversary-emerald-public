@@ -4165,21 +4165,73 @@ Level: 32
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_STEVE_5 ===
-Name: STEVE
-Class: Pokemaniac
-Pic: Pokemaniac
+Name: 9'l
+Class: PkMn Trainer 1
+Pic: Elio
 Gender: Male
 Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Aggron
-Level: 35
+Ribombe r44 $ (Ribombee) (M)
+Level: 46
+Ability: Shield Dust
+Ball: Great Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Pollen Puff
+- Dazzling Gleam
+- Psychic
+- Draining Kiss
 
-Rhydon
-Level: 35
+KMRR  WWL Nn (Solgaleo) @ Big Pearl
+Level: 45
+Ability: Full Metal Body
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Flash Cannon
+- Rock Slide
+- Flare Blitz
+- Cosmic Power
+
+{DOWN_ARROW}!?ro   s!h (Ariados) (F) @ Groundium Z
+Level: 47
+Ability: Swarm
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Toxic Thread
+- Sucker Punch
+- Agility
+- Leech Life
+
+{NBSP}{NBSP}{NBSP}{NBSP}{NBSP}{NBSP}66   $ (Zygarde 10 Aura Break) @ Normalium Z
+Level: 45
+Ability: Aura Break
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Thousand Arrows
+- Core Enforcer
+- Rock Slide
+- Haze
+
+{NBSP}SE (Raticate Alola) (F) @ Ice Heal
+Level: 45
+Ability: Gluttony
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Super Fang
+- Assurance
+- Crunch
+- Sucker Punch
+
+3 ““ {CIRCLE_8}{RIGHT_PAREN} %   $ (Fearow) (M) @ Nugget
+Level: 45
+Ability: Keen Eye
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Drill Run
+- Mirror Move
+- Echoed Voice
+- Drill Peck
 
 === TRAINER_LUIS ===
 Name: LUIS
@@ -5375,7 +5427,7 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-CEO’’{LEFT_PAREN}+ ~{EMOJI_IRRITATED}{EMOJI_IRRITATED}~ (Drilbur) (F) @ Leftovers
+CEO’’{LEFT_PAREN}+ {EMOJI_TILDE}{EMOJI_IRRITATED}{EMOJI_IRRITATED}{EMOJI_TILDE} (Drilbur) (F) @ Leftovers
 Level: 28
 Ability: Sand Force
 Ball: Poke Ball
@@ -5487,21 +5539,73 @@ Level: 32
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_BERNIE_5 ===
-Name: BERNIE
-Class: Kindler
-Pic: Kindler
+Name: ébneert
+Class: PkMn Trainer 1
+Pic: Brendan ORAS
 Gender: Male
 Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Magcargo
-Level: 35
+fish (Kingdra) (F) @ Leftovers
+Level: 46
+Ability: Swift Swim
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Brine
+- Outrage
+- Octazooka
 
-Pelipper
-Level: 35
+!whhy (Delcatty) (F) @ Razor Fang
+Level: 45
+Ability: Normalize
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Sing
+- Assist
+- Icy Wind
+- Moonblast
+
+noob (Dunsparce Fairy) (F) @ Leftovers
+Level: 45
+Ability: Serene Grace
+Ball: Ultra Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Ancient Power
+- Play Rough
+- Coil
+- Secret Power
+
+CEO’’{LEFT_PAREN}+ {EMOJI_TILDE}{EMOJI_IRRITATED}{EMOJI_IRRITATED}{EMOJI_TILDE} (Excadrill) (F) @ Soft Sand
+Level: 46
+Ability: Sand Force
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Rock Smash
+- Rock Slide
+- Iron Head
+- Earthquake
+
+!edr (Latios) (M)
+Level: 44
+Ability: Levitate
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fly
+- Telekinesis
+- Luster Purge
+- Recover
+
+AZZ TTTXXSSS (Lilligant) (F) @ Miracle Seed
+Level: 46
+Ability: Chlorophyll
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Cut Grass
+- Sleep Powder
+- Quiver Dance
+- Petal Dance
 
 === TRAINER_DREW ===
 Name: DREW
