@@ -4,275 +4,146 @@ Route110_TrickHousePuzzle3_MapScripts::
 	.byte 0
 
 Route110_TrickHousePuzzle3_OnResume:
-	call Route110_TrickHousePuzzle3_EventScript_UpdateButtonMetatiles
-	call_if_eq VAR_TEMP_9, 0, Route110_TrickHousePuzzle3_EventScript_SetDoorsState0
-	call_if_eq VAR_TEMP_9, 1, Route110_TrickHousePuzzle3_EventScript_SetDoorsState1
 	end
 
 Route110_TrickHousePuzzle3_OnTransition:
+	call Route110_TrickHousePuzzle3_ResetVars
+	end
+
+Route110_TrickHousePuzzle3_ResetVars::
 	setvar VAR_TEMP_1, 0
 	setvar VAR_TEMP_2, 0
 	setvar VAR_TEMP_3, 0
 	setvar VAR_TEMP_4, 0
-	setvar VAR_TEMP_8, 0
-	setvar VAR_TEMP_9, 0
+	setvar VAR_TEMP_5, 0
+	return
+
+Route110_TrickHousePuzzle3_ResetPuzzle::
+	call Route110_TrickHousePuzzle3_ResetVars
+	setmetatile 0, 17, METATILE_TrickHousePuzzle_Button_Up, FALSE
+	setmetatile 2, 17, METATILE_TrickHousePuzzle_Button_Up, FALSE
+	setmetatile 0, 9, METATILE_TrickHousePuzzle_Button_Up, FALSE
+	setmetatile 2, 9, METATILE_TrickHousePuzzle_Button_Up, FALSE
+	setmetatile 4, 12, METATILE_TrickHousePuzzle_Button_Up, FALSE
+	setmetatile 7, 12, METATILE_TrickHousePuzzle_Button_Up, FALSE
+	setmetatile 9, 12, METATILE_TrickHousePuzzle_Button_Up, FALSE
+	setmetatile 12, 13, METATILE_TrickHousePuzzle_Button_Up, FALSE
+	setmetatile 14, 13, METATILE_TrickHousePuzzle_Button_Up, FALSE
+	setmetatile 0, 18, METATILE_TrickHousePuzzle_Door_Shuttered, FALSE
+	setmetatile 2, 18, METATILE_TrickHousePuzzle_Door_Shuttered, FALSE
+	setmetatile 0, 10, METATILE_TrickHousePuzzle_Door_Shuttered, FALSE
+	setmetatile 2, 10, METATILE_TrickHousePuzzle_Door_Shuttered, FALSE
+	setmetatile 4, 11, METATILE_TrickHousePuzzle_Door_Shuttered, FALSE
+	setmetatile 7, 11, METATILE_TrickHousePuzzle_Door_Shuttered, FALSE
+	setmetatile 9, 11, METATILE_TrickHousePuzzle_Door_Shuttered, FALSE
+	setmetatile 12, 14, METATILE_TrickHousePuzzle_Door_Shuttered, FALSE
+	setmetatile 14, 14, METATILE_TrickHousePuzzle_Door_Shuttered, FALSE
+	setmetatile 1, 19, METATILE_TrickHousePuzzle_Lever_On, TRUE
+	goto Route110_TrickHousePuzzle3_EventScript_PressButton
 	end
 
-Route110_TrickHousePuzzle3_EventScript_UpdateButtonMetatiles::
-	setmetatile 4, 14, METATILE_TrickHousePuzzle_Button_Up, FALSE
-	setmetatile 3, 11, METATILE_TrickHousePuzzle_Button_Up, FALSE
-	setmetatile 12, 5, METATILE_TrickHousePuzzle_Button_Up, FALSE
-	setmetatile 8, 2, METATILE_TrickHousePuzzle_Button_Up, FALSE
-	call_if_eq VAR_TEMP_8, 1, Route110_TrickHousePuzzle3_EventScript_PressedButton1Metatile
-	call_if_eq VAR_TEMP_8, 2, Route110_TrickHousePuzzle3_EventScript_PressedButton2Metatile
-	call_if_eq VAR_TEMP_8, 3, Route110_TrickHousePuzzle3_EventScript_PressedButton3Metatile
-	call_if_eq VAR_TEMP_8, 4, Route110_TrickHousePuzzle3_EventScript_PressedButton4Metatile
-	return
+Route110_TrickHousePuzzle_ResetLever::
+	lockall
+	goto_if_eq VAR_TEMP_1, 1, Route110_TrickHousePuzzle3_ResetPuzzle
+	goto_if_eq VAR_TEMP_2, 1, Route110_TrickHousePuzzle3_ResetPuzzle
+	goto_if_eq VAR_TEMP_3, 1, Route110_TrickHousePuzzle3_ResetPuzzle
+	goto_if_eq VAR_TEMP_4, 1, Route110_TrickHousePuzzle3_ResetPuzzle
+	msgbox Route110_TrickHousePuzzle3_Text_ResetButton, MSGBOX_AUTOCLOSE
+	end
 
-Route110_TrickHousePuzzle3_EventScript_PressedButton1Metatile::
-	setmetatile 4, 14, METATILE_TrickHousePuzzle_Button_Pressed, FALSE
-	return
+Route110_TrickHousePuzzle3_EventScript_PressedButtonGroup1::
+	setvar VAR_TEMP_1, 1
+	setmetatile 0, 17, METATILE_TrickHousePuzzle_Button_Pressed, FALSE
+	setmetatile 2, 17, METATILE_TrickHousePuzzle_Button_Pressed, FALSE
+	setmetatile 1, 19, METATILE_TrickHousePuzzle_Lever_Off, TRUE
+	goto Route110_TrickHousePuzzle3_EventScript_PressButton
+	end
 
-Route110_TrickHousePuzzle3_EventScript_PressedButton2Metatile::
-	setmetatile 3, 11, METATILE_TrickHousePuzzle_Button_Pressed, FALSE
-	return
+Route110_TrickHousePuzzle3_EventScript_PressedButtonGroup2::
+	setvar VAR_TEMP_2, 1
+	setmetatile 0, 9, METATILE_TrickHousePuzzle_Button_Pressed, FALSE
+	setmetatile 2, 9, METATILE_TrickHousePuzzle_Button_Pressed, FALSE
+	setmetatile 1, 19, METATILE_TrickHousePuzzle_Lever_Off, TRUE
+	goto Route110_TrickHousePuzzle3_EventScript_PressButton
+	end
 
-Route110_TrickHousePuzzle3_EventScript_PressedButton3Metatile::
-	setmetatile 12, 5, METATILE_TrickHousePuzzle_Button_Pressed, FALSE
-	return
+Route110_TrickHousePuzzle3_EventScript_PressedButtonGroup3::
+	setvar VAR_TEMP_3, 1
+	setmetatile 4, 12, METATILE_TrickHousePuzzle_Button_Pressed, FALSE
+	setmetatile 7, 12, METATILE_TrickHousePuzzle_Button_Pressed, FALSE
+	setmetatile 9, 12, METATILE_TrickHousePuzzle_Button_Pressed, FALSE
+	setmetatile 1, 19, METATILE_TrickHousePuzzle_Lever_Off, TRUE
+	goto Route110_TrickHousePuzzle3_EventScript_PressButton
+	end
 
-Route110_TrickHousePuzzle3_EventScript_PressedButton4Metatile::
-	setmetatile 8, 2, METATILE_TrickHousePuzzle_Button_Pressed, FALSE
-	return
-
-Route110_TrickHousePuzzle3_EventScript_SetDoorsState0::
-	setmetatile 1, 6, METATILE_TrickHousePuzzle_BlueDoorH_Open_Tile0, FALSE
-	setmetatile 2, 6, METATILE_TrickHousePuzzle_BlueDoorH_Open_Tile1, FALSE
-	setmetatile 1, 7, METATILE_TrickHousePuzzle_BlueDoorH_Open_Tile2, FALSE
-	setmetatile 2, 7, METATILE_TrickHousePuzzle_BlueDoorH_Open_Tile3, FALSE
-	setmetatile 1, 9, METATILE_TrickHousePuzzle_BlueDoorH_Open_Tile0, FALSE
-	setmetatile 2, 9, METATILE_TrickHousePuzzle_BlueDoorH_Open_Tile1, FALSE
-	setmetatile 1, 10, METATILE_TrickHousePuzzle_BlueDoorH_Open_Tile2, FALSE
-	setmetatile 2, 10, METATILE_TrickHousePuzzle_BlueDoorH_Open_Tile3, FALSE
-	setmetatile 4, 15, METATILE_TrickHousePuzzle_BlueDoorH_Open_Tile0, FALSE
-	setmetatile 5, 15, METATILE_TrickHousePuzzle_BlueDoorH_Open_Tile1, FALSE
-	setmetatile 4, 16, METATILE_TrickHousePuzzle_BlueDoorH_Open_Tile2, FALSE
-	setmetatile 5, 16, METATILE_TrickHousePuzzle_BlueDoorH_Open_Tile3, FALSE
-	setmetatile 13, 9, METATILE_TrickHousePuzzle_BlueDoorH_Open_Tile0, FALSE
-	setmetatile 14, 9, METATILE_TrickHousePuzzle_BlueDoorH_Open_Tile1, FALSE
-	setmetatile 13, 10, METATILE_TrickHousePuzzle_BlueDoorH_Open_Tile2, FALSE
-	setmetatile 14, 10, METATILE_TrickHousePuzzle_BlueDoorH_Open_Tile3, FALSE
-	setmetatile 13, 15, METATILE_TrickHousePuzzle_BlueDoorH_Open_Tile0, FALSE
-	setmetatile 14, 15, METATILE_TrickHousePuzzle_BlueDoorH_Open_Tile1, FALSE
-	setmetatile 13, 16, METATILE_TrickHousePuzzle_BlueDoorH_Open_Tile2, FALSE
-	setmetatile 14, 16, METATILE_TrickHousePuzzle_BlueDoorH_Open_Tile3, FALSE
-	setmetatile 3, 7, METATILE_TrickHousePuzzle_BlueDoorV_Retracted, TRUE
-	setmetatile 3, 8, METATILE_TrickHousePuzzle_Floor_ShadowTop, FALSE
-	setmetatile 3, 13, METATILE_TrickHousePuzzle_BlueDoorV_Retracted, TRUE
-	setmetatile 3, 14, METATILE_TrickHousePuzzle_Floor_ShadowTop, FALSE
-	setmetatile 6, 4, METATILE_TrickHousePuzzle_BlueDoorV_Retracted, TRUE
-	setmetatile 6, 5, METATILE_TrickHousePuzzle_Floor_ShadowTop, FALSE
-	setmetatile 9, 16, METATILE_TrickHousePuzzle_BlueDoorV_Retracted, TRUE
-	setmetatile 9, 17, METATILE_TrickHousePuzzle_Floor_ShadowTop, FALSE
-	setmetatile 12, 7, METATILE_TrickHousePuzzle_BlueDoorV_Retracted, TRUE
-	setmetatile 12, 8, METATILE_TrickHousePuzzle_Floor_ShadowTop, FALSE
-	setmetatile 1, 3, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile0, FALSE
-	setmetatile 2, 3, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile1, FALSE
-	setmetatile 1, 4, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile2, TRUE
-	setmetatile 2, 4, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile3, TRUE
-	setmetatile 1, 12, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile0, FALSE
-	setmetatile 2, 12, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile1, FALSE
-	setmetatile 1, 13, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile2, TRUE
-	setmetatile 2, 13, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile3, TRUE
-	setmetatile 4, 6, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile0, FALSE
-	setmetatile 5, 6, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile1, FALSE
-	setmetatile 4, 7, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile2, TRUE
-	setmetatile 5, 7, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile3, TRUE
-	setmetatile 4, 12, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile0, FALSE
-	setmetatile 5, 12, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile1, FALSE
-	setmetatile 4, 13, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile2, TRUE
-	setmetatile 5, 13, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile3, TRUE
-	setmetatile 4, 18, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile0, FALSE
-	setmetatile 5, 18, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile1, FALSE
-	setmetatile 4, 19, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile2, TRUE
-	setmetatile 5, 19, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile3, TRUE
-	setmetatile 7, 9, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile0, FALSE
-	setmetatile 8, 9, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile1, FALSE
-	setmetatile 7, 10, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile2, TRUE
-	setmetatile 8, 10, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile3, TRUE
-	setmetatile 10, 6, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile0, FALSE
-	setmetatile 11, 6, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile1, FALSE
-	setmetatile 10, 7, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile2, TRUE
-	setmetatile 11, 7, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile3, TRUE
-	setmetatile 10, 12, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile0, FALSE
-	setmetatile 11, 12, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile1, FALSE
-	setmetatile 10, 13, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile2, TRUE
-	setmetatile 11, 13, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile3, TRUE
-	setmetatile 10, 18, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile0, FALSE
-	setmetatile 11, 18, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile1, FALSE
-	setmetatile 10, 19, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile2, TRUE
-	setmetatile 11, 19, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile3, TRUE
-	setmetatile 13, 3, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile0, FALSE
-	setmetatile 14, 3, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile1, FALSE
-	setmetatile 13, 4, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile2, TRUE
-	setmetatile 14, 4, METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile3, TRUE
-	setmetatile 3, 16, METATILE_TrickHousePuzzle_RedDoorV_Open0, TRUE
-	setmetatile 3, 17, METATILE_TrickHousePuzzle_RedDoorV_Open1, TRUE
-	setmetatile 9, 4, METATILE_TrickHousePuzzle_RedDoorV_Open0, TRUE
-	setmetatile 9, 5, METATILE_TrickHousePuzzle_RedDoorV_Open1, TRUE
-	return
-
-Route110_TrickHousePuzzle3_EventScript_SetDoorsState1::
-	setmetatile 1, 6, METATILE_TrickHousePuzzle_BlueDoorH_Closed_Tile0, FALSE
-	setmetatile 2, 6, METATILE_TrickHousePuzzle_BlueDoorH_Closed_Tile1, FALSE
-	setmetatile 1, 7, METATILE_TrickHousePuzzle_BlueDoorH_Closed_Tile2, TRUE
-	setmetatile 2, 7, METATILE_TrickHousePuzzle_BlueDoorH_Closed_Tile3, TRUE
-	setmetatile 1, 9, METATILE_TrickHousePuzzle_BlueDoorH_Closed_Tile0, FALSE
-	setmetatile 2, 9, METATILE_TrickHousePuzzle_BlueDoorH_Closed_Tile1, FALSE
-	setmetatile 1, 10, METATILE_TrickHousePuzzle_BlueDoorH_Closed_Tile2, TRUE
-	setmetatile 2, 10, METATILE_TrickHousePuzzle_BlueDoorH_Closed_Tile3, TRUE
-	setmetatile 4, 15, METATILE_TrickHousePuzzle_BlueDoorH_Closed_Tile0, FALSE
-	setmetatile 5, 15, METATILE_TrickHousePuzzle_BlueDoorH_Closed_Tile1, FALSE
-	setmetatile 4, 16, METATILE_TrickHousePuzzle_BlueDoorH_Closed_Tile2, TRUE
-	setmetatile 5, 16, METATILE_TrickHousePuzzle_BlueDoorH_Closed_Tile3, TRUE
-	setmetatile 13, 9, METATILE_TrickHousePuzzle_BlueDoorH_Closed_Tile0, FALSE
-	setmetatile 14, 9, METATILE_TrickHousePuzzle_BlueDoorH_Closed_Tile1, FALSE
-	setmetatile 13, 10, METATILE_TrickHousePuzzle_BlueDoorH_Closed_Tile2, TRUE
-	setmetatile 14, 10, METATILE_TrickHousePuzzle_BlueDoorH_Closed_Tile3, TRUE
-	setmetatile 13, 15, METATILE_TrickHousePuzzle_BlueDoorH_Closed_Tile0, FALSE
-	setmetatile 14, 15, METATILE_TrickHousePuzzle_BlueDoorH_Closed_Tile1, FALSE
-	setmetatile 13, 16, METATILE_TrickHousePuzzle_BlueDoorH_Closed_Tile2, TRUE
-	setmetatile 14, 16, METATILE_TrickHousePuzzle_BlueDoorH_Closed_Tile3, TRUE
-	setmetatile 3, 7, METATILE_TrickHousePuzzle_BlueDoorV_Open0, TRUE
-	setmetatile 3, 8, METATILE_TrickHousePuzzle_BlueDoorV_Open1, TRUE
-	setmetatile 3, 13, METATILE_TrickHousePuzzle_BlueDoorV_Open0, TRUE
-	setmetatile 3, 14, METATILE_TrickHousePuzzle_BlueDoorV_Open1, TRUE
-	setmetatile 6, 4, METATILE_TrickHousePuzzle_BlueDoorV_Open0, TRUE
-	setmetatile 6, 5, METATILE_TrickHousePuzzle_BlueDoorV_Open1, TRUE
-	setmetatile 9, 16, METATILE_TrickHousePuzzle_BlueDoorV_Open0, TRUE
-	setmetatile 9, 17, METATILE_TrickHousePuzzle_BlueDoorV_Open1, TRUE
-	setmetatile 12, 7, METATILE_TrickHousePuzzle_BlueDoorV_Open0, TRUE
-	setmetatile 12, 8, METATILE_TrickHousePuzzle_BlueDoorV_Open1, TRUE
-	setmetatile 1, 3, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile0, FALSE
-	setmetatile 2, 3, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile1, FALSE
-	setmetatile 1, 4, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile2, FALSE
-	setmetatile 2, 4, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile3, FALSE
-	setmetatile 1, 12, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile0, FALSE
-	setmetatile 2, 12, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile1, FALSE
-	setmetatile 1, 13, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile2, FALSE
-	setmetatile 2, 13, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile3, FALSE
-	setmetatile 4, 6, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile0, FALSE
-	setmetatile 5, 6, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile1, FALSE
-	setmetatile 4, 7, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile2, FALSE
-	setmetatile 5, 7, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile3, FALSE
-	setmetatile 4, 12, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile0, FALSE
-	setmetatile 5, 12, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile1, FALSE
-	setmetatile 4, 13, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile2, FALSE
-	setmetatile 5, 13, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile3, FALSE
-	setmetatile 4, 18, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile0, FALSE
-	setmetatile 5, 18, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile1, FALSE
-	setmetatile 4, 19, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile2, FALSE
-	setmetatile 5, 19, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile3, FALSE
-	setmetatile 7, 9, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile0, FALSE
-	setmetatile 8, 9, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile1, FALSE
-	setmetatile 7, 10, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile2, FALSE
-	setmetatile 8, 10, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile3, FALSE
-	setmetatile 10, 6, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile0, FALSE
-	setmetatile 11, 6, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile1, FALSE
-	setmetatile 10, 7, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile2, FALSE
-	setmetatile 11, 7, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile3, FALSE
-	setmetatile 10, 12, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile0, FALSE
-	setmetatile 11, 12, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile1, FALSE
-	setmetatile 10, 13, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile2, FALSE
-	setmetatile 11, 13, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile3, FALSE
-	setmetatile 10, 18, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile0, FALSE
-	setmetatile 11, 18, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile1, FALSE
-	setmetatile 10, 19, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile2, FALSE
-	setmetatile 11, 19, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile3, FALSE
-	setmetatile 13, 3, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile0, FALSE
-	setmetatile 14, 3, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile1, FALSE
-	setmetatile 13, 4, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile2, FALSE
-	setmetatile 14, 4, METATILE_TrickHousePuzzle_RedDoorH_Open_Tile3, FALSE
-	setmetatile 3, 16, METATILE_TrickHousePuzzle_RedDoorV_Retracted, TRUE
-	setmetatile 3, 17, METATILE_TrickHousePuzzle_Floor_ShadowTop_Alt, FALSE
-	setmetatile 9, 4, METATILE_TrickHousePuzzle_RedDoorV_Retracted, TRUE
-	setmetatile 9, 5, METATILE_TrickHousePuzzle_Floor_ShadowTop_Alt, FALSE
-	return
+Route110_TrickHousePuzzle3_EventScript_PressedButtonGroup4::
+	setvar VAR_TEMP_4, 1
+	setmetatile 12, 13, METATILE_TrickHousePuzzle_Button_Pressed, FALSE
+	setmetatile 14, 13, METATILE_TrickHousePuzzle_Button_Pressed, FALSE
+	setmetatile 1, 19, METATILE_TrickHousePuzzle_Lever_Off, TRUE
+	goto Route110_TrickHousePuzzle3_EventScript_PressButton
+	end
 
 Route110_TrickHousePuzzle3_EventScript_Button1::
 	lockall
-	setvar VAR_TEMP_8, 1
-	goto Route110_TrickHousePuzzle3_EventScript_PressButton
+	setmetatile 2, 18, METATILE_TrickHousePuzzle_Door_Open, TRUE
+	goto Route110_TrickHousePuzzle3_EventScript_PressedButtonGroup1
 	end
 
 Route110_TrickHousePuzzle3_EventScript_Button2::
 	lockall
-	setvar VAR_TEMP_8, 2
-	goto Route110_TrickHousePuzzle3_EventScript_PressButton
+	setmetatile 0, 18, METATILE_TrickHousePuzzle_Door_Open, TRUE
+	goto Route110_TrickHousePuzzle3_EventScript_PressedButtonGroup1
 	end
 
 Route110_TrickHousePuzzle3_EventScript_Button3::
 	lockall
-	setvar VAR_TEMP_8, 3
-	goto Route110_TrickHousePuzzle3_EventScript_PressButton
+	setmetatile 2, 10, METATILE_TrickHousePuzzle_Door_Open, TRUE
+	goto Route110_TrickHousePuzzle3_EventScript_PressedButtonGroup2
 	end
 
 Route110_TrickHousePuzzle3_EventScript_Button4::
 	lockall
-	setvar VAR_TEMP_8, 4
-	goto Route110_TrickHousePuzzle3_EventScript_PressButton
+	setmetatile 0, 10, METATILE_TrickHousePuzzle_Door_Open, TRUE
+	goto Route110_TrickHousePuzzle3_EventScript_PressedButtonGroup2
+	end
+
+Route110_TrickHousePuzzle3_EventScript_Button5::
+	lockall
+	setmetatile 7, 11, METATILE_TrickHousePuzzle_Door_Open, TRUE
+	setmetatile 9, 11, METATILE_TrickHousePuzzle_Door_Open, TRUE
+	goto Route110_TrickHousePuzzle3_EventScript_PressedButtonGroup3
+	end
+
+Route110_TrickHousePuzzle3_EventScript_Button6::
+	lockall
+	setmetatile 4, 11, METATILE_TrickHousePuzzle_Door_Open, TRUE
+	setmetatile 9, 11, METATILE_TrickHousePuzzle_Door_Open, TRUE
+	goto Route110_TrickHousePuzzle3_EventScript_PressedButtonGroup3
+	end
+
+Route110_TrickHousePuzzle3_EventScript_Button7::
+	lockall
+	setmetatile 4, 11, METATILE_TrickHousePuzzle_Door_Open, TRUE
+	setmetatile 7, 11, METATILE_TrickHousePuzzle_Door_Open, TRUE
+	goto Route110_TrickHousePuzzle3_EventScript_PressedButtonGroup3
+	end
+
+Route110_TrickHousePuzzle3_EventScript_Button8::
+	lockall
+	setmetatile 14, 14, METATILE_TrickHousePuzzle_Door_Open, TRUE
+	goto Route110_TrickHousePuzzle3_EventScript_PressedButtonGroup4
+	end
+
+Route110_TrickHousePuzzle3_EventScript_Button9::
+	lockall
+	setmetatile 12, 14, METATILE_TrickHousePuzzle_Door_Open, TRUE
+	goto Route110_TrickHousePuzzle3_EventScript_PressedButtonGroup4
 	end
 
 Route110_TrickHousePuzzle3_EventScript_PressButton::
-	call Route110_TrickHousePuzzle3_EventScript_SetButton
 	playse SE_PIN
-	call Route110_TrickHousePuzzle3_EventScript_UpdateButtonMetatiles
-	goto Route110_TrickHousePuzzle3_EventScript_AlternateDoors
-	end
-
-Route110_TrickHousePuzzle3_EventScript_SetButton::
-	setvar VAR_TEMP_1, 0
-	setvar VAR_TEMP_2, 0
-	setvar VAR_TEMP_3, 0
-	setvar VAR_TEMP_4, 0
-	call_if_eq VAR_TEMP_8, 1, Route110_TrickHousePuzzle3_EventScript_SetButton1
-	call_if_eq VAR_TEMP_8, 2, Route110_TrickHousePuzzle3_EventScript_SetButton2
-	call_if_eq VAR_TEMP_8, 3, Route110_TrickHousePuzzle3_EventScript_SetButton3
-	call_if_eq VAR_TEMP_8, 4, Route110_TrickHousePuzzle3_EventScript_SetButton4
-	return
-
-Route110_TrickHousePuzzle3_EventScript_SetButton1::
-	setvar VAR_TEMP_1, 1
-	return
-
-Route110_TrickHousePuzzle3_EventScript_SetButton2::
-	setvar VAR_TEMP_2, 1
-	return
-
-Route110_TrickHousePuzzle3_EventScript_SetButton3::
-	setvar VAR_TEMP_3, 1
-	return
-
-Route110_TrickHousePuzzle3_EventScript_SetButton4::
-	setvar VAR_TEMP_4, 1
-	return
-
-Route110_TrickHousePuzzle3_EventScript_AlternateDoors::
-	call_if_eq VAR_TEMP_9, 1, Route110_TrickHousePuzzle3_EventScript_SetDoorsState0
-	call_if_eq VAR_TEMP_9, 0, Route110_TrickHousePuzzle3_EventScript_SetDoorsState1
 	special DrawWholeMapView
-	goto_if_eq VAR_TEMP_9, 1, Route110_TrickHousePuzzle3_EventScript_ClearAltDoorState
-	goto_if_eq VAR_TEMP_9, 0, Route110_TrickHousePuzzle3_EventScript_SetAltDoorState
-	end
-
-Route110_TrickHousePuzzle3_EventScript_ClearAltDoorState::
-	setvar VAR_TEMP_9, 0
-	releaseall
-	end
-
-Route110_TrickHousePuzzle3_EventScript_SetAltDoorState::
-	setvar VAR_TEMP_9, 1
-	releaseall
 	end
 
 Route110_TrickHousePuzzle3_EventScript_Scroll::
@@ -286,9 +157,20 @@ Route110_TrickHousePuzzle3_EventScript_FoundScroll::
 	goto Route110_TrickHousePuzzle_EventScript_FoundScroll
 	end
 
+Route110_TrickHousePuzzle3_EventScript_Stood_Next_To_Justin::
+	setvar VAR_TEMP_5, 1
+	end
+
 Route110_TrickHousePuzzle3_EventScript_Justin::
-	trainerbattle_single TRAINER_JUSTIN, Route110_TrickHousePuzzle3_Text_JustinIntro, Route110_TrickHousePuzzle3_Text_JustinDefeat
-	msgbox Route110_TrickHousePuzzle3_Text_JustinPostBattle, MSGBOX_AUTOCLOSE
+	switch VAR_TEMP_5
+	case 1, Route110_TrickHousePuzzle3_EventScript_Justin_RightWay
+	trainerbattle_single TRAINER_JUSTIN, Route110_TrickHousePuzzle3_Text_JustinIntro_WrongWay, Route110_TrickHousePuzzle3_Text_JustinDefeat_WrongWay
+	msgbox Route110_TrickHousePuzzle3_Text_JustinPostBattle_WrongWay, MSGBOX_AUTOCLOSE
+	end
+
+Route110_TrickHousePuzzle3_EventScript_Justin_RightWay::
+	trainerbattle_single TRAINER_JUSTIN, Route110_TrickHousePuzzle3_Text_JustinIntro_RightWay, Route110_TrickHousePuzzle3_Text_JustinDefeat_RightWay
+	msgbox Route110_TrickHousePuzzle3_Text_JustinPostBattle_RightWay, MSGBOX_AUTOCLOSE
 	end
 
 Route110_TrickHousePuzzle3_EventScript_Martha::
@@ -308,19 +190,38 @@ Route110_TrickHousePuzzle3_Text_WroteSecretCodeLockOpened:
 	.string "… … … … … … … …\p"
 	.string "The lock clicked open!$"
 
-Route110_TrickHousePuzzle3_Text_JustinIntro:
-	.string "I keep coming back to this same place!$"
+Route110_TrickHousePuzzle3_Text_ResetButton:
+	.string "The switch is marked with a\n"
+	.string "big sign that says RESET.$"
 
-Route110_TrickHousePuzzle3_Text_JustinDefeat:
-	.string "I'm already having trouble, and then\n"
-	.string "you have to beat me? It's not fair!$"
+Route110_TrickHousePuzzle3_Text_JustinIntro_WrongWay:
+	.string "You went the wrong way, friend!$"
 
-Route110_TrickHousePuzzle3_Text_JustinPostBattle:
-	.string "It's full of doors here!\n"
-	.string "It's too small and dark in here! Help!$"
+Route110_TrickHousePuzzle3_Text_JustinIntro_RightWay:
+	.string "You went the right way, friend!$"
+
+Route110_TrickHousePuzzle3_Text_JustinDefeat_WrongWay:
+	.string "Hey, you went down my lane!\n"
+	.string "You don't have to be so tough!$"
+
+Route110_TrickHousePuzzle3_Text_JustinDefeat_RightWay:
+	.string "Hey, calm down, pal!\n"
+	.string "I'm not even in your way!$"
+
+Route110_TrickHousePuzzle3_Text_JustinPostBattle_WrongWay:
+	.string "Move aside? No way!\n"
+	.string "It's your bad choice that led you here.\p"
+	.string "Don't like it?\n"
+	.string "Pull the RESET lever at the start.$"
+
+Route110_TrickHousePuzzle3_Text_JustinPostBattle_RightWay:
+	.string "No no, you don't want to go this way.\n"
+	.string "This path is closed off.\p"
+	.string "But if you end up in a dead end, you can\n"
+	.string "always pull the RESET lever at the start!$"
 
 Route110_TrickHousePuzzle3_Text_MarthaIntro:
-	.string "I don't know what's going on here.\n"
+	.string "I've had to reset seven times.\n"
 	.string "I'm starting to feel sad…$"
 
 Route110_TrickHousePuzzle3_Text_MarthaDefeat:

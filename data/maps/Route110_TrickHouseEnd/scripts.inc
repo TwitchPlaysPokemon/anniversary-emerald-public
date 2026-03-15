@@ -253,8 +253,8 @@ Route110_TrickHouseEnd_Text_YouveMadeItToMe:
 	.string "Hmmm… You're sharp!$"
 
 Route110_TrickHouseEnd_Text_AllNightToPlantTrees:
-	.string "It took me all night to plant all those\n"
-	.string "trees…\p"
+	.string "It took me all night to train that\n"
+	.string "ZIGZAGOON…\p"
 	.string "You're almost my equal in greatness by\n"
 	.string "one, two, three, four, five, six places!$"
 
@@ -264,8 +264,8 @@ Route110_TrickHouseEnd_Text_AllNightToMakeMaze:
 	.string "one, two, three, four, five places!$"
 
 Route110_TrickHouseEnd_Text_AllNightToPreparePanels:
-	.string "It took me all night to prepare\n"
-	.string "the wall panels…\p"
+	.string "It took me all night to get that RESET\n"
+	.string "lever working…\p"
 	.string "You're almost my equal in greatness by\n"
 	.string "one, two, three, four places!$"
 
@@ -278,6 +278,8 @@ Route110_TrickHouseEnd_Text_AllNightToShoveBoulders:
 Route110_TrickHouseEnd_Text_AllNightToMakeMechadolls:
 	.string "It took me all night to make MECHADOLLS\n"
 	.string "and another to think up the quiz…\p"
+	.string "and another to get all the candy those\n"
+	.string "trainers wanted…\p"
 	.string "You're almost my equal in greatness by\n"
 	.string "one, two places!$"
 
@@ -330,7 +332,7 @@ Route110_TrickHouseEnd_Text_LeavingOnJourney:
 	.string "A quest in search of new tricks.\p"
 	.string "I wish that you will one day visit and\n"
 	.string "entertain me again.\p"
-	.string "And now, farewell!$"
+	.string "And now, farewell until late October!$"
 
 Route110_TrickHouseEnd_Text_YouHaveEarnedThisReward:
 	.string "Fine!\n"

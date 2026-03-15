@@ -2,7 +2,6 @@ Route110_TrickHousePuzzle7_MapScripts::
 	map_script MAP_SCRIPT_ON_RESUME, Route110_TrickHousePuzzle7_OnResume
 	map_script MAP_SCRIPT_ON_TRANSITION, Route110_TrickHousePuzzle7_OnTransition
 	map_script MAP_SCRIPT_ON_LOAD, Route110_TrickHousePuzzle7_OnLoad
-	map_script MAP_SCRIPT_ON_FRAME_TABLE, Route110_TrickHousePuzzle7_OnFrame
 	.byte 0
 
 @ Puzzle Room 7 in RSE uses whatever puzzle Mossdeep Gym uses
@@ -16,83 +15,50 @@ Route110_TrickHousePuzzle7_EventScript_UpdateSwitchMetatiles::
 	call_if_set FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_1, Route110_TrickHousePuzzle7_EventScript_SetSwitch1MetatilesOn
 	call_if_set FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_2, Route110_TrickHousePuzzle7_EventScript_SetSwitch2MetatilesOn
 	call_if_set FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_3, Route110_TrickHousePuzzle7_EventScript_SetSwitch3MetatilesOn
-	call_if_set FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_4, Route110_TrickHousePuzzle7_EventScript_SetSwitch4MetatilesOn
-	call_if_set FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_5, Route110_TrickHousePuzzle7_EventScript_SetSwitch5MetatilesOn
 	return
 
-@ Leftover from R/S, none of the below metatile scripts are ever called
 Route110_TrickHousePuzzle7_EventScript_SetSwitch1MetatilesOn::
-	setmetatile 13, 17, METATILE_TrickHousePuzzle_Arrow_RedOnBlack_Up, FALSE
-	setmetatile 12, 16, METATILE_TrickHousePuzzle_Lever_On, TRUE
+	setmetatile  6, 4, METATILE_TrickHousePuzzle_Arrow_RedOnBlack_Up, FALSE
+	setmetatile 13, 4, METATILE_TrickHousePuzzle_Arrow_RedOnBlack_Right, FALSE
+	setmetatile  6, 7, METATILE_TrickHousePuzzle_Arrow_RedOnBlack_Right, FALSE
+	setmetatile  8, 6, METATILE_TrickHousePuzzle_Lever_On, TRUE
 	return
 
 Route110_TrickHousePuzzle7_EventScript_SetSwitch2MetatilesOn::
-	setmetatile 12, 13, METATILE_TrickHousePuzzle_Arrow_RedOnBlack_Up, FALSE
-	setmetatile 12, 11, METATILE_TrickHousePuzzle_Lever_On, TRUE
+	setmetatile 6,  9, METATILE_TrickHousePuzzle_Arrow_RedOnBlack_Left, FALSE
+	setmetatile 4,  9, METATILE_TrickHousePuzzle_Arrow_RedOnBlack_Up, FALSE
+	setmetatile 5, 17, METATILE_TrickHousePuzzle_Lever_On, TRUE
 	return
 
 Route110_TrickHousePuzzle7_EventScript_SetSwitch3MetatilesOn::
-	setmetatile 7, 12, METATILE_TrickHousePuzzle_Arrow_RedOnBlack_Up, FALSE
-	setmetatile 5, 10, METATILE_TrickHousePuzzle_Lever_On, TRUE
-	return
-
-Route110_TrickHousePuzzle7_EventScript_SetSwitch4MetatilesOn::
-	setmetatile 6, 6, METATILE_TrickHousePuzzle_Arrow_RedOnBlack_Right_Alt, FALSE
-	setmetatile 4, 4, METATILE_TrickHousePuzzle_Lever_On, TRUE
-	return
-
-Route110_TrickHousePuzzle7_EventScript_SetSwitch5MetatilesOn::
-	setmetatile 8, 4, METATILE_TrickHousePuzzle_Arrow_RedOnBlack_Left, FALSE
-	setmetatile 7, 5, METATILE_TrickHousePuzzle_Lever_On, TRUE
+	setmetatile 6, 15, METATILE_TrickHousePuzzle_Arrow_RedOnBlack_Left, FALSE
+	setmetatile 2, 21, METATILE_TrickHousePuzzle_Lever_On, TRUE
 	return
 
 Route110_TrickHousePuzzle7_EventScript_SetSwitch1MetatilesOff::
-	setmetatile 13, 17, METATILE_TrickHousePuzzle_Arrow_RedOnBlack_Down, FALSE
-	setmetatile 12, 16, METATILE_TrickHousePuzzle_Lever_Off, TRUE
+	setmetatile  6, 4, METATILE_TrickHousePuzzle_Arrow_RedOnBlack_Right, FALSE
+	setmetatile 13, 4, METATILE_TrickHousePuzzle_Arrow_RedOnBlack_Up, FALSE
+	setmetatile  6, 7, METATILE_TrickHousePuzzle_Arrow_RedOnBlack_Down, FALSE
+	setmetatile  8, 6, METATILE_TrickHousePuzzle_Lever_Off, TRUE
 	return
 
 Route110_TrickHousePuzzle7_EventScript_SetSwitch2MetatilesOff::
-	setmetatile 12, 13, METATILE_TrickHousePuzzle_Arrow_RedOnBlack_Left, FALSE
-	setmetatile 12, 11, METATILE_TrickHousePuzzle_Lever_Off, TRUE
+	setmetatile 6,  9, METATILE_TrickHousePuzzle_Arrow_RedOnBlack_Down, FALSE
+	setmetatile 4,  9, METATILE_TrickHousePuzzle_Arrow_RedOnBlack_Right, FALSE
+	setmetatile 5, 17, METATILE_TrickHousePuzzle_Lever_Off, TRUE
 	return
 
 Route110_TrickHousePuzzle7_EventScript_SetSwitch3MetatilesOff::
-	setmetatile 7, 12, METATILE_TrickHousePuzzle_Arrow_RedOnBlack_Down, FALSE
-	setmetatile 5, 10, METATILE_TrickHousePuzzle_Lever_Off, TRUE
-	return
-
-Route110_TrickHousePuzzle7_EventScript_SetSwitch4MetatilesOff::
-	setmetatile 6, 6, METATILE_TrickHousePuzzle_Arrow_RedOnBlack_Left_Alt, FALSE
-	setmetatile 4, 4, METATILE_TrickHousePuzzle_Lever_Off, TRUE
-	return
-
-Route110_TrickHousePuzzle7_EventScript_SetSwitch5MetatilesOff::
-	setmetatile 8, 4, METATILE_TrickHousePuzzle_Arrow_RedOnBlack_Right, FALSE
-	setmetatile 7, 5, METATILE_TrickHousePuzzle_Lever_Off, TRUE
+	setmetatile 6, 15, METATILE_TrickHousePuzzle_Arrow_RedOnBlack_Down, FALSE
+	setmetatile 2, 21, METATILE_TrickHousePuzzle_Lever_Off, TRUE
 	return
 
 Route110_TrickHousePuzzle7_OnTransition:
-	goto_if_eq VAR_TRICK_HOUSE_PUZZLE_7_STATE_2, 1, Route110_TrickHousePuzzle7_EventScript_TeleportedTransition
-	clearflag FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_1
-	clearflag FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_2
-	clearflag FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_3
-	clearflag FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_4
-	clearflag FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_5
-	end
-
-Route110_TrickHousePuzzle7_EventScript_TeleportedTransition::
+	call Route110_TrickHousePuzzle7_EventScript_UpdateSwitchMetatiles
 	end
 
 Route110_TrickHousePuzzle7_OnLoad:
-	call_if_eq VAR_TRICK_HOUSE_PUZZLE_7_STATE_2, 1, Route110_TrickHousePuzzle7_EventScript_UpdateSwitchMetatiles
-	end
-
-Route110_TrickHousePuzzle7_OnFrame:
-	map_script_2 VAR_TRICK_HOUSE_PUZZLE_7_STATE_2, 1, Route110_TrickHousePuzzle7_EventScript_ClearState2
-	.2byte 0
-
-Route110_TrickHousePuzzle7_EventScript_ClearState2::
-	setvar VAR_TRICK_HOUSE_PUZZLE_7_STATE_2, 0
+	call Route110_TrickHousePuzzle7_EventScript_UpdateSwitchMetatiles
 	end
 
 Route110_TrickHousePuzzle7_EventScript_Scroll::
@@ -106,16 +72,6 @@ Route110_TrickHousePuzzle7_EventScript_FoundScroll::
 	goto Route110_TrickHousePuzzle_EventScript_FoundScroll
 	end
 
-@ Unused, leftover from R/S
-Route110_TrickHousePuzzle7_EventScript_TeleportPad::
-	lockall
-	setvar VAR_TRICK_HOUSE_PUZZLE_7_STATE_2, 1
-	warpteleport MAP_ROUTE110_TRICK_HOUSE_PUZZLE7, 3, 19
-	waitstate
-	releaseall
-	end
-
-@ All the below switch scripts are unused leftover from R/S
 Route110_TrickHousePuzzle7_EventScript_Switch1::
 	lockall
 	delay 32
@@ -149,29 +105,6 @@ Route110_TrickHousePuzzle7_EventScript_Switch3::
 	goto_if_set FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_3, Route110_TrickHousePuzzle7_EventScript_SetSwitch3Off
 	end
 
-Route110_TrickHousePuzzle7_EventScript_Switch4::
-	lockall
-	delay 32
-	call_if_unset FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_4, Route110_TrickHousePuzzle7_EventScript_SetSwitch4MetatilesOn
-	call_if_set FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_4, Route110_TrickHousePuzzle7_EventScript_SetSwitch4MetatilesOff
-	special DrawWholeMapView
-	playse SE_CLICK
-	goto_if_unset FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_4, Route110_TrickHousePuzzle7_EventScript_SetSwitch4On
-	goto_if_set FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_4, Route110_TrickHousePuzzle7_EventScript_SetSwitch4Off
-	end
-
-Route110_TrickHousePuzzle7_EventScript_Switch5::
-	lockall
-	delay 32
-	call_if_unset FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_5, Route110_TrickHousePuzzle7_EventScript_SetSwitch5MetatilesOn
-	call_if_set FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_5, Route110_TrickHousePuzzle7_EventScript_SetSwitch5MetatilesOff
-	special DrawWholeMapView
-	playse SE_CLICK
-	goto_if_unset FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_5, Route110_TrickHousePuzzle7_EventScript_SetSwitch5On
-	goto_if_set FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_5, Route110_TrickHousePuzzle7_EventScript_SetSwitch5Off
-	end
-
-@ All the below switch scripts are unused leftover from R/S
 Route110_TrickHousePuzzle7_EventScript_SetSwitch1On::
 	setflag FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_1
 	releaseall
@@ -202,88 +135,6 @@ Route110_TrickHousePuzzle7_EventScript_SetSwitch3Off::
 	releaseall
 	end
 
-Route110_TrickHousePuzzle7_EventScript_SetSwitch4On::
-	setflag FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_4
-	releaseall
-	end
-
-Route110_TrickHousePuzzle7_EventScript_SetSwitch4Off::
-	clearflag FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_4
-	releaseall
-	end
-
-Route110_TrickHousePuzzle7_EventScript_SetSwitch5On::
-	setflag FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_5
-	releaseall
-	end
-
-Route110_TrickHousePuzzle7_EventScript_SetSwitch5Off::
-	clearflag FLAG_TRICK_HOUSE_PUZZLE_7_SWITCH_5
-	releaseall
-	end
-
-@ From here is where the new, actually used puzzle scripts begin
-Route110_TrickHousePuzzle7_EventScript_YellowButton::
-	playse SE_SWITCH
-	waitse
-	playse SE_REPEL
-	initrotatingtilepuzzle TRUE
-	moverotatingtileobjects 0
-	waitmovement 0
-	turnrotatingtileobjects
-	waitmovement 0
-	freerotatingtilepuzzle
-	end
-
-Route110_TrickHousePuzzle7_EventScript_BlueButton::
-	playse SE_SWITCH
-	waitse
-	playse SE_REPEL
-	initrotatingtilepuzzle TRUE
-	moverotatingtileobjects 1
-	waitmovement 0
-	turnrotatingtileobjects
-	waitmovement 0
-	freerotatingtilepuzzle
-	end
-
-Route110_TrickHousePuzzle7_EventScript_GreenButton::
-	playse SE_SWITCH
-	waitse
-	playse SE_REPEL
-	initrotatingtilepuzzle TRUE
-	moverotatingtileobjects 2
-	waitmovement 0
-	turnrotatingtileobjects
-	waitmovement 0
-	freerotatingtilepuzzle
-	end
-
-Route110_TrickHousePuzzle7_EventScript_PurpleButton::
-	playse SE_SWITCH
-	waitse
-	playse SE_REPEL
-	initrotatingtilepuzzle TRUE
-	moverotatingtileobjects 3
-	waitmovement 0
-	turnrotatingtileobjects
-	waitmovement 0
-	freerotatingtilepuzzle
-	end
-
-@ Unused
-Route110_TrickHousePuzzle7_EventScript_RedButton::
-	playse SE_SWITCH
-	waitse
-	playse SE_REPEL
-	initrotatingtilepuzzle TRUE
-	moverotatingtileobjects 4
-	waitmovement 0
-	turnrotatingtileobjects
-	waitmovement 0
-	freerotatingtilepuzzle
-	end
-
 Route110_TrickHousePuzzle7_EventScript_Joshua::
 	trainerbattle_single TRAINER_JOSHUA, Route110_TrickHousePuzzle7_Text_JoshuaIntro, Route110_TrickHousePuzzle7_Text_JoshuaDefeat
 	msgbox Route110_TrickHousePuzzle7_Text_JoshuaPostBattle, MSGBOX_AUTOCLOSE
@@ -294,7 +145,13 @@ Route110_TrickHousePuzzle7_EventScript_Patricia::
 	msgbox Route110_TrickHousePuzzle7_Text_PatriciaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
+Route110_TrickHousePuzzle7_EventScript_AlexisAlone::
+	trainerbattle_single TRAINER_ALEXIS, Route110_TrickHousePuzzle7_Text_SneakUpOnAlexisIntro, Route110_TrickHousePuzzle7_Text_SneakUpOnAlexisDefeat
+	msgbox Route110_TrickHousePuzzle7_Text_AlexisPostBattle, MSGBOX_AUTOCLOSE
+	end
+
 Route110_TrickHousePuzzle7_EventScript_Alexis::
+	goto_if_eq VAR_TEMP_4, 1, Route110_TrickHousePuzzle7_EventScript_AlexisAlone
 	trainerbattle_single TRAINER_ALEXIS, Route110_TrickHousePuzzle7_Text_AlexisIntro, Route110_TrickHousePuzzle7_Text_AlexisDefeat
 	msgbox Route110_TrickHousePuzzle7_Text_AlexisPostBattle, MSGBOX_AUTOCLOSE
 	end
@@ -304,7 +161,21 @@ Route110_TrickHousePuzzle7_EventScript_Mariela::
 	msgbox Route110_TrickHousePuzzle7_Text_MarielaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
+Route110_TrickHousePuzzle7_EventScript_SneakUpOnAlvaroOrAlexis::
+	setvar VAR_TEMP_4, 1
+	end
+
+Route110_TrickHousePuzzle7_EventScript_ApproachAlvaroAndAlexis::
+	setvar VAR_TEMP_4, 0
+	end
+
+Route110_TrickHousePuzzle7_EventScript_AlvaroAlone:
+	trainerbattle_single TRAINER_ALVARO, Route110_TrickHousePuzzle7_Text_SneakUpOnAlvaroIntro, Route110_TrickHousePuzzle7_Text_SneakUpOnAlvaroDefeat
+	msgbox Route110_TrickHousePuzzle7_Text_AlvaroPostBattle, MSGBOX_AUTOCLOSE
+	end
+
 Route110_TrickHousePuzzle7_EventScript_Alvaro::
+	goto_if_eq VAR_TEMP_4, 1, Route110_TrickHousePuzzle7_EventScript_AlvaroAlone
 	trainerbattle_single TRAINER_ALVARO, Route110_TrickHousePuzzle7_Text_AlvaroIntro, Route110_TrickHousePuzzle7_Text_AlvaroDefeat
 	msgbox Route110_TrickHousePuzzle7_Text_AlvaroPostBattle, MSGBOX_AUTOCLOSE
 	end
@@ -345,9 +216,17 @@ Route110_TrickHousePuzzle7_Text_PatriciaPostBattle:
 	.string "I've circled the same spot over ten\n"
 	.string "times now… It's ill fortune…$"
 
+Route110_TrickHousePuzzle7_Text_SneakUpOnAlexisIntro:
+	.string "You're not a trainer that likes double\n"
+	.string "battles. That's the feeling I get.$"
+
 Route110_TrickHousePuzzle7_Text_AlexisIntro:
 	.string "Whoever wins will get through here\n"
 	.string "first. That's the feeling I get.$"
+
+Route110_TrickHousePuzzle7_Text_SneakUpOnAlexisDefeat:
+	.string "Oh!\n"
+	.string "What a predictable outcome!$"
 
 Route110_TrickHousePuzzle7_Text_AlexisDefeat:
 	.string "Oh!\n"
@@ -368,8 +247,20 @@ Route110_TrickHousePuzzle7_Text_MarielaPostBattle:
 	.string "Humph! I'm not upset!\n"
 	.string "Not me!$"
 
+Route110_TrickHousePuzzle7_Text_SneakUpOnAlvaroIntro:
+	.string "…\p"
+	.string "Um, we were hoping to ambush you\n"
+	.string "with a double battle…\p"
+	.string "I don't suppose it's too much trouble\n"
+	.string "for you to go around?\p"
+	.string "…\p"
+	.string "Oh very well. Let's battle.$"
+
 Route110_TrickHousePuzzle7_Text_AlvaroIntro:
 	.string "I ever so closely watched you coming!$"
+
+Route110_TrickHousePuzzle7_Text_SneakUpOnAlvaroDefeat:
+	.string "This loss crept up on me too…$"
 
 Route110_TrickHousePuzzle7_Text_AlvaroDefeat:
 	.string "This outcome I didn't see coming…$"
@@ -381,12 +272,12 @@ Route110_TrickHousePuzzle7_Text_AlvaroPostBattle:
 	.string "let's do our best!$"
 
 Route110_TrickHousePuzzle7_Text_EverettIntro:
-	.string "It's awfully cramped in here…$"
+	.string "I finally found some space to breathe!$"
 
 Route110_TrickHousePuzzle7_Text_EverettDefeat:
 	.string "Oh, yes, strong you are.$"
 
 Route110_TrickHousePuzzle7_Text_EverettPostBattle:
-	.string "I was hoping to switch places with you\n"
-	.string "when I beat you, but…$"
+	.string "Well, at least I can relax here for a bit.\n"
+	.string "I'm so dizzy…$"
 
