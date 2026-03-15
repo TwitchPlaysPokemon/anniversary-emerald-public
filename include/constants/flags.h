@@ -1660,6 +1660,7 @@
 #define FLAG_SAFE_FOLLOWER_MOVEMENT             (SPECIAL_FLAGS_START + 0x5) // When set, applymovement does not put the follower inside a pokeball
                                                                             // Also, scripted movements on the player will move follower(s), too
 #define FLAG_IS_BUMP_INTERACTION                (SPECIAL_FLAGS_START + 0x6)
+#define FLAG_RUN_POST_MATCH_SCRIPT_IMMEDIATELY  (SPECIAL_FLAGS_START + 0x7)
                                             
 // FLAG_SPECIAL_FLAG_0x4005 - 0x407F also exist and are unused
 #define SPECIAL_FLAGS_END                       (SPECIAL_FLAGS_START + 0x7F)
@@ -1671,6 +1672,7 @@
 #define FLAG_TEMP_REGICE_PUZZLE_FAILED          FLAG_TEMP_3
 #define FLAG_TEMP_HIDE_FOLLOWER                 FLAG_TEMP_E
 #define FLAG_TEMP_HIDE_MIRAGE_ISLAND_BERRY_TREE FLAG_TEMP_11
+#define FLAG_TEMP_FOUGHT_TRAINER                FLAG_TEMP_12
 
 #if TESTING
 #define TESTING_FLAGS_START                     0x5000
