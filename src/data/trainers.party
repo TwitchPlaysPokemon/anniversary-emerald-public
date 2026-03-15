@@ -1177,12 +1177,12 @@ Gloom
 Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_ROSE_2 ===
-Name: ROSE
-Class: Aroma Lady
-Pic: Aroma Lady
+=== TRAINER_TTH_1 ===
+Name: AA
+Class: PkMn Trainer 1
+Pic: Torchick
 Gender: Female
-Music: Female
+Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
@@ -1194,12 +1194,12 @@ Roselia
 Level: 26
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
-=== TRAINER_ROSE_3 ===
-Name: ROSE
-Class: Aroma Lady
-Pic: Aroma Lady
-Gender: Female
-Music: Female
+=== TRAINER_TTH_2 ===
+Name: BBS   M
+Class: PkMn Trainer 1
+Pic: Treekid
+Gender: Male
+Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
@@ -1215,12 +1215,12 @@ Roselia
 Level: 28
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
-=== TRAINER_ROSE_4 ===
-Name: ROSE
-Class: Aroma Lady
-Pic: Aroma Lady
-Gender: Female
-Music: Female
+=== TRAINER_TTH_3 ===
+Name: Teru
+Class: PkMn Trainer 1
+Pic: Mudkid
+Gender: Male
+Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
@@ -1432,12 +1432,12 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Sand Attack
 - Poison Sting
 
-=== TRAINER_DUSTY_2 ===
-Name: DUSTY
-Class: Ruin Maniac
-Pic: Ruin Maniac
-Gender: Male
-Music: Hiker
+=== TRAINER_TTH_4 ===
+Name: GCCEEEF
+Class: PkMn Trainer 1
+Pic: Torchick
+Gender: Female
+Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
@@ -1449,12 +1449,12 @@ IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 - Sand Attack
 - Poison Sting
 
-=== TRAINER_DUSTY_3 ===
-Name: DUSTY
-Class: Ruin Maniac
-Pic: Ruin Maniac
-Gender: Male
-Music: Hiker
+=== TRAINER_TTH_5 ===
+Name: {NBSP}{NBSP}{NBSP}{NBSP}KKX
+Class: PkMn Trainer 1
+Pic: Torchick
+Gender: Female
+Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
@@ -1466,12 +1466,12 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 - Sand Attack
 - Poison Sting
 
-=== TRAINER_DUSTY_4 ===
-Name: DUSTY
-Class: Ruin Maniac
-Pic: Ruin Maniac
+=== TRAINER_TTH_6 ===
+Name: River
+Class: PkMn Trainer 1
+Pic: Treekid
 Gender: Male
-Music: Hiker
+Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 

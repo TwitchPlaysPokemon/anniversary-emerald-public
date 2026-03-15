@@ -309,6 +309,9 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Paul;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lyra;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Hilda;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Alma;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Treekid;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Torchick;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Mudkid;
 // Extra NPCs
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lisia;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jasmine;
@@ -622,6 +625,9 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_LYRA] =                     &gObjectEventGraphicsInfo_Lyra,
     [OBJ_EVENT_GFX_HILDA] =                    &gObjectEventGraphicsInfo_Hilda,
     [OBJ_EVENT_GFX_ALMA] =                     &gObjectEventGraphicsInfo_Alma,
+    [OBJ_EVENT_GFX_TREEKID] =                     &gObjectEventGraphicsInfo_Treekid,
+    [OBJ_EVENT_GFX_TORCHICK] =                     &gObjectEventGraphicsInfo_Torchick,
+    [OBJ_EVENT_GFX_MUDKID] =                     &gObjectEventGraphicsInfo_Mudkid,
 	// Extra NPCs
     [OBJ_EVENT_GFX_LISIA] =                    &gObjectEventGraphicsInfo_Lisia,
     [OBJ_EVENT_GFX_JASMINE] =                  &gObjectEventGraphicsInfo_Jasmine,

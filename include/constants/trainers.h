@@ -169,8 +169,11 @@
 #define TRAINER_PIC_HILDA                151
 #define TRAINER_PIC_HARMONY              152
 #define TRAINER_PIC_ALMA                 153
+#define TRAINER_PIC_TREEKID              154
+#define TRAINER_PIC_TORCHICK             155
+#define TRAINER_PIC_MUDKID               156
 // End Hosts
-#define TRAINER_PIC_COUNT                154
+#define TRAINER_PIC_COUNT                157
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0
