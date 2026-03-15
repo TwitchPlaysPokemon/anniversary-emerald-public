@@ -6609,54 +6609,6 @@ DirectSoundWaveData_dp_cawbell_16::
 	.align 2
 DirectSoundWaveData_dp_016bongo::
 	.incbin "sound/direct_sound_samples/dp_016bongo.bin"
-	
-	.align 2
-DirectSoundWaveData_dp_disgt_e1_16::
-	.incbin "sound/direct_sound_samples/dp_disgt_e1_16.bin"
-	
-	.align 2
-DirectSoundWaveData_dp_disgt_c2_16::
-	.incbin "sound/direct_sound_samples/dp_disgt_c2_16.bin"
-	
-	.align 2
-DirectSoundWaveData_dp_disgt_e3_16::
-	.incbin "sound/direct_sound_samples/dp_disgt_e3_16.bin"
-	
-	.align 2
-DirectSoundWaveData_dp_disgt_e4_16::
-	.incbin "sound/direct_sound_samples/dp_disgt_e4_16.bin"
-	
-	.align 2
-DirectSoundWaveData_dp_disgt_b4_16::
-	.incbin "sound/direct_sound_samples/dp_disgt_b4_16.bin"
-	
-	.align 2
-DirectSoundWaveData_dp_el_pia_c3_22::
-	.incbin "sound/direct_sound_samples/dp_el_pia_c3_22.bin"
-	
-	.align 2
-DirectSoundWaveData_dp_el_pia_c4_22::
-	.incbin "sound/direct_sound_samples/dp_el_pia_c4_22.bin"
-	
-	.align 2
-DirectSoundWaveData_dp_flute_c4_16::
-	.incbin "sound/direct_sound_samples/dp_flute_c4_16.bin"
-	
-	.align 2
-DirectSoundWaveData_dp_flute_c5_16::
-	.incbin "sound/direct_sound_samples/dp_flute_c5_16.bin"
-	
-	.align 2
-DirectSoundWaveData_dp_flute_c6_16::
-	.incbin "sound/direct_sound_samples/dp_flute_c6_16.bin"
-	
-	.align 2
-DirectSoundWaveData_dp_f_horn_c2_16::
-	.incbin "sound/direct_sound_samples/dp_f_horn_c2_16.bin"
-
-	.align 2
-DirectSoundWaveData_dp_f_horn_c4_16::
-	.incbin "sound/direct_sound_samples/dp_f_horn_c4_16.bin"
 
 	.align 2
 DirectSoundWaveData_dp_sawtoothlead60::
