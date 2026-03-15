@@ -4745,21 +4745,73 @@ Level: 36
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_TONY_5 ===
-Name: TONY
-Class: Swimmer M
-Pic: Swimmer M
-Gender: Male
+Name: A
+Class: PkMn Trainer 1
+Pic: Leaf
+Gender: Female
 Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Starmie
-Level: 37
+Altaria Alt (F) @ Metal Coat
+Level: 49
+Ability: Trace
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Cut
+- Return
+- Drill Peck
+- Fly
 
-Sharpedo
-Level: 39
+MARC (Mew Alt) @ Shoal Shell
+Level: 49
+Ability: Magnet Pull
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Body Slam
+- Surf
+- Rollout
+- Follow Me
+
+AATUUUUNN (Masquerain Alt) (M)
+Level: 49
+Ability: Insomnia
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Aerial Ace
+- Hyper Beam
+- Leech Life
+- Fly
+
+TTABCIJIJD (Blastoise Alt) (M) @ Super Potion
+Level: 50
+Ability: Vital Spirit
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Octazooka
+- Thrash
+- Surf
+- Cut
+
+Sandslash Alt (F) @ Bright Powder
+Level: 50
+Ability: Flame Body
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Metal Claw
+- Tackle
+- Take Down
+- Strength
+
+CCCDJCCCC5 (Slaking Alt) (M) @ Hard Stone
+Level: 51
+Ability: Minus
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Return
+- Tri Attack
+- Fly
+- Strength
 
 === TRAINER_TAKAO ===
 Name: TAKAO
