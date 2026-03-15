@@ -15386,6 +15386,26 @@ const struct Item gItemsInfo[] =
         .iconPic = gItemIcon_ChocolateSlab,
         .iconPalette = gItemIconPalette_ChocolateSlab,
     },
+	
+    [ITEM_GOBSTOPPER] =
+    {
+        .name = ITEM_NAME("Gobstopper"),
+        .pluralName = ITEM_PLURAL_NAME("Gobstoppers"),
+        .price = 200,
+        .holdEffect = HOLD_EFFECT_LEFTOVERS,
+        .holdEffectParam = 10,
+        .description = COMPOUND_STRING(
+            "A hold item that\n"
+            "gradually restores\n"
+            "HP in battle."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_HELD_ITEM,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_Gobstopper,
+        .iconPalette = gItemIconPalette_Gobstopper,
+    },
 
     [ITEM_FLOWER_MAIL] =
     {

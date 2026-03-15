@@ -1811,6 +1811,8 @@ extern const u32 gItemIcon_Pretzel[];
 extern const u16 gItemIconPalette_Pretzel[];
 extern const u32 gItemIcon_ChocolateSlab[];
 extern const u16 gItemIconPalette_ChocolateSlab[];
+extern const u32 gItemIcon_Gobstopper[];
+extern const u16 gItemIconPalette_Gobstopper[];
 
 //menu graphics
 extern const u16 gMenuInfoElements1_Pal[16];
