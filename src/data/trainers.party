@@ -18940,29 +18940,73 @@ IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 - Belly Drum
 
 === TRAINER_JOHN_AND_JAY_5 ===
-Name: JOHN & JAY
-Class: Old Couple
-Pic: Old Couple
+Name: Kr $
+Class: PkMn Trainer 1
+Pic: Lucas
 Gender: Male
 Music: Intense
-Double Battle: Yes
+Double Battle: No
 AI: Basic Trainer
 
-Medicham
-Level: 52
+GAMYPI SSB (Manaphy) @ Damp Rock
+Level: 79
+Ability: Hydration
+Ball: Poke Ball
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
-- Psychic
-- Fire Punch
-- Psych Up
-- Protect
-
-Hariyama
-Level: 52
-IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
-- Focus Punch
-- Rock Tomb
+- Surf
+- Tail Glow
 - Rest
-- Belly Drum
+- Rain Dance
+
+STPPBWG (Meganium Fairy) (M) @ Big Root
+Level: 78
+Ability: Serene Grace
+Ball: Poke Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Giga Drain
+- Moonblast
+- Draining Kiss
+- Rock Climb
+
+oouooobbc $ (Magcargo Alt) (F) @ Leftovers
+Level: 79
+Ability: Solid Rock
+Ball: Poke Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Flamethrower
+- Power Gem
+- Iron Defense
+- Recover
+
+MONKE (Infernape) (M) @ Life Orb
+Level: 78
+Ability: Blaze
+Ball: Poke Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Close Combat
+- Fire Punch
+- Earthquake
+- Thunder Punch
+
+JOmJFrOIDe (Rotom Frost Alt) @ Magnet
+Level: 78
+Ability: Motor Drive
+Ball: Poke Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Blizzard
+- Discharge
+- Shadow Ball
+- Reflect
+
+GPWWERZ!: $ (Metagross) @ Expert Belt
+Level: 78
+Ability: Clear Body
+Ball: Poke Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Meteor Mash
+- Zen Headbutt
+- Earthquake
+- Fly
 
 === TRAINER_RELI_AND_IAN ===
 Name: RELI & IAN
