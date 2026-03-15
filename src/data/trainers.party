@@ -16128,22 +16128,74 @@ Level: 36
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_CATHERINE_5 ===
-Name: CATHERINE
-Class: Pkmn Ranger
-Pic: Pokemon Ranger F
+Name: ACCPPQ
+Class: PkMn Trainer 1
+Pic: May Em
 Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Bellossom
-Level: 39
+KJIIHAB (Pangoro) (F) @ Big Root
+Level: 50
+Ability: Iron Fist
+Ball: Great Ball
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Drain Punch
+- Knock Off
+- Rock Smash
+- Strength
 
-Roselia
-Level: 39
+UU NNNHKXX (Mantine) (F)
+Level: 50
+Ability: Water Absorb
+Ball: Poke Ball
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Dive
+- Waterfall
+- Ice Beam
+- Surf
+
+AACggg hh (Chandelure) (M)
+Level: 50
+Ability: Flash Fire
+Ball: Poke Ball
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Hex
+- Flamethrower
+- Shadow Ball
+- Inferno
+
+ATTUttttz $ (Malamar) (F) @ Poke Ball
+Level: 50
+Ability: Suction Cups
+Ball: Poke Ball
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Superpower
+- Payback
+- Psycho Cut
+- Pluck
+
+AA (Aegislash) (F) @ Premier Ball
+Level: 51
+Ability: Stance Change
+Ball: Poke Ball
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Shadow Claw
+- Shadow Sneak
+- King's Shield
+- Flash Cannon
+
+AAAAAAEEee (Gogoat) (F) @ Poke Ball
+Level: 52
+Ability: Grass Pelt
+Ball: Poke Ball
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Leaf Blade
+- Horn Leech
+- Earthquake
+- Milk Drink
 
 === TRAINER_JULIO ===
 Name: JULIO
