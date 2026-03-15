@@ -1026,6 +1026,9 @@ static const u16 sBanetteFormSpeciesIdTable[] = {
 #if P_MEGA_EVOLUTIONS
     SPECIES_BANETTE_MEGA,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_BANETTE_MEGA_ALT,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_SHUPPET
@@ -2740,6 +2743,16 @@ static const u16 sCranidosFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_CRANIDOS
+
+#if P_FAMILY_VICTINI
+static const u16 sVictiniFormSpeciesIdTable[] = {
+    SPECIES_VICTINI,
+#if P_EXTRA_FORMS
+    SPECIES_VICTINI_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_VICTINI
 
 #if P_FAMILY_WOOBAT
 static const u16 sSwoobatFormSpeciesIdTable[] = {
