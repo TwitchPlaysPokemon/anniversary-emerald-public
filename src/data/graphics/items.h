@@ -2153,6 +2153,9 @@ const u16 gItemIconPalette_ChocolateSlab[] = INCBIN_U16("graphics/items/icon_pal
 const u32 gItemIcon_Gobstopper[] = INCBIN_U32("graphics/items/icons/gobstopper.4bpp.smol");
 const u16 gItemIconPalette_Gobstopper[] = INCBIN_U16("graphics/items/icon_palettes/gobstopper.gbapal");
 
+const u32 gItemIcon_Toblerone[] = INCBIN_U32("graphics/items/icons/toblerone.4bpp.smol");
+const u16 gItemIconPalette_Toblerone[] = INCBIN_U16("graphics/items/icon_palettes/toblerone.gbapal");
+
 
 const u32 gItemIcon_FlowerMail[] = INCBIN_U32("graphics/items/icons/flower_mail.4bpp.smol");
 const u16 gItemIconPalette_FlowerMail[] = INCBIN_U16("graphics/items/icon_palettes/flower_mail.gbapal");

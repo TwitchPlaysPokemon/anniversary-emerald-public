@@ -15395,9 +15395,9 @@ const struct Item gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_LEFTOVERS,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-            "A hold item that\n"
-            "gradually restores\n"
-            "HP in battle."),
+            "Everlasting.\n"
+			"Held; gradually\n"
+			"heals in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15405,6 +15405,28 @@ const struct Item gItemsInfo[] =
         .flingPower = 10,
         .iconPic = gItemIcon_Gobstopper,
         .iconPalette = gItemIconPalette_Gobstopper,
+    },
+	
+    [ITEM_TOBLERONE] =
+    {
+        .name = ITEM_NAME("Toblerone"),
+        .pluralName = ITEM_PLURAL_NAME("Toblerones"),
+        .price = 200,
+        .holdEffect = HOLD_EFFECT_CRITICAL_UP,
+        .holdEffectParam = 4,
+        .description = COMPOUND_STRING(
+            "360gr box.\n"
+			"Held; Raises\n"
+			"Critical Hit Ratio."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_HELD_ITEM,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .battleUsage = EFFECT_ITEM_SET_FOCUS_ENERGY,
+        .effect = gItemEffect_DireHit,
+        .iconPic = gItemIcon_Toblerone,
+        .iconPalette = gItemIconPalette_Toblerone,
     },
 
     [ITEM_FLOWER_MAIL] =
