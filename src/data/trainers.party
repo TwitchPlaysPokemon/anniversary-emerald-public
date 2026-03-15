@@ -9468,21 +9468,73 @@ Level: 36
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 
 === TRAINER_SHELBY_5 ===
-Name: SHELBY
-Class: Expert
-Pic: Expert F
-Gender: Female
+Name: AAAAAAA
+Class: PkMn Trainer 1
+Pic: Dawn DP
+Gender: Male
 Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-Medicham
-Level: 39
+AEGIS (Bastiodon) (F) @ Earth Plate
+Level: 50
+Ability: Sturdy
+Ball: Poke Ball
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Dig
+- Toxic
+- Stealth Rock
+- Rest
 
-Hariyama
-Level: 39
+HHEHEE (Noctowl) (M) @ Wise Glasses
+Level: 50
+Ability: Keen Eye
+Ball: Safari Ball
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Air Slash
+- Silver Wind
+- Hypnosis
+- Roost
+
+NpICHAA (Pachirisu) (M) @ Magnet
+Level: 49
+Ability: Pickup
+Ball: Dusk Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Thunderbolt
+- Grass Knot
+- U-Turn
+- Charm
+
+UH{RIGHT_PAREN} (Empoleon) (M) @ Wave Incense
+Level: 51
+Ability: Torrent
+Ball: Poke Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Surf
+- Flash Cannon
+- Ice Beam
+- Pluck
+
+Queen (Mismagius) (F) @ Spooky Plate
+Level: 50
+Ability: Levitate
+Ball: Great Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Shadow Ball
+- Confuse Ray
+- Attract
+- Substitute
+
+KNIFE (Uxie)
+Level: 50
+Ability: Levitate
+Ball: Dusk Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Psychic
+- Shadow Ball
+- Yawn
+- Recycle
 
 === TRAINER_CALVIN_1 ===
 Name: n
@@ -23684,25 +23736,73 @@ Level: 30
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_SAWYER_5 ===
-Name: SAWYER
-Class: Hiker
-Pic: Hiker
+Name: p♀P
+Class: PkMn Trainer 1
+Pic: Lucas DP
 Gender: Male
 Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-Machoke
-Level: 33
+ANNA (Girafarig) (F) @ Light Clay
+Level: 48
+Ability: Inner Focus
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psychic
+- Light Screen
+- Substitute
+- Baton Pass
 
-Camerupt
-Level: 33
+p2WE♀L (Infernape) (M) @ Shell Bell
+Level: 49
+Ability: Blaze
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Focus Blast
+- Flamethrower
+- Calm Mind
+- Substitute
 
-Golem
-Level: 33
+ABLOOO (Gastrodon East) (F) @ Earth Plate
+Level: 48
+Ability: Sticky Hold
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Earthquake
+- Surf
+- Toxic
+- Recover
+
+W CCMNOE{LEFT_PAREN} (Honchkrow) (M) @ Black Glasses
+Level: 48
+Ability: Super Luck
+Ball: Dusk Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fly
+- Night Slash
+- Sucker Punch
+- Roost
+
+GOROCHU (Raichu) (M) @ Meadow Plate
+Level: 50
+Ability: Static
+Ball: Dusk Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Thunderbolt
+- Focus Blast
+- Grass Knot
+- Nasty Plot
+
+MIMAR (Gengar Alt) (M) @ Quick Claw
+Level: 48
+Ability: Levitate
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Shadow Ball
+- Thunderbolt
+- Giga Drain
+- Destiny Bond
 
 === TRAINER_GABRIELLE_2 ===
 Name: GABRIELLE
