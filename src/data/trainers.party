@@ -1484,21 +1484,73 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 - Poison Sting
 
 === TRAINER_DUSTY_5 ===
-Name: DUSTY
-Class: Ruin Maniac
-Pic: Ruin Maniac
+Name: B
+Class: PkMn Trainer 1
+Pic: Iron
 Gender: Male
 Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Sandslash
-Level: 36
+C2k♂♂vv (Golisopod Alt) (M) @ Leftovers
+Level: 48
+Ability: Keen Eye
+Ball: Poke Ball
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
-- Dig
-- Slash
-- Sand Attack
-- Poison Sting
+- Megahorn
+- Crabhammer
+- Crunch
+- Swords Dance
+
+GG (Wobbuffet) (M) @ Leftovers
+Level: 49
+Ability: Shadow Tag
+Ball: Poke Ball
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Counter
+- Mirror Coat
+- Safeguard
+- Destiny Bond
+
+ivta (Swoobat Alt) (M) @ Twisted Spoon
+Level: 50
+Ability: White Smoke
+Ball: Poke Ball
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Psychic
+- Air Cutter
+- Fly
+- Calm Mind
+
+,,  v“1YYY (Victini Alt) @ Twisted Spoon
+Level: 48
+Ability: Synchronize
+Ball: Poke Ball
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Flamethrower
+- Psychic
+- Thunderbolt
+- Shadow Ball
+
+dddkklffxx (Haxorus Fighting) (M) @ Leftovers
+Level: 49
+Ability: Guts
+Ball: Poke Ball
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Dragon Claw
+- Brick Break
+- Earthquake
+- Dragon Dance
+
+ADeqkjjj (Banette Mega Alt) (M) @ Spell Tag
+Level: 48
+Ability: Insomnia
+Ball: Poke Ball
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Shadow Claw
+- Return
+- Will-O-Wisp
+- Curse
 
 === TRAINER_GABBY_AND_TY_1 ===
 Name: GABBY & TY
