@@ -6301,21 +6301,73 @@ Level: 41
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_CAMERON_5 ===
-Name: CAMERON
-Class: Psychic
-Pic: Psychic M
+Name: {PK}{PK}{PK}{PK}{PK}
+Class: PkMn Trainer 1
+Pic: Red Red
 Gender: Male
 Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Solrock
-Level: 45
+LAB (Alakazam) (M) @ Sitrus Berry
+Level: 56
+Ability: Magic Guard
+Ball: Great Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psychic
+- Seismic Toss
+- Reflect
+- Metronome
 
-Alakazam
-Level: 45
+STTUy (Raichu) (F) @ Gold Leaf
+Level: 55
+Ability: Lightning Rod
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Thunderbolt
+- Swift
+- Double Team
+- Thunder Wave
+
+BAAKA (Porygon) @ Persim Berry
+Level: 53
+Ability: Analytic
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Hyper Beam
+- Blizzard
+- Double Team
+- Recover
+
+×{MN}{MN}{MN}{MN}{MN}{MN}{MN}{MN}{MN} (Blastoise) (M) @ Persim Berry
+Level: 54
+Ability: Rain Dish
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Ice Beam
+- Dig
+- Rest
+
+{RIGHT_PAREN}UMM SA (Tangela) (M) @ Persim Berry
+Level: 54
+Ability: Regenerator
+Ball: Safari Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Mega Drain
+- Bind
+- Stun Spore
+- Toxic
+
+MNOPQE; (Nidoking) (M) @ Persim Berry
+Level: 54
+Ability: Sheer Force
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Earthquake
+- Strength
+- Rock Slide
+- Horn Drill
 
 === TRAINER_JACLYN ===
 Name: JACLYN
@@ -6529,21 +6581,73 @@ Level: 40
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_JACKI_5 ===
-Name: JACKI
-Class: Psychic
-Pic: Psychic F
+Name: BBBBBa
+Class: PkMn Trainer 1
+Pic: Green
 Gender: Female
 Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Lunatone
-Level: 43
+:LAYLA (Mew) @ Persim Berry
+Level: 55
+Ability: Synchronize
+Ball: Great Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psychic
+- Thunder
+- Fly
+- Transform
 
-Alakazam
-Level: 43
+ROO (Kangaskhan) (F) @ Persim Berry
+Level: 55
+Ability: Inner Focus
+Ball: Safari Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Strength
+- Thunderbolt
+- Double Team
+- Rest
+
+LOLA (Jynx) (F) @ Persim Berry
+Level: 54
+Ability: Dry Skin
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Blizzard
+- Psychic
+- Lovely Kiss
+- Metronome
+
+SKJJ (Sandslash) (M) @ Oran Berry
+Level: 56
+Ability: Sand Rush
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dig
+- Rock Slide
+- Slash
+- Swords Dance
+
+MUTTB (Nidoking) (M) @ Persim Berry
+Level: 54
+Ability: Sheer Force
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Earthquake
+- Blizzard
+- Water Gun
+- Bide
+
+W{RIGHT_PAREN}{RIGHT_PAREN}{RIGHT_PAREN}{RIGHT_PAREN}:;;;; (Charizard) @ Persim Berry
+Level: 53
+Ability: Solar Power
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fire Blast
+- Seismic Toss
+- Cut
+- Fissure
 
 === TRAINER_WALTER_1 ===
 Name: nqpppnl
