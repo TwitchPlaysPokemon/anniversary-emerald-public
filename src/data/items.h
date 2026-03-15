@@ -15348,6 +15348,26 @@ const struct Item gItemsInfo[] =
         .iconPic = gItemIcon_RancidPokeblock,
         .iconPalette = gItemIconPalette_RancidPokeblock,
     },
+	
+    [ITEM_PRETZEL] =
+    {
+        .name = ITEM_NAME("Pretzel"),
+        .pluralName = ITEM_PLURAL_NAME("Pretzels"),
+        .price = 250,
+        .holdEffect = HOLD_EFFECT_CURE_SLP,
+        .description = COMPOUND_STRING(
+            "A pastry that\n"
+            "awakens Pokémon\n"
+            "in battle."),
+        .pocket = POCKET_ITEMS,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_Medicine,
+        .battleUsage = EFFECT_ITEM_CURE_STATUS,
+        .effect = gItemEffect_Awakening,
+        .flingPower = 10,
+        .iconPic = gItemIcon_Pretzel,
+        .iconPalette = gItemIconPalette_Pretzel,
+    },
 
     [ITEM_FLOWER_MAIL] =
     {

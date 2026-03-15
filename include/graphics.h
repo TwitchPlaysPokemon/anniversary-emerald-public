@@ -1807,6 +1807,8 @@ extern const u32 gItemIcon_GoldDust[];
 extern const u16 gItemIconPalette_GoldDust[];
 extern const u32 gItemIcon_RancidPokeblock[];
 extern const u16 gItemIconPalette_RancidPokeblock[];
+extern const u32 gItemIcon_Pretzel[];
+extern const u16 gItemIconPalette_Pretzel[];
 
 //menu graphics
 extern const u16 gMenuInfoElements1_Pal[16];
