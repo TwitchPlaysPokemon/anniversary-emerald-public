@@ -34,25 +34,6 @@ keysplit french_horn, 36
 	split 0, 66
 	split 1, 108
 
-keysplit dp_electric_piano, 0
-	split 0, 55
-	split 1, 127
-
-keysplit dp_distortion_guitar, 0
-	split 0, 48
-	split 1, 61
-	split 2, 73
-	split 3, 80
-
-keysplit dp_french_horn, 0
-	split 0, 56
-	split 1, 127
-
-keysplit dp_flute, 0
-	split 0, 73
-	split 1, 90
-	split 2, 127
-
 keysplit piano_bw, 0
 	split 0, 42
 	split 1, 47

@@ -3,7 +3,7 @@ voice_group vs_kalos_dp @ cut down for just the kalos e4
 	voice_keysplit_all voicegroup_dp_drums			 @ drums 1
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0			 @ dummy	
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0			 @ dummy
-	voice_keysplit voicegroup_dp_electric_piano, keysplit_dp_electric_piano    @ ep
+	voice_keysplit voicegroup_piano_keysplit, keysplit_piano
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0			 @ dummy
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0			 @ dummy
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0			 @ dummy
@@ -28,7 +28,7 @@ voice_group vs_kalos_dp @ cut down for just the kalos e4
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0			 @ dummy
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0			 @ dummy
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0			 @ dummy
-	voice_keysplit voicegroup_dp_distortion_guitar, keysplit_dp_distortion_guitar    @ distortion guitar 1
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_distortion_guitar_low, 255, 165, 154, 165 @ distortion guitar 1
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0			 @ dummy
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0			 @ dummy
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0			 @ dummy
