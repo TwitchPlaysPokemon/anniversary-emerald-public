@@ -1186,13 +1186,35 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Shroomish
-Level: 26
+Marshtomp (M)
+Level: 30
+Ability: Torrent
+Ball: Poke Ball
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Water Pulse
+- Iron Tail
+- Earthquake
+- Mud Shot
 
-Roselia
-Level: 26
+Grovyle (M)
+Level: 30
+Ability: Overgrow
+Ball: Poke Ball
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Leaf Blade
+- Rock Slide
+- Brick Break
+- Fury Cutter
+
+Combusken (M) @ Pretzel
+Level: 30
+Ability: Blaze
+Ball: Poke Ball
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Flamethrower
+- Double Kick
+- Aerial Ace
+- Bulk Up
 
 === TRAINER_TTH_2 ===
 Name: BBS   M
@@ -1203,17 +1225,35 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Shroomish
-Level: 28
+AOp (Marshtomp) (M) @ Chocolate Slab
+Level: 31
+Ability: Torrent
+Ball: Poke Ball
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+- Mud Shot
+- Mud-Slap
+- Water Gun
+- Take Down
 
-Gloom
-Level: 28
+AABWVN (Shuckle) (F) @ Chocolate Slab
+Level: 31
+Ability: Sturdy
+Ball: Safari Ball
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+- Encore
+- Bide
+- Return
+- Wrap
 
-Roselia
-Level: 28
+BOOHHHKKKE (Fearow) (M) @ Chocolate Slab
+Level: 31
+Ability: Keen Eye
+Ball: Poke Ball
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+- Aerial Ace
+- Fury Attack
+- Pursuit
+- Mirror Move
 
 === TRAINER_TTH_3 ===
 Name: Teru
