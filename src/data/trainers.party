@@ -1538,13 +1538,35 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Sandslash
-Level: 30
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-- Dig
-- Slash
-- Sand Attack
-- Poison Sting
+Gale (Corviknight) (F) @ Chocolate Slab
+Level: 39
+Ability: Keen Eye
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Drill Peck
+- Taunt
+- Hone Claws
+- Power Trip
+
+Casey (Bronzong) @ Chocolate Slab
+Level: 38
+Ability: Heatproof
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Gyro Ball
+- Feint Attack
+- Iron Defense
+- Future Sight
+
+AYxxtttt (Golurk) @ Chocolate Slab
+Level: 44
+Ability: Klutz
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Shadow Punch
+- Rollout
+- Magnitude
+- Night Slash
 
 === TRAINER_TTH_6 ===
 Name: River
