@@ -1577,13 +1577,35 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Sandslash
-Level: 33
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-- Dig
+Easton (Feraligatr) (M) @ Gobstopper
+Level: 31
+Ability: Torrent
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Water Pulse
+- Earthquake
+- Crunch
+- Ice Fang
+
+Parker (Scyther) (F) @ Toblerone
+Level: 30
+Ability: Technician
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Wing Attack
+- Fury Cutter
 - Slash
-- Sand Attack
-- Poison Sting
+- Pursuit
+
+LL UAA (Venusaur) (M) @ Gobstopper
+Level: 32
+Ability: Overgrow
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Razor Leaf
+- Double-Edge
+- Leech Seed
+- Sleep Powder
 
 === TRAINER_DUSTY_5 ===
 Name: B
