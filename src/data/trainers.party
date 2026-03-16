@@ -1676,39 +1676,77 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Will-O-Wisp
 - Curse
 
-=== TRAINER_GABBY_AND_TY_1 ===
-Name: GABBY & TY
-Class: Interviewer
-Pic: Interviewer
-Gender: Male
+=== TRAINER_GABBY_1 ===
+Name: XXWWNN{PK}
+Class: PkMn Trainer 1
+Pic: Green
+Gender: Female
 Music: Interviewer
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move
 
-Magnemite
+QPPQQRRQPj (Pikachu) (M) @ Oran Berry
 Level: 17
+Ability: Lightning Rod
+Ball: Poke Ball
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Thunder Shock
+- Growl
+- Thunder Wave
+- Quick Attack
 
-Whismur
-Level: 17
+A (Charmeleon) (M) @ Persim Berry
+Level: 28
+Ability: Solar Power
+Ball: Poke Ball
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Rage
+- Growl
+- Leer
+- Ember
 
-=== TRAINER_GABBY_AND_TY_2 ===
-Name: GABBY & TY
-Class: Interviewer
-Pic: Interviewer
+VVDDD- (Abra) (F) @ TM09
+Level: 10
+Ability: Magic Guard
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Teleport
+
+=== TRAINER_TY_1 ===
+Name: (((
+Class: PkMn Trainer 1
+Pic: Red Red
 Gender: Male
 Music: Interviewer
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move
 
-Magnemite
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+UUUVVX;:UL (Ivysaur) (M) @ Persim Berry
+Level: 24
+Ability: Chlorophyll
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Vine Whip
+- Leech Seed
+- Poison Powder
+- Growl
 
-Loudred
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+OOXXXXXWVT (Clefairy) (F) @ Leppa Berry
+Level: 10
+Ability: Friend Guard
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Pound
+- Growl
+
+A (Ekans) (F) @ Oran Berry
+Level: 9
+Ability: Unnerve
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Wrap
+- Leer
+- Poison Sting
 
 === TRAINER_GABBY_AND_TY_3 ===
 Name: GABBY & TY

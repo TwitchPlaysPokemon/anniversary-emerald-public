@@ -132,25 +132,31 @@ GabbyAndTy_EventScript_ShowAtRoute118_3::
 	return
 
 GabbyAndTy_EventScript_GabbyBattle1::
-	trainerbattle_double TRAINER_GABBY_AND_TY_1, GabbyAndTy_Text_GabbyPreFirstBattle, GabbyAndTy_Text_GabbyDefeatFirstTime, GabbyAndTy_Text_GabbyNotEnoughMons, GabbyAndTy_EventScript_FirstInterview
-	msgbox GabbyAndTy_Text_KeepingAnEyeOutForYou, MSGBOX_DEFAULT
+	goto_if_set FLAG_TEMP_SKIP_GABBY_INTERVIEW, GabbyAndTy_EventScript_KeepingAnEyeOutForYou
+	playbgm MUS_ENCOUNTER_INTERVIEWER, TRUE
+	msgbox GabbyAndTy_Text_GabbyPreFirstBattle, MSGBOX_DEFAULT
+	trainerbattle_two_trainers TRAINER_GABBY_1, GabbyAndTy_Text_GabbyDefeatFirstTime, TRAINER_TY_1, GabbyAndTy_Text_GabbyDefeatFirstTime
+	goto GabbyAndTy_EventScript_FirstInterview
 	release
 	end
 
 GabbyAndTy_EventScript_TyBattle1::
-	trainerbattle_double TRAINER_GABBY_AND_TY_1, GabbyAndTy_Text_TyPreFirstBattle, GabbyAndTy_Text_TyDefeatFirstTime, GabbyAndTy_Text_TyNotEnoughMons, GabbyAndTy_EventScript_FirstInterview
-	msgbox GabbyAndTy_Text_TyPostBattle, MSGBOX_DEFAULT
+	goto_if_set FLAG_TEMP_SKIP_GABBY_INTERVIEW, GabbyAndTy_EventScript_KeepingAnEyeOutForYou
+	playbgm MUS_ENCOUNTER_INTERVIEWER, TRUE
+	msgbox GabbyAndTy_Text_GabbyPreFirstBattle, MSGBOX_DEFAULT
+	trainerbattle_two_trainers TRAINER_GABBY_1, GabbyAndTy_Text_GabbyDefeatFirstTime, TRAINER_TY_1, GabbyAndTy_Text_GabbyDefeatFirstTime
+	goto GabbyAndTy_EventScript_FirstInterview
 	release
 	end
 
 GabbyAndTy_EventScript_GabbyBattle2::
-	trainerbattle_double TRAINER_GABBY_AND_TY_2, GabbyAndTy_Text_GabbyIntro, GabbyAndTy_Text_GabbyDefeat, GabbyAndTy_Text_GabbyNotEnoughMons, GabbyAndTy_EventScript_RequestInterview
+	@trainerbattle_double TRAINER_GABBY_AND_TY_2, GabbyAndTy_Text_GabbyIntro, GabbyAndTy_Text_GabbyDefeat, GabbyAndTy_Text_GabbyNotEnoughMons, GabbyAndTy_EventScript_RequestInterview
 	msgbox GabbyAndTy_Text_KeepingAnEyeOutForYou, MSGBOX_DEFAULT
 	release
 	end
 
 GabbyAndTy_EventScript_TyBattle2::
-	trainerbattle_double TRAINER_GABBY_AND_TY_2, GabbyAndTy_Text_TyIntro, GabbyAndTy_Text_TyDefeat, GabbyAndTy_Text_TyNotEnoughMons, GabbyAndTy_EventScript_RequestInterview
+	@trainerbattle_double TRAINER_GABBY_AND_TY_2, GabbyAndTy_Text_TyIntro, GabbyAndTy_Text_TyDefeat, GabbyAndTy_Text_TyNotEnoughMons, GabbyAndTy_EventScript_RequestInterview
 	msgbox GabbyAndTy_Text_TyPostBattle, MSGBOX_DEFAULT
 	release
 	end
@@ -303,16 +309,19 @@ GabbyAndTy_EventScript_Interview::
 	msgbox GabbyAndTy_Text_PerfectWellBeSeeingYou, MSGBOX_DEFAULT
 	special GabbyAndTyAfterInterview
 	setflag FLAG_TEMP_SKIP_GABBY_INTERVIEW
+	fadedefaultbgm
 	release
 	end
 
 GabbyAndTy_EventScript_DontGiveUpKeepingEyeOut::
 	msgbox GabbyAndTy_Text_DontGiveUpKeepingEyeOut, MSGBOX_DEFAULT
 	setflag FLAG_TEMP_SKIP_GABBY_INTERVIEW
+	fadedefaultbgm
 	release
 	end
 
 GabbyAndTy_EventScript_KeepingAnEyeOutForYou::
 	msgbox GabbyAndTy_Text_KeepingAnEyeOutForYou, MSGBOX_DEFAULT
+	fadedefaultbgm
 	release
 	end

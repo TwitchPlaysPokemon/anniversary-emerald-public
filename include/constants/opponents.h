@@ -54,8 +54,8 @@
 #define TRAINER_TTH_5                        48
 #define TRAINER_TTH_6                        49
 #define TRAINER_DUSTY_5                      50
-#define TRAINER_GABBY_AND_TY_1               51
-#define TRAINER_GABBY_AND_TY_2               52
+#define TRAINER_GABBY_1                      51
+#define TRAINER_TY_1                         52
 #define TRAINER_GABBY_AND_TY_3               53
 #define TRAINER_GABBY_AND_TY_4               54
 #define TRAINER_GABBY_AND_TY_5               55
