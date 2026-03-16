@@ -8907,7 +8907,6 @@ BattleScript_HeldIntimidateLoopIncrement:
 	addbyte gBattlerTarget, 1
 	jumpifbytenotequal gBattlerTarget, gBattlersCount, BattleScript_HeldIntimidateLoop
 	copybyte sBATTLER, gBattlerAttacker
-	destroyabilitypopup
 	restoretarget
 	restoreattacker
 	pause B_WAIT_TIME_MED
