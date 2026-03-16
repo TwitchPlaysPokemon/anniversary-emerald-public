@@ -58,8 +58,8 @@
 #define TRAINER_TY_1                         52
 #define TRAINER_GABBY_2                      53
 #define TRAINER_TY_2                         54
-#define TRAINER_GABBY_AND_TY_5               55
-#define TRAINER_GABBY_AND_TY_6               56
+#define TRAINER_GABBY_3                      55
+#define TRAINER_TY_3                         56
 #define TRAINER_LOLA_1                       57
 #define TRAINER_AUSTINA                      58
 #define TRAINER_GWEN                         59

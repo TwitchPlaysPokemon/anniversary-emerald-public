@@ -1825,47 +1825,83 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Leer
 - Slash
 
-=== TRAINER_GABBY_AND_TY_5 ===
-Name: GABBY & TY
-Class: Interviewer
-Pic: Interviewer
-Gender: Male
+=== TRAINER_GABBY_3 ===
+Name: XXWWNN{PK}
+Class: PkMn Trainer 1
+Pic: Green
+Gender: Female
 Music: Interviewer
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move
 
-Magneton
-Level: 36
+OOXXXXXWVT (Clefable) (F) @ Leftovers
+Level: 46
+Ability: Unaware
+Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-
-Loudred
-Level: 36
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-
-=== TRAINER_GABBY_AND_TY_6 ===
-Name: GABBY & TY
-Class: Interviewer
-Pic: Interviewer
-Gender: Male
-Music: Interviewer
-Double Battle: Yes
-AI: Check Bad Move
-
-Magneton
-Level: 39
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Sonic Boom
-- Thunder Wave
-- Metal Sound
 - Thunderbolt
+- Growl
+- Bubble Beam
+- Sing
 
-Exploud
-Level: 39
+VVDDD- (Alakazam) (F) @ Sitrus Berry
+Level: 48
+Ability: Magic Guard
+Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Astonish
-- Stomp
-- Supersonic
-- Hyper Voice
+- Psychic
+- Dig
+- Confusion
+- Reflect
+
+UUUVVX;:UL (Venusaur) (M) @ Persim Berry
+Level: 47
+Ability: Chlorophyll
+Ball: Poke Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Cut
+- Growth
+- Vine Whip
+- Growl
+
+=== TRAINER_TY_3 ===
+Name: (((
+Class: PkMn Trainer 1
+Pic: Red Red
+Gender: Male
+Music: Interviewer
+Double Battle: No
+AI: Check Bad Move
+
+QPPQQRRQPj (Raichu) (M) @ Gold Leaf
+Level: 46
+Ability: Lightning Rod
+Ball: Poke Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Thunder
+- Quick Attack
+- Thunder Wave
+- Swift
+
+MLLLULVVSS (Nidoqueen) (F) @ Persim Berry
+Level: 47
+Ability: Sheer Force
+Ball: Poke Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Surf
+- Poison Sting
+- Earthquake
+- Horn Drill
+
+A (Charizard) (M) @ Persim Berry
+Level: 48
+Ability: Solar Power
+Ball: Poke Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Flamethrower
+- Slash
+- Leer
+- Strength
 
 === TRAINER_LOLA_1 ===
 Name: A
