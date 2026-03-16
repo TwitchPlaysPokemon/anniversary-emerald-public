@@ -1603,6 +1603,10 @@ static const struct SpriteFrameImage sPicTable_Mudkid[] = {
     overworld_ascending_frames(gObjectEventPic_Mudkid, 2, 4),
 };
 
+static const struct SpriteFrameImage sPicTable_EthanHGSS[] = {
+    overworld_ascending_frames(gObjectEventPic_EthanHGSS, 2, 4),
+};
+
 // Extra NPCs
 
 static const struct SpriteFrameImage sPicTable_Lisia[] = {
