@@ -590,6 +590,9 @@ $(OBJEVENTGFXDIR)/people/hosts/torchick.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/hosts/mudkid.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+$(OBJEVENTGFXDIR)/people/hosts/ethan_hgss.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 
 $(OBJEVENTGFXDIR)/people/contestants/lisia.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4

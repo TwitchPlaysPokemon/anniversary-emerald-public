@@ -479,6 +479,8 @@ const u32 gObjectEventPic_Torchick[] = INCBIN_U32("graphics/object_events/pics/p
 const u16 gObjectEventPal_Torchick[] = INCBIN_U16("graphics/object_events/palettes/torchick.gbapal");
 const u32 gObjectEventPic_Mudkid[] = INCBIN_U32("graphics/object_events/pics/people/hosts/mudkid.4bpp");
 const u16 gObjectEventPal_Mudkid[] = INCBIN_U16("graphics/object_events/palettes/mudkid.gbapal");
+const u32 gObjectEventPic_EthanHGSS[] = INCBIN_U32("graphics/object_events/pics/people/hosts/ethan_hgss.4bpp");
+const u16 gObjectEventPal_EthanHGSS[] = INCBIN_U16("graphics/object_events/palettes/ethan_hgss.gbapal");
 // Extra NPCs
 const u32 gObjectEventPic_Lisia[] = INCBIN_U32("graphics/object_events/pics/people/contestants/lisia.4bpp");
 const u16 gObjectEventPal_Lisia[] = INCBIN_U16("graphics/object_events/palettes/lisia.gbapal");
