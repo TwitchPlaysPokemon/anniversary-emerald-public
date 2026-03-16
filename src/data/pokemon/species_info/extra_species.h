@@ -1000,6 +1000,92 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_BELDUM
 
+// Rising Ruby
+
+
+#if P_FAMILY_DUNSPARCE
+    [SPECIES_DUNSPARCE_FAIRY] =
+    {
+        .baseHP        = 100,
+        .baseAttack    = 80,
+        .baseDefense   = 80,
+        .baseSpeed     = 45,
+        .baseSpAttack  = 65,
+        .baseSpDefense = 65,
+        .types = MON_TYPES(TYPE_NORMAL, TYPE_FAIRY),
+        .catchRate = 190,
+    #if P_UPDATED_EXP_YIELDS >= GEN_5
+        .expYield = 145,
+    #elif P_UPDATED_EXP_YIELDS >= GEN_4
+        .expYield = 125,
+    #else
+        .expYield = 75,
+    #endif
+        .evYield_HP = 1,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_SERENE_GRACE, ABILITY_RUN_AWAY, ABILITY_RATTLED },
+        .bodyColor = BODY_COLOR_YELLOW,
+        .speciesName = _("Dunsparce"),
+        .cryId = CRY_DUNSPARCE,
+        .natDexNum = NATIONAL_DEX_DUNSPARCE,
+        .categoryName = _("Land Snake"),
+        .height = 15,
+        .weight = 140,
+        .description = COMPOUND_STRING(
+            "Its drill-tipped tail is used to burrow into\n"
+            "the ground backwards. This Pokémon is\n"
+            "known to make its nest in complex shapes\n"
+            "deep under the ground."),
+        .pokemonScale = 316,
+        .pokemonOffset = 17,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Dunsparce,
+        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 32) : MON_COORDS_SIZE(48, 48),
+        .frontPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 17 : 9,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .frontAnimDelay = 10,
+        .backPic = gMonBackPic_Dunsparce,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(64, 40) : MON_COORDS_SIZE(56, 32),
+        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 15 : 17,
+        .backAnimId = BACK_ANIM_TRIANGLE_DOWN,
+        .palette = gMonPalette_Dunsparce,
+        .shinyPalette = gMonShinyPalette_Dunsparce,
+        .iconSprite = gMonIcon_Dunsparce,
+        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 2 : 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, -4, SHADOW_SIZE_M)
+        FOOTPRINT(Dunsparce)
+        OVERWORLD(
+            sPicTable_Dunsparce,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_SPOT,
+            sAnimTable_Following,
+            gOverworldPalette_Dunsparce,
+            gShinyOverworldPalette_Dunsparce
+        )
+        .levelUpLearnset = sDunsparceLevelUpLearnset,
+        .teachableLearnset = sDunsparceTeachableLearnset,
+        .eggMoveLearnset = sDunsparceEggMoveLearnset,
+    /*#if P_GEN_9_CROSS_EVOS
+        .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_DUDUNSPARCE_TWO_SEGMENT, CONDITIONS({IF_KNOWS_MOVE, MOVE_HYPER_DRILL}, {IF_PID_MODULO_100_GT, 0})},
+                                {EVO_LEVEL, 0, SPECIES_DUDUNSPARCE_THREE_SEGMENT, CONDITIONS({IF_KNOWS_MOVE, MOVE_HYPER_DRILL}, {IF_PID_MODULO_100_EQ, 0})}),
+    #endif*/
+		.formSpeciesIdTable = sDunsparceFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_DUNSPARCE
+
 // Vega
 
 #if P_FAMILY_PIKACHU
@@ -2919,6 +3005,76 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         //.evolutions = EVOLUTION({EVO_LEVEL, 48, SPECIES_HAXORUS}),
 		.formSpeciesIdTable = sFraxureFormSpeciesIdTable
     },
+
+    [SPECIES_HAXORUS_FIGHTING] = // Moveset is not accurate
+    {
+        .baseHP        = 76,
+        .baseAttack    = 147,
+        .baseDefense   = 90,
+        .baseSpeed     = 97,
+        .baseSpAttack  = 60,
+        .baseSpDefense = 70,
+        .types = MON_TYPES(TYPE_DRAGON, TYPE_FIGHTING),
+        .catchRate = 45,
+        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_8) ? 270 : 243,
+        .evYield_Attack = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 40,
+        .friendship = 35,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_DRAGON),
+        .abilities = { ABILITY_GUTS, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_YELLOW,
+        .speciesName = _("Haxorus"),
+        .cryId = CRY_HAXORUS,
+        .natDexNum = NATIONAL_DEX_HAXORUS,
+        .categoryName = _("Axe Jaw"),
+        .height = 18,
+        .weight = 1055,
+        .description = COMPOUND_STRING(
+            "They are kind but can be relentless\n"
+            "when defending territory. Their sturdy\n"
+            "tusks will stay sharp even if used to cut\n"
+            "steel beams."),
+        .pokemonScale = 267,
+        .pokemonOffset = 2,
+        .trainerScale = 286,
+        .trainerOffset = 1,
+        .frontPic = gMonFrontPic_Haxorus,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 20),
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_H_SHAKE,
+        .backPic = gMonBackPic_Haxorus,
+        .backPicSize = MON_COORDS_SIZE(64, 56),
+        .backPicYOffset = 8,
+        .backAnimId = BACK_ANIM_V_SHAKE_LOW,
+        .palette = gMonPalette_Haxorus,
+        .shinyPalette = gMonShinyPalette_Haxorus,
+        .iconSprite = gMonIcon_Haxorus,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(2, 9, SHADOW_SIZE_L)
+        FOOTPRINT(Haxorus)
+        OVERWORLD(
+            sPicTable_Haxorus,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Haxorus,
+            gShinyOverworldPalette_Haxorus
+        )
+        .levelUpLearnset = sHaxorusLevelUpLearnset,
+        .teachableLearnset = sHaxorusTeachableLearnset,
+		.formSpeciesIdTable = sHaxorusFormSpeciesIdTable,
+    },
+
 #endif //P_FAMILY_AXEW
 
 // PokéSus

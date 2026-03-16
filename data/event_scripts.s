@@ -572,6 +572,7 @@ gStdScripts_End::
 	.include "data/maps/Route110_TrickHousePuzzle3/scripts.inc"
 	.include "data/maps/Route110_TrickHousePuzzle4/scripts.inc"
 	.include "data/maps/Route110_TrickHousePuzzle5/scripts.inc"
+	.include "data/maps/Route110_TrickHousePuzzle5_Basement/scripts.inc"
 	.include "data/maps/Route110_TrickHousePuzzle6/scripts.inc"
 	.include "data/maps/Route110_TrickHousePuzzle7/scripts.inc"
 	.include "data/maps/Route110_TrickHousePuzzle8/scripts.inc"

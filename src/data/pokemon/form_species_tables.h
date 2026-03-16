@@ -34,6 +34,9 @@ static const u16 sBlastoiseFormSpeciesIdTable[] = {
 #if P_GIGANTAMAX_FORMS
     SPECIES_BLASTOISE_GMAX,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_BLASTOISE_ALT,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_SQUIRTLE
@@ -388,6 +391,9 @@ static const u16 sGengarFormSpeciesIdTable[] = {
 #endif
 #if P_GIGANTAMAX_FORMS
     SPECIES_GENGAR_GMAX,
+#endif
+#if P_EXTRA_FORMS
+    SPECIES_GENGAR_ALT,
 #endif
     FORM_SPECIES_END,
 };
@@ -1003,6 +1009,9 @@ static const u16 sAltariaFormSpeciesIdTable[] = {
 #if P_MEGA_EVOLUTIONS
     SPECIES_ALTARIA_MEGA,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_ALTARIA_ALT,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_SWABLU
@@ -1022,6 +1031,9 @@ static const u16 sBanetteFormSpeciesIdTable[] = {
     SPECIES_BANETTE,
 #if P_MEGA_EVOLUTIONS
     SPECIES_BANETTE_MEGA,
+#endif
+#if P_EXTRA_FORMS
+    SPECIES_BANETTE_MEGA_ALT,
 #endif
     FORM_SPECIES_END,
 };
@@ -2610,6 +2622,16 @@ static const u16 sQuagsireFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_WOOPER
 
+#if P_FAMILY_NATU
+static const u16 sXatuFormSpeciesIdTable[] = {
+    SPECIES_XATU,
+#if P_EXTRA_FORMS
+    SPECIES_XATU_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_NATU
+
 #if P_FAMILY_SUDOWOODO
 static const u16 sBonslyFormSpeciesIdTable[] = {
     SPECIES_BONSLY,
@@ -2678,6 +2700,14 @@ static const u16 sTrapinchFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
+
+static const u16 sVibravaFormSpeciesIdTable[] = {
+    SPECIES_VIBRAVA,
+#if P_EXTRA_FORMS
+    SPECIES_VIBRAVA_ALT,
+#endif
+    FORM_SPECIES_END,
+};
 #endif //P_FAMILY_TRAPINCH
 
 #if P_FAMILY_CACNEA
@@ -2709,6 +2739,26 @@ static const u16 sTropiusFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_TROPIUS
+
+#if P_FAMILY_CRANIDOS
+static const u16 sCranidosFormSpeciesIdTable[] = {
+    SPECIES_CRANIDOS,
+#if P_EXTRA_FORMS
+    SPECIES_CRANIDOS_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_CRANIDOS
+
+#if P_FAMILY_VICTINI
+static const u16 sVictiniFormSpeciesIdTable[] = {
+    SPECIES_VICTINI,
+#if P_EXTRA_FORMS
+    SPECIES_VICTINI_ALT,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_VICTINI
 
 #if P_FAMILY_WOOBAT
 static const u16 sSwoobatFormSpeciesIdTable[] = {
@@ -2892,6 +2942,7 @@ static const u16 sDunsparceFormSpeciesIdTable[] = {
     SPECIES_DUNSPARCE,
 #if P_EXTRA_FORMS
     SPECIES_DUNSPARCE_HOENN,
+    SPECIES_DUNSPARCE_FAIRY,
 #endif
     FORM_SPECIES_END,
 };
@@ -2951,6 +3002,14 @@ static const u16 sFraxureFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
+
+static const u16 sHaxorusFormSpeciesIdTable[] = {
+    SPECIES_HAXORUS,
+#if P_EXTRA_FORMS
+    SPECIES_HAXORUS_FIGHTING,
+#endif
+    FORM_SPECIES_END,
+};
 #endif //P_FAMILY_AXEW
 
 // Extra forms - PokéSus
@@ -3002,6 +3061,7 @@ static const u16 sSudowoodoFormSpeciesIdTable[] = {
     SPECIES_SUDOWOODO,
 #if P_EXTRA_FORMS
     SPECIES_SUDOWOODO_AMOGUS,
+    SPECIES_SUDOWOODO_ALT,
 #endif
     FORM_SPECIES_END,
 };
@@ -3116,6 +3176,14 @@ static const u16 sVigorothFormSpeciesIdTable[] = {
 #if P_EXTRA_FORMS
     SPECIES_VIGOROTH_ALT,
     SPECIES_VIGOROTH_STEEL,
+#endif
+    FORM_SPECIES_END,
+};
+
+static const u16 sSlakingFormSpeciesIdTable[] = {
+    SPECIES_SLAKING,
+#if P_EXTRA_FORMS
+    SPECIES_SLAKING_ALT,
 #endif
     FORM_SPECIES_END,
 };

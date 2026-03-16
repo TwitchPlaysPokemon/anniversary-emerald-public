@@ -14,18 +14,23 @@ MtPyre_6F_EventScript_RegisterValerie::
 	waitmovement 0
 	msgbox MtPyre_6F_Text_ValerieRegister, MSGBOX_DEFAULT
 	register_matchcall TRAINER_VALERIE_1
-	giveitem ITEM_DUSK_STONE
-	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	call MtPyre_6F_EventScript_GiveDuskStone
 	release
 	end
 
 MtPyre_6F_EventScript_RematchValerie::
+	setflag FLAG_RUN_POST_MATCH_SCRIPT_IMMEDIATELY
 	trainerbattle_rematch TRAINER_VALERIE_1, MtPyre_6F_Text_ValerieRematchIntro, MtPyre_6F_Text_ValerieRematchDefeat
 	msgbox MtPyre_6F_Text_ValeriePostRematch, MSGBOX_AUTOCLOSE
-	@giveitem ITEM_DUSK_STONE
-	@goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	call_if_set FLAG_TEMP_FOUGHT_TRAINER, MtPyre_6F_EventScript_GiveDuskStone
 	release
 	end
+
+MtPyre_6F_EventScript_GiveDuskStone:
+	msgbox MyPyre_6F_Text_ValerieDuskStone, MSGBOX_AUTOCLOSE
+	giveitem ITEM_DUSK_STONE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	return
 
 MtPyre_6F_EventScript_Cedric::
 	trainerbattle_single TRAINER_CEDRIC, MtPyre_6F_Text_CedricIntro, MtPyre_6F_Text_CedricDefeat
@@ -59,6 +64,10 @@ MtPyre_6F_Text_ValerieRematchDefeat:
 MtPyre_6F_Text_ValeriePostRematch:
 	.string "The POKéMON at rest here…\n"
 	.string "Sometimes, they play…$"
+
+MyPyre_6F_Text_ValerieDuskStone:
+	.string "Here…\n"
+	.string "You'll need this…$"
 
 MtPyre_6F_Text_CedricIntro:
 	.string "Have you lost your bearings?\n"

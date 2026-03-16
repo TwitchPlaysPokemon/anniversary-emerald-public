@@ -1504,7 +1504,7 @@ void ShowEasyChatScreen(void)
     case EASY_CHAT_TYPE_GABBY_AND_TY:
         words = gSaveBlock1Ptr->gabbyAndTyData.quote;
         *words = EC_EMPTY_WORD;
-        displayedPersonType = EASY_CHAT_PERSON_REPORTER_FEMALE;
+        displayedPersonType = EASY_CHAT_PERSON_GREEN;
         break;
     case EASY_CHAT_TYPE_CONTEST_INTERVIEW:
         words = &gSaveBlock1Ptr->tvShows[gSpecialVar_0x8005].bravoTrainer.words[gSpecialVar_0x8006];
@@ -5018,6 +5018,9 @@ static void TryAddInterviewObjectEvents(void)
         break;
     case EASY_CHAT_PERSON_BOY:
         graphicsId = OBJ_EVENT_GFX_BOY_1;
+        break;
+    case EASY_CHAT_PERSON_GREEN:
+        graphicsId = OBJ_EVENT_GFX_GREEN;
         break;
     default:
         return;

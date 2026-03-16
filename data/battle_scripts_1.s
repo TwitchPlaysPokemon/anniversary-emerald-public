@@ -8881,3 +8881,35 @@ BattleScript_LavaPoolBurned::
 	waitstate
 	return
 	
+BattleScript_HeldIntimidateActivates::
+	savetarget
+	setbyte gBattlerTarget, 0
+BattleScript_HeldIntimidateLoop:
+	jumpiftargetally BattleScript_HeldIntimidateLoopIncrement
+	jumpifabsent BS_TARGET, BattleScript_HeldIntimidateLoopIncrement
+	jumpifvolatile BS_TARGET, VOLATILE_SUBSTITUTE, BattleScript_HeldIntimidateLoopIncrement
+	jumpifintimidateabilityprevented
+BattleScript_HeldIntimidateEffect:
+	copybyte sBATTLER, gBattlerAttacker
+	setstatchanger STAT_ATK, 1, TRUE
+	statbuffchange BS_TARGET, STAT_CHANGE_NOT_PROTECT_AFFECTED | STAT_CHANGE_ALLOW_PTR, BattleScript_HeldIntimidateLoopIncrement
+	jumpifbyte CMP_EQUAL, cMULTISTRING_CHOOSER, B_MSG_STAT_WONT_CHANGE, BattleScript_IntimidateWontDecrease
+	printstring STRINGID_PKMNCUTSATTACKWITHITEM
+BattleScript_HeldIntimidateEffect_WaitString:
+	waitmessage B_WAIT_TIME_LONG
+	saveattacker
+	savetarget
+	copybyte sBATTLER, gBattlerTarget
+	call BattleScript_TryIntimidateHoldEffects
+	restoreattacker
+	restoretarget
+BattleScript_HeldIntimidateLoopIncrement:
+	addbyte gBattlerTarget, 1
+	jumpifbytenotequal gBattlerTarget, gBattlersCount, BattleScript_HeldIntimidateLoop
+	copybyte sBATTLER, gBattlerAttacker
+	destroyabilitypopup
+	restoretarget
+	restoreattacker
+	pause B_WAIT_TIME_MED
+	end3
+	

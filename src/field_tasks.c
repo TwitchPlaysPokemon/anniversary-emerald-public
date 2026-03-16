@@ -12,6 +12,7 @@
 #include "main.h"
 #include "metatile_behavior.h"
 #include "overworld.h"
+#include "palette.h"
 #include "script.h"
 #include "secret_base.h"
 #include "sound.h"
@@ -55,6 +56,8 @@ static void PacifidlogBridgePerStepCallback(u8);
 static void SootopolisGymIcePerStepCallback(u8);
 static void CrackedFloorPerStepCallback(u8);
 static void Task_MuddySlope(u8);
+static void HiddenMaze_PulseWallTiles(u8);
+
 
 static const TaskFunc sPerStepCallbacks[] =
 {
@@ -65,7 +68,8 @@ static const TaskFunc sPerStepCallbacks[] =
     [STEP_CB_SOOTOPOLIS_ICE]    = SootopolisGymIcePerStepCallback,
     [STEP_CB_TRUCK]             = EndTruckSequence,
     [STEP_CB_SECRET_BASE]       = SecretBasePerStepCallback,
-    [STEP_CB_CRACKED_FLOOR]     = CrackedFloorPerStepCallback
+    [STEP_CB_CRACKED_FLOOR]     = CrackedFloorPerStepCallback,
+    [STEP_CB_HIDDEN_WALLS]      = HiddenMaze_PulseWallTiles
 };
 
 // Each array has 4 pairs of data, each pair representing two metatiles of a log and their relative position.
@@ -955,3 +959,32 @@ static void Task_MuddySlope(u8 taskId)
         }
     }
 }
+
+#define PALETTE_SLOT_SRC (10*16+11)
+#define PALETTE_SLOT_DST (10*16+15)
+
+void HiddenMaze_PulseWallTiles(u8 taskId)
+{
+    u16 hue = 0;
+    u8 val = 0;
+    s16 *data = gTasks[taskId].data;
+    struct PlttData *palColor = (struct PlttData *)&hue;
+
+    if (data[2] == 0) { //init
+        data[1] = -512;
+        data[2] = 1;
+    }
+
+    data[1]++;
+    if (data[1] > 512) data[1] = -512;
+    val = max(31 - (abs(data[1])>>3), 0);
+
+    hue = gPlttBufferUnfaded[PALETTE_SLOT_SRC];
+    palColor->r = max(palColor->r, val);
+    palColor->g = max(palColor->g, val);
+    palColor->b = min(palColor->b, 31-val);
+    gPlttBufferFaded[PALETTE_SLOT_DST] = hue;
+}
+
+#undef PALETTE_SLOT_SRC
+#undef PALETTE_SLOT_DST

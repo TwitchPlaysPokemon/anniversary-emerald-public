@@ -15241,6 +15241,24 @@ const struct Item gItemsInfo[] =
         .iconPic = gItemIcon_Audinite,
         .iconPalette = gItemIconPalette_Audinite,
     },
+	
+    [ITEM_EMBOARITE_DUD] =
+    {
+        .name = ITEM_NAME("Emboarite"),
+        .price = 1000,
+        //.holdEffect = HOLD_EFFECT_MEGA_STONE,
+        .description = COMPOUND_STRING(
+            "This stone enables\n"
+            "Emboar to Mega\n"
+            "Evolve in battle(?)."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 80,
+        .iconPic = gItemIcon_Emboarite,
+        .iconPalette = gItemIconPalette_Emboarite,
+    },
 
     [ITEM_SILVER_LEAF] =
     {
@@ -15329,6 +15347,86 @@ const struct Item gItemsInfo[] =
         .flingPower = 30,
         .iconPic = gItemIcon_RancidPokeblock,
         .iconPalette = gItemIconPalette_RancidPokeblock,
+    },
+	
+    [ITEM_PRETZEL] =
+    {
+        .name = ITEM_NAME("Pretzel"),
+        .pluralName = ITEM_PLURAL_NAME("Pretzels"),
+        .price = 250,
+        .holdEffect = HOLD_EFFECT_CURE_SLP,
+        .description = COMPOUND_STRING(
+            "A pastry that\n"
+            "awakens Pokémon\n"
+            "in battle."),
+        .pocket = POCKET_ITEMS,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_Medicine,
+        .battleUsage = EFFECT_ITEM_CURE_STATUS,
+        .effect = gItemEffect_Awakening,
+        .flingPower = 10,
+        .iconPic = gItemIcon_Pretzel,
+        .iconPalette = gItemIconPalette_Pretzel,
+    },
+	
+    [ITEM_CHOCOLATE_SLAB] =
+    {
+        .name = ITEM_NAME("Chocolate Slab"),
+        .pluralName = ITEM_PLURAL_NAME("Chocolate Slabs"),
+        .price = 2000,
+        .holdEffect = HOLD_EFFECT_INTIMIDATE,
+        .description = COMPOUND_STRING(
+            "450 gr. Hold;\n"
+			"Intimidates enemy.\n"
+			"Very heavy."),
+        .pocket = POCKET_ITEMS,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_ChocolateSlab,
+        .iconPalette = gItemIconPalette_ChocolateSlab,
+    },
+	
+    [ITEM_GOBSTOPPER] =
+    {
+        .name = ITEM_NAME("Gobstopper"),
+        .pluralName = ITEM_PLURAL_NAME("Gobstoppers"),
+        .price = 200,
+        .holdEffect = HOLD_EFFECT_LEFTOVERS,
+        .holdEffectParam = 10,
+        .description = COMPOUND_STRING(
+            "Everlasting.\n"
+			"Held; gradually\n"
+			"heals in battle."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_HELD_ITEM,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_Gobstopper,
+        .iconPalette = gItemIconPalette_Gobstopper,
+    },
+	
+    [ITEM_TOBLERONE] =
+    {
+        .name = ITEM_NAME("Toblerone"),
+        .pluralName = ITEM_PLURAL_NAME("Toblerones"),
+        .price = 200,
+        .holdEffect = HOLD_EFFECT_CRITICAL_UP,
+        .holdEffectParam = 4,
+        .description = COMPOUND_STRING(
+            "360gr box.\n"
+			"Held; Raises\n"
+			"Critical Hit Ratio."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_HELD_ITEM,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .battleUsage = EFFECT_ITEM_SET_FOCUS_ENERGY,
+        .effect = gItemEffect_DireHit,
+        .iconPic = gItemIcon_Toblerone,
+        .iconPalette = gItemIconPalette_Toblerone,
     },
 
     [ITEM_FLOWER_MAIL] =
@@ -15437,6 +15535,24 @@ const struct Item gItemsInfo[] =
         .flingPower = 10,
         .iconPic = gItemIcon_TunnelMail,
         .iconPalette = gItemIconPalette_TunnelMail,
+    },
+
+    [ITEM_BUBBLE_MAIL] =
+    {
+        .name = ITEM_NAME("Bubble Mail"),
+        .pluralName = ITEM_PLURAL_NAME("Bubble Mail"),
+        .price = 50,
+        .description = COMPOUND_STRING(
+            "A blueworld-print\n"
+            "Mail that sells\n"
+            "at a cheap price."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SELLABLE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_BubbleMail,
+        .iconPalette = gItemIconPalette_BubbleMail,
     },
 
     [ITEM_LIKE_MAIL] =

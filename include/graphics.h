@@ -735,6 +735,8 @@ extern const u32 gItemIcon_HeartMail[];
 extern const u16 gItemIconPalette_HeartMail[];
 extern const u32 gItemIcon_TunnelMail[];
 extern const u16 gItemIconPalette_TunnelMail[];
+extern const u32 gItemIcon_BubbleMail[];
+extern const u16 gItemIconPalette_BubbleMail[];
 extern const u32 gItemIcon_LikeMail[];
 extern const u16 gItemIconPalette_LikeMail[];
 extern const u32 gItemIcon_GreetMail[];
@@ -1016,6 +1018,8 @@ extern const u32 gItemIcon_Audinite[];
 extern const u16 gItemIconPalette_Audinite[];
 extern const u32 gItemIcon_Diancite[];
 extern const u16 gItemIconPalette_Diancite[];
+extern const u32 gItemIcon_Emboarite[];
+extern const u16 gItemIconPalette_Emboarite[];
 // Gems
 extern const u32 gItemIcon_NormalGem[];
 extern const u16 gItemIconPalette_NormalGem[];
@@ -1803,6 +1807,14 @@ extern const u32 gItemIcon_GoldDust[];
 extern const u16 gItemIconPalette_GoldDust[];
 extern const u32 gItemIcon_RancidPokeblock[];
 extern const u16 gItemIconPalette_RancidPokeblock[];
+extern const u32 gItemIcon_Pretzel[];
+extern const u16 gItemIconPalette_Pretzel[];
+extern const u32 gItemIcon_ChocolateSlab[];
+extern const u16 gItemIconPalette_ChocolateSlab[];
+extern const u32 gItemIcon_Gobstopper[];
+extern const u16 gItemIconPalette_Gobstopper[];
+extern const u32 gItemIcon_Toblerone[];
+extern const u16 gItemIconPalette_Toblerone[];
 
 //menu graphics
 extern const u16 gMenuInfoElements1_Pal[16];
