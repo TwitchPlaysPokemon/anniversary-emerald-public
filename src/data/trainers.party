@@ -1190,7 +1190,7 @@ Marshtomp (M)
 Level: 30
 Ability: Torrent
 Ball: Poke Ball
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Water Pulse
 - Iron Tail
 - Earthquake
@@ -1200,7 +1200,7 @@ Grovyle (M)
 Level: 30
 Ability: Overgrow
 Ball: Poke Ball
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Leaf Blade
 - Rock Slide
 - Brick Break
@@ -1210,7 +1210,7 @@ Combusken (M) @ Pretzel
 Level: 30
 Ability: Blaze
 Ball: Poke Ball
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Flamethrower
 - Double Kick
 - Aerial Ace
@@ -1229,7 +1229,7 @@ AOp (Marshtomp) (M) @ Chocolate Slab
 Level: 31
 Ability: Torrent
 Ball: Poke Ball
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Mud Shot
 - Mud-Slap
 - Water Gun
@@ -1239,7 +1239,7 @@ AABWVN (Shuckle) (F) @ Chocolate Slab
 Level: 31
 Ability: Sturdy
 Ball: Safari Ball
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Encore
 - Bide
 - Return
@@ -1249,7 +1249,7 @@ BOOHHHKKKE (Fearow) (M) @ Chocolate Slab
 Level: 31
 Ability: Keen Eye
 Ball: Poke Ball
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Aerial Ace
 - Fury Attack
 - Pursuit
@@ -1264,17 +1264,35 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Shroomish
+ABBOO (Marshtomp) (M) @ Quick Claw
 Level: 31
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Ability: Torrent
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Mud Shot
+- Mud-Slap
+- Water Gun
+- Take Down
 
-Gloom
-Level: 31
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+anqq (Quilava) (M) @ Gobstopper
+Level: 30
+Ability: Blaze
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Return
+- Smokescreen
+- Ember
+- Quick Attack
 
-Roselia
-Level: 31
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+b (Ninjask) (M) @ Gobstopper
+Level: 30
+Ability: Speed Boost
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Fury Cutter
+- Double Team
+- Fury Swipes
+- Swords Dance
 
 === TRAINER_ROSE_5 ===
 Name: lthjity55o
