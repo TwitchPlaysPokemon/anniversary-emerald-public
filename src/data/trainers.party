@@ -1499,13 +1499,35 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Sandslash
-Level: 27
-IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
-- Dig
-- Slash
-- Sand Attack
-- Poison Sting
+Kamon (Toxtricity Low Key) (F) @ Gobstopper
+Level: 31
+Ability: Minus
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thunderbolt
+- Acid Spray
+- Nuzzle
+- Charge
+
+Rin (Avalugg) (M) @ Gobstopper
+Level: 37
+Ability: Own Tempo
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Ice Fang
+- Ice Ball
+- Body Slam
+- Crunch
+
+Hardy (Wormadam Plant) (F) @ Gobstopper
+Level: 30
+Ability: Anticipation
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Bug Bite
+- Razor Leaf
+- Psychic
+- Protect
 
 === TRAINER_TTH_5 ===
 Name: {NBSP}{NBSP}{NBSP}{NBSP}KKX
