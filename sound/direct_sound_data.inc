@@ -6154,6 +6154,126 @@ Cry_Terapagos::
 Cry_Pecharunt::
 	.incbin "sound/direct_sound_samples/cries/pecharunt.bin"
 .endif @ P_FAMILY_PECHARUNT
+
+.if P_FAMILY_LIBABEEL == TRUE
+	.align 2
+Cry_Libabeel::
+	.incbin "sound/direct_sound_samples/cries/libabeel.bin"
+.endif @ P_FAMILY_LIBABEEL
+
+.if P_FAMILY_PIKACHU == TRUE
+	.align 2
+Cry_Machu::
+	.incbin "sound/direct_sound_samples/cries/machu.bin"
+.endif @ P_FAMILY_PIKACHU
+
+.if P_FAMILY_PSYCOLT == TRUE
+	.align 2
+Cry_Kinegasus::
+	.incbin "sound/direct_sound_samples/cries/kinegasus.bin"
+.endif @ P_FAMILY_PSYCOLT
+
+.if P_FAMILY_SNALO == TRUE
+	.align 2
+Cry_Snalo::
+	.incbin "sound/direct_sound_samples/cries/snalo.bin"
+	.align 2
+Cry_Serplant::
+	.incbin "sound/direct_sound_samples/cries/serplant.bin"
+.endif @ P_FAMILY_SNALO
+
+.if P_FAMILY_GRINDON == TRUE
+	.align 2
+Cry_Scimitooth::
+	.incbin "sound/direct_sound_samples/cries/scimitooth.bin"
+.endif @ P_FAMILY_GRINDON
+
+.if P_FAMILY_LAQUAGON == TRUE
+	.align 2
+Cry_Nostratos::
+	.incbin "sound/direct_sound_samples/cries/nostratos.bin"
+.endif @ P_FAMILY_LAQUAGON
+
+.if P_FAMILY_TENTACOOL == TRUE
+	.align 2
+Cry_TentacruelHoenn::
+	.incbin "sound/direct_sound_samples/cries/tentacruel_hoenn.bin"
+.endif @ P_FAMILY_DUNSPARCE
+	
+.if P_FAMILY_DUNSPARCE == TRUE
+	.align 2
+Cry_DunsparceHoenn::
+	.incbin "sound/direct_sound_samples/cries/dunsparce_hoenn.bin"
+	
+	.align 2
+Cry_Drasparath::
+	.incbin "sound/direct_sound_samples/cries/drasparath.bin"
+.endif @ P_FAMILY_DUNSPARCE
+
+.if P_FAMILY_FARFETCHD == TRUE
+	.align 2
+Cry_Mallarki::
+	.incbin "sound/direct_sound_samples/cries/mallarki.bin"
+.endif @ P_FAMILY_FARFETCHD
+
+.if P_FAMILY_ZANGOOSE == TRUE
+	.align 2
+Cry_Zangaro::
+	.incbin "sound/direct_sound_samples/cries/zangaro.bin"
+.endif @ P_FAMILY_ZANGOOSE
+	
+.if P_FAMILY_SEVIPER == TRUE
+	.align 2
+Cry_Silviper::
+	.incbin "sound/direct_sound_samples/cries/silviper.bin"
+.endif @ P_FAMILY_SEVIPER
+	
+.if P_FAMILY_MISSINGNO == TRUE
+	.align 2
+Cry_MissingNo::
+	.incbin "sound/direct_sound_samples/cries/missingno.bin"
+	
+	.align 2
+Cry_MissingNoRocket::
+	.incbin "sound/direct_sound_samples/cries/missingno_rocket.bin"
+.endif @ P_FAMILY_MISSINGNO
+	
+.if P_EXTRA_FORMS == TRUE
+	.align 2
+Cry_Amogus::
+	.incbin "sound/direct_sound_samples/cries/amogus.bin"
+	
+	.align 2
+Cry_Amogos::
+	.incbin "sound/direct_sound_samples/cries/amogos.bin"
+	
+	.align 2
+Cry_Amogusmathias::
+	.incbin "sound/direct_sound_samples/cries/amogusmathias.bin"
+	
+	.align 2
+Cry_Amogusatma::
+	.incbin "sound/direct_sound_samples/cries/amogusatma.bin"
+.endif @ P_EXTRA_FORMS
+	
+.if P_FAMILY_MADIO == TRUE
+	.align 2
+Cry_Gluemadio::
+	.incbin "sound/direct_sound_samples/cries/gluemadio.bin"
+
+		.align 2
+Cry_Earthmadio::
+	.incbin "sound/direct_sound_samples/cries/earthmadio.bin"
+
+		.align 2
+Cry_Bonemadio::
+	.incbin "sound/direct_sound_samples/cries/bonemadio.bin"
+
+		.align 2
+Cry_Crazymadio::
+	.incbin "sound/direct_sound_samples/cries/crazymadio.bin"
+.endif @ P_FAMILY_MADIO
+	
 .endif @ P_CRIES_ENABLED
 
 	.align 2

@@ -958,6 +958,9 @@ const u16 gItemIconPalette_Audinite[] = INCBIN_U16("graphics/items/icon_palettes
 const u32 gItemIcon_Diancite[] = INCBIN_U32("graphics/items/icons/diancite.4bpp.smol");
 const u16 gItemIconPalette_Diancite[] = INCBIN_U16("graphics/items/icon_palettes/diancite.gbapal");
 
+const u32 gItemIcon_Emboarite[] = INCBIN_U32("graphics/items/icons/emboarite.4bpp.smol");
+const u16 gItemIconPalette_Emboarite[] = INCBIN_U16("graphics/items/icon_palettes/emboarite.gbapal");
+
 // Gems
 
 const u32 gItemIcon_NormalGem[] = INCBIN_U32("graphics/items/icons/normal_gem.4bpp.smol");
@@ -2099,3 +2102,91 @@ const u16 gItemIconPalette_SwapSnack[] = INCBIN_U16("graphics/items/icon_palette
 
 const u32 gItemIcon_TwiceSpicedRadish[] = INCBIN_U32("graphics/items/icons/twice_spiced_radish.4bpp.smol");
 const u16 gItemIconPalette_TwiceSpicedRadish[] = INCBIN_U16("graphics/items/icon_palettes/twice_spiced_radish.gbapal");
+
+// Extra items
+
+const u32 gItemIcon_ParkBallGS[] = INCBIN_U32("graphics/items/icons/park_ball_gs.4bpp.smol");
+const u16 gItemIconPalette_ParkBallGS[] = INCBIN_U16("graphics/items/icon_palettes/park_ball_gs.gbapal");
+
+const u32 gItemIcon_SusBall[] = INCBIN_U32("graphics/items/icons/sus_ball.4bpp.smol");
+const u16 gItemIconPalette_SusBall[] = INCBIN_U16("graphics/items/icon_palettes/sus_ball.gbapal");
+
+const u32 gItemIcon_GreatSusBall[] = INCBIN_U32("graphics/items/icons/great_sus_ball.4bpp.smol");
+const u16 gItemIconPalette_GreatSusBall[] = INCBIN_U16("graphics/items/icon_palettes/great_sus_ball.gbapal");
+
+const u32 gItemIcon_UltraSusBall[] = INCBIN_U32("graphics/items/icons/ultra_sus_ball.4bpp.smol");
+const u16 gItemIconPalette_UltraSusBall[] = INCBIN_U16("graphics/items/icon_palettes/ultra_sus_ball.gbapal");
+
+const u32 gItemIcon_StrangerBall[] = INCBIN_U32("graphics/items/icons/strange_ball.4bpp.smol");
+const u16 gItemIconPalette_StrangerBall[] = INCBIN_U16("graphics/items/icon_palettes/strange_ball.gbapal");
+
+const u32 gItemIcon_PinkBow[] = INCBIN_U32("graphics/items/icons/pink_bow.4bpp.smol");
+const u16 gItemIconPalette_PinkBow[] = INCBIN_U16("graphics/items/icon_palettes/pink_bow.gbapal");
+
+const u32 gItemIcon_PolkadotBow[] = INCBIN_U32("graphics/items/icons/polkadot_bow.4bpp.smol");
+const u16 gItemIconPalette_PolkadotBow[] = INCBIN_U16("graphics/items/icon_palettes/polkadot_bow.gbapal");
+
+const u32 gItemIcon_Extreminite[] = INCBIN_U32("graphics/items/icons/extreminite.4bpp.smol");
+const u16 gItemIconPalette_Extreminite[] = INCBIN_U16("graphics/items/icon_palettes/extreminite.gbapal");
+
+const u32 gItemIcon_SilverLeaf[] = INCBIN_U32("graphics/items/icons/silver_leaf.4bpp.smol");
+const u16 gItemIconPalette_SilverLeaf[] = INCBIN_U16("graphics/items/icon_palettes/silver_leaf.gbapal");
+
+const u32 gItemIcon_GoldLeaf[] = INCBIN_U32("graphics/items/icons/gold_leaf.4bpp.smol");
+const u16 gItemIconPalette_GoldLeaf[] = INCBIN_U16("graphics/items/icon_palettes/gold_leaf.gbapal");
+
+const u32 gItemIcon_SlowpokeTail[] = INCBIN_U32("graphics/items/icons/slowpoke_tail.4bpp.smol");
+const u16 gItemIconPalette_SlowpokeTail[] = INCBIN_U16("graphics/items/icon_palettes/slowpoke_tail.gbapal");
+
+const u32 gItemIcon_GoldDust[] = INCBIN_U32("graphics/items/icons/gold_dust.4bpp.smol");
+const u16 gItemIconPalette_GoldDust[] = INCBIN_U16("graphics/items/icon_palettes/gold_dust.gbapal");
+
+const u32 gItemIcon_RancidPokeblock[] = INCBIN_U32("graphics/items/icons/rancid_pokeblock.4bpp.smol");
+const u16 gItemIconPalette_RancidPokeblock[] = INCBIN_U16("graphics/items/icon_palettes/rancid_pokeblock.gbapal");
+
+const u32 gItemIcon_Pretzel[] = INCBIN_U32("graphics/items/icons/pretzel.4bpp.smol");
+const u16 gItemIconPalette_Pretzel[] = INCBIN_U16("graphics/items/icon_palettes/pretzel.gbapal");
+
+const u32 gItemIcon_ChocolateSlab[] = INCBIN_U32("graphics/items/icons/chocolate_slab.4bpp.smol");
+const u16 gItemIconPalette_ChocolateSlab[] = INCBIN_U16("graphics/items/icon_palettes/chocolate_slab.gbapal");
+
+const u32 gItemIcon_Gobstopper[] = INCBIN_U32("graphics/items/icons/gobstopper.4bpp.smol");
+const u16 gItemIconPalette_Gobstopper[] = INCBIN_U16("graphics/items/icon_palettes/gobstopper.gbapal");
+
+const u32 gItemIcon_Toblerone[] = INCBIN_U32("graphics/items/icons/toblerone.4bpp.smol");
+const u16 gItemIconPalette_Toblerone[] = INCBIN_U16("graphics/items/icon_palettes/toblerone.gbapal");
+
+
+const u32 gItemIcon_FlowerMail[] = INCBIN_U32("graphics/items/icons/flower_mail.4bpp.smol");
+const u16 gItemIconPalette_FlowerMail[] = INCBIN_U16("graphics/items/icon_palettes/flower_mail.gbapal");
+
+const u32 gItemIcon_EonMail[] = INCBIN_U32("graphics/items/icons/eon_mail.4bpp.smol");
+const u16 gItemIconPalette_EonMail[] = INCBIN_U16("graphics/items/icon_palettes/eon_mail.gbapal");
+
+const u32 gItemIcon_AirMail[] = INCBIN_U32("graphics/items/icons/air_mail.4bpp.smol");
+const u16 gItemIconPalette_AirMail[] = INCBIN_U16("graphics/items/icon_palettes/air_mail.gbapal");
+
+const u32 gItemIcon_BloomMail[] = INCBIN_U32("graphics/items/icons/bloom_mail.4bpp.smol");
+const u16 gItemIconPalette_BloomMail[] = INCBIN_U16("graphics/items/icon_palettes/bloom_mail.gbapal");
+
+const u32 gItemIcon_HeartMail[] = INCBIN_U32("graphics/items/icons/heart_mail.4bpp.smol");
+const u16 gItemIconPalette_HeartMail[] = INCBIN_U16("graphics/items/icon_palettes/heart_mail.gbapal");
+
+const u32 gItemIcon_TunnelMail[] = INCBIN_U32("graphics/items/icons/tunnel_mail.4bpp.smol");
+const u16 gItemIconPalette_TunnelMail[] = INCBIN_U16("graphics/items/icon_palettes/tunnel_mail.gbapal");
+
+const u32 gItemIcon_BubbleMail[] = INCBIN_U32("graphics/items/icons/bubble_mail.4bpp.smol");
+const u16 gItemIconPalette_BubbleMail[] = INCBIN_U16("graphics/items/icon_palettes/bubble_mail.gbapal");
+
+const u32 gItemIcon_LikeMail[] = INCBIN_U32("graphics/items/icons/like_mail.4bpp.smol");
+const u16 gItemIconPalette_LikeMail[] = INCBIN_U16("graphics/items/icon_palettes/like_mail.gbapal");
+
+const u32 gItemIcon_GreetMail[] = INCBIN_U32("graphics/items/icons/greet_mail.4bpp.smol");
+const u16 gItemIconPalette_GreetMail[] = INCBIN_U16("graphics/items/icon_palettes/greet_mail.gbapal");
+
+const u32 gItemIcon_FavoredMail[] = INCBIN_U32("graphics/items/icons/favored_mail.4bpp.smol");
+const u16 gItemIconPalette_FavoredMail[] = INCBIN_U16("graphics/items/icon_palettes/favored_mail.gbapal");
+
+const u32 gItemIcon_ThanksMail[] = INCBIN_U32("graphics/items/icons/thanks_mail.4bpp.smol");
+const u16 gItemIconPalette_ThanksMail[] = INCBIN_U16("graphics/items/icon_palettes/thanks_mail.gbapal");
+

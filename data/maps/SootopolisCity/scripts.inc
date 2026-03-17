@@ -114,6 +114,9 @@ SootopolisCity_EventScript_SetExitCaveOfOriginObjPos::
 SootopolisCity_EventScript_SetOutsideGymObjPos::
 	setobjectxyperm LOCALID_SOOTOPOLIS_EXPERT, 31, 18
 	setobjectxyperm LOCALID_SOOTOPOLIS_STEVEN, 29, 33
+	setobjectxyperm LOCALID_SOOTOPOLIS_RIVAL, 27, 35
+	setobjectmovementtype LOCALID_SOOTOPOLIS_RIVAL, MOVEMENT_TYPE_FACE_RIGHT
+	setobjectxyperm LOCALID_SOOTOPOLIS_MAXIE_2, 32, 35
 	setobjectxyperm LOCALID_SOOTOPOLIS_MAXIE, 33, 35
 	setobjectxyperm LOCALID_SOOTOPOLIS_ARCHIE, 34, 35
 	call_if_eq VAR_SOOTOPOLIS_WALLACE_STATE, 0, SootopolisCity_EventScript_SetWallaceMiddle
@@ -888,6 +891,21 @@ SootopolisCity_EventScript_Steven::
 	msgbox SootopolisCity_Text_SoThatsRayquaza, MSGBOX_DEFAULT
 	releaseall
 	end
+	
+SootopolisCity_EventScript_Rival::
+	applymovement LOCALID_SOOTOPOLIS_RIVAL, Common_Movement_FacePlayer
+	waitmovement 0
+	goto_if_eq VAR_SOOTOPOLIS_CITY_STATE, 2, SootopolisCity_EventScript_RivalBeforeRayquaza
+	goto_if_eq VAR_SOOTOPOLIS_CITY_STATE, 3, SootopolisCity_EventScript_RivalBeforeRayquaza
+	goto_if_eq VAR_SOOTOPOLIS_CITY_STATE, 4, SootopolisCity_EventScript_RivalBeforeRayquaza
+	msgbox SootopolisCity_Text_RivalAfterRayquaza, MSGBOX_DEFAULT
+	release
+	end
+	
+SootopolisCity_EventScript_RivalBeforeRayquaza::
+	msgbox SootopolisCity_Text_RivalBeforeRayquaza, MSGBOX_DEFAULT
+	release
+	end
 
 SootopolisCity_EventScript_StevenHelpWallace::
 	msgbox SootopolisCity_Text_KnowWhatsNeededToHelpHim, MSGBOX_DEFAULT
@@ -1389,7 +1407,7 @@ SootopolisCity_Movement_DestroyTask::
 
 SootopolisCity_Text_GymSign:
 	.string "SOOTOPOLIS CITY POKéMON GYM\n"
-	.string "LEADER: JUAN\p"
+	.string "LEADER: 2\p"
 	.string "“The GYM LEADER with the beauty\n"
 	.string "of pure water!”$"
 
@@ -1522,8 +1540,8 @@ SootopolisCity_Text_LeadSuperiorTrainerToCave:
 	.string "A TRAINER who has knowledge and\n"
 	.string "experience of many kinds of POKéMON…\p"
 	.string "If such a person were to appear, I was\n"
-	.string "instructed by WALLACE to lead that\l"
-	.string "TRAINER to this CAVE.$"
+	.string "instructed by 2 to lead that TRAINER\l"
+	.string "to this CAVE.$"
 
 SootopolisCity_Text_AwakenedPokemonClash:
 	.string "Oh, my…\p"
@@ -1707,3 +1725,10 @@ SootopolisCity_Text_DazzledByMentor:
 	.string "WALLACE: I'm sure that you will be\n"
 	.string "dazzled by my mentor's breathtakingly\l"
 	.string "elegant battle style.$"
+
+SootopolisCity_Text_RivalBeforeRayquaza:
+	.string "MAY: If anyone can help, it's\n"
+	.string "you, {PLAYER}.$"
+
+SootopolisCity_Text_RivalAfterRayquaza:
+	.string "MAY: I knew you could do it!$"

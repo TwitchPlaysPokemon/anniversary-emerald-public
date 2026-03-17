@@ -306,6 +306,7 @@ enum Hazards
     HAZARDS_TOXIC_SPIKES,
     HAZARDS_STEALTH_ROCK,
     HAZARDS_STEELSURGE,
+    HAZARDS_LAVA_POOL,
     HAZARDS_MAX_COUNT,
 };
 
@@ -517,6 +518,9 @@ enum __attribute__((packed)) MoveEffect
     MOVE_EFFECT_FIRE_SPIN_SIDE,
     MOVE_EFFECT_FIXED_POWER,
     // Max move effects end. They can be used for (custom) normal moves.
+	
+	// Extra effects
+	MOVE_EFFECT_GIGA_SPARK,
 
     NUM_MOVE_EFFECTS
 };

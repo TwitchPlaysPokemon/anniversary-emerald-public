@@ -85,7 +85,7 @@
 #define TRAINER_PIC_TWINS                 67
 #define TRAINER_PIC_SAILOR                68
 #define TRAINER_PIC_MAGMA_ADMIN           69
-#define TRAINER_PIC_WALLY                 70
+#define TRAINER_PIC_WALLY                 70 // Replaced by Twilight Brendan
 #define TRAINER_PIC_BRENDAN               71
 #define TRAINER_PIC_MAY                   72
 #define TRAINER_PIC_BUG_CATCHER           73
@@ -108,7 +108,73 @@
 #define TRAINER_PIC_LEAF                  90
 #define TRAINER_PIC_RS_BRENDAN            91
 #define TRAINER_PIC_RS_MAY                92
-#define TRAINER_PIC_COUNT                 93
+// Hosts
+#define TRAINER_PIC_MAY_FLORA_SKY         93
+#define TRAINER_PIC_SUS                   94
+#define TRAINER_PIC_ROCKET                95
+#define TRAINER_PIC_CYAN                  96
+#define TRAINER_PIC_RED_GREEN             97
+#define TRAINER_PIC_WOOPER                98
+#define TRAINER_PIC_TRIHARD_F3            99
+#define TRAINER_PIC_TRIHARD_F4           100
+#define TRAINER_PIC_TRIHARD_F5           101
+#define TRAINER_PIC_HILBERT              102
+#define TRAINER_PIC_NEIL                 103
+#define TRAINER_PIC_TYRA                 104
+#define TRAINER_PIC_BRENDAN_SEAFOAM      105
+#define TRAINER_PIC_WES                  106
+#define TRAINER_PIC_APRIL                107
+#define TRAINER_PIC_MICHAEL              108
+#define TRAINER_PIC_ELIO                 109
+#define TRAINER_PIC_ELIO_BLONDE          110
+#define TRAINER_PIC_ETHAN                111
+#define TRAINER_PIC_KRIS                 112
+#define TRAINER_PIC_LUCAS                113
+#define TRAINER_PIC_AKARI                114
+#define TRAINER_PIC_CHRONYA              115
+#define TRAINER_PIC_FLORIAN              116
+#define TRAINER_PIC_EVAN                 117
+#define TRAINER_PIC_NATE                 118
+#define TRAINER_PIC_ELIO_ULTRA           119
+#define TRAINER_PIC_RED_BLUE             120
+#define TRAINER_PIC_ROSA                 121
+#define TRAINER_PIC_LUCAS_DP             122
+#define TRAINER_PIC_DAWN_DP              123
+#define TRAINER_PIC_BRENDAN_ORAS         124
+#define TRAINER_PIC_MAY_ORAS             125
+#define TRAINER_PIC_GLORIA               126
+#define TRAINER_PIC_HONEY                127
+#define TRAINER_PIC_GREEN                128
+#define TRAINER_PIC_ADAM                 129
+#define TRAINER_PIC_AZURE                130
+#define TRAINER_PIC_RED_RED              131
+#define TRAINER_PIC_RED_YELLOW           132
+#define TRAINER_PIC_SERENA               133
+#define TRAINER_PIC_IRON                 134
+#define TRAINER_PIC_GLORIA_FAIR          135
+#define TRAINER_PIC_GLORIA_FAIR_BLONDE   136
+#define TRAINER_PIC_CALEM                137
+#define TRAINER_PIC_STILES               138
+#define TRAINER_PIC_DAWN                 139
+#define TRAINER_PIC_JULIANA              140
+#define TRAINER_PIC_JULIANA_UVA          141
+#define TRAINER_PIC_SERENA_FAIR          143
+#define TRAINER_PIC_SERENA_PALE          144
+#define TRAINER_PIC_BRONZE_F             145
+#define TRAINER_PIC_BRENDAN_EM           146
+#define TRAINER_PIC_MAY_EM               147
+#define TRAINER_PIC_REI                  148
+#define TRAINER_PIC_PAUL                 149
+#define TRAINER_PIC_LYRA                 150
+#define TRAINER_PIC_HILDA                151
+#define TRAINER_PIC_HARMONY              152
+#define TRAINER_PIC_ALMA                 153
+#define TRAINER_PIC_TREEKID              154
+#define TRAINER_PIC_TORCHICK             155
+#define TRAINER_PIC_MUDKID               156
+#define TRAINER_PIC_ETHAN_HGSS           157
+// End Hosts
+#define TRAINER_PIC_COUNT                158
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0
@@ -119,6 +185,8 @@
 #define TRAINER_BACK_PIC_RUBY_SAPPHIRE_MAY      5
 #define TRAINER_BACK_PIC_WALLY                  6
 #define TRAINER_BACK_PIC_STEVEN                 7
+// Hosts
+#define TRAINER_BACK_PIC_MAY_FLORA_SKY          8
 
 #define FACILITY_CLASS_HIKER                 0x0
 #define FACILITY_CLASS_AQUA_GRUNT_M          0x1
@@ -353,6 +421,11 @@ enum TrainerClassID
     TRAINER_CLASS_PIKE_QUEEN,
     TRAINER_CLASS_PYRAMID_KING,
     TRAINER_CLASS_RS_PROTAG,
+    TRAINER_CLASS_SUS,
+    TRAINER_CLASS_ELF_COACH,
+    TRAINER_CLASS_PKMN_TRAINER_JP,
+    TRAINER_CLASS_DREAM_GIRL,
+    TRAINER_CLASS_SURVEY_CORPS,
     TRAINER_CLASS_COUNT,
 };
 

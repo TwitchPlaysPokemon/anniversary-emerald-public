@@ -65,6 +65,18 @@ extern const u32 gBallGfx_Cherish[];
 extern const u16 gBallPal_Cherish[];
 extern const u32 gOpenPokeballGfx[];
 
+//Extra balls
+extern const u32 gBallGfx_Park_GS[];
+extern const u16 gBallPal_Park_GS[];
+extern const u32 gBallGfx_Sus[];
+extern const u16 gBallPal_Sus[];
+extern const u32 gBallGfx_GreatSus[];
+extern const u16 gBallPal_GreatSus[];
+extern const u32 gBallGfx_UltraSus[];
+extern const u16 gBallPal_UltraSus[];
+extern const u32 gBallGfx_Stranger[];
+extern const u16 gBallPal_Stranger[];
+
 // Pokémon gfx
 extern const u16 gMonIconPalettes[][16];
 
@@ -710,6 +722,29 @@ extern const u32 gItemIcon_FabMail[];
 extern const u16 gItemIconPalette_FabMail[];
 extern const u32 gItemIcon_RetroMail[];
 extern const u16 gItemIconPalette_RetroMail[];
+// Extra mail
+extern const u32 gItemIcon_FlowerMail[];
+extern const u16 gItemIconPalette_FlowerMail[];
+extern const u32 gItemIcon_EonMail[];
+extern const u16 gItemIconPalette_EonMail[];
+extern const u32 gItemIcon_AirMail[];
+extern const u16 gItemIconPalette_AirMail[];
+extern const u32 gItemIcon_BloomMail[];
+extern const u16 gItemIconPalette_BloomMail[];
+extern const u32 gItemIcon_HeartMail[];
+extern const u16 gItemIconPalette_HeartMail[];
+extern const u32 gItemIcon_TunnelMail[];
+extern const u16 gItemIconPalette_TunnelMail[];
+extern const u32 gItemIcon_BubbleMail[];
+extern const u16 gItemIconPalette_BubbleMail[];
+extern const u32 gItemIcon_LikeMail[];
+extern const u16 gItemIconPalette_LikeMail[];
+extern const u32 gItemIcon_GreetMail[];
+extern const u16 gItemIconPalette_GreetMail[];
+extern const u32 gItemIcon_FavoredMail[];
+extern const u16 gItemIconPalette_FavoredMail[];
+extern const u32 gItemIcon_ThanksMail[];
+extern const u16 gItemIconPalette_ThanksMail[];
 // Evolution Items
 extern const u32 gItemIcon_FireStone[];
 extern const u16 gItemIconPalette_FireStone[];
@@ -983,6 +1018,8 @@ extern const u32 gItemIcon_Audinite[];
 extern const u16 gItemIconPalette_Audinite[];
 extern const u32 gItemIcon_Diancite[];
 extern const u16 gItemIconPalette_Diancite[];
+extern const u32 gItemIcon_Emboarite[];
+extern const u16 gItemIconPalette_Emboarite[];
 // Gems
 extern const u32 gItemIcon_NormalGem[];
 extern const u16 gItemIconPalette_NormalGem[];
@@ -1742,6 +1779,42 @@ extern const u16 gItemIconPalette_TwiceSpicedRadish[];
 
 extern const u32 gItemIcon_ReturnToFieldArrow[];
 extern const u16 gItemIconPalette_ReturnToFieldArrow[];
+
+//Extra items
+extern const u32 gItemIcon_ParkBallGS[];
+extern const u16 gItemIconPalette_ParkBallGS[];
+extern const u32 gItemIcon_SusBall[];
+extern const u16 gItemIconPalette_SusBall[];
+extern const u32 gItemIcon_GreatSusBall[];
+extern const u16 gItemIconPalette_GreatSusBall[];
+extern const u32 gItemIcon_UltraSusBall[];
+extern const u16 gItemIconPalette_UltraSusBall[];
+extern const u32 gItemIcon_StrangerBall[];
+extern const u16 gItemIconPalette_StrangerBall[];
+extern const u32 gItemIcon_PinkBow[];
+extern const u16 gItemIconPalette_PinkBow[];
+extern const u32 gItemIcon_PolkadotBow[];
+extern const u16 gItemIconPalette_PolkadotBow[];
+extern const u32 gItemIcon_Extreminite[];
+extern const u16 gItemIconPalette_Extreminite[];
+extern const u32 gItemIcon_SilverLeaf[];
+extern const u16 gItemIconPalette_SilverLeaf[];
+extern const u32 gItemIcon_GoldLeaf[];
+extern const u16 gItemIconPalette_GoldLeaf[];
+extern const u32 gItemIcon_SlowpokeTail[];
+extern const u16 gItemIconPalette_SlowpokeTail[];
+extern const u32 gItemIcon_GoldDust[];
+extern const u16 gItemIconPalette_GoldDust[];
+extern const u32 gItemIcon_RancidPokeblock[];
+extern const u16 gItemIconPalette_RancidPokeblock[];
+extern const u32 gItemIcon_Pretzel[];
+extern const u16 gItemIconPalette_Pretzel[];
+extern const u32 gItemIcon_ChocolateSlab[];
+extern const u16 gItemIconPalette_ChocolateSlab[];
+extern const u32 gItemIcon_Gobstopper[];
+extern const u16 gItemIconPalette_Gobstopper[];
+extern const u32 gItemIcon_Toblerone[];
+extern const u16 gItemIconPalette_Toblerone[];
 
 //menu graphics
 extern const u16 gMenuInfoElements1_Pal[16];
@@ -3207,6 +3280,11 @@ extern const u32 gBattleAnimBgImage_Swamp[];
 extern const u16 gBattleAnimBGPalette_Swamp[];
 extern const u32 gBattleAnimBgTilemap_Swamp[];
 
+// Super Glitch
+extern const u32 gBattleAnimBgImage_SuperGlitch[];
+extern const u16 gBattleAnimBgPalette_SuperGlitch[];
+extern const u32 gBattleAnimBgTilemap_SuperGlitch[];
+
 // Pokédex Area Screen
 extern const u32 gPokedexAreaScreenAreaUnknown_Gfx[];
 extern const u16 gPokedexAreaScreenAreaUnknown_Pal[];
@@ -3394,6 +3472,10 @@ extern const u32 gMailTiles_Fab[];
 extern const u32 gMailTilemap_Fab[];
 extern const u32 gMailTiles_Retro[];
 extern const u32 gMailTilemap_Retro[];
+// Extra Mail
+extern const u16 gMailPalette_Flower[];
+extern const u32 gMailTiles_Flower[];
+extern const u32 gMailTilemap_Flower[];
 
 extern const u8 gMonMarkingsMenu_Gfx[];
 extern const u16 gMonMarkingsMenu_Pal[];

@@ -64,10 +64,7 @@
 
 #define min(a, b) ((a) < (b) ? (a) : (b))
 #define max(a, b) ((a) >= (b) ? (a) : (b))
-
-#if MODERN
 #define abs(x) (((x) < 0) ? -(x) : (x))
-#endif
 
 // Used in cases where division by 0 can occur in the retail version.
 // Avoids invalid opcodes on some emulators, and the otherwise UB.
@@ -829,8 +826,8 @@ struct ContestWinner
     u32 trainerId;
     u16 species;
     u8 contestCategory;
-    u8 monName[VANILLA_POKEMON_NAME_LENGTH + 1];
-    u8 trainerName[PLAYER_NAME_LENGTH + 1];
+    u8 monName[POKEMON_NAME_LENGTH + 1];
+    u8 trainerName[POKEMON_NAME_LENGTH + 1];
     u8 contestRank:7;
     bool8 isShiny:1;
     //u8 padding;

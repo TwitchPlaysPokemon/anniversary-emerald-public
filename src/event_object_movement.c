@@ -524,6 +524,73 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Lugia,                 OBJ_EVENT_PAL_TAG_LUGIA},
     {gObjectEventPal_RubySapphireBrendan,   OBJ_EVENT_PAL_TAG_RS_BRENDAN},
     {gObjectEventPal_RubySapphireMay,       OBJ_EVENT_PAL_TAG_RS_MAY},
+	// Hosts
+    {gObjectEventPal_MayFloraSky,           OBJ_EVENT_PAL_TAG_MAY_FLORA_SKY},
+    {gObjectEventPal_Wally,                 OBJ_EVENT_PAL_TAG_BRENDAN_TWILIGHT},
+    {gObjectEventPal_Crewmate,              OBJ_EVENT_PAL_TAG_CREWMATE},
+    {gObjectEventPal_Rocket,                OBJ_EVENT_PAL_TAG_ROCKET},
+    {gObjectEventPal_Cyan,                  OBJ_EVENT_PAL_TAG_CYAN},
+    {gObjectEventPal_RedGreen,              OBJ_EVENT_PAL_TAG_RED_GREEN},
+    {gObjectEventPal_TriHardF,              OBJ_EVENT_PAL_TAG_TRIHARD_F},
+    {gObjectEventPal_Hilbert,               OBJ_EVENT_PAL_TAG_HILBERT},
+    {gObjectEventPal_NeilTyra,              OBJ_EVENT_PAL_TAG_NEIL_TYRA},
+    {gObjectEventPal_BrendanSeafoam,        OBJ_EVENT_PAL_TAG_BRENDAN_SEAFOAM},
+    {gObjectEventPal_Wes,                   OBJ_EVENT_PAL_TAG_WES},
+    {gObjectEventPal_Impostor,              OBJ_EVENT_PAL_TAG_IMPOSTOR},
+    {gObjectEventPal_April,                 OBJ_EVENT_PAL_TAG_APRIL},
+    {gObjectEventPal_Michael,               OBJ_EVENT_PAL_TAG_MICHAEL},
+    {gObjectEventPal_Elio,                  OBJ_EVENT_PAL_TAG_ELIO},
+    {gObjectEventPal_ElioBlonde,            OBJ_EVENT_PAL_TAG_ELIO_BLONDE},
+    {gObjectEventPal_Ethan,                 OBJ_EVENT_PAL_TAG_ETHAN},
+    {gObjectEventPal_Kris,                  OBJ_EVENT_PAL_TAG_KRIS},
+    {gObjectEventPal_Lucas,                 OBJ_EVENT_PAL_TAG_LUCAS},
+    {gObjectEventPal_Akari,                 OBJ_EVENT_PAL_TAG_AKARI},
+    {gObjectEventPal_Chronya,               OBJ_EVENT_PAL_TAG_CHRONYA},
+    {gObjectEventPal_Florian,               OBJ_EVENT_PAL_TAG_FLORIAN},
+    {gObjectEventPal_Evan,                  OBJ_EVENT_PAL_TAG_EVAN},
+    {gObjectEventPal_Nate,                  OBJ_EVENT_PAL_TAG_NATE},
+    {gObjectEventPal_ElioUltra,             OBJ_EVENT_PAL_TAG_ELIO_ULTRA},
+    {gObjectEventPal_RedBlue,               OBJ_EVENT_PAL_TAG_RED_BLUE},
+    {gObjectEventPal_Rosa,                  OBJ_EVENT_PAL_TAG_ROSA},
+    {gObjectEventPal_LucasDP,               OBJ_EVENT_PAL_TAG_LUCAS_DP},
+    {gObjectEventPal_DawnDP,                OBJ_EVENT_PAL_TAG_DAWN_DP},
+    {gObjectEventPal_Gloria,                OBJ_EVENT_PAL_TAG_GLORIA},
+    {gObjectEventPal_Honey,                 OBJ_EVENT_PAL_TAG_HONEY},
+    {gObjectEventPal_Green,                 OBJ_EVENT_PAL_TAG_GREEN},
+    {gObjectEventPal_Adam,                  OBJ_EVENT_PAL_TAG_ADAM},
+    {gObjectEventPal_RedRed,                OBJ_EVENT_PAL_TAG_RED_RED},
+    {gObjectEventPal_RedYellow,             OBJ_EVENT_PAL_TAG_RED_YELLOW},
+    {gObjectEventPal_Serena,                OBJ_EVENT_PAL_TAG_SERENA},
+    {gObjectEventPal_Iron,                  OBJ_EVENT_PAL_TAG_IRON},
+    {gObjectEventPal_GloriaFair,            OBJ_EVENT_PAL_TAG_GLORIA_FAIR},
+    {gObjectEventPal_GloriaFairBlonde,      OBJ_EVENT_PAL_TAG_GLORIA_FAIR_BLONDE},
+    {gObjectEventPal_Calem,                 OBJ_EVENT_PAL_TAG_CALEM},
+    {gObjectEventPal_Stiles,                OBJ_EVENT_PAL_TAG_STILES},
+    {gObjectEventPal_Dawn,                  OBJ_EVENT_PAL_TAG_DAWN},
+    {gObjectEventPal_Juliana,               OBJ_EVENT_PAL_TAG_JULIANA},
+    {gObjectEventPal_JulianaUva,            OBJ_EVENT_PAL_TAG_JULIANA_UVA},
+    {gObjectEventPal_SerenaFair,            OBJ_EVENT_PAL_TAG_SERENA_FAIR},
+    {gObjectEventPal_SerenaPale,            OBJ_EVENT_PAL_TAG_SERENA_PALE},
+    {gObjectEventPal_BrendanEm,             OBJ_EVENT_PAL_TAG_BRENDAN_EM},
+    {gObjectEventPal_MayEm,                 OBJ_EVENT_PAL_TAG_MAY_EM},
+    {gObjectEventPal_Rei,                   OBJ_EVENT_PAL_TAG_REI},
+    {gObjectEventPal_Paul,                  OBJ_EVENT_PAL_TAG_PAUL},
+    {gObjectEventPal_Lyra,                  OBJ_EVENT_PAL_TAG_LYRA},
+    {gObjectEventPal_Hilda,                 OBJ_EVENT_PAL_TAG_HILDA},
+    {gObjectEventPal_Alma,                  OBJ_EVENT_PAL_TAG_ALMA},
+    {gObjectEventPal_Treekid,               OBJ_EVENT_PAL_TAG_TREEKID},
+    {gObjectEventPal_Torchick,              OBJ_EVENT_PAL_TAG_TORCHICK},
+    {gObjectEventPal_Mudkid,                OBJ_EVENT_PAL_TAG_MUDKID},
+    {gObjectEventPal_EthanHGSS,             OBJ_EVENT_PAL_TAG_ETHAN_HGSS},
+	//Extra NPCs
+    {gObjectEventPal_Lisia,                 OBJ_EVENT_PAL_TAG_LISIA},
+    {gObjectEventPal_Jasmine,               OBJ_EVENT_PAL_TAG_JASMINE},
+    {gObjectEventPal_Daisy,                 OBJ_EVENT_PAL_TAG_DAISY},
+    {gObjectEventPal_Fantina,               OBJ_EVENT_PAL_TAG_FANTINA},
+    {gObjectEventPal_Naomi,                 OBJ_EVENT_PAL_TAG_NAOMI},
+    {gObjectEventPal_Johanna,               OBJ_EVENT_PAL_TAG_JOHANNA},
+    {gObjectEventPal_Lydia,                 OBJ_EVENT_PAL_TAG_LYDIA},
+    {gObjectEventPal_Pumbloom,              OBJ_EVENT_PAL_TAG_PUMBLOOM},
 #if OW_FOLLOWERS_POKEBALLS
     {gObjectEventPal_MasterBall,            OBJ_EVENT_PAL_TAG_BALL_MASTER},
     {gObjectEventPal_UltraBall,             OBJ_EVENT_PAL_TAG_BALL_ULTRA},
@@ -2762,7 +2829,11 @@ void TrySpawnObjectEvents(s16 cameraX, s16 cameraY)
             s16 npcX = template->x + MAP_OFFSET;
             s16 npcY = template->y + MAP_OFFSET;
 
-            if (top <= npcY && bottom >= npcY && left <= npcX && right >= npcX && !FlagGet(template->flagId))
+            bool8 shouldSpawn = !FlagGet(template->flagId);
+            if ((template->trainerType & TRAINER_TYPE_KEEP_LOADED) == 0)
+                shouldSpawn &= (top <= npcY && bottom >= npcY && left <= npcX && right >= npcX);
+
+            if (shouldSpawn)
             {
                 if (template->graphicsId == OBJ_EVENT_GFX_LIGHT_SPRITE)
                     SpawnLightSprite(npcX, npcY, cameraX, cameraY, template->trainerRange_berryTreeId); // light sprite instead
@@ -2788,11 +2859,17 @@ void RemoveObjectEventsOutsideView(void)
         if (!isActiveLinkPlayer)
         {
             struct ObjectEvent *objectEvent = &gObjectEvents[i];
+            const struct ObjectEventTemplate *template = FindObjectEventTemplateByLocalId(objectEvent->localId, gSaveBlock1Ptr->objectEventTemplates, gMapHeader.events->objectEventCount);
 
             // Followers should not go OOB, or their sprites may be freed early during a cross-map scripting event,
             // such as Wally's Ralts catch sequence
-            if (objectEvent->active && !objectEvent->isPlayer && objectEvent->localId != OBJ_EVENT_ID_FOLLOWER
-             && objectEvent->localId != OBJ_EVENT_ID_NPC_FOLLOWER)
+            if (
+                objectEvent->active 
+             && !objectEvent->isPlayer 
+             && (template->trainerType & TRAINER_TYPE_KEEP_LOADED) == 0 
+             && objectEvent->localId != OBJ_EVENT_ID_FOLLOWER
+             && objectEvent->localId != OBJ_EVENT_ID_NPC_FOLLOWER
+            ) 
                 RemoveObjectEventIfOutsideView(objectEvent);
         }
     }
@@ -3808,7 +3885,7 @@ bool8 ObjectEventIsTrainerAndCloseToPlayer(struct ObjectEvent *objectEvent)
     if (!TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_DASH))
         return FALSE;
 
-    if (objectEvent->trainerType != TRAINER_TYPE_NORMAL && objectEvent->trainerType != TRAINER_TYPE_BURIED)
+    if (objectEvent->trainerType != TRAINER_TYPE_NORMAL && objectEvent->trainerType != TRAINER_TYPE_BURIED && objectEvent->trainerType != TRAINER_TYPE_BUMP_TO_INTERACT)
         return FALSE;
 
     PlayerGetDestCoords(&playerX, &playerY);

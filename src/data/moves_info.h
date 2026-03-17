@@ -22792,4 +22792,712 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .ignoresProtect = TRUE,
         .battleAnimScript = gBattleAnimMove_GMaxRapidFlow,
     },
+	
+	// Extra moves
+	
+    [MOVE_POWER_BALLAD] =
+    {
+        .name = COMPOUND_STRING("Power Ballad"),
+        .description = COMPOUND_STRING(
+            "A loud chant that raises\n"
+            "the user's Attack."),
+        .effect = EFFECT_HIT,
+        .power = 60,
+        .type = TYPE_SOUND,
+        .accuracy = 100,
+        .pp = 20,
+        .target = MOVE_TARGET_BOTH,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_ATK_PLUS_1,
+            .self = TRUE,
+            .chance = 100,
+        }),
+        .soundMove = TRUE,
+        .ignoresSubstitute = B_UPDATED_MOVE_FLAGS >= GEN_6,
+        .contestEffect = C_UPDATED_MOVE_EFFECTS >= GEN_6 ? CONTEST_EFFECT_STARTLE_PREV_MONS : CONTEST_EFFECT_BADLY_STARTLE_PREV_MONS,
+        .contestCategory = CONTEST_CATEGORY_COOL,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_PowerBallad,
+    },
+
+    [MOVE_BASS_TREMOR] =
+    {
+        .name = COMPOUND_STRING("Bass Tremor"),
+        .description = COMPOUND_STRING(
+            "A powerful sound-based\n"
+            "attack."),
+        .effect = EFFECT_HIT,
+        .power = 100,
+        .type = TYPE_SOUND,
+        .accuracy = 100,
+        .pp = 10,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .soundMove = TRUE,
+        .damagesUnderground = TRUE,
+        .ignoresSubstitute = B_UPDATED_MOVE_FLAGS >= GEN_6,
+        .contestEffect = CONTEST_EFFECT_BADLY_STARTLE_PREV_MONS,
+        .contestCategory = CONTEST_CATEGORY_COOL,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_BassTremor,
+    },
+
+    [MOVE_MUSTARD_GAS] =
+    {
+        .name = COMPOUND_STRING("Mustard Gas"),
+        .description = COMPOUND_STRING(
+            "Hits the foe with a toxic\n"
+            "gas that may burn."),
+        .effect = EFFECT_HIT,
+        .power = 90,
+        .type = TYPE_GAS,
+        .accuracy = 100,
+        .pp = 10,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_BURN,
+            .chance = 30
+        }),
+        .ignoresSubstitute = B_UPDATED_MOVE_FLAGS >= GEN_6,
+        .contestEffect = CONTEST_EFFECT_WORSEN_CONDITION_OF_PREV_MONS,
+        .contestCategory = CONTEST_CATEGORY_TOUGH,
+        .contestComboStarterId = COMBO_STARTER_POISON_GAS,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_MustardGas,
+    },
+	
+    [MOVE_LAVA_POOL] =
+    {
+        .name = COMPOUND_STRING("Lava Pool"),
+        .description = COMPOUND_STRING(
+            "Opens up a lava pool that\n"
+            "burns foes switching in."),
+        .effect = EFFECT_LAVA_POOL,
+        .power = 0,
+        .type = TYPE_FIRE,
+        .accuracy = 80,
+        .pp = 15,
+        .target = MOVE_TARGET_OPPONENTS_FIELD,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_STATUS,
+        .zMove = { .effect = Z_EFFECT_DEF_UP_1 },
+        .ignoresProtect = TRUE,
+        .mirrorMoveBanned = TRUE,
+        .magicCoatAffected = B_UPDATED_MOVE_FLAGS >= GEN_5,
+        .forcePressure = TRUE,
+        .skyBattleBanned = TRUE,
+        .contestEffect = CONTEST_EFFECT_MAKE_FOLLOWING_MONS_NERVOUS,
+        .contestCategory = CONTEST_CATEGORY_BEAUTY,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_LavaPool,
+    },
+	
+    [MOVE_CRYSTAL_BOLT] =
+    {
+        .name = COMPOUND_STRING("Crystal Bolt"),
+        .description = COMPOUND_STRING(
+            "An electric attack that\n"
+            "can hit Ground-types."),
+        .effect = EFFECT_EFFECTIVE_ON_ARG,
+        .power = 70,
+        .type = TYPE_ELECTRIC,
+        .accuracy = 100,
+        .pp = 20,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .argument = { .type = TYPE_GROUND },
+        .contestEffect = CONTEST_EFFECT_REPETITION_NOT_BORING,
+        .contestCategory = CONTEST_CATEGORY_COOL,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_CrystalBolt,
+    },
+	
+    [MOVE_TRI_ATTACK_TRI] =
+    {
+        .name = COMPOUND_STRING("Tri Attack"),
+        .description = COMPOUND_STRING(
+            "Fires three types of beams.\n"
+        #if B_USE_FROSTBITE == TRUE
+            "May burn/para/frostbite."),
+        #else
+            "May burn/paralyze/freeze."),
+        #endif
+        .effect = EFFECT_HIT,
+        .power = 80,
+        .type = TYPE_TRI,
+        .accuracy = 100,
+        .pp = 10,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_TRI_ATTACK,
+            .chance = 20,
+        }),
+        .contestEffect = C_UPDATED_MOVE_EFFECTS >= GEN_6 ? CONTEST_EFFECT_QUALITY_DEPENDS_ON_TIMING : CONTEST_EFFECT_STARTLE_PREV_MONS,
+        .contestCategory = CONTEST_CATEGORY_BEAUTY,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {COMBO_STARTER_LOCK_ON},
+        .battleAnimScript = gBattleAnimMove_TriAttack,
+        .validApprenticeMove = TRUE,
+    },
+	
+    [MOVE_DOUBLE_SLAP_FAIRY] =
+    {
+        .name = COMPOUND_STRING("Double Slap"),
+        .description = COMPOUND_STRING(
+            "Repeatedly slaps the foe\n"
+            "2 to 5 times."),
+        .effect = EFFECT_MULTI_HIT,
+        .power = 15,
+        .type = TYPE_FAIRY,
+        .accuracy = 85,
+        .pp = 10,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .makesContact = TRUE,
+        .contestEffect = C_UPDATED_MOVE_EFFECTS >= GEN_6 ? CONTEST_EFFECT_QUALITY_DEPENDS_ON_TIMING : CONTEST_EFFECT_STARTLE_MON_WITH_JUDGES_ATTENTION,
+        .contestCategory = C_UPDATED_MOVE_CATEGORIES >= GEN_6 ? CONTEST_CATEGORY_CUTE : CONTEST_CATEGORY_TOUGH,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {COMBO_STARTER_POUND},
+        .battleAnimScript = gBattleAnimMove_DoubleSlap,
+    },
+	
+    [MOVE_KINGS_GUARD] =
+    {
+        .name = COMPOUND_STRING("King's Guard"),
+        .description = COMPOUND_STRING(
+            "Evades damage, and sharply\n"
+            "reduces Attack if struck."),
+        .effect = EFFECT_PROTECT,
+        .power = 0,
+        .type = TYPE_STEEL,
+        .accuracy = 0,
+        .pp = 10,
+        .target = MOVE_TARGET_USER,
+        .priority = 4,
+        .category = DAMAGE_CATEGORY_STATUS,
+        .argument = { .protectMethod = PROTECT_KINGS_SHIELD },
+        .zMove = { .effect = Z_EFFECT_RESET_STATS },
+        .ignoresProtect = TRUE,
+        .mirrorMoveBanned = TRUE,
+        .metronomeBanned = TRUE,
+        .copycatBanned = TRUE,
+        .instructBanned = TRUE,
+        .assistBanned = TRUE,
+        .contestEffect = CONTEST_EFFECT_AVOID_STARTLE,
+        .contestCategory = CONTEST_CATEGORY_COOL,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_KingsShield,
+    },
+	
+    [MOVE_FLAME_OF_RAGE] =
+    {
+        .name = COMPOUND_STRING("Flame of Rage"),
+        .description = COMPOUND_STRING(
+            "Sprays fire-shaped rays.\n"
+            "High chance of burn."),
+        .effect = EFFECT_HIT,
+        .power = 65,
+        .type = TYPE_FIRE,
+        .accuracy = 100,
+        .pp = 20,
+        .target = MOVE_TARGET_BOTH,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_BURN,
+            .chance = 40,
+        }),
+        .ignoresSubstitute = B_UPDATED_MOVE_FLAGS >= GEN_6,
+        .contestEffect = CONTEST_EFFECT_BETTER_IF_FIRST,
+        .contestCategory = CONTEST_CATEGORY_COOL,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_FlameOfRage,
+    },
+	
+    [MOVE_SHADOW_FLAME] =
+    {
+        .name = COMPOUND_STRING("Shadow Flame"),
+        .description = COMPOUND_STRING(
+            "A grudgeful fire with a high\n"
+            "critical-hit ratio. May burn."),
+        .effect = EFFECT_HIT,
+        .power = 90,
+        .type = TYPE_GHOST,
+        .accuracy = 100,
+        .pp = 5,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .criticalHitStage = 1,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_BURN,
+            .chance = 30,
+        }),
+        .ignoresSubstitute = B_UPDATED_MOVE_FLAGS >= GEN_6,
+        .contestEffect = CONTEST_EFFECT_BETTER_WHEN_LATER,
+        .contestCategory = CONTEST_CATEGORY_TOUGH,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {COMBO_STARTER_CURSE},
+        .battleAnimScript = gBattleAnimMove_ShadowFlame,
+    },
+	
+    [MOVE_ICEBERG] =
+    {
+        .name = COMPOUND_STRING("Iceberg"),
+        .description = COMPOUND_STRING(
+            "A chilling attack that\n"
+        #if B_USE_FROSTBITE == TRUE
+            "may cause frostbite."),
+        #else
+            "may freeze the target."),
+        #endif
+        .effect = EFFECT_HIT,
+        .power = 70,
+        .type = TYPE_ICE,
+        .accuracy = 90,
+        .pp = 10,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_FREEZE_OR_FROSTBITE,
+            .chance = 30,
+        }),
+        .contestEffect = CONTEST_EFFECT_BADLY_STARTLE_MONS_WITH_GOOD_APPEALS,
+        .contestCategory = CONTEST_CATEGORY_BEAUTY,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_SheerCold,
+    },
+	
+    [MOVE_CUT_GRASS] =
+    {
+        .name = COMPOUND_STRING("Cut"),
+        .description = COMPOUND_STRING(
+            "Cuts a foe with sharp limbs.\n"
+            "High critical-hit ratio."),
+        .effect = EFFECT_HIT,
+        .power = 70,
+        .type = TYPE_GRASS,
+        .accuracy = 100,
+        .pp = 15,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .criticalHitStage = 1,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .makesContact = TRUE,
+        .slicingMove = TRUE,
+        .contestEffect = C_UPDATED_MOVE_EFFECTS >= GEN_6 ? CONTEST_EFFECT_HIGHLY_APPEALING : CONTEST_EFFECT_BADLY_STARTLE_MONS_WITH_GOOD_APPEALS,
+        .contestCategory = CONTEST_CATEGORY_COOL,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {COMBO_STARTER_SWORDS_DANCE},
+        .battleAnimScript = gBattleAnimMove_Cut,
+    },
+	
+    [MOVE_BOLT_BLITZ] =
+    {
+        .name = COMPOUND_STRING("Bolt Blitz"),
+        .description = COMPOUND_STRING(
+            "A high-voltage burst that\n"
+            "also hurts the user."),
+        .effect = EFFECT_RECOIL,
+        .power = 120,
+        .type = TYPE_ELECTRIC,
+        .accuracy = 100,
+        .pp = 15,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .argument = { .recoilPercentage = 25 },
+        .makesContact = TRUE,
+        .contestEffect = CONTEST_EFFECT_USER_MORE_EASILY_STARTLED,
+        .contestCategory = CONTEST_CATEGORY_COOL,
+        .contestComboStarterId = COMBO_STARTER_CHARGE,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_VoltTackle,
+    },
+
+    [MOVE_VIRUGAIT] =
+    {
+        .name = COMPOUND_STRING("Virugait"),
+        .description = COMPOUND_STRING(
+            "A venomous charge that\n"
+            "raises the user's Speed."),
+        .effect = EFFECT_HIT,
+        .power = 75,
+        .type = TYPE_POISON,
+        .accuracy = 100,
+        .pp = 10,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .makesContact = TRUE,
+        .additionalEffects = ADDITIONAL_EFFECTS(
+            {
+                .moveEffect = MOVE_EFFECT_SPD_PLUS_1,
+                .self = TRUE,
+                .chance = 100,
+            }
+        ),
+        .contestEffect = CONTEST_EFFECT_NEXT_APPEAL_EARLIER,
+        .contestCategory = CONTEST_CATEGORY_TOUGH,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_Virugait,
+    },
+	
+    [MOVE_CUT_STEEL] =
+    {
+        .name = COMPOUND_STRING("Cut"),
+        .description = COMPOUND_STRING(
+            "Cuts a foe with sharp limbs.\n"
+            "High critical-hit ratio."),
+        .effect = EFFECT_HIT,
+        .power = 60,
+        .type = TYPE_STEEL,
+        .accuracy = 100,
+        .pp = 30,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .criticalHitStage = 1,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .makesContact = TRUE,
+        .slicingMove = TRUE,
+        .contestEffect = C_UPDATED_MOVE_EFFECTS >= GEN_6 ? CONTEST_EFFECT_HIGHLY_APPEALING : CONTEST_EFFECT_BADLY_STARTLE_MONS_WITH_GOOD_APPEALS,
+        .contestCategory = CONTEST_CATEGORY_COOL,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {COMBO_STARTER_SWORDS_DANCE},
+        .battleAnimScript = gBattleAnimMove_Cut,
+    },
+	
+    [MOVE_DAZZLE_DUST] =
+    {
+        .name = COMPOUND_STRING("Dazzle Dust"),
+        .description = COMPOUND_STRING(
+            "Attacks with mystic dust\n"
+            "that cuts half the foe's HP."),
+        .effect = EFFECT_FIXED_PERCENT_DAMAGE,
+        .power = 1,
+        .type = TYPE_FAIRY,
+        .accuracy = 95,
+        .pp = 10,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .argument = { .damagePercentage = 50 },
+        .contestEffect = CONTEST_EFFECT_STARTLE_PREV_MON,
+        .contestCategory = CONTEST_CATEGORY_CUTE,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_DazzleDust,
+    },
+	
+    [MOVE_CUT_BUG] =
+    {
+        .name = COMPOUND_STRING("Cut"),
+        .description = COMPOUND_STRING(
+            "Attacks the foe with sharp\n"
+            "blades or claws."),
+        .effect = EFFECT_HIT,
+        .power = 65,
+        .type = TYPE_BUG,
+        .accuracy = 100,
+        .pp = 30,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .makesContact = TRUE,
+        .slicingMove = TRUE,
+        .contestEffect = C_UPDATED_MOVE_EFFECTS >= GEN_6 ? CONTEST_EFFECT_HIGHLY_APPEALING : CONTEST_EFFECT_BADLY_STARTLE_MONS_WITH_GOOD_APPEALS,
+        .contestCategory = CONTEST_CATEGORY_COOL,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {COMBO_STARTER_SWORDS_DANCE},
+        .battleAnimScript = gBattleAnimMove_Cut,
+    },
+
+    [MOVE_PALEOBREATH] =
+    {
+        .name = COMPOUND_STRING("Paleobreath"),
+        .description = COMPOUND_STRING(
+            "Breathes out antique energy.\n"
+            "May raise Sp. Atk."),
+        .effect = EFFECT_HIT,
+        .power = 55,
+        .type = TYPE_ROCK,
+        .accuracy = 100,
+        .pp = 25,
+        .target = MOVE_TARGET_BOTH,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_SP_ATK_PLUS_1,
+            .self = TRUE,
+            .chance = 60,
+        }),
+        .contestEffect = CONTEST_EFFECT_BETTER_WITH_GOOD_CONDITION,
+        .contestCategory = CONTEST_CATEGORY_TOUGH,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_Paleobreath,
+    },
+	
+    [MOVE_AQUA_BOLT] =
+    {
+        .name = COMPOUND_STRING("Aqua Bolt"),
+        .description = COMPOUND_STRING(
+            "Shoots electrically-charged\n"
+            "water. May also paralyze."),
+        .effect = EFFECT_HIT,
+        .power = 70,
+        .type = TYPE_WATER,
+        .accuracy = 90,
+        .pp = 20,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_PARALYSIS,
+            .chance = 40,
+        }),
+        .contestEffect = CONTEST_EFFECT_HIGHLY_APPEALING,
+        .contestCategory = CONTEST_CATEGORY_BEAUTY,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_AquaBolt,
+    },
+	
+    [MOVE_TYPHOON] =
+    {
+        .name = COMPOUND_STRING("Typhoon"),
+        .description = COMPOUND_STRING(
+            "Traps the foe in a fierce\n"
+            "wind. May cause confusion."),
+        .effect = EFFECT_HIT,
+        .power = 120,
+        .type = TYPE_FLYING,
+        .accuracy = 100,
+        .pp = 5,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .windMove = TRUE,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_DEF_PLUS_2,
+			.self = TRUE,
+            .chance = 70,
+        }, {
+            .moveEffect = MOVE_EFFECT_SP_ATK_MINUS_2,
+			.self = TRUE,
+            .chance = 70,
+        },{
+            .moveEffect = MOVE_EFFECT_SP_DEF_PLUS_1,
+			.self = TRUE,
+            .chance = 70,
+        },{
+            .moveEffect = MOVE_EFFECT_SPD_MINUS_1,
+			.self = TRUE,
+            .chance = 70,
+        },{
+            .moveEffect = MOVE_EFFECT_ACC_MINUS_2,
+			.self = TRUE,
+            .chance = 70,
+        }),
+        .contestEffect = CONTEST_EFFECT_BADLY_STARTLE_MONS_WITH_GOOD_APPEALS,
+        .contestCategory = CONTEST_CATEGORY_COOL,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_Typhoon,
+    },
+	
+    [MOVE_GIGA_SPARK] =
+    {
+        .name = COMPOUND_STRING("Giga Spark"),
+        .description = COMPOUND_STRING(
+            "A high-voltage attack. May\n"
+            "sharply lower user's Def."),
+        .effect = EFFECT_HIT,
+        .power = 120,
+        .type = TYPE_ELECTRIC,
+        .accuracy = 80,
+        .pp = 5,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+		.makesContact = TRUE,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_GIGA_SPARK,
+            .chance = 30,
+        }),
+        .contestEffect = CONTEST_EFFECT_QUALITY_DEPENDS_ON_TIMING,
+        .contestCategory = CONTEST_CATEGORY_COOL,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_GigaSpark,
+    },
+	
+    [MOVE_DIAMOND_BLAST] =
+    {
+        .name = COMPOUND_STRING("Diamond Blast"),
+        .description = COMPOUND_STRING(
+            "A sparkling shock wave. May\n"
+            "lower the user's Sp. Def."),
+        .effect = EFFECT_HIT,
+        .power = 100,
+        .type = TYPE_ROCK,
+        .accuracy = 100,
+        .pp = 10,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_SP_DEF_MINUS_2,
+            .self = TRUE,
+            .chance = 20,
+        }),
+        .contestEffect = CONTEST_EFFECT_HIGHLY_APPEALING,
+        .contestCategory = CONTEST_CATEGORY_BEAUTY,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_DiamondBlast,
+    },
+	
+    [MOVE_RAZE_EARTH] =
+    {
+        .name = COMPOUND_STRING("Raze Earth"),
+        .description = COMPOUND_STRING(
+            "The user shakes the ground\n"
+            "to attack. Hurts the user."),
+        .effect = EFFECT_RECOIL,
+        .power = 120,
+        .type = TYPE_GROUND,
+        .accuracy = 100,
+        .pp = 15,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .argument = { .recoilPercentage = 33 },
+        .makesContact = TRUE,
+        .contestEffect = CONTEST_EFFECT_USER_MORE_EASILY_STARTLED,
+        .contestCategory = CONTEST_CATEGORY_TOUGH,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_Eruption,
+    },
+	
+    [MOVE_COVET_FAIRY] =
+    {
+        .name = COMPOUND_STRING("Covet"),
+        .description = COMPOUND_STRING(
+            "Cutely begs to obtain an\n"
+            "item held by the foe."),
+        .effect = EFFECT_STEAL_ITEM,
+        .power = B_UPDATED_MOVE_DATA >= GEN_5 ? 60 : 40,
+        .type = TYPE_FAIRY,
+        .accuracy = 100,
+        .pp = B_UPDATED_MOVE_DATA >= GEN_6 ? 25 : 40,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .makesContact = B_UPDATED_MOVE_DATA >= GEN_4,
+        .meFirstBanned = TRUE,
+        .metronomeBanned = TRUE,
+        .copycatBanned = TRUE,
+        .assistBanned = TRUE,
+        .contestEffect = CONTEST_EFFECT_APPEAL_AS_GOOD_AS_PREV_ONES,
+        .contestCategory = CONTEST_CATEGORY_CUTE,
+        .contestComboStarterId = COMBO_STARTER_COVET,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_Covet,
+        .validApprenticeMove = TRUE,
+    },
+	
+    [MOVE_GULP_MISSILE] =
+    {
+        .name = COMPOUND_STRING("Gulp Missile"),
+        .description = COMPOUND_STRING(
+            "Gulps prey on one turn,\n"
+            "then spits it the next."),
+        .effect = EFFECT_TWO_TURNS_ATTACK,
+        .power = 120,
+        .type = TYPE_WATER,
+        .accuracy = 100,
+        .pp = 15,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .argument.twoTurnAttack = { .stringId = STRINGID_GULPEDUPAFISH },
+        .contestEffect = CONTEST_EFFECT_JAMS_OTHERS_BUT_MISS_ONE_TURN,
+        .contestCategory = CONTEST_CATEGORY_BEAUTY,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_GulpMissileMove,
+    },
+	
+    [MOVE_SUPER_GLITCH] =
+    {
+        .name = COMPOUND_STRING("Super Glitch"),
+        .description = COMPOUND_STRING(
+            "Causes glitches in the fabric\n"
+        #if B_USE_FROSTBITE == TRUE
+            "of reality. Often frostbites."),
+        #else
+            "of reality. Often freezes."),
+        #endif
+        .effect = EFFECT_HIT,
+        .power = 75,
+        .type = TYPE_MYSTERY,
+        .accuracy = 95,
+        .pp = 13,
+        .target = MOVE_TARGET_SELECTED,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_FREEZE_OR_FROSTBITE,
+            .chance = 50,
+        }),
+        .contestEffect = CONTEST_EFFECT_BADLY_STARTLE_PREV_MONS,
+        .contestCategory = CONTEST_CATEGORY_SMART,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_SuperGlitch,
+        .validApprenticeMove = TRUE,
+    },
+	
+    [MOVE_SHADOW_RUSH] =
+    {
+        .name = COMPOUND_STRING("Shadow Rush"),
+        .description = COMPOUND_STRING(
+            "Executes a tackle while\n"
+            "exuding a shadowy aura."),
+        .power = 55,
+        .effect = EFFECT_HIT,
+        .type = TYPE_SHADOW,
+        .accuracy = 100,
+        .pp = 30,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .makesContact = TRUE,
+		.shadowMove = TRUE,
+        .contestEffect = CONTEST_EFFECT_USER_MORE_EASILY_STARTLED,
+        .contestCategory = CONTEST_CATEGORY_TOUGH,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_ShadowRush,
+    },
+
 };

@@ -473,7 +473,7 @@ LilycoveCity_ContestLobby_Movement_ReceptionistFacePlayer:
 	step_end
 
 LilycoveCity_ContestLobby_EventScript_BlackBelt::
-	msgbox LilycoveCity_ContestLobby_Text_MasterRankHereICome, MSGBOX_NPC
+	msgbox LilycoveCity_ContestLobby_Text_OnlyEarnOneRibbon, MSGBOX_NPC
 	end
 
 LilycoveCity_ContestLobby_EventScript_Girl::
@@ -979,6 +979,45 @@ LilycoveCity_ContestLobby_EventScript_LittleGirlHaveCase::
 	msgbox LilycoveCity_ContestLobby_Text_MakePokeblocksDifferentBerries, MSGBOX_DEFAULT
 	release
 	end
+	
+LilycoveCity_ContestLobby_EventScript_RancidPokeblockSeller::
+	msgbox LilycoveCity_ContestLobby_Text_ThereWasThisGirl, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, LilycoveCity_ContestLobby_EventScript_GetRancidPokeblock
+	msgbox LilycoveCity_ContestLobby_Text_GoodCall, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_ContestLobby_EventScript_GetRancidPokeblock::
+	checkitemspace ITEM_RANCID_POKEBLOCK
+	goto_if_eq VAR_RESULT, FALSE, LilycoveCity_ContestLobby_EventScript_NotEnoughSpace
+	msgbox LilycoveCity_ContestLobby_Text_DontBlameMe, MSGBOX_DEFAULT
+	giveitem ITEM_RANCID_POKEBLOCK
+	release
+	end
+
+LilycoveCity_ContestLobby_EventScript_NotEnoughSpace::
+	msgbox gText_TooBadBagIsFull, MSGBOX_DEFAULT
+	release
+	end
+	
+LilycoveCity_ContestLobby_EventScript_Lisia::
+	lock
+	faceplayer
+	goto_if_unset FLAG_RECEIVED_EON_TICKET, LilycoveCity_ContestLobby_EventScript_LisiaGiveEonTicket
+	msgbox LilycoveCity_ContestLobby_Text_KeepBeingDazzling, MSGBOX_DEFAULT
+	release
+	end
+	
+LilycoveCity_ContestLobby_EventScript_LisiaGiveEonTicket::
+	msgbox LilycoveCity_ContestLobby_Text_YouWereIncredible, MSGBOX_DEFAULT
+	checkitemspace ITEM_EON_TICKET
+	goto_if_eq VAR_RESULT, FALSE, LilycoveCity_ContestLobby_EventScript_NotEnoughSpace
+	giveitem ITEM_EON_TICKET
+	setflag FLAG_RECEIVED_EON_TICKET
+	setflag FLAG_HIDE_CONTEST_HALL_LISIA
+	msgbox LilycoveCity_ContestLobby_Text_KeepBeingDazzling, MSGBOX_DEFAULT
+	release
+	end
 
 LilycoveCity_ContestLobby_Text_LadyGaveMePokeblockCase:
 	.string "Yippee!\p"
@@ -1044,6 +1083,13 @@ LilycoveCity_ContestLobby_Text_FineThatsTheWayItIs:
 	.string "I'll just have to try harder next time.\n"
 	.string "Well, be seeing you.$"
 
+LilycoveCity_ContestLobby_Text_OnlyEarnOneRibbon:
+	.string "A POKéMON can only earn one RIBBON for\n"
+	.string "each rank and category.\p"
+	.string "Thankfully, there's a whole selection\n"
+	.string "of extra prizes for those who win the\l"
+	.string "same CONTEST more than once!$"
+	
 LilycoveCity_ContestLobby_Text_MasterRankHereICome:
 	.string "Hoo, boy… Master Rank CONTESTS,\n"
 	.string "here I come.\p"
@@ -1082,3 +1128,30 @@ LilycoveCity_ContestLobby_Text_MadePokeblocksWithFamily:
 	.string "I bet you can make smoother, better\n"
 	.string "{POKEBLOCK}S if you have more people.$"
 
+LilycoveCity_ContestLobby_Text_ThereWasThisGirl:
+	.string "There was a girl wearing a bandana here\n"
+	.string "earlier… She was trying to blend some\l"
+	.string "{POKEBLOCK}S, but the result turned out\l"
+	.string "absolutely horrible.\p"
+	.string "She didn't want to keep them, so I took\n"
+	.string "them off her hands.\p"
+	.string "Want to try one?$"
+	
+LilycoveCity_ContestLobby_Text_DontBlameMe:
+	.string "Well, alright… But don't blame me if\n"
+	.string "your POKéMON gets a tummyache!$"
+	
+LilycoveCity_ContestLobby_Text_GoodCall:
+	.string "Yeah, good call.$"
+	
+LilycoveCity_ContestLobby_Text_YouWereIncredible:
+	.string "{PLAYER}! You were incredible!\p"
+	.string "Your performance in that CONTEST…\n"
+	.string "I couldn't tear my eyes away!\p"
+	.string "As a veteran IDOL CONTEST STAR,\n"
+	.string "I want to encourage spectacular\l"
+	.string "talent such as yours!\p"
+	.string "Here! I want you to have this!$"
+
+LilycoveCity_ContestLobby_Text_KeepBeingDazzling:
+	.string "Keep being dazzling!$"

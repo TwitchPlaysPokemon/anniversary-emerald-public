@@ -844,5 +844,9 @@ extern const u8 BattleScript_MetronomeAttackstring[];
 extern const u8 BattleScript_SleepTalkAttackstring[];
 extern const u8 BattleScript_NaturePowerAttackstring[];
 extern const u8 BattleScript_PokemonCantUseTheMove[];
+// Extra
+extern const u8 BattleScript_EffectLavaPool[];
+extern const u8 BattleScript_LavaPoolBurned[];
+extern const u8 BattleScript_HeldIntimidateActivates[];
 
 #endif // GUARD_BATTLE_SCRIPTS_H

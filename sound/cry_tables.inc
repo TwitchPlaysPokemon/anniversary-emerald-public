@@ -2424,6 +2424,61 @@ gCryTable::
 .if P_FAMILY_PECHARUNT == TRUE
 	cry Cry_Pecharunt
 .endif @ P_FAMILY_PECHARUNT
+
+.if P_FAMILY_LIBABEEL == TRUE
+	cry Cry_Libabeel
+.endif @ P_FAMILY_LIBABEEL
+
+.if P_FAMILY_PIKACHU == TRUE
+	cry Cry_Machu
+.endif @ P_FAMILY_PIKACHU
+.if P_FAMILY_PSYCOLT == TRUE
+	cry Cry_Kinegasus
+.endif @ P_FAMILY_PSYCOLT
+.if P_FAMILY_SNALO == TRUE
+	cry Cry_Snalo
+	cry Cry_Serplant
+.endif @ P_FAMILY_SNALO
+.if P_FAMILY_GRINDON == TRUE
+	cry Cry_Scimitooth
+.endif @ P_FAMILY_GRINDON
+.if P_FAMILY_LAQUAGON == TRUE
+	cry Cry_Nostratos
+.endif @ P_FAMILY_LAQUAGON
+
+.if P_FAMILY_TENTACOOL == TRUE
+	cry Cry_TentacruelHoenn
+.endif @ P_FAMILY_TENTACOOL
+.if P_FAMILY_DUNSPARCE == TRUE
+	cry Cry_DunsparceHoenn
+	cry Cry_Drasparath
+.endif @ P_FAMILY_DUNSPARCE
+.if P_FAMILY_FARFETCHD == TRUE
+	cry Cry_Mallarki
+.endif @ P_FAMILY_FARFETCHD
+.if P_FAMILY_ZANGOOSE == TRUE
+	cry Cry_Zangaro
+.endif @ P_FAMILY_ZANGOOSE
+.if P_FAMILY_SEVIPER == TRUE
+	cry Cry_Silviper
+.endif @ P_FAMILY_SEVIPER
+.if P_FAMILY_MISSINGNO == TRUE
+	cry Cry_MissingNo
+	cry Cry_MissingNoRocket
+.endif @ P_FAMILY_MISSINGNO
+.if P_EXTRA_FORMS == TRUE
+	cry Cry_Amogus
+	cry Cry_Amogos
+	cry Cry_Amogusmathias
+	cry Cry_Amogusatma
+.endif @ P_EXTRA_FORMS
+.if P_FAMILY_MADIO == TRUE
+	cry Cry_Gluemadio
+	cry Cry_Earthmadio
+	cry Cry_Bonemadio
+	cry Cry_Crazymadio
+.endif @ P_FAMILY_MADIO
+
 .endif @ P_CRIES_ENABLED
 
 	.align 2
@@ -4852,4 +4907,59 @@ gCryTable_Reverse::
 .if P_FAMILY_PECHARUNT == TRUE
 	cry_reverse Cry_Pecharunt
 .endif @ P_FAMILY_PECHARUNT
+
+.if P_FAMILY_LIBABEEL == TRUE
+	cry_reverse Cry_Libabeel
+.endif @ P_FAMILY_LIBABEEL
+
+.if P_FAMILY_PIKACHU == TRUE
+	cry_reverse Cry_Machu
+.endif @ P_FAMILY_PIKACHU
+.if P_FAMILY_PSYCOLT == TRUE
+	cry_reverse Cry_Kinegasus
+.endif @ P_FAMILY_PSYCOLT
+.if P_FAMILY_SNALO == TRUE
+	cry_reverse Cry_Snalo
+	cry_reverse Cry_Serplant
+.endif @ P_FAMILY_SNALO
+.if P_FAMILY_GRINDON == TRUE
+	cry_reverse Cry_Scimitooth
+.endif @ P_FAMILY_GRINDON
+.if P_FAMILY_LAQUAGON == TRUE
+	cry_reverse Cry_Nostratos
+.endif @ P_FAMILY_LAQUAGON
+
+.if P_FAMILY_TENTACOOL == TRUE
+	cry_reverse Cry_TentacruelHoenn
+.endif @ P_FAMILY_TENTACOOL
+.if P_FAMILY_DUNSPARCE == TRUE
+	cry_reverse Cry_DunsparceHoenn
+	cry_reverse Cry_Drasparath
+.endif @ P_FAMILY_DUNSPARCE
+.if P_FAMILY_FARFETCHD == TRUE
+	cry_reverse Cry_Mallarki
+.endif @ P_FAMILY_FARFETCHD
+.if P_FAMILY_ZANGOOSE == TRUE
+	cry_reverse Cry_Zangaro
+.endif @ P_FAMILY_ZANGOOSE
+.if P_FAMILY_SEVIPER == TRUE
+	cry_reverse Cry_Silviper
+.endif @ P_FAMILY_SEVIPER
+.if P_FAMILY_MISSINGNO == TRUE
+	cry_reverse Cry_MissingNo
+	cry_reverse Cry_MissingNoRocket
+.endif @ P_FAMILY_MISSINGNO
+.if P_EXTRA_FORMS == TRUE
+	cry_reverse Cry_Amogus
+	cry_reverse Cry_Amogos
+	cry_reverse Cry_Amogusmathias
+	cry_reverse Cry_Amogusatma
+.endif @ P_EXTRA_FORMS
+.if P_FAMILY_MADIO == TRUE
+	cry_reverse Cry_Gluemadio
+	cry_reverse Cry_Earthmadio
+	cry_reverse Cry_Bonemadio
+	cry_reverse Cry_Crazymadio
+.endif @ P_FAMILY_MADIO
+
 .endif @ P_CRIES_ENABLED

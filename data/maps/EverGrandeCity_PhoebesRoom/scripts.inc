@@ -73,6 +73,10 @@ EverGrandeCity_PhoebesRoom_Text_Defeat:
 	.string "Oh, darn.\n"
 	.string "I've gone and lost.$"
 
+EverGrandeCity_PhoebesRoom_Text_NotEnoughMons:
+	.string "…wait, you only brought one Pokémon?\p"
+	.string "…well now what.$"
+
 EverGrandeCity_PhoebesRoom_Text_PostBattleSpeech:
 	.string "There's a definite bond between you\n"
 	.string "and your POKéMON, too.\p"

@@ -43,23 +43,23 @@
 #define TRAINER_ROSE_1                       37
 #define TRAINER_FELIX                        38
 #define TRAINER_VIOLET                       39
-#define TRAINER_ROSE_2                       40
-#define TRAINER_ROSE_3                       41
-#define TRAINER_ROSE_4                       42
+#define TRAINER_TTH_1                        40
+#define TRAINER_TTH_2                        41
+#define TRAINER_TTH_3                        42
 #define TRAINER_ROSE_5                       43
 #define TRAINER_DUSTY_1                      44
 #define TRAINER_CHIP                         45
 #define TRAINER_FOSTER                       46
-#define TRAINER_DUSTY_2                      47
-#define TRAINER_DUSTY_3                      48
-#define TRAINER_DUSTY_4                      49
+#define TRAINER_TTH_4                        47
+#define TRAINER_TTH_5                        48
+#define TRAINER_TTH_6                        49
 #define TRAINER_DUSTY_5                      50
-#define TRAINER_GABBY_AND_TY_1               51
-#define TRAINER_GABBY_AND_TY_2               52
-#define TRAINER_GABBY_AND_TY_3               53
-#define TRAINER_GABBY_AND_TY_4               54
-#define TRAINER_GABBY_AND_TY_5               55
-#define TRAINER_GABBY_AND_TY_6               56
+#define TRAINER_GABBY_1                      51
+#define TRAINER_TY_1                         52
+#define TRAINER_GABBY_2                      53
+#define TRAINER_TY_2                         54
+#define TRAINER_GABBY_3                      55
+#define TRAINER_TY_3                         56
 #define TRAINER_LOLA_1                       57
 #define TRAINER_AUSTINA                      58
 #define TRAINER_GWEN                         59
@@ -858,12 +858,18 @@
 #define TRAINER_LEAF                        852
 #define TRAINER_BRENDAN_PLACEHOLDER         853
 #define TRAINER_MAY_PLACEHOLDER             854
+// Additional Trainers
+#define TRAINER_TATE_1                      855
+#define TRAINER_LIZA_1                      856
+#define TRAINER_WALLACE_GYM                 857
+#define TRAINER_MAY_VICTORY_ROAD            858
+#define TRAINER_DREAM_BATTLE                859
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 9 additional trainers before trainer flag space overflows
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT                      855
+#define TRAINERS_COUNT                      860
 #define MAX_TRAINERS_COUNT                  864
 #define TRAINER_PARTNER(partner)           (MAX_TRAINERS_COUNT + partner)
 

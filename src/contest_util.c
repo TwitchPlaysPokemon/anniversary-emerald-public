@@ -859,7 +859,7 @@ static void Task_AnnounceWinner(u8 taskId)
             s16 x;
             gTasks[taskId].tTimer = 0;
             GET_CONTEST_WINNER_ID(i);
-            StringCopy(gStringVar1, gContestMons[i].trainerName);
+            StringCopy(gStringVar1, gContestMons[i].fullTrainerName);
             ConvertInternationalContestantName(gStringVar1);
             StringCopy(gStringVar2, gContestMons[i].nickname);
             StringExpandPlaceholders(winnerTextBuffer, gText_ContestantsMonWon);
@@ -2052,7 +2052,7 @@ void GiveMonContestRibbon(void)
 
 void BufferContestantTrainerName(void)
 {
-    StringCopy(gStringVar1, gContestMons[gSpecialVar_0x8006].trainerName);
+    StringCopy(gStringVar1, gContestMons[gSpecialVar_0x8006].fullTrainerName);
     ConvertInternationalContestantName(gStringVar1);
 }
 
@@ -2091,7 +2091,7 @@ void BufferContestWinnerTrainerName(void)
 {
     u8 i;
     GET_CONTEST_WINNER_ID(i);
-    StringCopy(gStringVar3, gContestMons[i].trainerName);
+    StringCopy(gStringVar3, gContestMons[i].fullTrainerName);
     ConvertInternationalContestantName(gStringVar3);
 }
 
