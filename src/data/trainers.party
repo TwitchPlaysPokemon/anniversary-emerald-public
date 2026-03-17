@@ -1984,39 +1984,143 @@ Marill
 Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_LOLA_2 ===
-Name: LOLA
-Class: Tuber F
-Pic: Tuber F
-Gender: Female
-Music: Girl
+=== TRAINER_TRICK_MASTER_1 ===
+Name: ???
+Class: Trick Master
+Pic: Trick Master
+Gender: Male
+Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Marill
-Level: 26
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Zoroark (F) @ Sitrus Berry
+Level: 38
+Ability: Illusion
+Ball: Dusk Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Sludge Bomb  
+- U-turn  
+- Sucker Punch  
+- Substitute
 
-Marill
-Level: 26
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Spidops (M) @ Focus Sash
+Level: 37
+Ability: Stakeout
+Ball: Net Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Pounce  
+- Circle Throw  
+- Spikes  
+- Sticky Web
 
-=== TRAINER_LOLA_3 ===
-Name: LOLA
-Class: Tuber F
-Pic: Tuber F
-Gender: Female
-Music: Girl
+Klefki (F) @ Toxic Orb
+Level: 38
+Ability: Prankster
+Ball: Dusk Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Play Rough
+- Switcheroo
+- Trick Room
+- Thunder Wave
+
+Electrode @ Air Balloon  
+Level: 37
+Ability: Static
+Ball: Lure Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 18 Spe
+- Volt Switch  
+- Hidden Power
+- Taunt  
+- Explosion
+
+Stunfisk Galar (F) @ Rocky Helmet
+Level: 37
+Ability: Mimicry
+Ball: Lure Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Rock Slide  
+- Crunch  
+- Stealth Rock  
+- Curse
+
+Amoonguss (M) @ Black Sludge
+Level: 37
+Ability: Effect Spore
+Ball: Net Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Grass Knot  
+- Hex  
+- Spore  
+- Toxic
+
+=== TRAINER_TRICK_MASTER_2 ===
+Name: ???
+Class: Trick Master
+Pic: Trick Master
+Gender: Male
+Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Check Bad Move / Ace Pokemon
 
-Marill
-Level: 29
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+Kyogre @ Choice Scarf
+Level: 50
+Ability: Drizzle
+Ball: Cherish Ball
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+- Water Spout
+- Ice Beam
+- Thunder
+- Ancient Power
 
-Marill
-Level: 29
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+Mewtwo @ Expert Belt
+Level: 50
+Ability: Pressure
+Ball: Cherish Ball
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+- Psychic
+- Shadow Ball
+- Thunder
+- Energy Ball
+
+Latios @ Soul Dew
+Level: 50
+Ability: Levitate
+Ball: Cherish Ball
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+- Dragon Pulse
+- Thunder
+- Ice Beam
+- Shadow Ball
+
+Lugia @ Leftovers
+Level: 50
+Ability: Pressure
+Ball: Cherish Ball
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+- Aeroblast
+- Psychic
+- Hydro Pump
+- Calm Mind
+
+Manaphy @ Sitrus Berry
+Level: 50
+Ability: Hydration
+Ball: Cherish Ball
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+- Calm Mind
+- Rest
+- Ice Beam
+- Rain Dance
+
+Palkia @ Lustrous Orb
+Level: 50
+Ability: Pressure
+Ball: Cherish Ball
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+- Spacial Rend
+- Brine
+- Earth Power
+- Aura Sphere
 
 === TRAINER_LOLA_4 ===
 Name: LOLA
