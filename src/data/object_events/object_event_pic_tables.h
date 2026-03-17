@@ -1644,3 +1644,18 @@ static const struct SpriteFrameImage sPicTable_Lydia[] = {
 static const struct SpriteFrameImage sPicTable_Pumbloom[] = {
     overworld_ascending_frames(gObjectEventPic_Pumbloom, 2, 4),
 };
+
+static const struct SpriteFrameImage sPicTable_Logan[] = {
+    overworld_frame(gObjectEventPic_Logan, 2, 4, 0),
+    overworld_frame(gObjectEventPic_Logan, 2, 4, 1),
+    overworld_frame(gObjectEventPic_Logan, 2, 4, 2),
+    overworld_frame(gObjectEventPic_Logan, 2, 4, 3),
+    overworld_frame(gObjectEventPic_Logan, 2, 4, 4),
+    overworld_frame(gObjectEventPic_Logan, 2, 4, 5),
+    overworld_frame(gObjectEventPic_Logan, 2, 4, 6),
+    overworld_frame(gObjectEventPic_Logan, 2, 4, 7),
+    overworld_frame(gObjectEventPic_Logan, 2, 4, 8),
+    overworld_frame(gObjectEventPic_Logan, 2, 4, 9), // logan mirror
+    overworld_frame(gObjectEventPic_Logan, 2, 4, 10), // logan mirror
+    overworld_frame(gObjectEventPic_Logan, 2, 4, 11), // logan mirror
+};
