@@ -77,6 +77,7 @@
 #include "constants/weather.h"
 #include "cable_club.h"
 #include "test/test_runner_battle.h"
+#include "chatty.h"
 
 extern const struct BgTemplate gBattleBgTemplates[];
 extern const struct WindowTemplate *const gBattleWindowTemplates[];
@@ -5846,6 +5847,7 @@ enum Type TrySetAteType(u32 move, u32 battlerAtk, enum Ability attackerAbility)
             return ateType;
         break;
     case EFFECT_HIDDEN_POWER:
+    case EFFECT_CHATTY_HIDDEN_POWER:
     case EFFECT_WEATHER_BALL:
     case EFFECT_NATURAL_GIFT:
     case EFFECT_CHANGE_TYPE_ON_ITEM:
@@ -5889,6 +5891,7 @@ enum Type GetDynamicMoveType(struct Pokemon *mon, u32 move, u32 battler, enum Mo
     enum Ability ability;
     enum HoldEffect holdEffect;
     enum Gimmick gimmick = GetActiveGimmick(battler);
+    bool8 monIsEnemy = !IsOnPlayerSide(battler);
 
     if (state == MON_IN_BATTLE)
     {
@@ -5955,6 +5958,14 @@ enum Type GetDynamicMoveType(struct Pokemon *mon, u32 move, u32 battler, enum Mo
             return moveType;
         }
         break;
+    case EFFECT_CHATTY_HIDDEN_POWER:
+        if (IsChattyReady()) {
+            if (monIsEnemy)
+                return sChattyEnemyHPType;
+            else
+                return sChattyHPType;
+        }
+        // Fallthrough
     case EFFECT_HIDDEN_POWER:
         {
             u32 typeBits = 0;
@@ -6106,6 +6117,7 @@ enum Type GetDynamicMoveType(struct Pokemon *mon, u32 move, u32 battler, enum Mo
           && moveEffect != EFFECT_TERRAIN_PULSE
           && moveEffect != EFFECT_NATURAL_GIFT
           && moveEffect != EFFECT_HIDDEN_POWER
+          && moveEffect != EFFECT_CHATTY_HIDDEN_POWER
           && moveEffect != EFFECT_WEATHER_BALL
           && ability == ABILITY_NORMALIZE
           && gimmick != GIMMICK_Z_MOVE)

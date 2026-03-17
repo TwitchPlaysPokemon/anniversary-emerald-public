@@ -8,6 +8,7 @@
 #include "text_window.h"
 #include "script.h"
 #include "field_name_box.h"
+#include "chatty.h"
 
 static EWRAM_DATA u8 sFieldMessageBoxMode = 0;
 EWRAM_DATA u8 gWalkAwayFromSignpostTimer = 0;
@@ -123,6 +124,10 @@ bool8 ShowFieldMessageFromBuffer(void)
     if (sFieldMessageBoxMode != FIELD_MESSAGE_BOX_HIDDEN)
         return FALSE;
     sFieldMessageBoxMode = FIELD_MESSAGE_BOX_NORMAL;
+    if (IsChattyReady())
+    {
+        ChattyStringOrExpandPlaceholders(gChattyString); // overwrites gStringVar4
+    }
     StartDrawFieldMessage();
     return TRUE;
 }
@@ -130,7 +135,7 @@ bool8 ShowFieldMessageFromBuffer(void)
 static void ExpandStringAndStartDrawFieldMessage(const u8 *str, bool32 allowSkippingDelayWithButtonPress)
 {
     TrySpawnNamebox(NAME_BOX_BASE_TILE_NUM);
-    StringExpandPlaceholders(gStringVar4, str);
+    ChattyStringOrExpandPlaceholders(str); // writes to gStringVar4
     AddTextPrinterForMessage(allowSkippingDelayWithButtonPress);
     CreateTask_DrawFieldMessage();
 }
