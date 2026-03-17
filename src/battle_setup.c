@@ -791,7 +791,9 @@ enum BattleTransition GetTrainerBattleTransition(void)
 
     if (trainerClass == TRAINER_CLASS_TEAM_AQUA
         || trainerClass == TRAINER_CLASS_AQUA_LEADER
-        || trainerClass == TRAINER_CLASS_AQUA_ADMIN)
+        || trainerClass == TRAINER_CLASS_AQUA_ADMIN
+        || trainerClass == TRAINER_CLASS_ROCKET_AQUA
+        || trainerClass == TRAINER_CLASS_ROCKET_ADMIN)
         return B_TRANSITION_AQUA;
 
     switch (GetTrainerBattleType(trainerId))
