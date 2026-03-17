@@ -111,60 +111,60 @@ enum {
 #define CONTEST_AI_TRAINER_ID 0xFFFF
 
 const struct ContestWinner gDefaultContestWinners[] =
-{
-    [CONTEST_WINNER_HALL_1 - 1] = {
+{    
+	[CONTEST_WINNER_HALL_1 - 1] = {
         .personality = 0,
         .trainerId = CONTEST_AI_TRAINER_ID,
-        .species = SPECIES_ELECTRIKE,
-        .contestCategory = CONTEST_CATEGORY_CUTE,
-        .monName = _("ELECTER"),
-        .trainerName = _("EZRA"),
+        .species = SPECIES_GIRAFARIG,
+        .contestCategory = CONTEST_CATEGORY_SMART,
+        .monName = _("ANNA"),
+        .trainerName = _("p♀P"),
         .contestRank = CONTEST_RANK_NORMAL
     },
     [CONTEST_WINNER_HALL_2 - 1] = {
         .personality = 0,
         .trainerId = CONTEST_AI_TRAINER_ID,
-        .species = SPECIES_TROPIUS,
-        .contestCategory = CONTEST_CATEGORY_COOL,
-        .monName = _("TROPO"),
-        .trainerName = _("ALLAN"),
+        .species = SPECIES_MACHOKE,
+        .contestCategory = CONTEST_CATEGORY_CUTE,
+        .monName = _("MACHERIE"),
+        .trainerName = _("CHAZ"),
         .contestRank = CONTEST_RANK_HYPER
     },
     [CONTEST_WINNER_HALL_3 - 1] = {
         .personality = 0,
         .trainerId = CONTEST_AI_TRAINER_ID,
-        .species = SPECIES_XATU,
+        .species = SPECIES_NINETALES,
         .contestCategory = CONTEST_CATEGORY_BEAUTY,
-        .monName = _("TUXA"),
-        .trainerName = _("JULIET"),
+        .monName = _("KYUOHI"),
+        .trainerName = _("COURTNEY"),
         .contestRank = CONTEST_RANK_NORMAL
     },
     [CONTEST_WINNER_HALL_4 - 1] = {
         .personality = 0,
         .trainerId = CONTEST_AI_TRAINER_ID,
-        .species = SPECIES_PLUSLE,
-        .contestCategory = CONTEST_CATEGORY_TOUGH,
-        .monName = _("PULSE"),
-        .trainerName = _("BAILY"),
+        .species = SPECIES_ALTARIA,
+        .contestCategory = CONTEST_CATEGORY_BEAUTY,
+        .monName = _("ALI"),
+        .trainerName = _("LISIA"),
         .contestRank = CONTEST_RANK_MASTER
     },
     [CONTEST_WINNER_HALL_5 - 1] = {
         .personality = 0,
         .trainerId = CONTEST_AI_TRAINER_ID,
-        .species = SPECIES_SHUPPET,
-        .contestCategory = CONTEST_CATEGORY_SMART,
-        .monName = _("SHUPUP"),
-        .trainerName = _("MELANY"),
+        .species = SPECIES_BLISSEY,
+        .contestCategory = CONTEST_CATEGORY_TOUGH,
+        .monName = _("BLISS"),
+        .trainerName = _("TEALA"),
         .contestRank = CONTEST_RANK_SUPER
     },
     [CONTEST_WINNER_HALL_6 - 1] = {
         .personality = 0,
         .trainerId = CONTEST_AI_TRAINER_ID,
-        .species = SPECIES_ZANGOOSE,
+        .species = SPECIES_CRADILY,
         .contestCategory = CONTEST_CATEGORY_COOL,
-        .monName = _("GOOZAN"),
-        .trainerName = _("HANA"),
-        .contestRank = CONTEST_RANK_HYPER
+        .monName = _("Lg×ZzZzZzZz"),
+        .trainerName = _("ébneert"),
+        .contestRank = CONTEST_RANK_MASTER
     },
     [CONTEST_WINNER_HALL_UNUSED_1 - 1] = {
         .personality = 0,
