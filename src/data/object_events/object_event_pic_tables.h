@@ -1659,3 +1659,7 @@ static const struct SpriteFrameImage sPicTable_Logan[] = {
     overworld_frame(gObjectEventPic_Logan, 2, 4, 10), // logan mirror
     overworld_frame(gObjectEventPic_Logan, 2, 4, 11), // logan mirror
 };
+
+static const struct SpriteFrameImage sPicTable_TrickMaster[] = {
+    overworld_ascending_frames(gObjectEventPic_TrickMaster, 2, 4),
+};
