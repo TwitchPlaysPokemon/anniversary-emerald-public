@@ -561,7 +561,7 @@ MauvilleCity_Text_RegisteredWally:
 	.string "in the POKéNAV.$"
 
 MauvilleCity_Text_ScottYouDidntHoldBack:
-	.string "SCOTT: Hehe…\n"
+	.string "LOGAN: Hehe…\n"
 	.string "I was watching that match!\p"
 	.string "You're friends with that boy Teru,\n"
 	.string "aren't you?\p"

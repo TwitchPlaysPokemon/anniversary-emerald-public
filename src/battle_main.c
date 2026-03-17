@@ -375,6 +375,7 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_PKMN_TRAINER_JP] = { _("{PKMN}TORÊNÂ") },
     [TRAINER_CLASS_DREAM_GIRL] = { _("DREAM GIRL") },
     [TRAINER_CLASS_SURVEY_CORPS] = { _("SURVEY CORPS") },
+    [TRAINER_CLASS_TRICK_MASTER] = { _("TRICK") },
 };
 
 static void (*const sTurnActionsFuncsTable[])(void) =

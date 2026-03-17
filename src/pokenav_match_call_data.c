@@ -362,7 +362,7 @@ static const struct MatchCallStructNPC sScottMatchCallHeader =
     .mapSec = MAPSEC_NONE,
     .flag = FLAG_ENABLE_SCOTT_MATCH_CALL,
     .desc = COMPOUND_STRING("ELUSIVE EYES"),
-    .name = COMPOUND_STRING("SCOTT"),
+    .name = COMPOUND_STRING("LOGAN"),
     .textData = sScottTextScripts
 };
 

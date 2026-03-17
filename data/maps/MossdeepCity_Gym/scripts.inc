@@ -53,11 +53,21 @@ MossdeepCity_Gym_EventScript_SetSwitch4Metatiles::
 	setmetatile 5, 24, METATILE_RSMossdeepGym_Switch_Down, TRUE
 	end
 
-MossdeepCity_Gym_EventScript_TateAndLiza::
-	@trainerbattle_double TRAINER_TATE_AND_LIZA_1, MossdeepCity_Gym_Text_TateAndLizaIntro, MossdeepCity_Gym_Text_TateAndLizaDefeat, MossdeepCity_Gym_Text_TateAndLizaNeedTwoMons, MossdeepCity_Gym_EventScript_TateAndLizaDefeated, NO_MUSIC
+MossdeepCity_Gym_EventScript_Tate::
 	call_if_unset FLAG_DEFEATED_MOSSDEEP_GYM, MossdeepCity_Gym_EventScript_TateAndLizaBattle
+	trainerbattle_single TRAINER_TATE_1, MossdeepCity_Gym_Text_TateAndLizaIntro, MossdeepCity_Gym_Text_TateDefeat
 	specialvar VAR_RESULT, ShouldTryRematchBattle
-	goto_if_eq VAR_RESULT, TRUE, MossdeepCity_Gym_EventScript_TateAndLizaRematch
+	goto_if_eq VAR_RESULT, TRUE, MossdeepCity_Gym_EventScript_TateRematch
+	goto_if_unset FLAG_RECEIVED_TM_CALM_MIND, MossdeepCity_Gym_EventScript_GiveCalmMind2
+	msgbox MossdeepCity_Gym_Text_TateAndLizaPostBattle, MSGBOX_DEFAULT
+	release
+	end
+	
+MossdeepCity_Gym_EventScript_Liza::
+	call_if_unset FLAG_DEFEATED_MOSSDEEP_GYM, MossdeepCity_Gym_EventScript_TateAndLizaBattle
+	trainerbattle_single TRAINER_TATE_1, MossdeepCity_Gym_Text_TateAndLizaIntro, MossdeepCity_Gym_Text_TateDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, MossdeepCity_Gym_EventScript_LizaRematch
 	goto_if_unset FLAG_RECEIVED_TM_CALM_MIND, MossdeepCity_Gym_EventScript_GiveCalmMind2
 	msgbox MossdeepCity_Gym_Text_TateAndLizaPostBattle, MSGBOX_DEFAULT
 	release
@@ -73,6 +83,7 @@ MossdeepCity_Gym_EventScript_TateAndLizaBattle::
 	setflag FLAG_DEFEATED_MOSSDEEP_GYM
 	setflag FLAG_BADGE07_GET
 	setflag FLAG_HIDE_AQUA_HIDEOUT_GRUNTS
+	setflag FLAG_REMATCH_LIZA_NEXT
 	clearflag FLAG_HIDE_SLATEPORT_CITY_STERNS_SHIPYARD_MR_BRINEY
 	clearflag FLAG_UNKNOWN_0x393
 	setvar VAR_0x8008, 7
@@ -113,7 +124,46 @@ MossdeepCity_Gym_EventScript_GiveCalmMind::
 	return
 
 MossdeepCity_Gym_EventScript_TateAndLizaRematch::
-	trainerbattle_rematch_double TRAINER_TATE_AND_LIZA_1, MossdeepCity_Gym_Text_TateAndLizaPreRematch, MossdeepCity_Gym_Text_TateAndLizaRematchDefeat, MossdeepCity_Gym_Text_TateAndLizaRematchNeedTwoMons
+	trainerbattle_rematch_double TRAINER_TATE_1, MossdeepCity_Gym_Text_TateAndLizaPreRematch, MossdeepCity_Gym_Text_TateAndLizaRematchDefeat, MossdeepCity_Gym_Text_TateAndLizaRematchNeedTwoMons
+	msgbox MossdeepCity_Gym_Text_TateAndLizaPostRematch, MSGBOX_AUTOCLOSE
+	end
+	
+MossdeepCity_Gym_EventScript_TateRematch::
+	goto_if_set FLAG_REMATCH_LIZA_NEXT, MossdeepCity_Gym_EventScript_LizaWantsRematch
+	setflag FLAG_RUN_POST_MATCH_SCRIPT_IMMEDIATELY
+	trainerbattle_rematch_double TRAINER_TATE_1, MossdeepCity_Gym_Text_TateAndLizaPreRematch, MossdeepCity_Gym_Text_TateAndLizaRematchDefeat, MossdeepCity_Gym_Text_TateAndLizaRematchNeedTwoMons
+	goto_if_set FLAG_TEMP_FOUGHT_TRAINER, MossdeepCity_Gym_EventScript_SetTateRematchFlags
+	msgbox MossdeepCity_Gym_Text_TateAndLizaPostRematch, MSGBOX_AUTOCLOSE
+	end
+	
+MossdeepCity_Gym_EventScript_LizaRematch::
+	goto_if_unset FLAG_REMATCH_LIZA_NEXT, MossdeepCity_Gym_EventScript_TateWantsRematch
+	setflag FLAG_RUN_POST_MATCH_SCRIPT_IMMEDIATELY
+	trainerbattle_rematch_double TRAINER_TATE_1, MossdeepCity_Gym_Text_TateAndLizaPreRematch, MossdeepCity_Gym_Text_TateAndLizaRematchDefeat, MossdeepCity_Gym_Text_TateAndLizaRematchNeedTwoMons
+	goto_if_set FLAG_TEMP_FOUGHT_TRAINER, MossdeepCity_Gym_EventScript_SetLizaRematchFlags
+	msgbox MossdeepCity_Gym_Text_TateAndLizaPostRematch, MSGBOX_AUTOCLOSE
+	end
+	
+MossdeepCity_Gym_EventScript_SetTateRematchFlags::
+	setflag FLAG_REMATCH_LIZA_NEXT
+	cleartrainerflag TRAINER_LIZA_5
+	return
+	
+MossdeepCity_Gym_EventScript_SetLizaRematchFlags::
+	clearflag FLAG_REMATCH_LIZA_NEXT
+	return
+
+MossdeepCity_Gym_EventScript_LizaWantsRematch::
+	goto_if_set FLAG_TEMP_FOUGHT_TRAINER, MossdeepCity_Gym_EventScript_PostRematch
+	msgbox MossdeepCity_Gym_Text_LizaWantsToBattle, MSGBOX_AUTOCLOSE
+	end
+	
+MossdeepCity_Gym_EventScript_TateWantsRematch::
+	goto_if_set FLAG_TEMP_FOUGHT_TRAINER, MossdeepCity_Gym_EventScript_PostRematch
+	msgbox MossdeepCity_Gym_Text_TateWantsToBattle, MSGBOX_AUTOCLOSE
+	end
+
+MossdeepCity_Gym_EventScript_PostRematch::
 	msgbox MossdeepCity_Gym_Text_TateAndLizaPostRematch, MSGBOX_AUTOCLOSE
 	end
 
@@ -638,6 +688,12 @@ MossdeepCity_Gym_Text_TateAndLizaPreRematch:
 MossdeepCity_Gym_Text_TateAndLizaRematchDefeat:
 	.string "TATE: You and your POKéMON…\n"
 	.string "LIZA: It's as if you were siblings!$"
+
+MossdeepCity_Gym_Text_TateWantsToBattle:
+	.string "LIZA: My partner wants to battle you!$"
+
+MossdeepCity_Gym_Text_LizaWantsToBattle:
+	.string "TATE: My partner wants to battle you!$"
 
 MossdeepCity_Gym_Text_TateAndLizaPostRematch:
 	.string "TATE: You can knock us down,\n"
