@@ -4566,6 +4566,7 @@ static void CreateInGameTradePokemonInternal(u8 whichPlayerMon, u8 whichInGameTr
 	for (int i = 0; i < MAX_MON_MOVES; i++) {
 		if (inGameTrade->moves[i] != MOVE_NONE) 
 			SetMonData(pokemon, MON_DATA_MOVE1 + i, &inGameTrade->moves[i]);
+			SetMonData(pokemon, MON_DATA_PP1 + i, &gMovesInfo[inGameTrade->moves[i]].pp);
 	}
 
     mailNum = 0;
