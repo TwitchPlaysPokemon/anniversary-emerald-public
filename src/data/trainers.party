@@ -1985,13 +1985,13 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TRICK_MASTER_1 ===
-Name: ???
+Name: Master
 Class: Trick Master
 Pic: Trick Master
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Check Bad Move / Prefer Status Moves
 
 Zoroark (F) @ Sitrus Berry
 Level: 38
@@ -2054,7 +2054,7 @@ IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 - Toxic
 
 === TRAINER_TRICK_MASTER_2 ===
-Name: ???
+Name: Master
 Class: Trick Master
 Pic: Trick Master
 Gender: Male
