@@ -674,8 +674,8 @@
 #define FLAG_STARS_STEPPED_IN                0x26D // Previously Unused Flag
 #define FLAG_HIDE_CONTEST_HALL_LISIA         0x26E // Previously Unused Flag
 #define FLAG_RECEIVED_EON_TICKET             0x26F // Previously Unused Flag
+#define FLAG_REMATCH_LIZA_NEXT               0x270 // Previously Unused Flag
 
-#define FLAG_UNUSED_0x270  0x270 // Unused Flag
 #define FLAG_UNUSED_0x271  0x271 // Unused Flag
 #define FLAG_UNUSED_0x272  0x272 // Unused Flag
 #define FLAG_UNUSED_0x273  0x273 // Unused Flag
