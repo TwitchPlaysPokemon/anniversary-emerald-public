@@ -4231,7 +4231,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Scott = {
     .tracks = TRACKS_FOOT,
     .oam = &gObjectEventBaseOam_16x32,
     .subspriteTables = sOamTables_16x32,
-    .anims = sAnimTable_Standard,
+    .anims = sAnimTable_Standard_Asym,
     .images = sPicTable_Logan,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
@@ -6078,7 +6078,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Logan = {
     .tracks = TRACKS_FOOT,
     .oam = &gObjectEventBaseOam_16x32,
     .subspriteTables = sOamTables_16x32,
-    .anims = sAnimTable_Standard,
+    .anims = sAnimTable_Standard_Asym,
     .images = sPicTable_Logan,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
