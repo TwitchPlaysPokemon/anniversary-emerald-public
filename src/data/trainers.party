@@ -10928,17 +10928,41 @@ Level: 36
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_BENJAMIN_5 ===
-Name: BENJAMIN
-Class: Triathlete
-Pic: Cycling Triathlete M
+Name: TPPSIM
+Class: PkMn Trainer 1
+Pic: Ethan
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Magneton
-Level: 39
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+RIGHT (Wooper) (F)
+Level: 10
+Ability: Unaware
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Water Gun
+- Tail Whip
+
+Cookie (Kingler) (M)
+Level: 41
+Ability: Sheer Force
+Ball: Master Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Crabhammer
+- Stomp
+- Guillotine
+- Protect
+
+FUTA (Celebi)
+Level: 5
+Ability: Natural Cure 
+Ball: Master Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Leech Seed
+- Confusion
+- Recover
+- Heal Bell
 
 === TRAINER_ABIGAIL_1 ===
 Name: DOOT
@@ -11020,17 +11044,23 @@ Level: 34
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ABIGAIL_5 ===
-Name: ABIGAIL
-Class: Triathlete
-Pic: Cycling Triathlete F
+Name: DOOT
+Class: PkMn Trainer 1
+Pic: Leaf
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Magneton
-Level: 37
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+0 (Vulpix) (F)
+Level: 46
+Ability: Flash Fire
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Quick Attack
+- Ember
+- Confuse Ray
+- Imprison
 
 === TRAINER_DYLAN_1 ===
 Name: Paul
