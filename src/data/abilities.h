@@ -2418,6 +2418,18 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .description = COMPOUND_STRING("Boosts Power in Naljo."), // Does nothing
         .aiRating = 3,
     },
+
+    [ABILITY_STANCE_SWAP] =
+    {
+        .name = _("Stance Swap"),
+        .description = COMPOUND_STRING("Transforms as it battles."),
+        .aiRating = 10,
+        .cantBeCopied = TRUE,
+        .cantBeSwapped = TRUE,
+        .cantBeTraced = TRUE,
+        .cantBeSuppressed = TRUE,
+        .cantBeOverwritten = TRUE,
+    },
 	
     [ABILITY_EARTH_RISE] =
     {

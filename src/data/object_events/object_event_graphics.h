@@ -471,6 +471,16 @@ const u32 gObjectEventPic_Lyra[] = INCBIN_U32("graphics/object_events/pics/peopl
 const u16 gObjectEventPal_Lyra[] = INCBIN_U16("graphics/object_events/palettes/lyra.gbapal");
 const u32 gObjectEventPic_Hilda[] = INCBIN_U32("graphics/object_events/pics/people/hosts/hilda.4bpp");
 const u16 gObjectEventPal_Hilda[] = INCBIN_U16("graphics/object_events/palettes/hilda.gbapal");
+const u32 gObjectEventPic_Alma[] = INCBIN_U32("graphics/object_events/pics/people/hosts/alma.4bpp");
+const u16 gObjectEventPal_Alma[] = INCBIN_U16("graphics/object_events/palettes/alma.gbapal");
+const u32 gObjectEventPic_Treekid[] = INCBIN_U32("graphics/object_events/pics/people/hosts/treekid.4bpp");
+const u16 gObjectEventPal_Treekid[] = INCBIN_U16("graphics/object_events/palettes/treekid.gbapal");
+const u32 gObjectEventPic_Torchick[] = INCBIN_U32("graphics/object_events/pics/people/hosts/torchick.4bpp");
+const u16 gObjectEventPal_Torchick[] = INCBIN_U16("graphics/object_events/palettes/torchick.gbapal");
+const u32 gObjectEventPic_Mudkid[] = INCBIN_U32("graphics/object_events/pics/people/hosts/mudkid.4bpp");
+const u16 gObjectEventPal_Mudkid[] = INCBIN_U16("graphics/object_events/palettes/mudkid.gbapal");
+const u32 gObjectEventPic_EthanHGSS[] = INCBIN_U32("graphics/object_events/pics/people/hosts/ethan_hgss.4bpp");
+const u16 gObjectEventPal_EthanHGSS[] = INCBIN_U16("graphics/object_events/palettes/ethan_hgss.gbapal");
 // Extra NPCs
 const u32 gObjectEventPic_Lisia[] = INCBIN_U32("graphics/object_events/pics/people/contestants/lisia.4bpp");
 const u16 gObjectEventPal_Lisia[] = INCBIN_U16("graphics/object_events/palettes/lisia.gbapal");
@@ -487,6 +497,8 @@ const u16 gObjectEventPal_Johanna[] = INCBIN_U16("graphics/object_events/palette
 const u32 gObjectEventPic_Casey[] = INCBIN_U32("graphics/object_events/pics/people/contestants/casey.4bpp");
 const u32 gObjectEventPic_Lydia[] = INCBIN_U32("graphics/object_events/pics/people/contestants/lydia.4bpp");
 const u16 gObjectEventPal_Lydia[] = INCBIN_U16("graphics/object_events/palettes/lydia.gbapal");
+const u32 gObjectEventPic_Pumbloom[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/pumbloom.4bpp");
+const u16 gObjectEventPal_Pumbloom[] = INCBIN_U16("graphics/object_events/palettes/pumbloom.gbapal");
 
 const u32 gObjectEventPic_DeoxysOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/deoxys.4bpp");
 const u32 gObjectEventPic_MewOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/mew.4bpp");

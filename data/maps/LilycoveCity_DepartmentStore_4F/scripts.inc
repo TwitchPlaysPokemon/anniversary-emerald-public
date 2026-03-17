@@ -60,7 +60,11 @@ LilycoveCity_DepartmentStore_4F_Text_FiftyDifferentTMs:
 	.string "There are so many different kinds of\n"
 	.string "TM moves.\p"
 	.string "A catalog I read said there are fifty\n"
-	.string "different kinds.$"
+	.string "different kinds…\p"
+	.string "But my pen-pal in another region says\n"
+	.string "that their TM33 was ICE PUNCH.\p"
+	.string "Are there more to collect if you\n"
+	.string "can find someone to import TMs?$"
 
 LilycoveCity_DepartmentStore_4F_Text_PokemonOnlyHaveFourMoves:
 	.string "I'd like to get all the different TMs,\n"

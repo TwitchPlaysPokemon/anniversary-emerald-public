@@ -306,20 +306,27 @@
 #define OBJ_EVENT_GFX_PAUL                       298
 #define OBJ_EVENT_GFX_LYRA                       299
 #define OBJ_EVENT_GFX_HILDA                      300
+#define OBJ_EVENT_GFX_HARMONY                    301
+#define OBJ_EVENT_GFX_ALMA                       302
+#define OBJ_EVENT_GFX_TREEKID                    303
+#define OBJ_EVENT_GFX_TORCHICK                   304
+#define OBJ_EVENT_GFX_MUDKID                     305
+#define OBJ_EVENT_GFX_ETHAN_HGSS                 306
 // Extra NPCs
-#define OBJ_EVENT_GFX_LISIA                      301
-#define OBJ_EVENT_GFX_JASMINE                    302
-#define OBJ_EVENT_GFX_DAISY                      303
-#define OBJ_EVENT_GFX_FANTINA                    304
-#define OBJ_EVENT_GFX_NAOMI                      305
-#define OBJ_EVENT_GFX_JOHANNA                    306
-#define OBJ_EVENT_GFX_CASEY                      307
-#define OBJ_EVENT_GFX_LYDIA                      308
+#define OBJ_EVENT_GFX_LISIA                      307
+#define OBJ_EVENT_GFX_JASMINE                    308
+#define OBJ_EVENT_GFX_DAISY                      309
+#define OBJ_EVENT_GFX_FANTINA                    310
+#define OBJ_EVENT_GFX_NAOMI                      311
+#define OBJ_EVENT_GFX_JOHANNA                    312
+#define OBJ_EVENT_GFX_CASEY                      313
+#define OBJ_EVENT_GFX_LYDIA                      314
+#define OBJ_EVENT_GFX_PUMBLOOM                   315
 
 // NOTE: The maximum amount of object events has been expanded from 255 to 65535.
 // Since dynamic graphics ids still require at least 16 free values, the actual limit
 // is 65519, but even considering follower Pokémon, this should be more than enough :)
-#define NUM_OBJ_EVENT_GFX                        309
+#define NUM_OBJ_EVENT_GFX                        316
 
 
 // These are dynamic object gfx ids.
@@ -503,7 +510,13 @@
 #define OBJ_EVENT_PAL_TAG_REI                     0x1157
 #define OBJ_EVENT_PAL_TAG_PAUL                    0x1158
 #define OBJ_EVENT_PAL_TAG_LYRA                    0x1159
-#define OBJ_EVENT_PAL_TAG_HILDA                   0x1160
+#define OBJ_EVENT_PAL_TAG_HILDA                   0x115A
+#define OBJ_EVENT_PAL_TAG_HARMONY                 0x115B
+#define OBJ_EVENT_PAL_TAG_ALMA                    0x115C
+#define OBJ_EVENT_PAL_TAG_TREEKID                 0x115D
+#define OBJ_EVENT_PAL_TAG_TORCHICK                0x115E
+#define OBJ_EVENT_PAL_TAG_MUDKID                  0x115F
+#define OBJ_EVENT_PAL_TAG_ETHAN_HGSS              0x1160
 // Extra NPCs
 #define OBJ_EVENT_PAL_TAG_LISIA                   0x1180
 #define OBJ_EVENT_PAL_TAG_JASMINE                 0x1181
@@ -512,6 +525,7 @@
 #define OBJ_EVENT_PAL_TAG_NAOMI                   0x1184
 #define OBJ_EVENT_PAL_TAG_JOHANNA                 0x1185
 #define OBJ_EVENT_PAL_TAG_LYDIA                   0x1186
+#define OBJ_EVENT_PAL_TAG_PUMBLOOM                0x1187
 
 #if OW_FOLLOWERS_POKEBALLS
 // Vanilla

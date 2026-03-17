@@ -108,9 +108,9 @@ const u8 gText_MatchCallCamper_Ethan_Pokemon[] = _("I'll raise any POKéMON.");
 const u8 gText_MatchCallCamper_Ethan_Intro1[] = _("POKéMON raised in the wild");
 const u8 gText_MatchCallCamper_Ethan_Intro2[] = _("grow strong!");
 
-const u8 gText_MatchCallOldCouple_JohnAndJay_Strategy[] = _("Our love lets us prevail.");
-const u8 gText_MatchCallOldCouple_JohnAndJay_Pokemon[] = _("We've had them for years.");
-const u8 gText_MatchCallOldCouple_JohnAndJay_Intro1[] = _("Married 50 years, we've");
+const u8 gText_MatchCallOldCouple_JohnAndJay_Strategy[] = _("Love lets us prevail.");
+const u8 gText_MatchCallOldCouple_JohnAndJay_Pokemon[] = _("I've had them for years.");
+const u8 gText_MatchCallOldCouple_JohnAndJay_Intro1[] = _("For many years, I've");
 const u8 gText_MatchCallOldCouple_JohnAndJay_Intro2[] = _("devotedly raised POKéMON.");
 
 const u8 gText_MatchCallBugManiac_Jeffrey_Strategy[] = _("Attack in waves!");
@@ -143,10 +143,10 @@ const u8 gText_MatchCallSchoolKid_Jerry_Pokemon[] = _("Any smart POKéMON!");
 const u8 gText_MatchCallSchoolKid_Jerry_Intro1[] = _("I want to be a POKéMON");
 const u8 gText_MatchCallSchoolKid_Jerry_Intro2[] = _("researcher in the future.");
 
-const u8 gText_MatchCallSrAndJr_AnnaAndMeg_Strategy[] = _("We talk it over first.");
-const u8 gText_MatchCallSrAndJr_AnnaAndMeg_Pokemon[] = _("POKéMON that we both like.");
-const u8 gText_MatchCallSrAndJr_AnnaAndMeg_Intro1[] = _("We're senior and junior");
-const u8 gText_MatchCallSrAndJr_AnnaAndMeg_Intro2[] = _("students into POKéMON!");
+const u8 gText_MatchCallSrAndJr_AnnaAndMeg_Strategy[] = _("I talk it over first.");
+const u8 gText_MatchCallSrAndJr_AnnaAndMeg_Pokemon[] = _("POKéMON that I like.");
+const u8 gText_MatchCallSrAndJr_AnnaAndMeg_Intro1[] = _("I'm a senior student");
+const u8 gText_MatchCallSrAndJr_AnnaAndMeg_Intro2[] = _("into POKéMON!");
 
 const u8 gText_MatchCallPokefan_Isabel_Strategy[] = _("Go for it, my dears!");
 const u8 gText_MatchCallPokefan_Isabel_Pokemon[] = _("I have no likes or dislikes.");
@@ -250,8 +250,8 @@ const u8 gText_MatchCallPicnicker_Diana_Intro2[] = _("yonder hill?");
 
 const u8 gText_MatchCallTwins_AmyAndLiv_Strategy[] = _("We battle together!");
 const u8 gText_MatchCallTwins_AmyAndLiv_Pokemon[] = _("We train together!");
-const u8 gText_MatchCallTwins_AmyAndLiv_Intro1[] = _("We like the same POKéMON,");
-const u8 gText_MatchCallTwins_AmyAndLiv_Intro2[] = _("but different desserts.");
+const u8 gText_MatchCallTwins_AmyAndLiv_Intro1[] = _("My POKéMON and I, we like");
+const u8 gText_MatchCallTwins_AmyAndLiv_Intro2[] = _("different desserts.");
 
 const u8 gText_MatchCallSailor_Ernest_Strategy[] = _("I force things with power!");
 const u8 gText_MatchCallSailor_Ernest_Pokemon[] = _("WATER and FIGHTING types.");
@@ -315,7 +315,7 @@ const u8 gText_MatchCallHiker_Sawyer_Intro2[] = _("I surely like hiking!");
 
 const u8 gText_MatchCallYoungCouple_LoisAndHal_Strategy[] = _("Lovey-dovey strategy!");
 const u8 gText_MatchCallYoungCouple_LoisAndHal_Pokemon[] = _("Lovey-dovey POKéMON!");
-const u8 gText_MatchCallYoungCouple_LoisAndHal_Intro1[] = _("We're lovey-dovey!");
+const u8 gText_MatchCallYoungCouple_LoisAndHal_Intro1[] = _("I'm lovey-dovey!");
 const u8 gText_MatchCallYoungCouple_LoisAndHal_Intro2[] = _("Forever lovey-dovey!");
 
 const u8 gText_MatchCallPkmnTrainer_Wally_Strategy[] = _("We let it all hang out.");

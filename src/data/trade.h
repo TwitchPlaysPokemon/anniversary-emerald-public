@@ -984,69 +984,95 @@ static const union AffineAnimCmd *const sAffineAnims_CrossingMonPics[] =
 
 static const struct InGameTrade sIngameTrades[] =
 {
-    [INGAME_TRADE_SEEDOT] =
+	[INGAME_TRADE_SEEDOT] =
     {
-        .nickname = _("DOTS"),
-        .species = SPECIES_SEEDOT,
-        .ivs = {5, 4, 5, 4, 4, 4},
-        .abilityNum = 1,
-        .otId = 38726,
+        .nickname = _("JLVWNNOOOO"),
+        .species = SPECIES_RATTATA,
+        .ivs = {21, 9, 31, 31, 31, 31},
+        .abilityNum = 2,
+        .otId = 20152,
         .conditions = {30, 5, 5, 5, 5},
-        .personality = 0x84,
-        .heldItem = ITEM_CHESTO_BERRY,
+        .personality = 0x6F,
+        .heldItem = ITEM_ORAN_BERRY,
+        .moves = {MOVE_TACKLE, MOVE_TAIL_WHIP, MOVE_QUICK_ATTACK, MOVE_BUBBLE_BEAM},
         .mailNum = -1,
-        .otName = _("KOBE"),
+        .traderName = _("KOBE"),
+        .otName = _("RED"),
         .otGender = MALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_RALTS
+        .requestedSpecies = SPECIES_WINGULL
     },
     [INGAME_TRADE_PLUSLE] =
     {
-        .nickname = _("PLUSES"),
-        .species = SPECIES_PLUSLE,
+        .nickname = _("CAESAR"),
+        .species = SPECIES_MAWILE_MINUS,
         .ivs = {4, 4, 4, 5, 5, 4},
         .abilityNum = 0,
-        .otId = 73996,
+        .otId = 8460,
         .conditions = {5, 5, 30, 5, 5},
         .personality = 0x6F,
-        .heldItem = ITEM_WOOD_MAIL,
+        .heldItem = ITEM_QUICK_CLAW,
+        .moves = {MOVE_DRILL_PECK, MOVE_SYNTHESIS, MOVE_DRAGON_DANCE, MOVE_SPORE},
         .mailNum = 0,
+        .traderName = _("ROMAN"),
         .otName = _("ROMAN"),
         .otGender = MALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_VOLBEAT
+        .requestedSpecies = SPECIES_SABLEYE
     },
     [INGAME_TRADE_HORSEA] =
     {
-        .nickname = _("SEASOR"),
-        .species = SPECIES_HORSEA,
-        .ivs = {5, 4, 4, 4, 5, 4},
-        .abilityNum = 0,
-        .otId = 46285,
-        .conditions = {5, 5, 5, 5, 30},
-        .personality = 0x7F,
-        .heldItem = ITEM_WAVE_MAIL,
+        .nickname = _("..Wnne;{PK}"),
+        .species = SPECIES_PIKACHU,
+        .ivs = {10, 8, 2, 4, 2, 2},
+        .abilityNum = 2,
+        .otId = 49922,
+        .conditions = {5, 5, 30, 5, 5},
+        .personality = 0x6A,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_ZAP_CANNON, MOVE_MUD_SLAP, MOVE_SWEET_KISS, MOVE_THUNDER_WAVE},
         .mailNum = 1,
-        .otName = _("SKYLAR"),
-        .otGender = MALE,
+        .traderName = _("SKYLAR"),
+        .otName = _("FEEFFr "),
+        .otGender = FEMALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_BAGON
+        .requestedSpecies = SPECIES_JIGGLYPUFF
     },
     [INGAME_TRADE_MEOWTH] =
     {
-        .nickname = _("MEOWOW"),
-        .species = SPECIES_MEOWTH,
-        .ivs = {4, 5, 4, 5, 4, 4},
+        .nickname = _("¥"),
+        .species = SPECIES_JIRACHI,
+        .ivs = {1, 31, 31, 12, 2, 31},
         .abilityNum = 0,
-        .otId = 91481,
-        .conditions = {5, 5, 5, 30, 5},
-        .personality = 0x8B,
-        .heldItem = ITEM_RETRO_MAIL,
+        .otId = 932487,
+        .conditions = {5, 30, 5, 5, 5},
+        .personality = 0x97,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_CONFUSION, MOVE_WISH, MOVE_PSYCHIC, MOVE_GRASS_KNOT},
         .mailNum = 2,
-        .otName = _("ISIS"),
-        .otGender = FEMALE,
+        .traderName = _("ISIS"),
+        .otName = _("a;;;/))))("),
+        .otGender = MALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_SKITTY
+        .requestedSpecies = SPECIES_CHIMECHO
+    },
+    [INGAME_TRADE_FEEBAS] =
+    {
+        .nickname = _("Feebas"),
+        .species = SPECIES_FEEBAS,
+        .ivs = {31, 31, 31, 31, 31, 31},
+        .abilityNum = 0,
+        .otId = 2448,
+        .conditions = {30, 30, 30, 30, 30},
+        .personality = 0x6F,
+        .heldItem = ITEM_PRISM_SCALE,
+        .moves = {MOVE_NONE, MOVE_NONE, MOVE_NONE, MOVE_NONE},
+        .mailNum = 2,
+        .traderName = _("Angela"),
+        .otName = _("Angela"),
+        .otGender = FEMALE,
+        .sheen = 50,
+        .requestedSpecies = SPECIES_TYPE_NULL
     }
 };
 

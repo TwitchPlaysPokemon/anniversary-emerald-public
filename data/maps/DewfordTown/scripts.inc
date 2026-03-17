@@ -627,6 +627,10 @@ DewfordTown_EventScript_PhraseNotTrendyEnough::
 	release
 	end
 
+DewfordTown_EventScript_Dewfon::
+	msgbox DewfordTown_Text_IveGotAProblem, MSGBOX_NPC
+	end
+
 DewfordTown_Text_TinyIslandCommunity:
 	.string "DEWFORD is a tiny island community.\n"
 	.string "If something gets trendy here,\l"
@@ -789,3 +793,14 @@ DewfordTown_Text_YeahDefinitionOfInRightNow:
 	.string "Yeah, absolutely right!\p"
 	.string "“{STR_VAR_1}” is the\n"
 	.string "definition of “in” right now.$"
+
+DewfordTown_Text_IveGotAProblem:
+	.string "Hello... I've got a problem.\p"
+	.string "I can't go home beause the boat\n"
+	.string "is stuck here and I don't have\l"
+	.string "a second badge...\p"
+	.string "Is it possible to do something\n"
+	.string "for getting me back? Like at\l"
+	.string "last be saved?\p"
+	.string "…\p"
+	.string "Thanks for your listening.$"

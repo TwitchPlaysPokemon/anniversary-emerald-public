@@ -577,6 +577,11 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Paul,                  OBJ_EVENT_PAL_TAG_PAUL},
     {gObjectEventPal_Lyra,                  OBJ_EVENT_PAL_TAG_LYRA},
     {gObjectEventPal_Hilda,                 OBJ_EVENT_PAL_TAG_HILDA},
+    {gObjectEventPal_Alma,                  OBJ_EVENT_PAL_TAG_ALMA},
+    {gObjectEventPal_Treekid,               OBJ_EVENT_PAL_TAG_TREEKID},
+    {gObjectEventPal_Torchick,              OBJ_EVENT_PAL_TAG_TORCHICK},
+    {gObjectEventPal_Mudkid,                OBJ_EVENT_PAL_TAG_MUDKID},
+    {gObjectEventPal_EthanHGSS,             OBJ_EVENT_PAL_TAG_ETHAN_HGSS},
 	//Extra NPCs
     {gObjectEventPal_Lisia,                 OBJ_EVENT_PAL_TAG_LISIA},
     {gObjectEventPal_Jasmine,               OBJ_EVENT_PAL_TAG_JASMINE},
@@ -585,6 +590,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Naomi,                 OBJ_EVENT_PAL_TAG_NAOMI},
     {gObjectEventPal_Johanna,               OBJ_EVENT_PAL_TAG_JOHANNA},
     {gObjectEventPal_Lydia,                 OBJ_EVENT_PAL_TAG_LYDIA},
+    {gObjectEventPal_Pumbloom,              OBJ_EVENT_PAL_TAG_PUMBLOOM},
 #if OW_FOLLOWERS_POKEBALLS
     {gObjectEventPal_MasterBall,            OBJ_EVENT_PAL_TAG_BALL_MASTER},
     {gObjectEventPal_UltraBall,             OBJ_EVENT_PAL_TAG_BALL_ULTRA},
@@ -2823,7 +2829,11 @@ void TrySpawnObjectEvents(s16 cameraX, s16 cameraY)
             s16 npcX = template->x + MAP_OFFSET;
             s16 npcY = template->y + MAP_OFFSET;
 
-            if (top <= npcY && bottom >= npcY && left <= npcX && right >= npcX && !FlagGet(template->flagId))
+            bool8 shouldSpawn = !FlagGet(template->flagId);
+            if ((template->trainerType & TRAINER_TYPE_KEEP_LOADED) == 0)
+                shouldSpawn &= (top <= npcY && bottom >= npcY && left <= npcX && right >= npcX);
+
+            if (shouldSpawn)
             {
                 if (template->graphicsId == OBJ_EVENT_GFX_LIGHT_SPRITE)
                     SpawnLightSprite(npcX, npcY, cameraX, cameraY, template->trainerRange_berryTreeId); // light sprite instead
@@ -2849,11 +2859,17 @@ void RemoveObjectEventsOutsideView(void)
         if (!isActiveLinkPlayer)
         {
             struct ObjectEvent *objectEvent = &gObjectEvents[i];
+            const struct ObjectEventTemplate *template = FindObjectEventTemplateByLocalId(objectEvent->localId, gSaveBlock1Ptr->objectEventTemplates, gMapHeader.events->objectEventCount);
 
             // Followers should not go OOB, or their sprites may be freed early during a cross-map scripting event,
             // such as Wally's Ralts catch sequence
-            if (objectEvent->active && !objectEvent->isPlayer && objectEvent->localId != OBJ_EVENT_ID_FOLLOWER
-             && objectEvent->localId != OBJ_EVENT_ID_NPC_FOLLOWER)
+            if (
+                objectEvent->active 
+             && !objectEvent->isPlayer 
+             && (template->trainerType & TRAINER_TYPE_KEEP_LOADED) == 0 
+             && objectEvent->localId != OBJ_EVENT_ID_FOLLOWER
+             && objectEvent->localId != OBJ_EVENT_ID_NPC_FOLLOWER
+            ) 
                 RemoveObjectEventIfOutsideView(objectEvent);
         }
     }
@@ -3869,7 +3885,7 @@ bool8 ObjectEventIsTrainerAndCloseToPlayer(struct ObjectEvent *objectEvent)
     if (!TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_DASH))
         return FALSE;
 
-    if (objectEvent->trainerType != TRAINER_TYPE_NORMAL && objectEvent->trainerType != TRAINER_TYPE_BURIED)
+    if (objectEvent->trainerType != TRAINER_TYPE_NORMAL && objectEvent->trainerType != TRAINER_TYPE_BURIED && objectEvent->trainerType != TRAINER_TYPE_BUMP_TO_INTERACT)
         return FALSE;
 
     PlayerGetDestCoords(&playerX, &playerY);

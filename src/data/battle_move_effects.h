@@ -403,6 +403,12 @@ const struct BattleMoveEffect gBattleMoveEffects[NUM_BATTLE_MOVE_EFFECTS] =
         .battleTvScore = 1,
     },
 
+    [EFFECT_CHATTY_CHATTER] =
+    {
+        .battleScript = BattleScript_EffectHit,
+        .battleTvScore = 1,
+    },
+
     [EFFECT_LEECH_SEED] =
     {
         .battleScript = BattleScript_EffectLeechSeed,
@@ -718,6 +724,12 @@ const struct BattleMoveEffect gBattleMoveEffects[NUM_BATTLE_MOVE_EFFECTS] =
     },
 
     [EFFECT_HIDDEN_POWER] =
+    {
+        .battleScript = BattleScript_EffectHit,
+        .battleTvScore = 1,
+    },
+
+    [EFFECT_CHATTY_HIDDEN_POWER] =
     {
         .battleScript = BattleScript_EffectHit,
         .battleTvScore = 1,

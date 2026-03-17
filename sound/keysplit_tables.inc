@@ -33,3 +33,46 @@ keysplit tuba, 24
 keysplit french_horn, 36
 	split 0, 66
 	split 1, 108
+
+keysplit dp_electric_piano, 0
+	split 0, 55
+	split 1, 127
+
+keysplit dp_distortion_guitar, 0
+	split 0, 48
+	split 1, 61
+	split 2, 73
+	split 3, 80
+
+keysplit dp_french_horn, 0
+	split 0, 56
+	split 1, 127
+
+keysplit dp_flute, 0
+	split 0, 73
+	split 1, 90
+	split 2, 127
+
+keysplit piano_bw, 0
+	split 0, 42
+	split 1, 47
+	split 2, 54
+	split 3, 59
+	split 5, 71
+	split 6, 78
+	split 7, 127
+
+keysplit synth_bass_hg, 0
+	split 0, 45
+	split 1, 127
+
+keysplit trumpet_hg, 36
+	split 0, 66
+	split 1, 75
+	split 2, 127
+
+keysplit flute_hg, 0
+	split 0, 68
+	split 1, 75
+	split 2, 83
+	split 3, 127

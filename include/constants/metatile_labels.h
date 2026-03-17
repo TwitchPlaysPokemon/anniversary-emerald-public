@@ -757,11 +757,18 @@
 #define METATILE_TrickHousePuzzle_BlueDoorV_Retracted         0x24D
 #define METATILE_TrickHousePuzzle_Button_Pressed              0x259
 #define METATILE_TrickHousePuzzle_Button_Up                   0x258
+#define METATILE_TrickHousePuzzle_Dark_Floor                  0x210
+#define METATILE_TrickHousePuzzle_Dark_Floor_Scroll           0x27F
+#define METATILE_TrickHousePuzzle_Door_Open                   0x269
 #define METATILE_TrickHousePuzzle_Door_Shuttered              0x26A
+#define METATILE_TrickHousePuzzle_Floor                       0x208
 #define METATILE_TrickHousePuzzle_Floor_ShadowTop             0x255
 #define METATILE_TrickHousePuzzle_Floor_ShadowTop_Alt         0x252
 #define METATILE_TrickHousePuzzle_Lever_Off                   0x23E
 #define METATILE_TrickHousePuzzle_Lever_On                    0x23F
+#define METATILE_TrickHousePuzzle_Polished_Floor              0x26B
+#define METATILE_TrickHousePuzzle_Polished_Floor_Pot          0x26C
+#define METATILE_TrickHousePuzzle_Polished_Floor_Scroll       0x2AD
 #define METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile0       0x238
 #define METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile1       0x239
 #define METATILE_TrickHousePuzzle_RedDoorH_Closed_Tile2       0x240
@@ -773,6 +780,7 @@
 #define METATILE_TrickHousePuzzle_RedDoorV_Open0              0x23A
 #define METATILE_TrickHousePuzzle_RedDoorV_Open1              0x242
 #define METATILE_TrickHousePuzzle_RedDoorV_Retracted          0x24A
+#define METATILE_TrickHousePuzzle_Scroll                      0x213
 #define METATILE_TrickHousePuzzle_Stairs_Down                 0x20B
 
 // gTileset_Underwater

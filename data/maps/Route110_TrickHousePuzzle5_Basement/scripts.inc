@@ -1,0 +1,96 @@
+Route110_TrickHousePuzzle5_Basement_MapScripts::
+	.byte 0
+
+Route110_TrickHousePuzzle5_Basement_EventScript_ResetAll::
+	cleartrainerflag TRAINER_TTH_1
+	cleartrainerflag TRAINER_TTH_2
+	cleartrainerflag TRAINER_TTH_3
+	cleartrainerflag TRAINER_TTH_4
+	cleartrainerflag TRAINER_TTH_5
+	cleartrainerflag TRAINER_TTH_6
+	clearflag FLAG_HIDE_TRICKHOUSE_AAA
+	addobject 7
+	setvar VAR_TEMP_0, 1
+	end
+
+Route110_TrickHousePuzzle5_Basement_EventScript_AA::
+	trainerbattle_single TRAINER_TTH_1, Route110_TrickHousePuzzle5_Basement_Text_Intro, Route110_TrickHousePuzzle5_Basement_Text_Loss
+	msgbox Route110_TrickHousePuzzle5_Basement_Text_PostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_TrickHousePuzzle5_Basement_EventScript_BBS_M::
+	trainerbattle_single TRAINER_TTH_2, Route110_TrickHousePuzzle5_Basement_Text_Intro, Route110_TrickHousePuzzle5_Basement_Text_Loss
+	msgbox Route110_TrickHousePuzzle5_Basement_Text_PostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_TrickHousePuzzle5_Basement_EventScript_Teru::
+	trainerbattle_single TRAINER_TTH_3, Route110_TrickHousePuzzle5_Basement_Text_Intro, Route110_TrickHousePuzzle5_Basement_Text_Loss
+	msgbox Route110_TrickHousePuzzle5_Basement_Text_PostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_TrickHousePuzzle5_Basement_EventScript_GCCEEEF::
+	trainerbattle_single TRAINER_TTH_4, Route110_TrickHousePuzzle5_Basement_Text_Intro, Route110_TrickHousePuzzle5_Basement_Text_Loss
+	msgbox Route110_TrickHousePuzzle5_Basement_Text_PostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_TrickHousePuzzle5_Basement_EventScript_KKX::
+	trainerbattle_single TRAINER_TTH_5, Route110_TrickHousePuzzle5_Basement_Text_Intro, Route110_TrickHousePuzzle5_Basement_Text_Loss
+	msgbox Route110_TrickHousePuzzle5_Basement_Text_PostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_TrickHousePuzzle5_Basement_EventScript_River::
+	trainerbattle_single TRAINER_TTH_6, Route110_TrickHousePuzzle5_Basement_Text_Intro, Route110_TrickHousePuzzle5_Basement_Text_Loss
+	msgbox Route110_TrickHousePuzzle5_Basement_Text_PostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_TrickHousePuzzle5_Basement_EventScript_AAA::
+	lockall
+	applymovement 7, Common_Movement_FacePlayer
+	waitmovement 7
+	playse SE_PIN
+	applymovement 7, Common_Movement_ExclamationMark
+	waitmovement 7
+	applymovement 7, Common_Movement_Delay48
+	waitmovement 7
+	delay 30
+	applymovement 7 Route110_TrickHousePuzzle5_Basement_Movement_AAAEncounter
+	waitmovement 7
+	playse SE_WARP_OUT
+	removeobject 7
+	end
+
+Route110_TrickHousePuzzle5_Basement_Movement_AAAEncounter:
+	face_down
+	delay_4
+	face_up
+	delay_4
+	face_right
+	walk_in_place_faster_right
+	walk_in_place_faster_right
+	walk_in_place_faster_right
+	walk_in_place_faster_right
+	walk_in_place_faster_right
+	walk_in_place_faster_right
+	walk_in_place_faster_right
+	walk_in_place_faster_right
+	walk_faster_right
+	walk_faster_right
+	walk_faster_right
+	walk_faster_right
+	walk_faster_right
+	walk_faster_right
+	walk_faster_right
+	walk_faster_right
+	walk_faster_right
+	walk_faster_right
+	walk_slow_stairs_up
+	step_end
+
+Route110_TrickHousePuzzle5_Basement_Text_Intro:
+	.string "START$"
+
+Route110_TrickHousePuzzle5_Basement_Text_Loss:
+	.string "B$"
+
+Route110_TrickHousePuzzle5_Basement_Text_PostBattle:
+	.string "DOWN+A$"

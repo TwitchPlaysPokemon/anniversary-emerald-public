@@ -64,10 +64,7 @@
 
 #define min(a, b) ((a) < (b) ? (a) : (b))
 #define max(a, b) ((a) >= (b) ? (a) : (b))
-
-#if MODERN
 #define abs(x) (((x) < 0) ? -(x) : (x))
-#endif
 
 // Used in cases where division by 0 can occur in the retail version.
 // Avoids invalid opcodes on some emulators, and the otherwise UB.
@@ -1076,7 +1073,10 @@ struct SaveBlock1
     /*0x2E*/ u8 weather;
     /*0x2F*/ u8 weatherCycleStage;
     /*0x30*/ u8 flashLevel;
-    /*0x31*/ //u8 padding1;
+    /*0x31*/ bool8 chattyEnabled:1;
+    /*0x31*/ bool8 chattyWeatherEnabled:1;
+    /*0x31*/ bool8 chattyHPEnabled:1;
+    /*0x31*/ bool8 chattyChatterEnabled:1;
     /*0x32*/ u16 mapLayoutId;
     /*0x34*/ u16 mapView[0x100];
     /*0x234*/ u8 playerPartyCount;

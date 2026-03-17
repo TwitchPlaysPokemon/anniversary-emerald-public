@@ -3648,7 +3648,14 @@ static void DebugAction_DestroyFollowerNPC(u8 taskId)
     X(MUS_RG_ENCOUNTER_DEOXYS)      \
     X(MUS_RG_TRAINER_TOWER)         \
     X(MUS_RG_SLOW_PALLET)           \
-    X(MUS_RG_TEACHY_TV_MENU)
+    X(MUS_RG_TEACHY_TV_MENU)        \
+    X(MUS_NEMONA)                   \
+    X(MUS_SWSHTOWER)                \
+    X(MUS_VS_SUS)                   \
+    X(MUS_SUSWORLD)                 \
+    X(MUS_VS_KALOS_DP)              \
+    X(MUS_VS_UBE4)                  \
+    X(MUS_VS_ASV_GYM_LEADER)
 
 #define SOUND_LIST_SE               \
     X(SE_USE_ITEM)                  \

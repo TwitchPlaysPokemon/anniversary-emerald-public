@@ -373,9 +373,10 @@ PlayersHouse_1F_Text_ReportFromPetalburgGym:
 	.string "report from in front of PETALBURG GYM.$"
 
 PlayersHouse_1F_Text_TheresAMovieOnTV:
-	.string "There is a movie on TV.\p"
-	.string "Two men are dancing on a big piano\n"
-	.string "keyboard.\p"
+	.string "There is a show on TV.\p"
+	.string "A man is explaining how to paint\n"
+	.string "a landscape with pretty little\l"
+	.string "trees…\p"
 	.string "Better get going!$"
 
 PlayersHouse_1F_Text_RunningShoesManual:

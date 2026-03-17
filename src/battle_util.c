@@ -52,6 +52,7 @@
 #include "constants/trainers.h"
 #include "constants/weather.h"
 #include "constants/pokemon.h"
+#include "chatty.h"
 
 /*
 NOTE: The data and functions in this file up until (but not including) sSoundMovesTable
@@ -2424,6 +2425,16 @@ static enum MoveCanceler CancelerCallSubmove(struct BattleContext *ctx)
     {
     case EFFECT_MIRROR_MOVE:
         calledMove = GetMirrorMoveMove();
+        break;
+    case EFFECT_CHATTY_CHATTER:
+        if (IsChattyReady()) {
+            if (!IsOnPlayerSide(ctx->battlerAtk))
+                calledMove = sChattyEnemyChatterMove;
+            else
+                calledMove = sChattyChatterMove;
+        }
+        else
+            calledMove = GetMetronomeMove();
         break;
     case EFFECT_METRONOME:
         calledMove = GetMetronomeMove();
@@ -7160,6 +7171,14 @@ static inline u32 CalcMoveBasePower(struct DamageContext *ctx)
         if (GetActiveGimmick(battlerDef) == GIMMICK_DYNAMAX)
             basePower *= 2;
         break;
+    case EFFECT_CHATTY_HIDDEN_POWER:
+        if (IsChattyReady()) {
+            if (!IsOnPlayerSide(ctx->battlerAtk))
+                return sChattyEnemyHPPower;
+            else
+                return sChattyHPPower;
+        }
+        // Fallthrough
     case EFFECT_HIDDEN_POWER:
     {
         if (B_HIDDEN_POWER_DMG < GEN_6)

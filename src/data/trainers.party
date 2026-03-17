@@ -1177,64 +1177,122 @@ Gloom
 Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_ROSE_2 ===
-Name: ROSE
-Class: Aroma Lady
-Pic: Aroma Lady
+=== TRAINER_TTH_1 ===
+Name: AA
+Class: PkMn Trainer 1
+Pic: Torchick
 Gender: Female
-Music: Female
+Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Shroomish
-Level: 26
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Marshtomp (M)
+Level: 30
+Ability: Torrent
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Water Pulse
+- Iron Tail
+- Earthquake
+- Mud Shot
 
-Roselia
-Level: 26
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Grovyle (M)
+Level: 30
+Ability: Overgrow
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Leaf Blade
+- Rock Slide
+- Brick Break
+- Fury Cutter
 
-=== TRAINER_ROSE_3 ===
-Name: ROSE
-Class: Aroma Lady
-Pic: Aroma Lady
-Gender: Female
-Music: Female
+Combusken (M) @ Pretzel
+Level: 30
+Ability: Blaze
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Flamethrower
+- Double Kick
+- Aerial Ace
+- Bulk Up
+
+=== TRAINER_TTH_2 ===
+Name: BBS   M
+Class: PkMn Trainer 1
+Pic: Treekid
+Gender: Male
+Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Shroomish
-Level: 28
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+AOp (Marshtomp) (M) @ Chocolate Slab
+Level: 31
+Ability: Torrent
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Mud Shot
+- Mud-Slap
+- Water Gun
+- Take Down
 
-Gloom
-Level: 28
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+AABWVN (Shuckle) (F) @ Chocolate Slab
+Level: 31
+Ability: Sturdy
+Ball: Safari Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Encore
+- Bide
+- Return
+- Wrap
 
-Roselia
-Level: 28
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+BOOHHHKKKE (Fearow) (M) @ Chocolate Slab
+Level: 31
+Ability: Keen Eye
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Aerial Ace
+- Fury Attack
+- Pursuit
+- Mirror Move
 
-=== TRAINER_ROSE_4 ===
-Name: ROSE
-Class: Aroma Lady
-Pic: Aroma Lady
-Gender: Female
-Music: Female
+=== TRAINER_TTH_3 ===
+Name: Teru
+Class: PkMn Trainer 1
+Pic: Mudkid
+Gender: Male
+Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Shroomish
+ABBOO (Marshtomp) (M) @ Quick Claw
 Level: 31
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Ability: Torrent
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Mud Shot
+- Mud-Slap
+- Water Gun
+- Take Down
 
-Gloom
-Level: 31
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+anqq (Quilava) (M) @ Gobstopper
+Level: 30
+Ability: Blaze
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Return
+- Smokescreen
+- Ember
+- Quick Attack
 
-Roselia
-Level: 31
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+b (Ninjask) (M) @ Gobstopper
+Level: 30
+Ability: Speed Boost
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Fury Cutter
+- Double Team
+- Fury Swipes
+- Swords Dance
 
 === TRAINER_ROSE_5 ===
 Name: lthjity55o
@@ -1432,183 +1490,418 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Sand Attack
 - Poison Sting
 
-=== TRAINER_DUSTY_2 ===
-Name: DUSTY
-Class: Ruin Maniac
-Pic: Ruin Maniac
-Gender: Male
-Music: Hiker
+=== TRAINER_TTH_4 ===
+Name: GCCEEEF
+Class: PkMn Trainer 1
+Pic: Torchick
+Gender: Female
+Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Sandslash
-Level: 27
-IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
-- Dig
-- Slash
-- Sand Attack
-- Poison Sting
+Kamon (Toxtricity Low Key) (F) @ Gobstopper
+Level: 31
+Ability: Minus
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thunderbolt
+- Acid Spray
+- Nuzzle
+- Charge
 
-=== TRAINER_DUSTY_3 ===
-Name: DUSTY
-Class: Ruin Maniac
-Pic: Ruin Maniac
-Gender: Male
-Music: Hiker
-Double Battle: No
-AI: Check Bad Move
+Rin (Avalugg) (M) @ Gobstopper
+Level: 37
+Ability: Own Tempo
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Ice Fang
+- Ice Ball
+- Body Slam
+- Crunch
 
-Sandslash
+Hardy (Wormadam Plant) (F) @ Gobstopper
 Level: 30
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-- Dig
-- Slash
-- Sand Attack
-- Poison Sting
+Ability: Anticipation
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Bug Bite
+- Razor Leaf
+- Psychic
+- Protect
 
-=== TRAINER_DUSTY_4 ===
-Name: DUSTY
-Class: Ruin Maniac
-Pic: Ruin Maniac
-Gender: Male
-Music: Hiker
+=== TRAINER_TTH_5 ===
+Name: {NBSP}{NBSP}{NBSP}{NBSP}KKX
+Class: PkMn Trainer 1
+Pic: Torchick
+Gender: Female
+Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Sandslash
-Level: 33
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-- Dig
+Gale (Corviknight) (F) @ Chocolate Slab
+Level: 39
+Ability: Keen Eye
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Drill Peck
+- Taunt
+- Hone Claws
+- Power Trip
+
+Casey (Bronzong) @ Chocolate Slab
+Level: 38
+Ability: Heatproof
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Gyro Ball
+- Feint Attack
+- Iron Defense
+- Future Sight
+
+AYxxtttt (Golurk) @ Chocolate Slab
+Level: 44
+Ability: Klutz
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Shadow Punch
+- Rollout
+- Magnitude
+- Night Slash
+
+=== TRAINER_TTH_6 ===
+Name: River
+Class: PkMn Trainer 1
+Pic: Treekid
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move
+
+Easton (Feraligatr) (M) @ Gobstopper
+Level: 31
+Ability: Torrent
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Water Pulse
+- Earthquake
+- Crunch
+- Ice Fang
+
+Parker (Scyther) (F) @ Toblerone
+Level: 30
+Ability: Technician
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Wing Attack
+- Fury Cutter
 - Slash
-- Sand Attack
-- Poison Sting
+- Pursuit
+
+LL UAA (Venusaur) (M) @ Gobstopper
+Level: 32
+Ability: Overgrow
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Razor Leaf
+- Double-Edge
+- Leech Seed
+- Sleep Powder
 
 === TRAINER_DUSTY_5 ===
-Name: DUSTY
-Class: Ruin Maniac
-Pic: Ruin Maniac
+Name: B
+Class: PkMn Trainer 1
+Pic: Iron
 Gender: Male
 Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Sandslash
-Level: 36
+C2k♂♂vv (Golisopod Alt) (M) @ Leftovers
+Level: 48
+Ability: Keen Eye
+Ball: Poke Ball
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
-- Dig
-- Slash
-- Sand Attack
+- Megahorn
+- Crabhammer
+- Crunch
+- Swords Dance
+
+GG (Wobbuffet) (M) @ Leftovers
+Level: 49
+Ability: Shadow Tag
+Ball: Poke Ball
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Counter
+- Mirror Coat
+- Safeguard
+- Destiny Bond
+
+ivta (Swoobat Alt) (M) @ Twisted Spoon
+Level: 50
+Ability: White Smoke
+Ball: Poke Ball
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Psychic
+- Air Cutter
+- Fly
+- Calm Mind
+
+,,  v“1YYY (Victini Alt) @ Twisted Spoon
+Level: 48
+Ability: Synchronize
+Ball: Poke Ball
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Flamethrower
+- Psychic
+- Thunderbolt
+- Shadow Ball
+
+dddkklffxx (Haxorus Fighting) (M) @ Leftovers
+Level: 49
+Ability: Guts
+Ball: Poke Ball
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Dragon Claw
+- Brick Break
+- Earthquake
+- Dragon Dance
+
+ADeqkjjj (Banette Mega Alt) (M) @ Spell Tag
+Level: 48
+Ability: Insomnia
+Ball: Poke Ball
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Shadow Claw
+- Return
+- Will-O-Wisp
+- Curse
+
+=== TRAINER_GABBY_1 ===
+Name: XXWWNN{PK}
+Class: PkMn Trainer 1
+Pic: Green
+Gender: Female
+Music: Interviewer
+Double Battle: No
+AI: Check Bad Move
+
+QPPQQRRQPj (Pikachu) (M) @ Oran Berry
+Level: 17
+Ability: Lightning Rod
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Thunder Shock
+- Growl
+- Thunder Wave
+- Quick Attack
+
+A (Charmeleon) (M) @ Persim Berry
+Level: 28
+Ability: Solar Power
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Rage
+- Growl
+- Leer
+- Ember
+
+VVDDD- (Abra) (F) @ TM09
+Level: 10
+Ability: Magic Guard
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Teleport
+
+=== TRAINER_TY_1 ===
+Name: (((
+Class: PkMn Trainer 1
+Pic: Red Red
+Gender: Male
+Music: Interviewer
+Double Battle: No
+AI: Check Bad Move
+
+UUUVVX;:UL (Ivysaur) (M) @ Persim Berry
+Level: 24
+Ability: Chlorophyll
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Vine Whip
+- Leech Seed
+- Poison Powder
+- Growl
+
+OOXXXXXWVT (Clefairy) (F) @ Leppa Berry
+Level: 9
+Ability: Friend Guard
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Pound
+- Growl
+
+A (Ekans) (F) @ Oran Berry
+Level: 10
+Ability: Unnerve
+Ball: Poke Ball
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Wrap
+- Leer
 - Poison Sting
 
-=== TRAINER_GABBY_AND_TY_1 ===
-Name: GABBY & TY
-Class: Interviewer
-Pic: Interviewer
-Gender: Male
+=== TRAINER_GABBY_2 ===
+Name: XXWWNN{PK}
+Class: PkMn Trainer 1
+Pic: Green
+Gender: Female
 Music: Interviewer
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move
 
-Magnemite
-Level: 17
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-
-Whismur
-Level: 17
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-
-=== TRAINER_GABBY_AND_TY_2 ===
-Name: GABBY & TY
-Class: Interviewer
-Pic: Interviewer
-Gender: Male
-Music: Interviewer
-Double Battle: Yes
-AI: Check Bad Move
-
-Magnemite
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Loudred
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-=== TRAINER_GABBY_AND_TY_3 ===
-Name: GABBY & TY
-Class: Interviewer
-Pic: Interviewer
-Gender: Male
-Music: Interviewer
-Double Battle: Yes
-AI: Check Bad Move
-
-Magneton
-Level: 30
+VVDDD- (Alakazam) (F) @ Sitrus Berry
+Level: 38
+Ability: Magic Guard
+Ball: Poke Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Psychic
+- Dig
+- Confusion
+- Reflect
 
-Loudred
-Level: 30
+OOXXXXXWVT (Clefable) (F) @ Leftovers
+Level: 36
+Ability: Unaware
+Ball: Poke Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-
-=== TRAINER_GABBY_AND_TY_4 ===
-Name: GABBY & TY
-Class: Interviewer
-Pic: Interviewer
-Gender: Male
-Music: Interviewer
-Double Battle: Yes
-AI: Check Bad Move
-
-Magneton
-Level: 33
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-
-Loudred
-Level: 33
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-
-=== TRAINER_GABBY_AND_TY_5 ===
-Name: GABBY & TY
-Class: Interviewer
-Pic: Interviewer
-Gender: Male
-Music: Interviewer
-Double Battle: Yes
-AI: Check Bad Move
-
-Magneton
-Level: 36
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-
-Loudred
-Level: 36
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-
-=== TRAINER_GABBY_AND_TY_6 ===
-Name: GABBY & TY
-Class: Interviewer
-Pic: Interviewer
-Gender: Male
-Music: Interviewer
-Double Battle: Yes
-AI: Check Bad Move
-
-Magneton
-Level: 39
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Sonic Boom
-- Thunder Wave
-- Metal Sound
 - Thunderbolt
+- Growl
+- Bubble Beam
+- Sing
 
-Exploud
-Level: 39
+UUUVVX;:UL (Venusaur) (M) @ Persim Berry
+Level: 38
+Ability: Chlorophyll
+Ball: Poke Ball
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Cut
+- Growth
+- Vine Whip
+- Growl
+
+=== TRAINER_TY_2 ===
+Name: (((
+Class: PkMn Trainer 1
+Pic: Red Red
+Gender: Male
+Music: Interviewer
+Double Battle: No
+AI: Check Bad Move
+
+AJJJRQQQP (Beedrill) (M) @ Persim Berry
+Level: 36
+Ability: Sniper
+Ball: Safari Ball
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Fury Attack
+- Focus Energy
+- Twineedle
+
+DDDDDDDDDD (Dugtrio) (M) @ Sitrus Berry
+Level: 37
+Ability: Sand Force
+Ball: Poke Ball
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Slash
+- Growl
+- Sand-Attack
+- Dig
+
+A (Charizard) (M) @ Persim Berry
+Level: 38
+Ability: Solar Power
+Ball: Poke Ball
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Flamethrower
+- Growl
+- Leer
+- Slash
+
+=== TRAINER_GABBY_3 ===
+Name: XXWWNN{PK}
+Class: PkMn Trainer 1
+Pic: Green
+Gender: Female
+Music: Interviewer
+Double Battle: No
+AI: Check Bad Move
+
+OOXXXXXWVT (Clefable) (F) @ Leftovers
+Level: 46
+Ability: Unaware
+Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Astonish
-- Stomp
-- Supersonic
-- Hyper Voice
+- Thunderbolt
+- Growl
+- Bubble Beam
+- Sing
+
+VVDDD- (Alakazam) (F) @ Sitrus Berry
+Level: 48
+Ability: Magic Guard
+Ball: Poke Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Psychic
+- Dig
+- Confusion
+- Reflect
+
+UUUVVX;:UL (Venusaur) (M) @ Persim Berry
+Level: 47
+Ability: Chlorophyll
+Ball: Poke Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Cut
+- Growth
+- Vine Whip
+- Growl
+
+=== TRAINER_TY_3 ===
+Name: (((
+Class: PkMn Trainer 1
+Pic: Red Red
+Gender: Male
+Music: Interviewer
+Double Battle: No
+AI: Check Bad Move
+
+QPPQQRRQPj (Raichu) (M) @ Gold Leaf
+Level: 46
+Ability: Lightning Rod
+Ball: Poke Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Thunder
+- Quick Attack
+- Thunder Wave
+- Swift
+
+MLLLULVVSS (Nidoqueen) (F) @ Persim Berry
+Level: 47
+Ability: Sheer Force
+Ball: Poke Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Surf
+- Poison Sting
+- Earthquake
+- Horn Drill
+
+A (Charizard) (M) @ Persim Berry
+Level: 48
+Ability: Solar Power
+Ball: Poke Ball
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Flamethrower
+- Slash
+- Leer
+- Strength
 
 === TRAINER_LOLA_1 ===
 Name: A
@@ -3139,25 +3432,73 @@ Level: 40
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_VALERIE_5 ===
-Name: VALERIE
-Class: Hex Maniac
-Pic: Hex Maniac
+Name: !!!0999 qq
+Class: PkMn Trainer 1
+Pic: May ORAS
 Gender: Female
 Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Duskull
-Level: 42
+r (Cacturne Alt) (F)
+Level: 53
+Ability: Sweet Veil
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Icicle Spear
+- Overheat
+- Glare
+- Shadow Ball
 
-Sableye
-Level: 42
+Wingull9xx88 (Jellicent Alt) (F)
+Level: 54
+Ability: Aroma Veil
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Shadow Ball
+- Dive
+- Mud Shot
+- Toxic
 
-Grumpig
-Level: 42
+Glaceonhfeer (Glaceon Alt) (F) @ Aerodactylite
+Level: 53
+Ability: Tough Claws
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dazzling Gleam
+- Strength
+- Shadow Ball
+- Ice Beam
+
+Duskugbe (Jellicent Alt) (M) @ Medichamite
+Level: 54
+Ability: Flame Body
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Shadow Ball
+- Skill Swap
+- Surf
+- Brick Break
+
+Chansey (Wigglytuff Alt) (F) @ Metal Coat
+Level: 55
+Ability: Skill Link
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Ice Beam
+- Rock Smash
+- Dazzling Gleam
+- Strength
+
+Swinu   1xcc (Lanturn Alt) (F) @ Heracronite
+Level: 53
+Ability: Frisk
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Waterfall
+- Psychic
+- Oblivion Wing
+- Thunderbolt
 
 === TRAINER_CINDY_1 ===
 Name: BABA
@@ -3660,29 +4001,73 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - Crunch
 
 === TRAINER_JESSICA_5 ===
-Name: JESSICA
-Class: Beauty
-Pic: Beauty
+Name: AHUNIgg
+Class: PkMn Trainer 1
+Pic: Honey
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Kecleon
-Level: 44
+.  yz ,hgg (Scolipede) (F) @ Harbor Mail
+Level: 54
+Ability: Speed Boost
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-- Bind
-- Lick
-- Fury Swipes
-- Feint Attack
+- Megahorn
+- Rock Smash
+- Rock Climb
+- Poison Jab
 
-Seviper
-Level: 44
+Torterra (M) @ Harbor Mail
+Level: 53
+Ability: Overgrow
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-- Poison Tail
-- Screech
-- Glare
+- Earthquake
 - Crunch
+- Wood hammer
+- Rock Climb
+
+AAATTTTTTT (Houndoom) (F) @ Wave Mail
+Level: 52
+Ability: Flash Fire
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Flamethrower
+- Sludge Bomb
+- Nasty Plot
+- Thunder Fang
+
+MGNNNNGGSC (Samurott) (M) @ Harbor Mail
+Level: 52
+Ability: Torrent
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Ice Beam
+- Waterfall
+- Hydro Pump
+
+AAAAATMAAA (Salamence) (M) @ Wave Mail
+Level: 54
+Ability: Intimidate
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dragon Claw
+- Fly
+- Brick Break
+- Zen Headbutt
+
+AT (Mamoswine) (F) @ Harbor Mail
+Level: 53
+Ability: Oblivious
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Ice Fang
+- Ice Beam
+- Earthquake
+- Strength
 
 === TRAINER_WINSTON_1 ===
 Name: 3 B1A1 $
@@ -4073,21 +4458,73 @@ Level: 32
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_STEVE_5 ===
-Name: STEVE
-Class: Pokemaniac
-Pic: Pokemaniac
+Name: 9'l
+Class: PkMn Trainer 1
+Pic: Elio
 Gender: Male
 Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Aggron
-Level: 35
+Ribombe r44 $ (Ribombee) (M)
+Level: 46
+Ability: Shield Dust
+Ball: Great Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Pollen Puff
+- Dazzling Gleam
+- Psychic
+- Draining Kiss
 
-Rhydon
-Level: 35
+KMRR  WWL Nn (Solgaleo) @ Big Pearl
+Level: 45
+Ability: Full Metal Body
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Flash Cannon
+- Rock Slide
+- Flare Blitz
+- Cosmic Power
+
+{DOWN_ARROW}!?ro   s!h (Ariados) (F) @ Groundium Z
+Level: 47
+Ability: Swarm
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Toxic Thread
+- Sucker Punch
+- Agility
+- Leech Life
+
+{NBSP}{NBSP}{NBSP}{NBSP}{NBSP}{NBSP}66   $ (Zygarde 10 Aura Break) @ Normalium Z
+Level: 45
+Ability: Aura Break
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Thousand Arrows
+- Core Enforcer
+- Rock Slide
+- Haze
+
+{NBSP}SE (Raticate Alola) (F) @ Ice Heal
+Level: 45
+Ability: Gluttony
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Super Fang
+- Assurance
+- Crunch
+- Sucker Punch
+
+3 ““ {CIRCLE_8}{RIGHT_PAREN} %   $ (Fearow) (M) @ Nugget
+Level: 45
+Ability: Keen Eye
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Drill Run
+- Mirror Move
+- Echoed Voice
+- Drill Peck
 
 === TRAINER_LUIS ===
 Name: LUIS
@@ -4154,17 +4591,73 @@ Level: 24
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_TONY_1 ===
-Name: TONY
-Class: Swimmer M
-Pic: Swimmer M
-Gender: Male
+Name: A
+Class: PkMn Trainer 1
+Pic: Leaf
+Gender: Female
 Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Carvanha
-Level: 26
+MARC (Mew Alt)
+Level: 37
+Ability: Magnet Pull
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Smelling Salts
+- Trick
+- Body Slam
+- Self-Destruct
+
+CCCDJCCCC5 (Vigoroth Alt) (M) @ Super Potion
+Level: 38
+Ability: Insomnia
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Growth
+- Strength
+- Return
+- Tri Attack
+
+Sandslash Alt (F) @ Bright Powder
+Level: 39
+Ability: Flame Body
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Bone Club
+- Safeguard
+- Tackle
+- Take Down
+
+TTABCIJIJD (Wartortle Alt) (M) @ Super Potion
+Level: 38
+Ability: Guts
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Water Pulse
+- Cut
+- Water Gun
+- Surf
+
+AATUUUUNN (Masquerain Alt) (M) @ Great Ball
+Level: 39
+Ability: Insomnia
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Mirror Move
+- Hyper Beam
+- Leech Life
+- Fly
+
+Swablu Alt (F) @ Star Piece
+Level: 35
+Ability: Overgrow
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Return
+- Quick Attack
+- Drill Peck
+- Cut
 
 === TRAINER_JEROME ===
 Name: JEROME
@@ -4493,21 +4986,73 @@ Level: 36
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_TONY_5 ===
-Name: TONY
-Class: Swimmer M
-Pic: Swimmer M
-Gender: Male
+Name: A
+Class: PkMn Trainer 1
+Pic: Leaf
+Gender: Female
 Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Starmie
-Level: 37
+Altaria Alt (F) @ Metal Coat
+Level: 49
+Ability: Trace
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Cut
+- Return
+- Drill Peck
+- Fly
 
-Sharpedo
-Level: 39
+MARC (Mew Alt) @ Shoal Shell
+Level: 49
+Ability: Magnet Pull
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Body Slam
+- Surf
+- Rollout
+- Follow Me
+
+AATUUUUNN (Masquerain Alt) (M)
+Level: 49
+Ability: Insomnia
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Aerial Ace
+- Hyper Beam
+- Leech Life
+- Fly
+
+TTABCIJIJD (Blastoise Alt) (M) @ Super Potion
+Level: 50
+Ability: Vital Spirit
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Octazooka
+- Thrash
+- Surf
+- Cut
+
+Sandslash Alt (F) @ Bright Powder
+Level: 50
+Ability: Flame Body
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Metal Claw
+- Tackle
+- Take Down
+- Strength
+
+CCCDJCCCC5 (Slaking Alt) (M) @ Hard Stone
+Level: 51
+Ability: Minus
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Return
+- Tri Attack
+- Fly
+- Strength
 
 === TRAINER_TAKAO ===
 Name: TAKAO
@@ -4690,29 +5235,73 @@ Level: 31
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 === TRAINER_NOB_5 ===
-Name: NOB
-Class: Black Belt
-Pic: Black Belt
+Name: pqoj99
+Class: PkMn Trainer 1
+Pic: Calem
 Gender: Male
 Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Machop
-Level: 33
+Ookwee (Dedenne) (F)
+Level: 46
+Ability: Cheek Pouch
+Ball: Timer Ball
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Thunderbolt
+- Play Rough
+- Grass Knot
+- Nuzzle
 
-Machoke
-Level: 33
+eRra!!y (Aromatisse) (M) @ Leftovers
+Level: 45
+Ability: Healer
+Ball: Poke Ball
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Moonblast
+- Thunderbolt
+- Draining Kiss
+- Calm Mind
 
-Machoke
-Level: 33
+Shania (Mawile) (F) @ Mawilite
+Level: 47
+Ability: Intimidate
+Ball: Luxury Ball
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Iron Head
+- Play Rough
+- Sucker Punch
+- Swords Dance
 
-Machamp @ Black Belt
-Level: 33
+AA77N25?? {EQUAL_SIGN}o (Granbull) (M) @ Quick Claw
+Level: 46
+Ability: Quick Feet
+Ball: Poke Ball
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Play Rough
+- Close Combat
+- Earthquake
+- Fire Fang
+
+TR (Sylveon) (M) @ Expert Belt
+Level: 46
+Ability: Cute Charm
+Ball: Poke Ball
+IVs: 17 HP / 17 Atk / 17 Def / 18 SpA / 18 SpD / 18 Spe
+- Moonblast
+- Shadow Ball
+- Psyshock
+- Hidden Power
+
+Wondy (Slurpuff) (F) @ Shell Bell
+Level: 45
+Ability: Sweet Veil
+Ball: Poke Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Play Rough
+- Return
+- Belly Drum
+- Cotton Guard
 
 === TRAINER_YUJI ===
 Name: YUJI
@@ -5183,7 +5772,7 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-CEO’’{LEFT_PAREN}+ ~{EMOJI_IRRITATED}{EMOJI_IRRITATED}~ (Drilbur) (F) @ Leftovers
+CEO’’{LEFT_PAREN}+ {EMOJI_TILDE}{EMOJI_IRRITATED}{EMOJI_IRRITATED}{EMOJI_TILDE} (Drilbur) (F) @ Leftovers
 Level: 28
 Ability: Sand Force
 Ball: Poke Ball
@@ -5295,21 +5884,73 @@ Level: 32
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_BERNIE_5 ===
-Name: BERNIE
-Class: Kindler
-Pic: Kindler
+Name: ébneert
+Class: PkMn Trainer 1
+Pic: Brendan ORAS
 Gender: Male
 Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Magcargo
-Level: 35
+fish (Kingdra) (F) @ Leftovers
+Level: 46
+Ability: Swift Swim
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Brine
+- Outrage
+- Octazooka
 
-Pelipper
-Level: 35
+!whhy (Delcatty) (F) @ Razor Fang
+Level: 45
+Ability: Normalize
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Sing
+- Assist
+- Icy Wind
+- Moonblast
+
+noob (Dunsparce Fairy) (F) @ Leftovers
+Level: 45
+Ability: Serene Grace
+Ball: Ultra Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Ancient Power
+- Play Rough
+- Coil
+- Secret Power
+
+CEO’’{LEFT_PAREN}+ {EMOJI_TILDE}{EMOJI_IRRITATED}{EMOJI_IRRITATED}{EMOJI_TILDE} (Excadrill) (F) @ Soft Sand
+Level: 46
+Ability: Sand Force
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Rock Smash
+- Rock Slide
+- Iron Head
+- Earthquake
+
+!edr (Latios) (M)
+Level: 44
+Ability: Levitate
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fly
+- Telekinesis
+- Luster Purge
+- Recover
+
+AZZ TTTXXSSS (Lilligant) (F) @ Miracle Seed
+Level: 46
+Ability: Chlorophyll
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Cut Grass
+- Sleep Powder
+- Quiver Dance
+- Petal Dance
 
 === TRAINER_DREW ===
 Name: DREW
@@ -5832,33 +6473,70 @@ Level: 36
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_JEFFREY_5 ===
-Name: JEFFREY
-Class: Bug Maniac
-Pic: Bug Maniac
+Name: ASH
+Class: PkMn Trainer 1
+Pic: Red Red
 Gender: Male
 Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Surskit
-Level: 38
+BBFNOOpf- (Alakazam) (M) @ Focus Band
+Level: 51
+Ability: Magic Guard
+Ball: Great Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psychic
+- Ice Punch
+- Fire Punch
+- Thunder Punch
 
-Dustox
-Level: 38
+aaaajjjjt (Mewtwo) @ Bright Powder
+Level: 52
+Ability: Unnerve
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Amnesia
+- Recover
+- Psychic
+- Blizzard
 
-Surskit
-Level: 38
+bkkkttTW; (Ditto) @ Quick Claw
+Level: 100
+Ability: Imposter
+Ball: Master Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Transform
 
-Masquerain @ Silver Powder
-Level: 38
+VNT---×{RIGHT_PAREN}{RIGHT_PAREN}? (Vileplume) (M) @ Miracle Seed
+Level: 51
+Ability: Effect Spore
+Ball: Great Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Petal Dance
+- Sleep Powder
+- Absorb
+- Cut
 
-Beautifly
-Level: 38
+AAAJA (Steelix) (M) @ Leftovers
+Level: 51
+Ability: Sheer Force
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dig
+- Explosion
+- Rock Slide
+- Curse
+
+--?{PK}z (Gyarados) (F) @ Mystic Water
+Level: 51
+Ability: Moxie
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Body Slam
+- Thunderbolt
+- Ice Beam
 
 === TRAINER_EDWARD ===
 Name: EDWARD
@@ -6072,21 +6750,73 @@ Level: 41
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_CAMERON_5 ===
-Name: CAMERON
-Class: Psychic
-Pic: Psychic M
+Name: {PK}{PK}{PK}{PK}{PK}
+Class: PkMn Trainer 1
+Pic: Red Red
 Gender: Male
 Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Solrock
-Level: 45
+LAB (Alakazam) (M) @ Sitrus Berry
+Level: 56
+Ability: Magic Guard
+Ball: Great Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psychic
+- Seismic Toss
+- Reflect
+- Metronome
 
-Alakazam
-Level: 45
+STTUy (Raichu) (F) @ Gold Leaf
+Level: 55
+Ability: Lightning Rod
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Thunderbolt
+- Swift
+- Double Team
+- Thunder Wave
+
+BAAKA (Porygon) @ Persim Berry
+Level: 53
+Ability: Analytic
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Hyper Beam
+- Blizzard
+- Double Team
+- Recover
+
+×{MN}{MN}{MN}{MN}{MN}{MN}{MN}{MN}{MN} (Blastoise) (M) @ Persim Berry
+Level: 54
+Ability: Rain Dish
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Ice Beam
+- Dig
+- Rest
+
+{RIGHT_PAREN}UMM SA (Tangela) (M) @ Persim Berry
+Level: 54
+Ability: Regenerator
+Ball: Safari Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Mega Drain
+- Bind
+- Stun Spore
+- Toxic
+
+MNOPQE; (Nidoking) (M) @ Persim Berry
+Level: 54
+Ability: Sheer Force
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Earthquake
+- Strength
+- Rock Slide
+- Horn Drill
 
 === TRAINER_JACLYN ===
 Name: JACLYN
@@ -6300,21 +7030,73 @@ Level: 40
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_JACKI_5 ===
-Name: JACKI
-Class: Psychic
-Pic: Psychic F
+Name: BBBBBa
+Class: PkMn Trainer 1
+Pic: Green
 Gender: Female
 Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Lunatone
-Level: 43
+:LAYLA (Mew) @ Persim Berry
+Level: 55
+Ability: Synchronize
+Ball: Great Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psychic
+- Thunder
+- Fly
+- Transform
 
-Alakazam
-Level: 43
+ROO (Kangaskhan) (F) @ Persim Berry
+Level: 55
+Ability: Inner Focus
+Ball: Safari Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Strength
+- Thunderbolt
+- Double Team
+- Rest
+
+LOLA (Jynx) (F) @ Persim Berry
+Level: 54
+Ability: Dry Skin
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Blizzard
+- Psychic
+- Lovely Kiss
+- Metronome
+
+SKJJ (Sandslash) (M) @ Oran Berry
+Level: 56
+Ability: Sand Rush
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dig
+- Rock Slide
+- Slash
+- Swords Dance
+
+MUTTB (Nidoking) (M) @ Persim Berry
+Level: 54
+Ability: Sheer Force
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Earthquake
+- Blizzard
+- Water Gun
+- Bide
+
+W{RIGHT_PAREN}{RIGHT_PAREN}{RIGHT_PAREN}{RIGHT_PAREN}:;;;; (Charizard) @ Persim Berry
+Level: 53
+Ability: Solar Power
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fire Blast
+- Seismic Toss
+- Cut
+- Fissure
 
 === TRAINER_WALTER_1 ===
 Name: nqpppnl
@@ -6730,15 +7512,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Spiky Shield
 - Follow Me
 
-OrAI (Ursaluna Bloodmoon) (M)
-Level: 65
-Ability: Minds Eye
-Ball: Ultra Ball
+Quaxl (Quaquaval) (M)
+Level: 66
+Ability: Torrent
+Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Blood Moon
-- Earth Power
-- Calm Mind
-- Moonlight
+- Aqua Step
+- Close Combat
+- Acrobatics
+- Ice Spinner
 
 Deureka (Archaludon) (M)
 Level: 64
@@ -7930,28 +8712,72 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Feint Attack
 
 === TRAINER_ANNA_AND_MEG_1 ===
-Name: ANNA & MEG
-Class: Sr And Jr
-Pic: Sr And Jr
-Gender: Male
+Name: OONAt $
+Class: PkMn Trainer 1
+Pic: Alma
+Gender: Female
 Music: Twins
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move
 
-Zigzagoon
-Level: 15
+-0 (Noibat Alt) (M)
+Level: 21
+Ability: Shed Skin
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Growl
-- Tail Whip
-- Headbutt
-- Odor Sleuth
+- Gust
+- Cut
+- Aerial Ace
+- Bite
 
-Makuhita
-Level: 17
+IHHIBCUTE (Roggenrola) (F)
+Level: 23
+Ability: Sturdy
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
-- Focus Energy
-- Arm Thrust
+- Harden
+- Sand-Attack
+- Headbutt
+- Rock Blast
+
+ADDWXXXYYU (Vikavolt) (M)
+Level: 22
+Ability: Levitate
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thunder Shock
+- Vice Grip
+- Spark
+- Crunch
+
+AAA (Shelmet) (M)
+Level: 13
+Ability: Shell Armor
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Acid
+- Leech Life
+- Bide
+- Curse
+
+Karrablast (M)
+Level: 14
+Ability: Shed Skin
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Leer
+- Peck
+- Endure
+
+Mienfoo (M)
+Level: 23
+Ability: Inner Focus
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Meditate
+- Jump Kick
+- Karate Chop
+- Fake Out
 
 === TRAINER_ANNA_AND_MEG_2 ===
 Name: ANNA & MEG
@@ -8026,28 +8852,73 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - Arm Thrust
 
 === TRAINER_ANNA_AND_MEG_5 ===
-Name: ANNA & MEG
-Class: Sr And Jr
-Pic: Sr And Jr
-Gender: Male
+Name: OONAt $
+Class: PkMn Trainer 1
+Pic: Alma
+Gender: Female
 Music: Twins
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move
 
-Linoone
-Level: 36
+IHHIBCUTE (Gigalith) (F) @ Choice Band
+Level: 41
+Ability: Sturdy
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-- Growl
-- Tail Whip
-- Headbutt
-- Odor Sleuth
+- Rock Slide
+- Earthquake
+- Rock Smash
+- Strength
 
-Hariyama
-Level: 38
+ADDWXXXYYU (Vikavolt) (M) @ Lucky Egg
+Level: 41
+Ability: Levitate
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-- Tackle
-- Focus Energy
-- Arm Thrust
+- Signal Beam
+- Thunderbolt
+- Crunch
+- Thunder
+
+D WE  661B (Samurott) (F) @ Lucky Egg
+Level: 40
+Ability: Torrent
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Slash
+- Revenge
+- Encore
+
+-0 (Noivern Alt) (M) @ Lucky Egg
+Level: 40
+Ability: Natural Cure
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fly
+- Dragon Pulse
+- Air Cutter
+- Cut
+
+fep‘‘‘‘'/- (Mienshao) (M) @ Quick Claw
+Level: 42
+Ability: Inner Focus
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Superpower
+- Brick Break
+- Aerial Ace
+- Fake Out
+
+Crawler (Carnivine) (M) @ Quick Claw
+Level: 41
+Ability: Levitate
+Ball: Premier Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Giga Drain
+- Sludge Bomb
+- Dig
+- Growth
 
 === TRAINER_VICTOR ===
 Name: AAAAAAA
@@ -8684,21 +9555,73 @@ IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 - Dig
 
 === TRAINER_TIMOTHY_5 ===
-Name: TIMOTHY
-Class: Expert
-Pic: Expert M
+Name: tim
+Class: PkMn Trainer 1
+Pic: RS Brendan
 Gender: Male
 Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-Hariyama
-Level: 42
+NOT HELIX (Armaldo) (F) @ Hard Stone
+Level: 49
+Ability: Battle Armor
+Ball: Poke Ball
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
-- Arm Thrust
-- Belly Drum
-- Sand Attack
-- Dig
+- Ancient Power
+- Rock Tomb
+- Earthquake
+- Brick Break
+
+AYA (Swellow) (F) @ Silk Scarf
+Level: 49
+Ability: Guts
+Ball: Poke Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Return
+- Fly
+- Steel Wing
+- Quick Attack
+
+GEORGE (Manectric) (M) @ Magnet
+Level: 49
+Ability: Static
+Ball: Poke Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Thunderbolt
+- Strength
+- Bite
+- Thunder Wave
+
+ALICE (Gardevoir) (F) @ Shell Bell
+Level: 49
+Ability: Synchronize
+Ball: Poke Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Psychic
+- Shock Wave
+- Calm Mind
+- Light Screen
+
+lif (Swampert) (M) @ Mystic Water
+Level: 50
+Ability: Torrent
+Ball: Poke Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Earthquake
+- Surf
+- Waterfall
+- Ice Beam
+
+EXCALIBUR (Ninjask) (F) @ Lax Incense
+Level: 49
+Ability: Speed Boost
+Ball: Poke Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Aerial Ace
+- Swords Dance
+- Protect
+- Baton Pass
 
 === TRAINER_VICKY ===
 Name: MILTON
@@ -8890,21 +9813,73 @@ Level: 36
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 
 === TRAINER_SHELBY_5 ===
-Name: SHELBY
-Class: Expert
-Pic: Expert F
-Gender: Female
+Name: AAAAAAA
+Class: PkMn Trainer 1
+Pic: Dawn DP
+Gender: Male
 Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-Medicham
-Level: 39
+AEGIS (Bastiodon) (F) @ Earth Plate
+Level: 50
+Ability: Sturdy
+Ball: Poke Ball
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Dig
+- Toxic
+- Stealth Rock
+- Rest
 
-Hariyama
-Level: 39
+HHEHEE (Noctowl) (M) @ Wise Glasses
+Level: 50
+Ability: Keen Eye
+Ball: Safari Ball
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Air Slash
+- Silver Wind
+- Hypnosis
+- Roost
+
+NpICHAA (Pachirisu) (M) @ Magnet
+Level: 49
+Ability: Pickup
+Ball: Dusk Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Thunderbolt
+- Grass Knot
+- U-Turn
+- Charm
+
+UH{RIGHT_PAREN} (Empoleon) (M) @ Wave Incense
+Level: 51
+Ability: Torrent
+Ball: Poke Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Surf
+- Flash Cannon
+- Ice Beam
+- Pluck
+
+Queen (Mismagius) (F) @ Spooky Plate
+Level: 50
+Ability: Levitate
+Ball: Great Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Shadow Ball
+- Confuse Ray
+- Attract
+- Substitute
+
+KNIFE (Uxie)
+Level: 50
+Ability: Levitate
+Ball: Dusk Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Psychic
+- Shadow Ball
+- Yawn
+- Recycle
 
 === TRAINER_CALVIN_1 ===
 Name: n
@@ -10062,17 +11037,73 @@ Level: 34
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_DYLAN_5 ===
-Name: DYLAN
-Class: Triathlete
-Pic: Running Triathlete M
+Name: Paul
+Class: PkMn Trainer 1
+Pic: Paul
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Dodrio
-Level: 37
+AAAAAAAAFF (Golduck) (F) @ Gold Leaf
+Level: 43
+Ability: Swift Swim
+Ball: Great Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Strength
+- Psybeam
+- Ice Beam
+
+{LEFT_PAREN}{LEFT_PAREN}........ (Beedrill) (M) @ Persim Berry
+Level: 41
+Ability: Sniper
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Harden
+- Swords Dance
+- Cut
+- Hyper Beam
+
+BBbkkkkk (Sylveon) (F)
+Level: 42
+Ability: Pixilate
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Tackle
+- Draining Kiss
+- Fairy Wind
+- Swift
+
+---------- (Venusaur) (F) @ Persim Berry
+Level: 43
+Ability: Chlorophyll
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Cut
+- Leech Seed
+- Giga Drain
+- Wood Hammer
+
+AJJJJJJaaa (Golem) (F) @ Persim Berry
+Level: 43
+Ability: Sand Veil
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Strength
+- Tackle
+- Rock Throw
+- Earthquake
+
+-{PK}{PK}{PK}{PK}{PK}{PK}{PK}{RIGHT_PAREN}{LEFT_PAREN} (Crobat) (M)
+Level: 44
+Ability: Infiltrator
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fly
+- Hyper Beam
+- Swift
+- Wing Attack
 
 === TRAINER_MARIA_1 ===
 Name: aoooo
@@ -10163,17 +11194,63 @@ Level: 34
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_MARIA_5 ===
-Name: MARIA
-Class: Triathlete
-Pic: Running Triathlete F
+Name: aoooo
+Class: PkMn Trainer 1
+Pic: Lyra
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Dodrio
-Level: 37
+A (Sudowoodo Alt) (M) @ Heart Mail
+Level: 43
+Ability: Sniper
+Ball: Net Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Strength
+- Surf
+- Cut
+- Rock Wrecker
+
+6  {EMOJI_CIRCLE}‘j  (Cranidos Alt) (M)
+Level: 42
+Ability: Hydration
+Ball: Master Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Waterfall
+- Rock Polish
+- Double Hit
+- Magnitude
+
+Bastiodon (M) @ Bubble Mail
+Level: 43
+Ability: Soundproof
+Ball: Ultra Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Meteor Mash
+- Magnet Bomb
+- Stealth Rock
+- Flash Cannon
+
+, (Vibrava Alt) (F) @ Tunnel Mail
+Level: 43
+Ability: Arena Trap
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Trump Card
+- Magnitude
+- Bone Club
+- Hammer Arm
+
+xrr♂  {EMOJI_CIRCLE} $ (Xatu Alt) (F)
+Level: 44
+Ability: Hustle
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fly
+- Whirlpool
+- Amnesia
+- Mist Ball
 
 === TRAINER_CAMDEN ===
 Name: CAMDEN
@@ -10406,17 +11483,75 @@ Level: 45
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ISAIAH_5 ===
-Name: ISAIAH
-Class: Triathlete
-Pic: Swimming Triathlete M
-Gender: Male
+Name: 2wdcnnmmnv
+Class: PkMn Trainer 1
+Pic: Juliana
+Gender: Female
 Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Starmie
-Level: 48
+Glimmer (Glimmora) (F) @ Power Herb
+Level: 61
+Ability: Toxic Debris
+Ball: Great Ball
+Tera Type: Grass
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Meteor Beam
+- Sludge Wave
+- Earth Power
+- Toxic Spikes
+
+Orthuiwm (Orthworm) (F) @ Leftovers
+Level: 60
+Ability: Earth Eater
+Ball: Net Ball
+Shiny: Yes
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Iron Tail
+- Body Press
+- Coil
+- Rest
+
+Belbo (Bellibolt) (M) @ Air Balloon
+Level: 60
+Ability: Electromorphosis
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Thunderbolt
+- Parabolic Charge
+- Water Pulse
+- Slack Off
+
+RekooIor (Rabsca) (M) @ Amulet Coin
+Level: 61
+Ability: Synchronize
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psychic
+- Bug Buzz
+- Calm Mind
+- Revival Blessing
+
+Meowscarada (F) @ Life Orb
+Level: 61
+Ability: Overgrow
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Flower Trick
+- Night Slash
+- Play Rough
+- Hone Claws
+
+T333d (Maushold Four) @ Wide Lens
+Level: 62
+Ability: Technician
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Population Bomb
+- Play Rough
+- Bullet Seed
+- Tidy Up
 
 === TRAINER_ISOBEL ===
 Name: ISOBEL
@@ -10588,17 +11723,75 @@ Level: 45
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_KATELYN_5 ===
-Name: KATELYN
-Class: Triathlete
-Pic: Swimming Triathlete F
+Name: qqq//////?
+Class: PkMn Trainer 1
+Pic: Juliana Uva
 Gender: Female
 Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Starmie
-Level: 48
+eepy (Dragapult) (M) @ Amulet Coin
+Level: 61
+Ability: Clear Body
+Ball: Quick Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dragon Darts
+- Phantom Force
+- U-turn
+- Dragon Dance
+
+Billy (Toxtricity Low Key) (M) @ Lucky Egg
+Level: 60
+Ability: Punk Rock
+Ball: Ultra Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Overdrive
+- Belch
+- Nuzzle
+- Boomburst
+
+Glovian (Flamigo) (F) @ Expert Belt
+Level: 61
+Ability: Scrappy
+Ball: Poke Ball
+Tera Type: Fighting
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Brave Bird
+- Close Combat
+- Throat Chop
+- Roost
+
+Mikroc (Skeledirge) (M) @ Throat Spray
+Level: 61
+Ability: Blaze
+Ball: Poke Ball
+Tera Type: Fire
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Torch Song
+- Shadow Ball
+- Yawn
+- Slack Off
+
+Toe (Toedscruel) (M) @ Big Root
+Level: 62
+Ability: Mycelium Might
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Earth Power
+- Giga Drain
+- Sludge Bomb
+- Spore
+
+gamba (Bisharp) (F) @ Leaders Crest
+Level: 60
+Ability: Defiant
+Ball: Ultra Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Low Sweep
+- Iron Head
+- Swords Dance
+- Aerial Ace
 
 === TRAINER_NICOLAS_1 ===
 Name: 1qa!?!”’!!
@@ -11098,21 +12291,73 @@ Level: 38
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ROBERT_5 ===
-Name: ROBERT
-Class: Bird Keeper
-Pic: Bird Keeper
+Name: RITCHIE
+Class: PkMn Trainer 1
+Pic: Red Yellow
 Gender: Male
 Music: Cool
 Double Battle: No
 AI: Check Bad Move
 
-Altaria
-Level: 41
+FRIDGO (Articuno) @ Bright Powder
+Level: 52
+Ability: Snow Cloak
+Ball: Master Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Blizzard
+- Ice Beam
+- Fly
+- Water Gun
 
-Xatu
-Level: 41
+KIRBY (Snorlax) (M) @ Leftovers
+Level: 50
+Ability: Gluttony
+Ball: Great Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Strength
+- Blizzard
+- Fire Blast
+- Amnesia
+
+SPLATOON (Tentacruel) (F) @ Silver Leaf
+Level: 50
+Ability: Rain Dish
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Ice Beam
+- Mega Drain
+- Reflect
+
+PunOko (Primeape) (F) @ Gold Leaf
+Level: 50
+Ability: Defiant
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Low Kick
+- Dig
+- Rock Slide
+- Double Team
+
+MILES (Mr. Mime) (F) @ Persim Berry
+Level: 51
+Ability: Technician
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psychic
+- Reflect
+- Light Screen
+- Substitute
+
+SPARKY (Pikachu) (M) @ Light Ball
+Level: 51
+Ability: Lightning Rod
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Thunderbolt
+- Toxic
+- Light Screen
+- Double Team
 
 === TRAINER_ALEX ===
 Name: ALEX
@@ -11405,7 +12650,7 @@ Class: PkMn Trainer 1
 Pic: Wes
 Gender: Male
 Music: Suspicious
-Double Battle: No
+Double Battle: Yes
 
 Meganium (M) @ Ultra Ball
 Level: 45
@@ -11620,21 +12865,73 @@ Level: 32
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 === TRAINER_CYNDY_5 ===
-Name: CYNDY
-Class: Battle Girl
-Pic: Battle Girl
+Name: Lkhcxloons
+Class: PkMn Trainer 1
+Pic: Serena
 Gender: Female
 Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Medicham
-Level: 35
+Luca (Hawlucha) (F) @ Sharp Beak
+Level: 46
+Ability: Limber
+Ball: Great Ball
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Fly
+- Brick Break
+- Encore
+- Swords Dance
 
-Hariyama
-Level: 35
+oScaiugo (Vivillon Modern) (F) @ Wide Lens
+Level: 45
+Ability: Compound Eyes
+Ball: Poke Ball
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Hurricane
+- Bug Buzz
+- Sleep Powder
+- Quiver Dance
+
+! orrofacc (Furfrou Kabuki) (M) @ Splash Plate
+Level: 45
+Ability: Fur Coat
+Ball: Poke Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Surf
+- Return
+- Sucker Punch
+- Cotton Guard
+
+Bowen (Gourgeist Small) (M) @ Spooky Plate
+Level: 45
+Ability: Pickup
+Ball: Great Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Seed Bomb
+- Shadow Sneak
+- Will-O-Wisp
+- Leech Seed
+
+Binny (Barbaracle) (F) @ Expert Belt
+Level: 45
+Ability: Sniper
+Ball: Great Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Razor Shell
+- Rock Slide
+- Shell Smash
+- Earthquake
+
+Tsuku (Rotom Heat) @ Leftovers
+Level: 46
+Ability: Levitate
+Ball: Great Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Overheat
+- Thunderbolt
+- Will-O-Wisp
+- Protect
 
 === TRAINER_MADELINE_1 ===
 Name: 1qqaaazzzz
@@ -12002,17 +13299,73 @@ Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JENNY_1 ===
-Name: JENNY
-Class: Swimmer F
-Pic: Swimmer F
-Gender: Female
+Name: AAEFFFF
+Class: PkMn Trainer 1
+Pic: Ethan HGSS
+Gender: Male
 Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Wailmer
-Level: 34
+ALLlmMOm{CIRCLE_DOT}V (Aggron) (F) @ Air Mail
+Level: 46
+Ability: Sturdy
+Ball: Heal Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Iron Defense
+- Strength
+- Take Down
+- Iron Head
+
+F2P (Skuntank) (F) @ Air Mail
+Level: 46
+Ability: Aftermath
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Poison Jab
+- Memento
+- Cut Grass
+- Fury Swipes
+
+0011hIqU (Farfetch'd) (F) @ Air Mail
+Level: 46
+Ability: Inner Focus
+Ball: Heal Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Swords Dance
+- Fly
+- Close Combat
+- Night Slash
+
+00      UU (Froslass Alt) (F) @ Amulet Coin
+Level: 47
+Ability: Levitate
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Ice Beam
+- Wake-Up Slap
+- Bite
+- Ice Shard
+
+AAAAAAAAA (Gastrodon West) (M) @ Bloom Mail
+Level: 47
+Ability: Storm Drain
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Rain Dance
+- Surf
+- Body Slam
+- Waterfall
+
+222 (Typhlosion) (M) @ Air Mail
+Level: 48
+Ability: Flash Fire
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Flamethrower
+- Ember
+- Double-Edge
+- Rollout
 
 === TRAINER_GRACE ===
 Name: GRACE
@@ -12277,25 +13630,73 @@ Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JENNY_5 ===
-Name: JENNY
-Class: Swimmer F
-Pic: Swimmer F
-Gender: Female
+Name: AAEFFFF
+Class: PkMn Trainer 1
+Pic: Ethan HGSS
+Gender: Male
 Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Luvdisc
-Level: 45
+F2P (Skuntank) (F) @ Air Mail
+Level: 55
+Ability: Aftermath
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Cut Grass
+- Dark Pulse
+- Sucker Punch
+- Sludge Bomb
 
-Wailmer
-Level: 45
+0011hIqU (Farfetch'd) (F) @ Tunnel Mail
+Level: 55
+Ability: Inner Focus
+Ball: Heal Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Night Slash
+- Close Combat
+- Fly
+- Brave Bird
 
-Starmie
-Level: 45
+r (Lugia) @ Air Mail
+Level: 55
+Ability: Pressure
+Ball: Master Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Ancient Power
+- Hydro Pump
+- Aeroblast
+- Punishment
+
+AAAAAAAAA (Gastrodon West) (M) @ Bloom Mail
+Level: 55
+Ability: Storm Drain
+Ball: Great Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Whirlpool
+- Surf
+- Earthquake
+- Waterfall
+
+00      UU (Froslass Alt) (F) @ Never-Melt Ice
+Level: 56
+Ability: Levitate
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Bite
+- Ice Beam
+- Shadow Ball
+- Ice Shard
+
+222 (Typhlosion) (M) @ Air Mail
+Level: 57
+Ability: Flash Fire
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Strength
+- Flamethrower
+- Rollout
+- Double-Edge
 
 === TRAINER_HEIDI ===
 Name: HEIDI
@@ -12566,42 +13967,118 @@ Level: 31
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_DIANA_5 ===
-Name: DIANA
-Class: Picnicker
-Pic: Picnicker
+Name: FEEFFr $
+Class: PkMn Trainer 1
+Pic: Bronze F
 Gender: Female
 Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Breloom
-Level: 40
+RRRRRRRRRR (Arcanine) (M) @ Flower Mail
+Level: 46
+Ability: Justified
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fire Blast
+- Dig
+- Extreme Speed
+- Bite
 
-Vileplume
-Level: 40
+IHH{MN}{MN}{MN}gghg (Jumpluff) (F) @ Flower Mail
+Level: 44
+Ability: Infiltrator
+Ball: Poke Ball
+Shiny: Yes
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Flash
+- Toxic
+- Synthesis
+- Sleep Powder
 
-Altaria
-Level: 40
+LLLLLLLCCC (MissingNo Bronze) @ Flower Mail
+Level: 47
+Ability: Inner Focus
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fly
+- Bubble Beam
+- Mirror Move
+- Surf
+
+VVMNOO--- $ (Vaporeon) (M) @ Flower Mail
+Level: 46
+Ability: Hydration
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Tail Whip
+- Surf
+- Hydro Pump
+- Whirlpool
+
+PPPYY SSSK (Furret) (M) @ Flower Mail
+Level: 45
+Ability: Frisk
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Strength
+- Cut
+- Thunder Punch
+- Surf
+
+DDDDDEOOPS (Pidgeot) (F) @ Flower Mail
+Level: 45
+Ability: Big Pecks
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fly
+- Thief
+- Swagger
+- Steel Wing
 
 === TRAINER_AMY_AND_LIV_1 ===
-Name: AMY & LIV
-Class: Twins
-Pic: Twins
+Name: B
+Class: PkMn Trainer 1
+Pic: Red Green
 Gender: Male
 Music: Twins
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move
 
-Plusle
-Level: 15
+B!♂ (Diglett) (M) @ Oran Berry
+Level: 21
+Ability: Sand Force
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Dig
+- Growl
+- Scratch
 
-Minun
-Level: 15
+AAAAII (Meowth) (M) @ Oran Berry
+Level: 10
+Ability: Unnerve
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Scratch
+- Growl
+
+ABAAABBBBK (Ivysaur) (M) @ Persim Berry
+Level: 22
+Ability: Chlorophyll
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Cut
+- Poison Powder
+- Leech Seed
+- Razor Leaf
+
+UaabB (Spearow) (F) @ Oran Berry
+Level: 7
+Ability: Sniper
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Peck
+- Growl
 
 === TRAINER_AMY_AND_LIV_2 ===
 Name: AMY & LIV
@@ -12710,29 +14187,72 @@ Level: 30
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_AMY_AND_LIV_5 ===
-Name: AMY & LIV
-Class: Twins
-Pic: Twins
+Name: B
+Class: PkMn Trainer 1
+Pic: Red Green
 Gender: Male
 Music: Twins
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move
 
-Plusle
-Level: 33
+HECTOR (Gengar) (M) @ Persim Berry
+Level: 44
+Ability: Cursed Body
+Ball: Poke Ball
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-- Spark
-- Charge
-- Fake Tears
-- Helping Hand
+- Psychic
+- Night Slash
+- Metronome
+- Thunderbolt
 
-Minun
-Level: 33
+ABAAABBBBK (Venusaur) (M) @ Persim Berry
+Level: 43
+Ability: Chlorophyll
+Ball: Poke Ball
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-- Spark
-- Charge
-- Charm
-- Helping Hand
+- Cut
+- Poison Powder
+- Leech Seed
+- Razor Leaf
+
+B!♂ (Dugtrio) (M) @ Sitrus Berry
+Level: 43
+Ability: Sand Force
+Ball: Poke Ball
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Earthquake
+- Slash
+- Dig
+- Sand-Attack
+
+UaabB (Spearow) (F) @ Oran Berry
+Level: 9
+Ability: Sniper
+Ball: Poke Ball
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Peck
+- Growl
+- Fly
+- Leer
+
+AAAAII (Meowth) (M) @ Oran Berry
+Level: 13
+Ability: Unnerve
+Ball: Poke Ball
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Scratch
+- Growl
+- Bite
+
+BB (Lapras) (M) @ Persim Berry
+Level: 15
+Ability: Hydration
+Ball: Poke Ball
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+- Water Gun
+- Growl
+- Surf
+- Strength
 
 === TRAINER_AMY_AND_LIV_6 ===
 Name: AMY & LIV
@@ -12998,25 +14518,73 @@ Level: 42
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ERNEST_5 ===
-Name: ERNEST
-Class: Sailor
-Pic: Sailor
+Name: ASH
+Class: PkMn Trainer 1
+Pic: Red Yellow
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Pelipper
-Level: 45
+P..{RIGHT_PAREN}XXMMJJ (Weezing) (F) @ Silver Leaf
+Level: 56
+Ability: Stench
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Sludge
+- Thunderbolt
+- Double Team
+- Rest
 
-Machoke
-Level: 45
+DVKBDDMNEF (Barraskewda) (M)
+Level: 55
+Ability: Propeller Tail
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Blizzard
+- Agility
+- Super Fang
 
-Tentacruel
-Level: 45
+BB{LEFT_PAREN}?------ (Clefable) (F) @ Leftovers
+Level: 55
+Ability: Unaware
+Ball: Safari Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Tri Attack
+- Ice Beam
+- Psychic
+- Bubblebeam
+
+BOOBER (Magmar) (M) @ Persim Berry
+Level: 55
+Ability: Vital Spirit
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fire Punch
+- Hyper Beam
+- Psywave
+- Metronome
+
+AL (Golem) (F) @ Persim Berry
+Level: 55
+Ability: Sand Veil
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Earthquake
+- Rock Slide
+- Fire Blast
+- Body Slam
+
+BCDEFaa (Cramorant) (M)
+Level: 57
+Ability: Gulp Missile
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Fly
+- Amnesia
+- Gulp Missile
 
 === TRAINER_ELI ===
 Name: ELI
@@ -13204,7 +14772,7 @@ Level: 33
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_EDWIN_1 ===
-Name: CHIVTETESE
+Name: CHIvTETESE
 Class: PkMn Trainer JP
 Pic: RS Brendan
 Gender: Male
@@ -13360,7 +14928,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_EDWIN_5 ===
-Name: CHIVTETESE
+Name: CHIvTETESE
 Class: PkMn Trainer JP
 Pic: RS Brendan
 Gender: Male
@@ -14135,7 +15703,7 @@ Class: PkMn Trainer 1
 Pic: Michael
 Gender: Male
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 AAAAAAAAAA (Ampharos) (F)
@@ -14849,22 +16417,74 @@ Level: 36
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_CATHERINE_5 ===
-Name: CATHERINE
-Class: Pkmn Ranger
-Pic: Pokemon Ranger F
+Name: ACCPPQ
+Class: PkMn Trainer 1
+Pic: May Em
 Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Bellossom
-Level: 39
+KJIIHAB (Pangoro) (F) @ Big Root
+Level: 50
+Ability: Iron Fist
+Ball: Great Ball
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Drain Punch
+- Knock Off
+- Rock Smash
+- Strength
 
-Roselia
-Level: 39
+UU NNNHKXX (Mantine) (F)
+Level: 50
+Ability: Water Absorb
+Ball: Poke Ball
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Dive
+- Waterfall
+- Ice Beam
+- Surf
+
+AACggg hh (Chandelure) (M)
+Level: 50
+Ability: Flash Fire
+Ball: Poke Ball
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Hex
+- Flamethrower
+- Shadow Ball
+- Inferno
+
+ATTUttttz $ (Malamar) (F) @ Poke Ball
+Level: 50
+Ability: Suction Cups
+Ball: Poke Ball
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Superpower
+- Payback
+- Psycho Cut
+- Pluck
+
+AA (Aegislash) (F) @ Premier Ball
+Level: 51
+Ability: Stance Change
+Ball: Poke Ball
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Shadow Claw
+- Shadow Sneak
+- King's Shield
+- Flash Cannon
+
+AAAAAAEEee (Gogoat) (F) @ Poke Ball
+Level: 52
+Ability: Grass Pelt
+Ball: Poke Ball
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Leaf Blade
+- Horn Leech
+- Earthquake
+- Milk Drink
 
 === TRAINER_JULIO ===
 Name: JULIO
@@ -16591,29 +18211,71 @@ Level: 30
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_TRENT_5 ===
-Name: TRENT
-Class: Hiker
-Pic: Hiker
+Name: TA
+Class: PkMn Trainer 1
+Pic: Stiles
 Gender: Male
 Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Graveler
-Level: 33
+GGGOpp (Delphox) (M) @ Salac Berry
+Level: 45
+Ability: Blaze
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Flamethrower
+- Psychic
+- Light Screen
+- Sunny Day
 
-Graveler
-Level: 33
+BIG BINGUS (Dugtrio) (M) @ Liechi Berry
+Level: 43
+Ability: Sand Veil
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Magnitude
+- Tri Attack
+- Astonish
 
-Graveler
-Level: 33
+twitch (Gardevoir) (F) @ Lansat Berry
+Level: 43
+Ability: Trace
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psychic
+- Draining Kiss
+- Magical Leaf
+- Teleport
 
-Golem
-Level: 33
+Bagel (Latios) (M) @ Petaya Berry
+Level: 45
+Ability: Levitate
+Ball: Master Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psychic
+- Dragon Breath
+- Dragon Dance
+- Recover
+
+W (Vileplume) (F) @ Lum Berry
+Level: 44
+Ability: Chlorophyll
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Giga Drain
+- Acid
+- Stun Spore
+- Moonlight
+
+FEESH (Gyarados) (M) @ Lum Berry
+Level: 43
+Ability: Intimidate
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Crunch
+- Flail
+- Rain Dance
 
 === TRAINER_DEZ_AND_LUKE ===
 Name: DEZ & LUKE
@@ -16650,21 +18312,73 @@ Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KIRA_AND_DAN_1 ===
-Name: KIRA & DAN
-Class: Young Couple
-Pic: Young Couple
-Gender: Male
+Name: F48
+Class: PkMn Trainer 1
+Pic: TriHard F4
+Gender: Female
 Music: Girl
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move
 
-Volbeat
-Level: 25
+Piiiv (Flygon) (M) @ Amulet Coin
+Level: 38
+Ability: Levitate
+Ball: Great Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Bite
+- Faint Attack
+- Sand Tomb
+- Dragon Breath
 
-Illumise
-Level: 25
+Wu””2 (Wailord) (M) @ Exp Share
+Level: 38
+Ability: Water Veil
+Ball: Ultra Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Water Spout
+- Rest
+- Rollout
+- Surf
+
+Eeedjjllfn (Sableye) (F) @ Exp Share
+Level: 37
+Ability: Keen Eye
+Ball: Ultra Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Shadow Ball
+- Knock Off
+- Fury Swipes
+- Night Shade
+
+Zzzzzz mmg (Blaziken) (M) @ Big Malasada
+Level: 39
+Ability: Blaze
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Slash
+- Rock Tomb
+- Blaze Kick
+- Double Kick
+
+b  syro .g (Manectric) (F) @ Poke Ball
+Level: 38
+Ability: Static
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thunderbolt
+- Bite
+- Howl
+- Thunder
+
+Dddd (Duskull) (M)
+Level: 27
+Ability: Levitate
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Shadow Ball
+- Astonish
+- Confuse Ray
+- Pursuit
 
 === TRAINER_KIRA_AND_DAN_2 ===
 Name: KIRA & DAN
@@ -16718,21 +18432,72 @@ Level: 36
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_KIRA_AND_DAN_5 ===
-Name: KIRA & DAN
-Class: Young Couple
-Pic: Young Couple
-Gender: Male
+Name: F48
+Class: PkMn Trainer 1
+Pic: TriHard F4
+Gender: Female
 Music: Girl
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move
 
-Volbeat
-Level: 39
+Piiiv (Flygon) (M) @ Exp Share
+Level: 51
+Ability: Levitate
+Ball: Great Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dragon Claw
+- Return
+- Giga Drain
+- Earthquake
 
-Illumise
-Level: 39
+Vnnnmmmhht (Regice) @ Never-Melt Ice
+Level: 50
+Ability: Clear Body
+Ball: Master Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Ancient Power
+- Ice Beam
+- Thunderbolt
+- Explosion
+
+b  syro .g (Manectric) (F) @ Magnet
+Level: 52
+Ability: Static
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Thunderbolt
+- Return
+- Bite
+- Thunder
+
+Srrrrrr (Wailord) (M) @ Mystic Water
+Level: 51
+Ability: Water Veil
+Ball: Ultra Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Water Pulse
+- Ice Beam
+- Water Spout
+- Rest
+
+tttttt (Tentacool) (F)
+Level: 17
+Ability: Liquid Ooze
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Poison Sting
+- Supersonic
+- Constrict
+
+Zzzzzz mmg (Blaziken) (M) @ Bright Powder
+Level: 51
+Ability: Blaze
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Brick Break
+- Flamethrower
+- Earthquake
+- Return
 
 === TRAINER_JOHANNA ===
 Name: JOHANNA
@@ -16999,45 +18764,65 @@ Items: Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Altaria
-Level: 47
+Artoria (Mallarki) (F) @ Shell Bell
+Level: 60
+Ability: Resolute
+Ball: Great Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Aerial Ace
-- Safeguard
-- Dragon Breath
-- Dragon Dance
+- Fly
+- Sky Uppercut
+- Leaf Blade
+- Swords Dance
 
-Delcatty
-Level: 46
+QR (Silviper) (M)
+Level: 60
+Ability: Strong Jaw
+Ball: Quick Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Sing
-- Assist
-- Charm
-- Feint Attack
+- Poison Tail
+- Earthquake
+- Crunch
+- Swords Dance
 
-Roselia
-Level: 47
+Zooey (Drasparath) (F) @ Magnet
+Level: 60
+Ability: Air Control
+Ball: Poke Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Magical Leaf
-- Leech Seed
-- Giga Drain
-- Toxic
-
-Magneton
-Level: 44
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Supersonic
 - Thunderbolt
+- Dragon Pulse
 - Tri Attack
-- Screech
+- Flamethrower
 
-Gardevoir
-Level: 48
+AGG (Zangaro) (F) @ Black Glasses
+Level: 61
+Ability: Lithe
+Ball: Quick Ball
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Return
+- Earthquake
+- Night Slash
+- Swords Dance
+
+Hope (Clefable) (M) @ Rawst Berry
+Level: 60
+Ability: Cute Charm
+Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Double Team
-- Calm Mind
-- Psychic
-- Future Sight
+- Draining Kiss
+- Toxic
+- Trick Room
+- Moonlight
+
+OOP (Quagsire Alt) (F) @ Soft Sand
+Level: 61
+Ability: Tenacious
+Ball: Great Ball
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Earthquake
+- Waterfall
+- Toxic
+- Slack Off
 
 === TRAINER_WALLY_VR_3 ===
 Name: Teru
@@ -17149,45 +18934,65 @@ Items: Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Altaria
-Level: 56
+Artoria (Mallarki) (F) @ Shell Bell
+Level: 60
+Ability: Resolute
+Ball: Great Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Aerial Ace
-- Safeguard
-- Dragon Breath
-- Dragon Dance
+- Fly
+- Sky Uppercut
+- Leaf Blade
+- Swords Dance
 
-Delcatty
-Level: 55
+QR (Silviper) (M)
+Level: 60
+Ability: Strong Jaw
+Ball: Quick Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Sing
-- Assist
-- Charm
-- Feint Attack
+- Poison Tail
+- Earthquake
+- Crunch
+- Swords Dance
 
-Roselia
-Level: 56
+Zooey (Drasparath) (F) @ Magnet
+Level: 60
+Ability: Air Control
+Ball: Poke Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Magical Leaf
-- Leech Seed
-- Giga Drain
-- Toxic
-
-Magneton
-Level: 53
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Supersonic
 - Thunderbolt
+- Dragon Pulse
 - Tri Attack
-- Screech
+- Flamethrower
 
-Gardevoir
-Level: 57
+AGG (Zangaro) (F) @ Black Glasses
+Level: 61
+Ability: Lithe
+Ball: Quick Ball
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Return
+- Earthquake
+- Night Slash
+- Swords Dance
+
+Hope (Clefable) (M) @ Rawst Berry
+Level: 60
+Ability: Cute Charm
+Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Double Team
-- Calm Mind
-- Psychic
-- Future Sight
+- Draining Kiss
+- Toxic
+- Trick Room
+- Moonlight
+
+OOP (Quagsire Alt) (F) @ Soft Sand
+Level: 61
+Ability: Tenacious
+Ball: Great Ball
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Earthquake
+- Waterfall
+- Toxic
+- Slack Off
 
 === TRAINER_BRENDAN_LILYCOVE_MUDKIP ===
 Name: BRENDAN
@@ -17779,29 +19584,73 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Stun Spore
 
 === TRAINER_JOHN_AND_JAY_1 ===
-Name: JOHN & JAY
-Class: Old Couple
-Pic: Old Couple
+Name: Kr $
+Class: PkMn Trainer 1
+Pic: Lucas
 Gender: Male
 Music: Intense
-Double Battle: Yes
+Double Battle: No
 AI: Basic Trainer
 
-Medicham
-Level: 39
+oouooobbc $ (Magcargo Alt) (F) @ Heart Mail
+Level: 61
+Ability: Solid Rock
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Will-O-Wisp
+- Rock Throw
+- Stealth Rock
+- Flamethrower
+
+GPWWERZ!: $ (Metagross) @ Heart Mail
+Level: 61
+Ability: Clear Body
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Earthquake
+- Zen Headbutt
+- Meteor Mash
+- Fly
+
+JOmJFrOIDe (Rotom Fan Alt) @ Tunnel Mail
+Level: 60
+Ability: Motor Drive
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Shadow Ball
+- Reflect
+- Discharge
+- Air Slash
+
+STPPBWG (Meganium Fairy) (M) @ Tunnel Mail
+Level: 60
+Ability: Serene Grace
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Rock Climb
+- Draining Kiss
+- Giga Drain
+- Moonblast
+
+GAMYPI SSB (Manaphy) @ Tunnel Mail
+Level: 62
+Ability: Hydration
+Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Psychic
-- Fire Punch
-- Psych Up
-- Protect
+- Signal Beam
+- Surf
+- Tail Glow
 
-Hariyama
-Level: 39
+MONKE (Infernape) (M) @ Tunnel Mail
+Level: 62
+Ability: Blaze
+Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Focus Punch
-- Rock Tomb
-- Rest
-- Belly Drum
+- Close Combat
+- Thunder Punch
+- Return
+- Flare Blitz
 
 === TRAINER_JOHN_AND_JAY_2 ===
 Name: JOHN & JAY
@@ -17879,29 +19728,73 @@ IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 - Belly Drum
 
 === TRAINER_JOHN_AND_JAY_5 ===
-Name: JOHN & JAY
-Class: Old Couple
-Pic: Old Couple
+Name: Kr $
+Class: PkMn Trainer 1
+Pic: Lucas
 Gender: Male
 Music: Intense
-Double Battle: Yes
+Double Battle: No
 AI: Basic Trainer
 
-Medicham
-Level: 52
+GAMYPI SSB (Manaphy) @ Damp Rock
+Level: 79
+Ability: Hydration
+Ball: Poke Ball
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
-- Psychic
-- Fire Punch
-- Psych Up
-- Protect
-
-Hariyama
-Level: 52
-IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
-- Focus Punch
-- Rock Tomb
+- Surf
+- Tail Glow
 - Rest
-- Belly Drum
+- Rain Dance
+
+STPPBWG (Meganium Fairy) (M) @ Big Root
+Level: 78
+Ability: Serene Grace
+Ball: Poke Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Giga Drain
+- Moonblast
+- Draining Kiss
+- Rock Climb
+
+oouooobbc $ (Magcargo Alt) (F) @ Leftovers
+Level: 79
+Ability: Solid Rock
+Ball: Poke Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Flamethrower
+- Power Gem
+- Iron Defense
+- Recover
+
+MONKE (Infernape) (M) @ Life Orb
+Level: 78
+Ability: Blaze
+Ball: Poke Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Close Combat
+- Fire Punch
+- Earthquake
+- Thunder Punch
+
+JOmJFrOIDe (Rotom Frost Alt) @ Magnet
+Level: 78
+Ability: Motor Drive
+Ball: Poke Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Blizzard
+- Discharge
+- Shadow Ball
+- Reflect
+
+GPWWERZ!: $ (Metagross) @ Expert Belt
+Level: 78
+Ability: Clear Body
+Ball: Poke Ball
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+- Meteor Mash
+- Zen Headbutt
+- Earthquake
+- Fly
 
 === TRAINER_RELI_AND_IAN ===
 Name: RELI & IAN
@@ -17921,21 +19814,73 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LILA_AND_ROY_1 ===
-Name: LILA & ROY
-Class: Sis And Bro
-Pic: Sis And Bro
-Gender: Male
+Name: 112
+Class: PkMn Trainer 1
+Pic: Harmony
+Gender: Female
 Music: Swimmer
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move
 
-Chinchou
-Level: 34
+Seto (Furfrou La Reine) (M) @ Rocky Helmet
+Level: 46
+Ability: Fur Coat
+Ball: Ultra Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thunder Wave
+- Crunch
+- Hyper Voice
+- Rock Smash
 
-Carvanha
-Level: 33
+Atemu (Furfrou Pharaoh) (F) @ Rocky Helmet
+Level: 47
+Ability: Fur Coat
+Ball: Dusk Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Crunch
+- Ice Fang
+- Charm
+- Rock Smash
+
+FurFûHôôji (Furfrou Dandy) (M) @ Rocky Helmet
+Level: 46
+Ability: Fur Coat
+Ball: Timer Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Charm
+- Thunder Wave
+- Crunch
+- Rock Smash
+
+Lillie (Furfrou Debutante) (F) @ Rocky Helmet
+Level: 48
+Ability: Fur Coat
+Ball: Ultra Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Charm
+- Cotton Guard
+- Crunch
+- Rock Smash
+
+Grace (Furfrou Matron) (M) @ Rocky Helmet
+Level: 48
+Ability: Fur Coat
+Ball: Quick Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Ice Fang
+- Charm
+- Fire Fang
+- Rock Smash
+
+Edgeworth (Furfrou Kabuki) (M) @ Rocky Helmet
+Level: 48
+Ability: Fur Coat
+Ball: Quick Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Zen Headbutt
+- Thunder Wave
+- Dark Pulse
+- Rock Smash
 
 === TRAINER_LILA_AND_ROY_2 ===
 Name: LILA & ROY
@@ -17989,21 +19934,74 @@ Level: 46
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LILA_AND_ROY_5 ===
-Name: LILA & ROY
-Class: Sis And Bro
-Pic: Sis And Bro
-Gender: Male
+Name: 112
+Class: PkMn Trainer 1
+Pic: Harmony
+Gender: Female
 Music: Swimmer
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move
 
-Lanturn
-Level: 51
+XchYyhaaggnu (Scolipede) (F) @ Bright Powder
+Level: 55
+Ability: Swarm
+Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Megahorn
+- Iron Tail
+- Poison Jab
+- Rollout
 
-Sharpedo
-Level: 49
+Aurumm (Pidgeot) (M) @ Pidgeotite
+Level: 55
+Ability: Tangled Feet
+Ball: Great Ball
+Shiny: Yes
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Hurricane
+- Air Slash
+- Heat Wave
+- U-turn
+
+Blwdvbnj (Blastoise) (M) @ Blastoisinite
+Level: 55
+Ability: Torrent
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Hydro Pump
+- Flash Cannon
+- Ice Beam
+- Whirlpool
+
+Pigni'a (Emboar) (M) @ Emboarite Dud
+Level: 57
+Ability: Blaze
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Flamethrower
+- Fire Punch
+- Brick break
+- Rollout
+
+Bee (Chesnaught) (F) @ Quick Claw
+Level: 56
+Ability: Overgrow
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Wood hammer
+- Thunder Punch
+- Brick break
+- Rollout
+
+Ty (Tyrantrum) (M)
+Level: 55
+Ability: Strong Jaw
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Rock Slide
+- Earthquake
+- Dragon Claw
+- Thunder Fang
 
 === TRAINER_LISA_AND_RAY ===
 Name: LISA & RAY
@@ -20331,6 +22329,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Raze Earth
 - Paleobreath
 
+/* DO NOT REPLACE - This serves to display Norman properly in the DexNav */
 === TRAINER_NORMAN_2 ===
 Name: NORMAN
 Class: Leader
@@ -21620,25 +23619,73 @@ Level: 34
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_CORY_5 ===
-Name: CORY
-Class: Sailor
-Pic: Sailor
+Name: NEEKO
+Class: PkMn Trainer 1
+Pic: Ethan
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Pelipper
-Level: 36
+ASUS (Celebi) @ TM17
+Level: 50
+Ability: Natural Cure
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psychic
+- Giga Drain
+- Rock Slide
+- Mimic
 
-Machoke
-Level: 36
+SUNNY (Espeon) (M) @ King's Rock
+Level: 51
+Ability: Magic Bounce
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psychic
+- Bite
+- Flash
+- Morning Sun
 
-Tentacruel
-Level: 36
+YUUGI (Heracross) (F) @ Focus Band
+Level: 51
+Ability: Moxie
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Megahorn
+- Earthquake
+- Reversal
+- Endure
+
+LUMINARY (Ampharos) (M) @ Magnet
+Level: 50
+Ability: Plus
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Thunder Punch
+- Fire Punch
+- Light Screen
+- Thunder Wave
+
+JAVELIN (Skarmory) (M) @ Leftovers
+Level: 50
+Ability: Weak Armor
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fly
+- Curse
+- Sleep Talk
+- Rest
+
+CROC (Feraligatr) (M) @ Quick Claw
+Level: 52
+Ability: Sheer Force
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Ice Punch
+- Slash
+- Bite
 
 === TRAINER_PABLO_2 ===
 Name: PABLO
@@ -21828,25 +23875,73 @@ Level: 41
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_KOJI_5 ===
-Name: KOJI
-Class: Black Belt
-Pic: Black Belt
+Name: a;;;/{RIGHT_PAREN}{RIGHT_PAREN}%
+Class: PkMn Trainer 1
+Pic: Lucas DP
 Gender: Male
 Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Hariyama
-Level: 43
+¥¥puuuuyyn $ (Houndoom) (M) @ Metronome
+Level: 60
+Ability: Early Bird
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Flamethrower
+- Fire Blast
+- Payback
+- Snarl
 
-Machamp
-Level: 43
+112drfic (Manaphy) @ Leftovers
+Level: 59
+Ability: Hydration
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Scald
+- Ice Beam
+- Tail Glow
+- Grass Knot
 
-Machamp
-Level: 43
+1 (Drapion) (F) @ Razor Claw
+Level: 58
+Ability: Battle Armor
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Poison Jab
+- Bug Bite
+- Venoshock
+- Night Slash
+
+Gardevoir (F) @ Mind Plate
+Level: 59
+Ability: Trace
+Ball: Heal Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dazzling Gleam
+- Psychic
+- Thunderbolt
+- Focus Blast
+
+Toxicroak (F) @ Black Glasses
+Level: 61
+Ability: Dry Skin
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Drain Punch
+- Sludge Bomb
+- Sucker Punch
+- Rock Smash
+
+?¿{LEFT_PAREN}{LEFT_PAREN} (Garchomp) (M)
+Level: 58
+Ability: Sand Veil
+Ball: Great Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dig
+- Dragon Claw
+- Bulldoze
+- Dragon Breath
 
 === TRAINER_CRISTIN_2 ===
 Name: CRISTIN
@@ -22179,25 +24274,73 @@ Level: 30
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_SAWYER_5 ===
-Name: SAWYER
-Class: Hiker
-Pic: Hiker
+Name: p♀P
+Class: PkMn Trainer 1
+Pic: Lucas DP
 Gender: Male
 Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-Machoke
-Level: 33
+ANNA (Girafarig) (F) @ Light Clay
+Level: 48
+Ability: Inner Focus
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psychic
+- Light Screen
+- Substitute
+- Baton Pass
 
-Camerupt
-Level: 33
+p2WE♀L (Infernape) (M) @ Shell Bell
+Level: 49
+Ability: Blaze
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Focus Blast
+- Flamethrower
+- Calm Mind
+- Substitute
 
-Golem
-Level: 33
+ABLOOO (Gastrodon East) (F) @ Earth Plate
+Level: 48
+Ability: Sticky Hold
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Earthquake
+- Surf
+- Toxic
+- Recover
+
+W CCMNOE{LEFT_PAREN} (Honchkrow) (M) @ Black Glasses
+Level: 48
+Ability: Super Luck
+Ball: Dusk Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Fly
+- Night Slash
+- Sucker Punch
+- Roost
+
+GOROCHU (Raichu) (M) @ Meadow Plate
+Level: 50
+Ability: Static
+Ball: Dusk Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Thunderbolt
+- Focus Blast
+- Grass Knot
+- Nasty Plot
+
+MIMAR (Gengar Alt) (M) @ Quick Claw
+Level: 48
+Ability: Levitate
+Ball: Poke Ball
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Shadow Ball
+- Thunderbolt
+- Giga Drain
+- Destiny Bond
 
 === TRAINER_GABRIELLE_2 ===
 Name: GABRIELLE
@@ -22299,37 +24442,73 @@ Level: 35
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_GABRIELLE_5 ===
-Name: GABRIELLE
-Class: Pkmn Breeder
-Pic: Pokemon Breeder F
+Name: EWWYPPP
+Class: PkMn Trainer 1
+Pic: Kris
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Delcatty
-Level: 37
+YZZZQQQC (Feraligatr) (M) @ Mystic Water
+Level: 54
+Ability: Sheer Force
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Surf
+- Crunch
+- Earthquake
+- Ice Punch
 
-Mightyena
-Level: 37
+OOOOOOPOOO (Exeggutor) (F) @ Miracle Seed
+Level: 54
+Ability: Harvest
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Confusion
+- Leech Seed
+- Solar Beam
+- Giga Drain
 
-Linoone
-Level: 37
+HHHIIIIHGH (Furret) (F) @ Pink Bow
+Level: 54
+Ability: Frisk
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Return
+- Headbutt
+- Strength
+- Shadow Ball
 
-Ludicolo
-Level: 37
+WWww y (Dewgong) (M) @ Never-Melt Ice
+Level: 54
+Ability: Ice Body
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Ice Beam
+- Surf
+- Aurora Beam
+- Waterfall
 
-Shiftry
-Level: 37
+::::;n;;{PK}- (Magneton) @ Quick Claw
+Level: 54
+Ability: Analytic
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Thunderbolt
+- Zap Cannon
+- Swift
+- Thunder Shock
 
-Swellow
-Level: 37
+- (Magmar) (F) @ Charcoal
+Level: 54
+Ability: Vital Spirit
+Ball: Poke Ball
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Flamethrower
+- Thunder Punch
+- Fire Punch
+- Fire Blast
 
 === TRAINER_THALIA_2 ===
 Name: THALIA
@@ -22391,25 +24570,79 @@ Level: 38
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_THALIA_5 ===
-Name: THALIA
-Class: Beauty
-Pic: Beauty
+Name: ::?89977re
+Class: PkMn Trainer 1
+Pic: Gloria
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Luvdisc
-Level: 40
+Eternatus
+Level: 49
+Ability: Pressure
+Ball: Poke Ball
+Dynamax Level: 0
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Cross Poison
+- Dragon Pulse
+- Flamethrower
+- Dynamax Cannon
 
-Wailord
-Level: 40
+Golurk @ Muscle Band
+Level: 49
+Ability: Klutz
+Ball: Repeat Ball
+Dynamax Level: 0
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Earthquake
+- Heavy Slam
+- Phantom Force
+- Hammer Arm
 
-Kingdra
-Level: 40
+1 (Hatterene) (F) @ Revive
+Level: 50
+Ability: Healer
+Ball: Poke Ball
+Dynamax Level: 0
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Psychic
+- Psybeam
+- Heal Pulse
+- Dazzling Gleam
+
+Flapple (F) @ Choice Scarf
+Level: 51
+Ability: Ripen
+Ball: Great Ball
+Dynamax Level: 0
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dragon Rush
+- Astonish
+- Protect
+- Wing Attack
+
+1111 (Mew) @ Wise Glasses
+Level: 50
+Ability: Synchronize
+Ball: Poke Ball
+Dynamax Level: 1
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Draining Kiss
+- Magical Leaf
+- Ancient Power
+- Pay Day
+
+Obstagoon (F) @ Choice Band
+Level: 50
+Ability: Reckless
+Ball: Poke Ball
+Dynamax Level: 0
+IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+- Dig
+- Fury Swipes
+- Rest
+- Take Down
 
 === TRAINER_MARIELA ===
 Name: MARIELA

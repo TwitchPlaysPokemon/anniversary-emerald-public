@@ -646,4 +646,10 @@ const struct HoldEffectInfo gHoldEffectsInfo[HOLD_EFFECT_COUNT] =
         .onSwitchIn = TRUE,
         .onSwitchInFirstTurn = TRUE,
     },
+	
+    [HOLD_EFFECT_INTIMIDATE] =
+    {
+        .onSwitchIn = TRUE,
+        .onSwitchInFirstTurn = TRUE,
+    },
 };
