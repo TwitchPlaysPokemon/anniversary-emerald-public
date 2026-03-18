@@ -376,6 +376,9 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_DREAM_GIRL] = { _("DREAM GIRL") },
     [TRAINER_CLASS_SURVEY_CORPS] = { _("SURVEY CORPS") },
     [TRAINER_CLASS_TRICK_MASTER] = { _("TRICK") },
+    [TRAINER_CLASS_ROCKET_AQUA] = { _("TEAM AQUA") },
+    [TRAINER_CLASS_ROCKET_ADMIN] = { _("AQUA ADMIN"), 10 },
+    [TRAINER_CLASS_TOHOAK_LEADER] = { _("LEADER"), 25 },
 };
 
 static void (*const sTurnActionsFuncsTable[])(void) =
@@ -5474,9 +5477,12 @@ static void HandleEndTurn_BattleWon(void)
         case TRAINER_CLASS_MAGMA_ADMIN:
         case TRAINER_CLASS_MAGMA_LEADER:
         case TRAINER_CLASS_SUS:
+        case TRAINER_CLASS_ROCKET_AQUA:
+        case TRAINER_CLASS_ROCKET_ADMIN:
             PlayBGM(MUS_VICTORY_AQUA_MAGMA);
             break;
         case TRAINER_CLASS_LEADER:
+        case TRAINER_CLASS_TOHOAK_LEADER:
             PlayBGM(MUS_VICTORY_GYM_LEADER);
             break;
         default:

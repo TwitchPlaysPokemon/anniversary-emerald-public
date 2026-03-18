@@ -209,10 +209,6 @@
 .include "sound/voicegroups/drumsets/drum3_bw2.inc"
 
 @ ANNIVERSARY KEYSPLITS
-.include "sound/voicegroups/keysplits/dpdistortionguitar.inc"
-.include "sound/voicegroups/keysplits/dpelectricpiano.inc"
-.include "sound/voicegroups/keysplits/dpflute.inc"
-.include "sound/voicegroups/keysplits/dpfrenchhorn.inc"
 .include "sound/voicegroups/keysplits/flute_hg.inc"
 .include "sound/voicegroups/keysplits/synth_bass_hg.inc"
 .include "sound/voicegroups/keysplits/trumpet_hg.inc"
@@ -224,3 +220,4 @@
 .include "sound/voicegroups/susworld.inc"
 .include "sound/voicegroups/vs_kalos_dp.inc"
 .include "sound/voicegroups/vs_ube4.inc"
+.include "sound/voicegroups/mezmerkaiser.inc"
