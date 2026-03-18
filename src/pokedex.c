@@ -4640,8 +4640,7 @@ bool8 HasAllKantoMons(void)
 {
     u32 i;
 
-    // -1 excludes Mew
-    for (i = 0; i < KANTO_DEX_COUNT - 1; i++)
+    for (i = 0; i < KANTO_DEX_COUNT; i++)
     {
         if (!GetSetPokedexFlag(i + 1, FLAG_GET_CAUGHT))
             return FALSE;
@@ -4660,6 +4659,18 @@ bool16 HasAllMons(void)
             return FALSE;
     }
 
+    return TRUE;
+}
+
+bool16 HasAllGen3Mons(void)
+{
+    u32 i;
+
+    for (i = 0; i < NATIONAL_DEX_DEOXYS; i++)
+    {
+        if (!GetSetPokedexFlag(i + 1, FLAG_GET_CAUGHT))
+            return FALSE;
+    }
     return TRUE;
 }
 
