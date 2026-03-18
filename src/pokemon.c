@@ -6097,6 +6097,8 @@ u16 GetBattleBGM(void)
             return MUS_VS_CHAMP_HGSS;
         case TRAINER_CLASS_DREAM_GIRL:
             return MUS_VS_CHAMPION;
+        case TRAINER_CLASS_UNOVA_CHAMPION:
+            return MUS_VS_IRIS;
         case TRAINER_CLASS_RIVAL:
             if (gBattleTypeFlags & BATTLE_TYPE_FRONTIER)
                 return MUS_VS_RIVAL;
