@@ -555,8 +555,10 @@
 #define MUS_VS_ORRE_R3              617
 #define MUS_VS_CHAMP_HGSS           618
 #define MUS_VS_ROCKET_HGSS          619
+#define MUS_VS_CYNTHIA              620
+#define MUS_VS_IRIS                 621
 
-#define END_MUS                     MUS_VS_ROCKET_HGSS
+#define END_MUS                     MUS_VS_IRIS
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 
