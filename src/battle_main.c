@@ -378,6 +378,7 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_ROCKET_AQUA] = { _("TEAM AQUA") },
     [TRAINER_CLASS_ROCKET_ADMIN] = { _("AQUA ADMIN"), 10 },
     [TRAINER_CLASS_TOHOAK_LEADER] = { _("LEADER"), 25 },
+    [TRAINER_CLASS_PALDEA_ELITE] = { _("ELITE FOUR"), 25, BALL_ULTRA },
 };
 
 static void (*const sTurnActionsFuncsTable[])(void) =
@@ -5466,6 +5467,7 @@ static void HandleEndTurn_BattleWon(void)
         switch (GetTrainerClassFromId(TRAINER_BATTLE_PARAM.opponentA))
         {
         case TRAINER_CLASS_ELITE_FOUR:
+        case TRAINER_CLASS_PALDEA_ELITE:
         case TRAINER_CLASS_CHAMPION:
             PlayBGM(MUS_VICTORY_LEAGUE);
             break;
