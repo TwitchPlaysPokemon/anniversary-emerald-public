@@ -1537,24 +1537,26 @@ const u8 *GetTrainerALoseText(void)
     else
         string = TRAINER_BATTLE_PARAM.defeatTextA;
 
-    StringExpandPlaceholders(gStringVar4, ReturnEmptyStringIfNull(string));
+    ChattyStringOrExpandPlaceholders(ReturnEmptyStringIfNull(string));
     return gStringVar4;
 }
 
 const u8 *GetTrainerBLoseText(void)
 {
-    StringExpandPlaceholders(gStringVar4, ReturnEmptyStringIfNull(TRAINER_BATTLE_PARAM.defeatTextB));
+    ChattyStringOrExpandPlaceholders(ReturnEmptyStringIfNull(TRAINER_BATTLE_PARAM.defeatTextB));
     return gStringVar4;
 }
 
 const u8 *GetTrainerWonSpeech(void)
 {
-    return ReturnEmptyStringIfNull(TRAINER_BATTLE_PARAM.victoryText);
+    ChattyStringOrExpandPlaceholders(ReturnEmptyStringIfNull(TRAINER_BATTLE_PARAM.victoryText));
+    return gStringVar4;
 }
 
 static const u8 *GetTrainerCantBattleSpeech(void)
 {
-    return ReturnEmptyStringIfNull(TRAINER_BATTLE_PARAM.cannotBattleText);
+    ChattyStringOrExpandPlaceholders(ReturnEmptyStringIfNull(TRAINER_BATTLE_PARAM.cannotBattleText));
+    return gStringVar4;
 }
 
 s32 FirstBattleTrainerIdToRematchTableId(const struct RematchTrainer *table, u16 trainerId)

@@ -27,6 +27,7 @@
 #include "task.h"
 #include "wild_encounter.h"
 #include "window.h"
+#include "chatty.h"
 #include "field_name_box.h"
 #include "constants/abilities.h"
 #include "constants/battle_frontier.h"
@@ -149,7 +150,7 @@ static const struct MatchCallText *GetDifferentRouteMatchCallText(int, u8 *);
 static const struct MatchCallText *GetBattleMatchCallText(int, u8 *);
 static const struct MatchCallText *GetGeneralMatchCallText(int, u8 *);
 static bool32 ShouldTrainerRequestBattle(int);
-static void BuildMatchCallString(int, const struct MatchCallText *, u8 *);
+static void BuildMatchCallString(int, const struct MatchCallText *);
 static u16 GetFrontierStreakInfo(u16, u32 *);
 static void PopulateMatchCallStringVars(int, const s8 *);
 static void PopulateMatchCallStringVar(int, int, u8 *);
@@ -1324,7 +1325,7 @@ static bool32 MatchCall_PrintIntro(u8 taskId)
 
         // Ready the message (and the speaker's name if possible)
         if (!sMatchCallState.triggeredFromScript)
-            SelectMatchCallMessage(sMatchCallState.trainerId, gStringVar4);
+            SelectMatchCallMessage(sMatchCallState.trainerId);
 
         TrySpawnAndShowNamebox(gSpeakerName, NAME_BOX_BASE_TILE_NUM);
         InitMatchCallTextPrinter(tWindowId, gStringVar4);
@@ -1535,9 +1536,10 @@ static u32 GetNthRematchTrainerFought(int n)
     return REMATCH_TABLE_ENTRIES;
 }
 
-bool32 SelectMatchCallMessage(int trainerId, u8 *str)
+bool32 SelectMatchCallMessage(int trainerId)
 {
     u32 matchCallId;
+    u8 *str = gStringVar4;
     const struct MatchCallText *matchCallText;
     bool32 newRematchRequest = FALSE;
 
@@ -1571,7 +1573,7 @@ bool32 SelectMatchCallMessage(int trainerId, u8 *str)
         matchCallText = GetGeneralMatchCallText(matchCallId, str);
     }
 
-    BuildMatchCallString(matchCallId, matchCallText, str);
+    BuildMatchCallString(matchCallId, matchCallText);
     return newRematchRequest;
 }
 
@@ -1666,10 +1668,10 @@ static const struct MatchCallText *GetGeneralMatchCallText(int matchCallId, u8 *
     return &sMatchCallGeneralTopics[topic][id];
 }
 
-static void BuildMatchCallString(int matchCallId, const struct MatchCallText *matchCallText, u8 *str)
+static void BuildMatchCallString(int matchCallId, const struct MatchCallText *matchCallText)
 {
     PopulateMatchCallStringVars(matchCallId, matchCallText->stringVarFuncIds);
-    StringExpandPlaceholders(str, matchCallText->text);
+    ChattyStringOrExpandPlaceholders(matchCallText->text); //populates gStringVar4
 }
 
 static u8 *const sMatchCallTextStringVars[] = { gStringVar1, gStringVar2, gStringVar3 };

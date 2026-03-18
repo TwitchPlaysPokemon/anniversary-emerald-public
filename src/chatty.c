@@ -21,10 +21,20 @@ void EnableChatty(void)
     gSaveBlock1Ptr->chattyEnabled = TRUE;
     sChattyReady = FALSE;
 }
+void EnableChattyQuick(void)
+{
+    gSaveBlock1Ptr->chattyEnabled = TRUE;
+    // Leave ChattyReady alone in case the script won't have time to populate the Chatty string before the next check
+}
 
 void DisableChatty(void)
 {
     gSaveBlock1Ptr->chattyEnabled = FALSE;
+}
+
+void PreloadChatty(void)
+{
+    sChattyReady = FALSE;
 }
 
 void Script_ChattyEnable(struct ScriptContext *ctx) {
