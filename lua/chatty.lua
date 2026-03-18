@@ -8,15 +8,17 @@
 -- 0300097f g 00000001 sChattyHPType
 -- 03000980 g 00000004 sChattyWeatherType
 
-gChattyString = 0x02000960
+gChattyString = 0x0200095c
 gChattyReady = 0x0300015c
+
+local chattyRequestEndpoint = "http://localhost:5000/simulate_chat_message/5/64/10"
 
 GBText = (loadfile "GBText.lua")()
 Gen3Charmap = (loadfile "Charmap.lua")()
 GBText.SetCharMap(Gen3Charmap)
 
 quotes = {}
-function loadQuotes(symFilePath) 
+function loadQuotes(symFilePath)
     local symFile = io.open(symFilePath, 'r')
     local symText = ""
     if symFile then
@@ -32,6 +34,11 @@ end
 quotesPtr = 0
 
 local function getQuote()
+    if chattyRequestEndpoint ~= nil then
+        local response = comm.httpGetAsyncResult(chattyRequestEndpoint)
+        comm.httpGetAsync(chattyRequestEndpoint)
+        return response
+    end
     quotesPtr = quotesPtr + 1
     if (quotesPtr > #quotes) then
         quotesPtr = 1
@@ -85,12 +92,14 @@ function ChopString(str, lineLength)
 end
 
 event.unregisterbyname("UpdateChatty")
-event.onframeend(function () 
+event.onframeend(function ()
     if (memory.readbyte(gChattyReady, "System Bus") < 1) then
         local quote = getQuote()
-        GBText.Write(gChattyString, ChopString(quote), 0x3E0, Gen3Charmap, "System Bus")
-        memory.writebyte(gChattyReady, 1, "System Bus")
-        print("Chatty Text updated: " .. quote)
+            if quote ~= nil then
+            GBText.Write(gChattyString, ChopString(quote), 0x3E0, Gen3Charmap, "System Bus")
+            memory.writebyte(gChattyReady, 1, "System Bus")
+            --print("Chatty Text updated: " .. quote)
+        end
     end
 end, "UpdateChatty")
 
