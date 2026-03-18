@@ -7434,7 +7434,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_SIDNEY ===
 Name: CHRONYA
-Class: Elite Four
+Class: Cyenn Elite
 Pic: Chronya
 Gender: Female
 Music: Elite Four
@@ -7505,7 +7505,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_PHOEBE ===
 Name: U!!!?
-Class: Elite Four
+Class: Orre Elite
 Pic: Wes
 Gender: Male
 Music: Elite Four
@@ -7576,7 +7576,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_GLACIA ===
 Name: 2z
-Class: Elite Four
+Class: Paldea Elite
 Pic: Florian
 Gender: Male
 Music: Elite Four
@@ -23427,7 +23427,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_STEVEN ===
 Name: BOH  LE
-Class: Rival
+Class: Unova Champion
 Pic: Rosa
 Gender: Male
 Music: Male

@@ -5313,6 +5313,9 @@ void AdjustFriendship(struct Pokemon *mon, u8 event)
             if (!(opponentTrainerClass == TRAINER_CLASS_LEADER
                 || opponentTrainerClass == TRAINER_CLASS_TOHOAK_LEADER
                 || opponentTrainerClass == TRAINER_CLASS_ELITE_FOUR
+                || opponentTrainerClass == TRAINER_CLASS_CYENN_ELITE
+                || opponentTrainerClass == TRAINER_CLASS_ORRE_ELITE
+                || opponentTrainerClass == TRAINER_CLASS_PALDEA_ELITE
                 || opponentTrainerClass == TRAINER_CLASS_CHAMPION))
                 return;
         }
@@ -6091,7 +6094,11 @@ u16 GetBattleBGM(void)
         case TRAINER_CLASS_TOHOAK_LEADER:
             return MUS_VS_ASV_GYM_LEADER;
         case TRAINER_CLASS_CHAMPION:
+            return MUS_VS_CHAMP_HGSS;
+        case TRAINER_CLASS_DREAM_GIRL:
             return MUS_VS_CHAMPION;
+        case TRAINER_CLASS_UNOVA_CHAMPION:
+            return MUS_VS_IRIS;
         case TRAINER_CLASS_RIVAL:
             if (gBattleTypeFlags & BATTLE_TYPE_FRONTIER)
                 return MUS_VS_RIVAL;
@@ -6100,6 +6107,12 @@ u16 GetBattleBGM(void)
             return MUS_VS_RIVAL;
         case TRAINER_CLASS_ELITE_FOUR:
             return MUS_VS_ELITE_FOUR;
+        case TRAINER_CLASS_CYENN_ELITE:
+            return MUS_VS_KAHUNA;
+        case TRAINER_CLASS_ORRE_ELITE:
+            return MUS_VS_ORRE_R3;
+        case TRAINER_CLASS_PALDEA_ELITE:
+            return MUS_NEMONA;
         case TRAINER_CLASS_SALON_MAIDEN:
         case TRAINER_CLASS_DOME_ACE:
         case TRAINER_CLASS_PALACE_MAVEN:
