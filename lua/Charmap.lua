@@ -51,7 +51,7 @@ return {
 	[0x52] = '¡',
 	-- [0x53] = PK,
 	[0x53]='\\u03c0', --π (Pk)
-    [0x53..'I'] = 'π', -- replaces the above when charmap is inverted
+    [0x53 .. 'I'] = 'π', -- replaces the above when charmap is inverted
     [0xE4]='µ', --Mn
 	-- [0x53 54] = PKMN,
 	-- [0x55 56 57 58 59] = POKEBLOCK,
@@ -161,4 +161,4 @@ return {
 	[0xFB] = "\r",  -- new paragraph
 	[0xFE] = "\n",  -- new line
 	[0xFF] = '$',
-};
+}

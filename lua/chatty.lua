@@ -16,7 +16,7 @@ Gen3Charmap = (loadfile "Charmap.lua")()
 GBText.SetCharMap(Gen3Charmap)
 
 quotes = {}
-function loadQuotes(symFilePath) 
+function loadQuotes(symFilePath)
     local symFile = io.open(symFilePath, 'r')
     local symText = ""
     if symFile then
@@ -85,7 +85,7 @@ function ChopString(str, lineLength)
 end
 
 event.unregisterbyname("UpdateChatty")
-event.onframeend(function () 
+event.onframeend(function ()
     if (memory.readbyte(gChattyReady, "System Bus") < 1) then
         local quote = getQuote()
         GBText.Write(gChattyString, ChopString(quote), 0x3E0, Gen3Charmap, "System Bus")
