@@ -6093,6 +6093,8 @@ u16 GetBattleBGM(void)
         case TRAINER_CLASS_TOHOAK_LEADER:
             return MUS_VS_ASV_GYM_LEADER;
         case TRAINER_CLASS_CHAMPION:
+            return MUS_VS_CHAMP_HGSS;
+        case TRAINER_CLASS_DREAM_GIRL:
             return MUS_VS_CHAMPION;
         case TRAINER_CLASS_RIVAL:
             if (gBattleTypeFlags & BATTLE_TYPE_FRONTIER)
