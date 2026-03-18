@@ -1,6 +1,7 @@
 #include "global.h"
 #include "chatty.h"
 #include "string_util.h"
+#include "script.h"
 #include "constants/weather.h"
 
 EWRAM_DATA u8 gChattyString[0x3E8] = {0};
@@ -24,6 +25,14 @@ void EnableChatty(void)
 void DisableChatty(void)
 {
     gSaveBlock1Ptr->chattyEnabled = FALSE;
+}
+
+void Script_ChattyEnable(struct ScriptContext *ctx) {
+    EnableChatty();
+}
+
+void Script_ChattyDisable(struct ScriptContext *ctx) {
+    DisableChatty();
 }
 
 bool8 IsChattyReady(void)

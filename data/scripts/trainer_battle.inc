@@ -44,7 +44,7 @@ EventScript_NotEnoughMonsForDoubleBattle::
 	waitmessage
 	waitbuttonpress
 	release
-	end
+	chattyend
 
 EventScript_NoDoubleTrainerBattle::
 	gotopostbattlescript
@@ -75,7 +75,7 @@ EventScript_TryDoRematchBattle::
 	waitstate
 	releaseall
 	goto_if_set FLAG_RUN_POST_MATCH_SCRIPT_IMMEDIATELY, EventScript_NoRematchTrainerBattle
-	end
+	chattyend
 
 EventScript_NoRematchTrainerBattle::
 	clearflag FLAG_RUN_POST_MATCH_SCRIPT_IMMEDIATELY
@@ -97,7 +97,7 @@ EventScript_TryDoDoubleRematchBattle::
 	waitstate
 	releaseall
 	goto_if_set FLAG_RUN_POST_MATCH_SCRIPT_IMMEDIATELY, EventScript_NoDoubleRematchTrainerBattle
-	end
+	chattyend
 
 EventScript_NoDoubleRematchTrainerBattle::
 	clearflag FLAG_RUN_POST_MATCH_SCRIPT_IMMEDIATELY
@@ -108,7 +108,7 @@ EventScript_NotEnoughMonsForDoubleRematchBattle::
 	waitmessage
 	waitbuttonpress
 	release
-	end
+	chattyend
 
 EventScript_RevealTrainer::
 	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
@@ -141,7 +141,7 @@ EventScript_DoTrainerBattle::
 EventScript_EndTrainerBattle::
 	gotobeatenscript
 	releaseall
-	end
+	chattyend
 
 Std_MsgboxAutoclose::
 	message NULL
