@@ -178,7 +178,7 @@ void NewGameInitData(void)
     ClearBerryTrees();
     SetMoney(&gSaveBlock1Ptr->money, 3000);
     SetCoins(0);
-    EnableChatty(); // TODO: Do this at appropriate time in game
+    PreloadChatty();
     ResetLinkContestBoolean();
     ResetGameStats();
     ClearAllContestWinnerPics();

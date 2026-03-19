@@ -1324,8 +1324,11 @@ static bool32 MatchCall_PrintIntro(u8 taskId)
         FillWindowPixelBuffer(tWindowId, PIXEL_FILL(8));
 
         // Ready the message (and the speaker's name if possible)
-        if (!sMatchCallState.triggeredFromScript)
+        if (!sMatchCallState.triggeredFromScript) {
+            EnableChattyQuick();
             SelectMatchCallMessage(sMatchCallState.trainerId);
+            DisableChatty();
+        }
 
         TrySpawnAndShowNamebox(gSpeakerName, NAME_BOX_BASE_TILE_NUM);
         InitMatchCallTextPrinter(tWindowId, gStringVar4);
