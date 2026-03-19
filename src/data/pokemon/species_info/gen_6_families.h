@@ -2682,6 +2682,7 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         )
         .levelUpLearnset = sPangoroLevelUpLearnset,
         .teachableLearnset = sPangoroTeachableLearnset,
+		.formSpeciesIdTable = sPangoroFormSpeciesIdTable,
     },
 #endif //P_FAMILY_PANCHAM
 
@@ -6454,6 +6455,7 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .teachableLearnset = sNoibatTeachableLearnset,
         .eggMoveLearnset = sNoibatEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 48, SPECIES_NOIVERN}),
+        .formSpeciesIdTable = sNoibatFormSpeciesIdTable,
     },
 
     [SPECIES_NOIVERN] =
@@ -6524,6 +6526,7 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         )
         .levelUpLearnset = sNoivernLevelUpLearnset,
         .teachableLearnset = sNoivernTeachableLearnset,
+		.formSpeciesIdTable = sNoivernFormSpeciesIdTable
     },
 #endif //P_FAMILY_NOIBAT
 

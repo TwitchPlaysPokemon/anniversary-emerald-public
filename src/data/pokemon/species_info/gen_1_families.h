@@ -909,6 +909,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         )
         .levelUpLearnset = sWartortleLevelUpLearnset,
         .teachableLearnset = sWartortleTeachableLearnset,
+        .formSpeciesIdTable = sWartortleFormSpeciesIdTable,
         .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_BLASTOISE}),
     },
 
@@ -5627,6 +5628,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         )
         .levelUpLearnset = sWigglytuffLevelUpLearnset,
         .teachableLearnset = sWigglytuffTeachableLearnset,
+		.formSpeciesIdTable = sWigglytuffFormSpeciesIdTable,
     },
 #endif //P_FAMILY_JIGGLYPUFF
 
@@ -9439,6 +9441,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         )
         .levelUpLearnset = sTentacruelLevelUpLearnset,
         .teachableLearnset = sTentacruelTeachableLearnset,
+        .formSpeciesIdTable = sTentacruelFormSpeciesIdTable,
     },
 #endif //P_FAMILY_TENTACOOL
 
@@ -16943,6 +16946,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         )
         .levelUpLearnset = sMagmortarLevelUpLearnset,
         .teachableLearnset = sMagmortarTeachableLearnset,
+		.formSpeciesIdTable = sMagmortarFormSpeciesIdTable,
     },
 #endif //P_GEN_4_CROSS_EVOS
 #endif //P_FAMILY_MAGMAR
@@ -18125,6 +18129,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         )
         .levelUpLearnset = sVaporeonLevelUpLearnset,
         .teachableLearnset = sVaporeonTeachableLearnset,
+        .formSpeciesIdTable = sVaporeonFormSpeciesIdTable,
     },
 
     [SPECIES_JOLTEON] =
@@ -18191,6 +18196,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         )
         .levelUpLearnset = sJolteonLevelUpLearnset,
         .teachableLearnset = sJolteonTeachableLearnset,
+        .formSpeciesIdTable = sJolteonFormSpeciesIdTable,
     },
 
     [SPECIES_FLAREON] =
@@ -18527,6 +18533,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         )
         .levelUpLearnset = sGlaceonLevelUpLearnset,
         .teachableLearnset = sGlaceonTeachableLearnset,
+        .formSpeciesIdTable = sGlaceonFormSpeciesIdTable,
     },
 #endif //P_GEN_4_CROSS_EVOS
 
@@ -18676,6 +18683,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         .evolutions = EVOLUTION({EVO_TRADE, 0, SPECIES_PORYGON2, CONDITIONS({IF_HOLD_ITEM, ITEM_UPGRADE})},
                                 {EVO_ITEM, ITEM_UPGRADE, SPECIES_PORYGON2}),
     #endif
+        .formSpeciesIdTable = sPorygonFormSpeciesIdTable,
     },
 
 #if P_GEN_2_CROSS_EVOS
@@ -20579,6 +20587,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         .perfectIVCount = LEGENDARY_PERFECT_IV_COUNT,
         .levelUpLearnset = sMewLevelUpLearnset,
         .teachableLearnset = sMewTeachableLearnset,
+		.formSpeciesIdTable = sMewFormSpeciesIdTable
     },
 #endif //P_FAMILY_MEW
 
