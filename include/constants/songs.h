@@ -561,8 +561,11 @@
 #define MUS_VS_ALDER                623
 #define MUS_VS_VSBY                 624
 #define MUS_VS_GYM_UNOVA            625
+#define MUS_VS_GYM_SINNOH           626
+#define MUS_VS_GYM_JOHTO            627
+#define MUS_VS_CIPHER_ADMIN         628
 
-#define END_MUS                     MUS_VS_GYM_UNOVA
+#define END_MUS                     MUS_VS_CIPHER_ADMIN
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 
