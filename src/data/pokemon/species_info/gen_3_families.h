@@ -1672,6 +1672,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         )
         .levelUpLearnset = sBeautiflyLevelUpLearnset,
         .teachableLearnset = sBeautiflyTeachableLearnset,
+		.formSpeciesIdTable = sBeautiflyFormSpeciesIdTable,
     },
 
     [SPECIES_CASCOON] =
@@ -1925,6 +1926,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .teachableLearnset = sLotadTeachableLearnset,
         .eggMoveLearnset = sLotadEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 14, SPECIES_LOMBRE}),
+		.formSpeciesIdTable = sLotadFormSpeciesIdTable,
     },
 
     [SPECIES_LOMBRE] =
@@ -2807,6 +2809,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
                                 ,{EVO_ITEM, ITEM_DAWN_STONE, SPECIES_GALLADE, CONDITIONS({IF_GENDER, MON_MALE})}
                             #endif
                             ),
+		.formSpeciesIdTable = sKirliaFormSpeciesIdTable,
     },
 
     [SPECIES_GARDEVOIR] =
@@ -3565,7 +3568,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .levelUpLearnset = sVigorothLevelUpLearnset,
         .teachableLearnset = sVigorothTeachableLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_SLAKING}),
-		.formSpeciesIdTable = sVigorothFormSpeciesIdTable
+		.formSpeciesIdTable = sVigorothFormSpeciesIdTable,
     },
 
     [SPECIES_SLAKING] =
@@ -3723,6 +3726,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
                             #else
                                 {EVO_SPLIT_FROM_EVO, SPECIES_NINJASK, SPECIES_SHEDINJA}),
                             #endif
+		.formSpeciesIdTable = sShedinjaFormSpeciesIdTable,
     },
 
     [SPECIES_NINJASK] =
@@ -10862,6 +10866,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .teachableLearnset = sSphealTeachableLearnset,
         .eggMoveLearnset = sSphealEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_SEALEO}),
+		.formSpeciesIdTable = sSphealFormSpeciesIdTable,
     },
 
     [SPECIES_SEALEO] =
@@ -11321,6 +11326,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .levelUpLearnset = sRelicanthLevelUpLearnset,
         .teachableLearnset = sRelicanthTeachableLearnset,
         .eggMoveLearnset = sRelicanthEggMoveLearnset,
+		.formSpeciesIdTable = sRelicanthFormSpeciesIdTable,
     },
 #endif //P_FAMILY_RELICANTH
 
@@ -11539,6 +11545,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .levelUpLearnset = sShelgonLevelUpLearnset,
         .teachableLearnset = sShelgonTeachableLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 50, SPECIES_SALAMENCE}),
+        .formSpeciesIdTable = sShelgonFormSpeciesIdTable,
     },
 
     [SPECIES_SALAMENCE] =
@@ -11835,6 +11842,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .levelUpLearnset = sMetangLevelUpLearnset,
         .teachableLearnset = sMetangTeachableLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 45, SPECIES_METAGROSS}),
+		.formSpeciesIdTable = sMetangFormSpeciesIdTable,
     },
 
     [SPECIES_METAGROSS] =
