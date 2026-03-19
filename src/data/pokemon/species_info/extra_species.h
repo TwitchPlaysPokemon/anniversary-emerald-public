@@ -924,6 +924,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .levelUpLearnset = sShelgonLevelUpLearnset,
         .teachableLearnset = sShelgonTeachableLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 50, SPECIES_SALAMENCE}),
+        .formSpeciesIdTable = sShelgonFormSpeciesIdTable,
     },
 #endif //P_FAMILY_BAGON
 
