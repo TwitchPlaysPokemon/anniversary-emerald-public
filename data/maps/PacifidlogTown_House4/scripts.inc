@@ -9,6 +9,10 @@ PacifidlogTown_House4_EventScript_Woman::
 	msgbox PacifidlogTown_House4_Text_PeopleSawHighFlyingPokemon, MSGBOX_NPC
 	end
 
+PacifidlogTown_House4_EventScript_Girl::
+	msgbox PacifidlogTown_House4_Text_IAmDepressed, MSGBOX_NPC
+	end
+
 PacifidlogTown_House4_EventScript_Boy::
 	lock
 	faceplayer
@@ -36,6 +40,10 @@ PacifidlogTown_House4_Text_PeopleSawHighFlyingPokemon:
 PacifidlogTown_House4_Text_SkyPokemon:
 	.string "A sky POKéMON!\n"
 	.string "A sky POKéMON!$"
+
+PacifidlogTown_House4_Text_IAmDepressed:
+	.string "I am DEPRESSED!\n"
+	.string "I'm pleased to meet you.$"
 
 PacifidlogTown_House4_Text_WhereDidYouComeFrom:
 	.string "Where did you come from?$"
