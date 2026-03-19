@@ -45,14 +45,41 @@ BattleFrontier_Lounge6_EventScript_TradeCompleted::
 	release
 	end
 
+BattleFrontier_Lounge6_EventScript_GiveTicket::
+	goto_if_set FLAG_RECEIVED_AURORA_TICKET, BattleFrontier_Lounge6_EventScript_GivenTicket
+	bufferitemname STR_VAR_1, ITEM_AURORA_TICKET
+	msgbox LilycoveCity_Harbor_Text_GiveTicket, MSGBOX_DEFAULT
+	giveitem ITEM_AURORA_TICKET
+	goto_if_eq VAR_RESULT, FALSE, BattleFrontier_Lounge6_EventScript_BagFull
+	setflag FLAG_ENABLE_SHIP_BIRTH_ISLAND
+	setflag FLAG_RECEIVED_AURORA_TICKET
+	goto BattleFrontier_Lounge6_EventScript_GivenTicket
+	end
+
+BattleFrontier_Lounge6_EventScript_GivenTicket:
+	goto_if_set FLAG_MAP_SCRIPT_CHECKED_DEOXYS, BattleFrontier_Lounge6_EventScript_GivenTicketUsed
+	msgbox LilycoveCity_Harbor_Text_TicketGivenNotUsed, MSGBOX_DEFAULT
+	release
+	end
+
+BattleFrontier_Lounge6_EventScript_GivenTicketUsed:
+	msgbox LilycoveCity_Harbor_Text_TicketGivenUsed, MSGBOX_DEFAULT
+	release
+	end
+
+BattleFrontier_Lounge6_EventScript_BagFull:
+	msgbox gText_TheBagIsFull, MSGBOX_DEFAULT
+	release
+	end
+
 BattleFrontier_Lounge6_Text_WouldYouLikeToTrade:
-	.string "My POKéMON is a {STR_VAR_2}.\n"
+	.string "My POKéMON is very rare.\n"
 	.string "Do you know it?\l"
 	.string "It's quite cute and rather nice.\p"
 	.string "This little one, I could trade with\n"
 	.string "pride!\p"
 	.string "Would you like to trade me a {STR_VAR_1}\n"
-	.string "for my {STR_VAR_2}?$"
+	.string "for my Pokémon?$"
 
 BattleFrontier_Lounge6_Text_PromiseIllBeGoodToIt:
 	.string "Oh, it's adorable!\n"
@@ -73,5 +100,5 @@ BattleFrontier_Lounge6_Text_WellThatsFineToo:
 
 BattleFrontier_Lounge6_Text_SkittySoMuchCuterThanImagined:
 	.string "Giggle!\n"
-	.string "A SKITTY is so much cuter than I had\l"
-	.string "imagined. I'm delighted!$"
+	.string "A Chimecho is so much cuter than I\l"
+	.string "had imagined. I'm delighted!$"

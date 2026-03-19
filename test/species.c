@@ -48,6 +48,10 @@ TEST("Form change tables contain only forms in the form species ID table")
     {
         if (formChangeTable[i].targetSpecies == SPECIES_NONE)
             continue;
+        #if P_ALLOW_MEGA_INTO_OTHER_SPECIES
+        if (formChangeTable[i].method == FORM_CHANGE_BATTLE_MEGA_EVOLUTION_ITEM)
+            continue;
+        #endif
         for (j = 0; formSpeciesIdTable[j] != FORM_SPECIES_END; j++)
         {
             if (formChangeTable[i].targetSpecies == formSpeciesIdTable[j])

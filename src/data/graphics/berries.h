@@ -74,6 +74,18 @@ const u32 gBerryPic_Rowap[] = INCBIN_U32("graphics/berries/rowap.4bpp.smol");
 const u32 gBerryPic_Kee[] = INCBIN_U32("graphics/berries/kee.4bpp.smol");
 const u32 gBerryPic_Maranga[] = INCBIN_U32("graphics/berries/maranga.4bpp.smol");
 
+const u32 gBerryPic_Pumkin[] = INCBIN_U32("graphics/berries/pumkin.4bpp.smol");
+const u32 gBerryPic_Drash[] = INCBIN_U32("graphics/berries/drash.4bpp.smol");
+const u32 gBerryPic_Eggant[] = INCBIN_U32("graphics/berries/eggant.4bpp.smol");
+const u32 gBerryPic_Strib[] = INCBIN_U32("graphics/berries/strib.4bpp.smol");
+const u32 gBerryPic_Nutpea[] = INCBIN_U32("graphics/berries/nutpea.4bpp.smol");
+const u32 gBerryPic_Ginema[] = INCBIN_U32("graphics/berries/ginema.4bpp.smol");
+const u32 gBerryPic_Kuo[] = INCBIN_U32("graphics/berries/kuo.4bpp.smol");
+const u32 gBerryPic_Yago[] = INCBIN_U32("graphics/berries/yago.4bpp.smol");
+const u32 gBerryPic_Touga[] = INCBIN_U32("graphics/berries/touga.4bpp.smol");
+const u32 gBerryPic_Niniku[] = INCBIN_U32("graphics/berries/niniku.4bpp.smol");
+const u32 gBerryPic_Topo[] = INCBIN_U32("graphics/berries/topo.4bpp.smol");
+
 const u16 gBerryPalette_Cheri[] = INCBIN_U16("graphics/berries/cheri.gbapal");
 const u16 gBerryPalette_Chesto[] = INCBIN_U16("graphics/berries/chesto.gbapal");
 const u16 gBerryPalette_Pecha[] = INCBIN_U16("graphics/berries/pecha.gbapal");
@@ -141,3 +153,15 @@ const u16 gBerryPalette_Jaboca[] = INCBIN_U16("graphics/berries/jaboca.gbapal");
 const u16 gBerryPalette_Rowap[] = INCBIN_U16("graphics/berries/rowap.gbapal");
 const u16 gBerryPalette_Kee[] = INCBIN_U16("graphics/berries/kee.gbapal");
 const u16 gBerryPalette_Maranga[] = INCBIN_U16("graphics/berries/maranga.gbapal");
+
+const u16 gBerryPalette_Pumkin[] = INCBIN_U16("graphics/berries/pumkin.gbapal");
+const u16 gBerryPalette_Drash[] = INCBIN_U16("graphics/berries/drash.gbapal");
+const u16 gBerryPalette_Eggant[] = INCBIN_U16("graphics/berries/eggant.gbapal");
+const u16 gBerryPalette_Strib[] = INCBIN_U16("graphics/berries/strib.gbapal");
+const u16 gBerryPalette_Nutpea[] = INCBIN_U16("graphics/berries/nutpea.gbapal");
+const u16 gBerryPalette_Ginema[] = INCBIN_U16("graphics/berries/ginema.gbapal");
+const u16 gBerryPalette_Kuo[] = INCBIN_U16("graphics/berries/kuo.gbapal");
+const u16 gBerryPalette_Yago[] = INCBIN_U16("graphics/berries/yago.gbapal");
+const u16 gBerryPalette_Touga[] = INCBIN_U16("graphics/berries/touga.gbapal");
+const u16 gBerryPalette_Niniku[] = INCBIN_U16("graphics/berries/niniku.gbapal");
+const u16 gBerryPalette_Topo[] = INCBIN_U16("graphics/berries/topo.gbapal");

@@ -476,6 +476,9 @@ const u16 gTrainerPalette_Mudkid[] = INCBIN_U16("graphics/trainers/front_pics/mu
 const u32 gTrainerFrontPic_EthanHGSS[] = INCBIN_U32("graphics/trainers/front_pics/ethan_hgss.4bpp.smol");
 const u16 gTrainerPalette_EthanHGSS[] = INCBIN_U16("graphics/trainers/front_pics/ethan_hgss.gbapal");
 
+const u32 gTrainerFrontPic_TrickMaster[] = INCBIN_U32("graphics/trainers/front_pics/trickmaster.4bpp.smol");
+const u16 gTrainerPalette_TrickMaster[] = INCBIN_U16("graphics/trainers/front_pics/trickmaster.gbapal");
+
 // End Hosts
 
 const u8 gTrainerBackPic_Brendan[] = INCBIN_U8("graphics/trainers/back_pics/brendan.4bpp");
@@ -667,6 +670,7 @@ const struct TrainerSprite gTrainerSprites[] =
     TRAINER_SPRITE(TRAINER_PIC_TORCHICK, gTrainerFrontPic_Torchick, gTrainerPalette_Torchick),
     TRAINER_SPRITE(TRAINER_PIC_MUDKID, gTrainerFrontPic_Mudkid, gTrainerPalette_Mudkid),
     TRAINER_SPRITE(TRAINER_PIC_ETHAN_HGSS, gTrainerFrontPic_EthanHGSS, gTrainerPalette_EthanHGSS),
+    TRAINER_SPRITE(TRAINER_PIC_TRICK_MASTER, gTrainerFrontPic_TrickMaster, gTrainerPalette_TrickMaster),
 };
 
 static const union AnimCmd sAnimCmd_Hoenn[] =

@@ -412,7 +412,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_RUSTURF_TUNNEL ===
 Name: A
-Class: Team Aqua
+Class: Rocket Aqua
 Pic: Rocket
 Gender: Male
 Music: Aqua
@@ -834,7 +834,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SHELLY_WEATHER_INSTITUTE ===
 Name: A
-Class: Aqua Admin
+Class: Rocket Admin
 Pic: Rocket
 Gender: Female
 Music: Aqua
@@ -1940,7 +1940,7 @@ IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 - Tail Whip
 - Tackle
 
-    zyyxyy (Torchic) (M) @ Poke Ball
+{NBSP}{NBSP}{NBSP}{NBSP}zyyxyy (Torchic) (M) @ Poke Ball
 Level: 18
 Ability: Blaze
 Ball: Poke Ball
@@ -1984,39 +1984,143 @@ Marill
 Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_LOLA_2 ===
-Name: LOLA
-Class: Tuber F
-Pic: Tuber F
-Gender: Female
-Music: Girl
+=== TRAINER_TRICK_MASTER_1 ===
+Name: Master
+Class: Trick Master
+Pic: Trick Master
+Gender: Male
+Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Check Bad Move / Prefer Status Moves
 
-Marill
-Level: 26
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Zoroark (F) @ Sitrus Berry
+Level: 38
+Ability: Illusion
+Ball: Dusk Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Sludge Bomb  
+- U-turn  
+- Sucker Punch  
+- Substitute
 
-Marill
-Level: 26
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Spidops (M) @ Focus Sash
+Level: 37
+Ability: Stakeout
+Ball: Net Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Pounce  
+- Circle Throw  
+- Spikes  
+- Sticky Web
 
-=== TRAINER_LOLA_3 ===
-Name: LOLA
-Class: Tuber F
-Pic: Tuber F
-Gender: Female
-Music: Girl
+Klefki (F) @ Toxic Orb
+Level: 38
+Ability: Prankster
+Ball: Dusk Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Play Rough
+- Switcheroo
+- Trick Room
+- Thunder Wave
+
+Electrode @ Air Balloon  
+Level: 37
+Ability: Static
+Ball: Lure Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 18 Spe
+- Volt Switch  
+- Hidden Power
+- Taunt  
+- Explosion
+
+Stunfisk Galar (F) @ Rocky Helmet
+Level: 37
+Ability: Mimicry
+Ball: Lure Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Rock Slide  
+- Crunch  
+- Stealth Rock  
+- Curse
+
+Amoonguss (M) @ Black Sludge
+Level: 37
+Ability: Effect Spore
+Ball: Net Ball
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+- Grass Knot  
+- Hex  
+- Spore  
+- Toxic
+
+=== TRAINER_TRICK_MASTER_2 ===
+Name: Master
+Class: Trick Master
+Pic: Trick Master
+Gender: Male
+Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Check Bad Move / Ace Pokemon
 
-Marill
-Level: 29
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+Kyogre @ Choice Scarf
+Level: 50
+Ability: Drizzle
+Ball: Cherish Ball
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+- Water Spout
+- Ice Beam
+- Thunder
+- Ancient Power
 
-Marill
-Level: 29
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+Mewtwo @ Expert Belt
+Level: 50
+Ability: Pressure
+Ball: Cherish Ball
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+- Psychic
+- Shadow Ball
+- Thunder
+- Energy Ball
+
+Latios @ Soul Dew
+Level: 50
+Ability: Levitate
+Ball: Cherish Ball
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+- Dragon Pulse
+- Thunder
+- Ice Beam
+- Shadow Ball
+
+Lugia @ Leftovers
+Level: 50
+Ability: Pressure
+Ball: Cherish Ball
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+- Aeroblast
+- Psychic
+- Hydro Pump
+- Calm Mind
+
+Manaphy @ Sitrus Berry
+Level: 50
+Ability: Hydration
+Ball: Cherish Ball
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+- Calm Mind
+- Rest
+- Ice Beam
+- Rain Dance
+
+Palkia @ Lustrous Orb
+Level: 50
+Ability: Pressure
+Ball: Cherish Ball
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+- Spacial Rend
+- Brine
+- Earth Power
+- Aura Sphere
 
 === TRAINER_LOLA_4 ===
 Name: LOLA
@@ -7330,7 +7434,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_SIDNEY ===
 Name: CHRONYA
-Class: Elite Four
+Class: Cyenn Elite
 Pic: Chronya
 Gender: Female
 Music: Elite Four
@@ -7401,7 +7505,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_PHOEBE ===
 Name: U!!!?
-Class: Elite Four
+Class: Orre Elite
 Pic: Wes
 Gender: Male
 Music: Elite Four
@@ -7472,7 +7576,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_GLACIA ===
 Name: 2z
-Class: Elite Four
+Class: Paldea Elite
 Pic: Florian
 Gender: Male
 Music: Elite Four
@@ -7819,7 +7923,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 === TRAINER_FLANNERY_1 ===
 Name: AAGMt
-Class: Leader
+Class: Tohoak Leader
 Pic: April
 Gender: Female
 Music: Female
@@ -10824,17 +10928,41 @@ Level: 36
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_BENJAMIN_5 ===
-Name: BENJAMIN
-Class: Triathlete
-Pic: Cycling Triathlete M
+Name: TPPSIM
+Class: PkMn Trainer 1
+Pic: Ethan
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Magneton
-Level: 39
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+RIGHT (Wooper) (F)
+Level: 10
+Ability: Unaware
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Water Gun
+- Tail Whip
+
+Cookie (Kingler) (M)
+Level: 41
+Ability: Sheer Force
+Ball: Master Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Crabhammer
+- Stomp
+- Guillotine
+- Protect
+
+FUTA (Celebi)
+Level: 5
+Ability: Natural Cure 
+Ball: Master Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Leech Seed
+- Confusion
+- Recover
+- Heal Bell
 
 === TRAINER_ABIGAIL_1 ===
 Name: DOOT
@@ -10916,17 +11044,23 @@ Level: 34
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ABIGAIL_5 ===
-Name: ABIGAIL
-Class: Triathlete
-Pic: Cycling Triathlete F
+Name: DOOT
+Class: PkMn Trainer 1
+Pic: Leaf
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Magneton
-Level: 37
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+0 (Vulpix) (F)
+Level: 46
+Ability: Flash Fire
+Ball: Poke Ball
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Quick Attack
+- Ember
+- Confuse Ray
+- Imprison
 
 === TRAINER_DYLAN_1 ===
 Name: Paul
@@ -22261,7 +22395,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_FLANNERY_5 ===
 Name: AAGMt
-Class: Leader
+Class: Tohoak Leader
 Pic: April
 Gender: Female
 Music: Female
@@ -22886,121 +23020,146 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic
 - Flamethrower
 
-=== TRAINER_TATE_AND_LIZA_4 ===
-Name: TATE&LIZA
+=== TRAINER_TATE_5 ===
+Name: XYY
 Class: Leader
-Pic: Leader Tate And Liza
+Pic: Ethan
 Gender: Male
+Music: Male
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: Yes
+AI: Basic Trainer
+
+HDD (Umbreon) (M) @ Leftovers
+Level: 88
+Ability: Inner Focus
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Bite
+- Double Team
+- Sleep Talk
+- Rest
+
+MARIO (Ho-Oh) @ Persim Berry
+Level: 88
+Ability: Regenerator
+Ball: Master Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sacred Fire
+- Fly
+- Earthquake
+- Recover
+
+GASTER (Marowak) (M) @ Thick Club
+Level: 88
+Ability: Battle Armor
+Ball: Ultra Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Bonemerang
+- Strength
+- Attract
+- Curse
+
+ZAPEEPY (Ampharos) (F) @ Magnet
+Level: 87
+Ability: Plus
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunder Punch
+- Fire Punch
+- Flash
+- Thunder Wave
+
+IGF (Victreebel) (M) @ Miracle Seed
+Level: 87
+Ability: Gluttony
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sludge Bomb
+- Giga Drain
+- Hidden Power
+- Sleep Powder
+
+IIIAAAAA (Feraligatr) (M) @ Mystic Water
+Level: 87
+Ability: Sheer Force
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Iron Tail
+- Dynamic Punch
+- Ice Punch
+
+=== TRAINER_LIZA_5 ===
+Name: AMANDA
+Class: Leader
+Pic: Kris
+Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer
 
-Hypno
-Level: 58
+BUS (Electabuzz) (M) @ Magnet
+Level: 88
+Ability: Vital Spirit
+Ball: Ultra Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Dream Eater
-- Headbutt
-- Protect
-
-Claydol
-Level: 59
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earthquake
-- Explosion
-- Psychic
+- Thunderbolt
+- Fire Punch
+- Ice Punch
 - Light Screen
 
-Slowpoke
-Level: 58
+DD (Clefable) (F) @ Leftovers
+Level: 86
+Ability: Unaware
+Ball: Poke Ball
+Shiny: Yes
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Yawn
-- Psychic
-- Calm Mind
-- Protect
+- Dizzy Punch
+- Fire Punch
+- Thunder Punch
+- Ice Punch
 
-Xatu @ Chesto Berry
-Level: 59
+LWW.YYYOO $ (Poliwrath) (M) @ Mystic Water
+Level: 86
+Ability: Swift Swim
+Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Psychic
-- Rest
-- Confuse Ray
-- Calm Mind
-
-Lunatone @ Chesto Berry
-Level: 60
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earthquake
-- Psychic
-- Rest
-- Calm Mind
-
-Solrock @ Sitrus Berry
-Level: 60
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sunny Day
-- Solar Beam
-- Psychic
-- Flamethrower
-
-=== TRAINER_TATE_AND_LIZA_5 ===
-Name: TATE&LIZA
-Class: Leader
-Pic: Leader Tate And Liza
-Gender: Male
-Music: Female
-Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer
-
-Hypno
-Level: 63
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dynamic Punch
+- Waterfall
+- Ice Punch
 - Hypnosis
-- Dream Eater
-- Headbutt
-- Protect
 
-Claydol
-Level: 64
+AC.P .!.N (Scizor) (M) @ Metal Coat
+Level: 87
+Ability: Light Metal
+Ball: Potion
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earthquake
-- Explosion
-- Psychic
-- Light Screen
+- Steel Wing
+- Fury Cutter
+- Slash
+- Swords Dance
 
-Slowking
-Level: 63
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Yawn
-- Psychic
-- Calm Mind
-- Protect
-
-Xatu @ Chesto Berry
-Level: 64
+KIW (Xatu) (M) @ King's Rock
+Level: 86
+Ability: Magic Bounce
+Ball: Ultra Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic
-- Rest
-- Confuse Ray
-- Calm Mind
-
-Lunatone @ Chesto Berry
-Level: 65
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earthquake
-- Psychic
-- Rest
-- Calm Mind
-
-Solrock @ Sitrus Berry
-Level: 65
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sunny Day
+- Fly
 - Solar Beam
-- Psychic
-- Flamethrower
+- Night Shade
+
+CD (Kangaskhan) (F) @ Pink Bow
+Level: 88
+Ability: Inner Focus
+Ball: Ultra Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Headbutt
+- Earthquake
+- Surf
+- Shadow Ball
 
 === TRAINER_JUAN_2 ===
 Name: JUAN
@@ -23268,7 +23427,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_STEVEN ===
 Name: BOH  LE
-Class: Rival
+Class: Unova Champion
 Pic: Rosa
 Gender: Male
 Music: Male

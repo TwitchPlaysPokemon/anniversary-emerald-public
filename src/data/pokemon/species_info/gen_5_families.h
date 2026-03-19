@@ -72,6 +72,7 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .perfectIVCount = LEGENDARY_PERFECT_IV_COUNT,
         .levelUpLearnset = sVictiniLevelUpLearnset,
         .teachableLearnset = sVictiniTeachableLearnset,
+		.formSpeciesIdTable = sVictiniFormSpeciesIdTable,
     },
 #endif //P_FAMILY_VICTINI
 
@@ -284,6 +285,7 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         )
         .levelUpLearnset = sSerperiorLevelUpLearnset,
         .teachableLearnset = sSerperiorTeachableLearnset,
+        .formSpeciesIdTable = sSerperiorFormSpeciesIdTable,
     },
 #endif //P_FAMILY_SNIVY
 
@@ -2701,6 +2703,7 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         )
         .levelUpLearnset = sSwoobatLevelUpLearnset,
         .teachableLearnset = sSwoobatTeachableLearnset,
+		.formSpeciesIdTable = sSwoobatFormSpeciesIdTable,
     },
 #endif //P_FAMILY_WOOBAT
 
@@ -7994,6 +7997,7 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         )
         .levelUpLearnset = sVanilluxeLevelUpLearnset,
         .teachableLearnset = sVanilluxeTeachableLearnset,
+        .formSpeciesIdTable = sVanilluxeFormSpeciesIdTable,
     },
 #endif //P_FAMILY_VANILLITE
 
@@ -9053,6 +9057,7 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         )
         .levelUpLearnset = sJellicentLevelUpLearnset,
         .teachableLearnset = sJellicentTeachableLearnset,
+		.formSpeciesIdTable = sJellicentFormSpeciesIdTable
     },
 #endif //P_FAMILY_FRILLISH
 
@@ -10514,6 +10519,7 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .levelUpLearnset = sFraxureLevelUpLearnset,
         .teachableLearnset = sFraxureTeachableLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 48, SPECIES_HAXORUS}),
+		.formSpeciesIdTable = sFraxureFormSpeciesIdTable
     },
 
     [SPECIES_HAXORUS] =
@@ -10582,6 +10588,7 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         )
         .levelUpLearnset = sHaxorusLevelUpLearnset,
         .teachableLearnset = sHaxorusTeachableLearnset,
+		.formSpeciesIdTable = sHaxorusFormSpeciesIdTable,
     },
 #endif //P_FAMILY_AXEW
 

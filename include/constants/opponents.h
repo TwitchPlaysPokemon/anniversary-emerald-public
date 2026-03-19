@@ -63,8 +63,8 @@
 #define TRAINER_LOLA_1                       57
 #define TRAINER_AUSTINA                      58
 #define TRAINER_GWEN                         59
-#define TRAINER_LOLA_2                       60
-#define TRAINER_LOLA_3                       61
+#define TRAINER_TRICK_MASTER_1               60
+#define TRAINER_TRICK_MASTER_2               61
 #define TRAINER_LOLA_4                       62
 #define TRAINER_LOLA_5                       63
 #define TRAINER_RICKY_1                      64
@@ -799,8 +799,8 @@
 #define TRAINER_WINONA_5                    793
 #define TRAINER_TATE_AND_LIZA_2             794
 #define TRAINER_TATE_AND_LIZA_3             795
-#define TRAINER_TATE_AND_LIZA_4             796
-#define TRAINER_TATE_AND_LIZA_5             797
+#define TRAINER_TATE_5                      796
+#define TRAINER_LIZA_5                      797
 #define TRAINER_JUAN_2                      798
 #define TRAINER_JUAN_3                      799
 #define TRAINER_JUAN_4                      800

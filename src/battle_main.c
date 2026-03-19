@@ -77,6 +77,7 @@
 #include "constants/weather.h"
 #include "cable_club.h"
 #include "test/test_runner_battle.h"
+#include "chatty.h"
 
 extern const struct BgTemplate gBattleBgTemplates[];
 extern const struct WindowTemplate *const gBattleWindowTemplates[];
@@ -374,6 +375,14 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_PKMN_TRAINER_JP] = { _("{PKMN}TORÊNÂ") },
     [TRAINER_CLASS_DREAM_GIRL] = { _("DREAM GIRL") },
     [TRAINER_CLASS_SURVEY_CORPS] = { _("SURVEY CORPS") },
+    [TRAINER_CLASS_TRICK_MASTER] = { _("TRICK") },
+    [TRAINER_CLASS_ROCKET_AQUA] = { _("TEAM AQUA") },
+    [TRAINER_CLASS_ROCKET_ADMIN] = { _("AQUA ADMIN"), 10 },
+    [TRAINER_CLASS_TOHOAK_LEADER] = { _("LEADER"), 25 },
+    [TRAINER_CLASS_CYENN_ELITE] = { _("ELITE FOUR"), 25, BALL_ULTRA },
+    [TRAINER_CLASS_ORRE_ELITE] = { _("ELITE FOUR"), 25, BALL_ULTRA },
+    [TRAINER_CLASS_PALDEA_ELITE] = { _("ELITE FOUR"), 25, BALL_ULTRA },
+    [TRAINER_CLASS_UNOVA_CHAMPION] = { _("{PKMN} TRAINER"), 15 },
 };
 
 static void (*const sTurnActionsFuncsTable[])(void) =
@@ -5462,6 +5471,9 @@ static void HandleEndTurn_BattleWon(void)
         switch (GetTrainerClassFromId(TRAINER_BATTLE_PARAM.opponentA))
         {
         case TRAINER_CLASS_ELITE_FOUR:
+        case TRAINER_CLASS_CYENN_ELITE:
+        case TRAINER_CLASS_ORRE_ELITE:
+        case TRAINER_CLASS_PALDEA_ELITE:
         case TRAINER_CLASS_CHAMPION:
             PlayBGM(MUS_VICTORY_LEAGUE);
             break;
@@ -5472,9 +5484,12 @@ static void HandleEndTurn_BattleWon(void)
         case TRAINER_CLASS_MAGMA_ADMIN:
         case TRAINER_CLASS_MAGMA_LEADER:
         case TRAINER_CLASS_SUS:
+        case TRAINER_CLASS_ROCKET_AQUA:
+        case TRAINER_CLASS_ROCKET_ADMIN:
             PlayBGM(MUS_VICTORY_AQUA_MAGMA);
             break;
         case TRAINER_CLASS_LEADER:
+        case TRAINER_CLASS_TOHOAK_LEADER:
             PlayBGM(MUS_VICTORY_GYM_LEADER);
             break;
         default:
@@ -5846,6 +5861,7 @@ enum Type TrySetAteType(u32 move, u32 battlerAtk, enum Ability attackerAbility)
             return ateType;
         break;
     case EFFECT_HIDDEN_POWER:
+    case EFFECT_CHATTY_HIDDEN_POWER:
     case EFFECT_WEATHER_BALL:
     case EFFECT_NATURAL_GIFT:
     case EFFECT_CHANGE_TYPE_ON_ITEM:
@@ -5889,6 +5905,7 @@ enum Type GetDynamicMoveType(struct Pokemon *mon, u32 move, u32 battler, enum Mo
     enum Ability ability;
     enum HoldEffect holdEffect;
     enum Gimmick gimmick = GetActiveGimmick(battler);
+    bool8 monIsEnemy = !IsOnPlayerSide(battler);
 
     if (state == MON_IN_BATTLE)
     {
@@ -5955,6 +5972,14 @@ enum Type GetDynamicMoveType(struct Pokemon *mon, u32 move, u32 battler, enum Mo
             return moveType;
         }
         break;
+    case EFFECT_CHATTY_HIDDEN_POWER:
+        if (IsChattyReady()) {
+            if (monIsEnemy)
+                return sChattyEnemyHPType;
+            else
+                return sChattyHPType;
+        }
+        // Fallthrough
     case EFFECT_HIDDEN_POWER:
         {
             u32 typeBits = 0;
@@ -6106,6 +6131,7 @@ enum Type GetDynamicMoveType(struct Pokemon *mon, u32 move, u32 battler, enum Mo
           && moveEffect != EFFECT_TERRAIN_PULSE
           && moveEffect != EFFECT_NATURAL_GIFT
           && moveEffect != EFFECT_HIDDEN_POWER
+          && moveEffect != EFFECT_CHATTY_HIDDEN_POWER
           && moveEffect != EFFECT_WEATHER_BALL
           && ability == ABILITY_NORMALIZE
           && gimmick != GIMMICK_Z_MOVE)

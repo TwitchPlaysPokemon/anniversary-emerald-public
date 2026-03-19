@@ -352,6 +352,8 @@ enum __attribute__((packed)) BattleMoveEffects
     EFFECT_STEEL_ROLLER, // Will fail if there is no terrain up but removes it regardless if attacker is removed from field or not
     EFFECT_STONE_AXE, // Not to be confused with MOVE_EFFECT_STEALTH_ROCK. They have two different activation timings.
     EFFECT_CEASELESS_EDGE, // Same applies to spikes
+    EFFECT_CHATTY_HIDDEN_POWER, // Same as EFFECT_HIDDEN_POWER but power and type depend on Chatty vars
+    EFFECT_CHATTY_CHATTER, // Same as EFFECT_METRONOME but picks Chatty-selected move
 	// Extra effects
     EFFECT_LAVA_POOL,
     EFFECT_EFFECTIVE_ON_ARG,

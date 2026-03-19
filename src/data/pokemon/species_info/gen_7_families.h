@@ -3747,6 +3747,7 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
         )
         .levelUpLearnset = sTsareenaLevelUpLearnset,
         .teachableLearnset = sTsareenaTeachableLearnset,
+        .formSpeciesIdTable = sTsareenaFormSpeciesIdTable,
     },
 #endif //P_FAMILY_BOUNSWEET
 
@@ -4092,6 +4093,7 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
         )
         .levelUpLearnset = sGolisopodLevelUpLearnset,
         .teachableLearnset = sGolisopodTeachableLearnset,
+		.formSpeciesIdTable = sGolisopodFormSpeciesIdTable,
     },
 #endif //P_FAMILY_WIMPOD
 
@@ -5766,6 +5768,7 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
         .perfectIVCount = LEGENDARY_PERFECT_IV_COUNT,
         .levelUpLearnset = sTapuLeleLevelUpLearnset,
         .teachableLearnset = sTapuLeleTeachableLearnset,
+        .formSpeciesIdTable = sTapuLeleFormSpeciesIdTable,
     },
 #endif //P_FAMILY_TAPU_LELE
 
@@ -6527,6 +6530,7 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
         .perfectIVCount = LEGENDARY_PERFECT_IV_COUNT,
         .levelUpLearnset = sCelesteelaLevelUpLearnset,
         .teachableLearnset = sCelesteelaTeachableLearnset,
+        .formSpeciesIdTable = sCelesteelaFormSpeciesIdTable,
     },
 #endif //P_FAMILY_CELESTEELA
 

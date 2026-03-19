@@ -226,59 +226,59 @@ static const union AnimCmd sAnim_PressStart_2[] =
     ANIMCMD_FRAME(9, 4),
     ANIMCMD_END,
 };
-static const union AnimCmd sAnim_PressStart_3[] =
+static const union AnimCmd sAnim_Copyright_0[] =
 {
     ANIMCMD_FRAME(13, 4),
     ANIMCMD_END,
 };
-static const union AnimCmd sAnim_PressStart_4[] =
+static const union AnimCmd sAnim_Copyright_1[] =
 {
     ANIMCMD_FRAME(17, 4),
     ANIMCMD_END,
 };
-static const union AnimCmd sAnim_Copyright_0[] =
+static const union AnimCmd sAnim_Copyright_2[] =
 {
     ANIMCMD_FRAME(21, 4),
     ANIMCMD_END,
 };
-static const union AnimCmd sAnim_Copyright_1[] =
+static const union AnimCmd sAnim_Copyright_3[] =
 {
     ANIMCMD_FRAME(25, 4),
     ANIMCMD_END,
 };
-static const union AnimCmd sAnim_Copyright_2[] =
+static const union AnimCmd sAnim_Copyright_4[] =
 {
     ANIMCMD_FRAME(29, 4),
     ANIMCMD_END,
 };
-static const union AnimCmd sAnim_Copyright_3[] =
+static const union AnimCmd sAnim_Copyright_5[] =
 {
     ANIMCMD_FRAME(33, 4),
     ANIMCMD_END,
 };
-static const union AnimCmd sAnim_Copyright_4[] =
+static const union AnimCmd sAnim_Copyright_6[] =
 {
     ANIMCMD_FRAME(37, 4),
     ANIMCMD_END,
 };
 
 // The "Press Start" and copyright graphics are each 5 32x8 segments long
-#define NUM_PRESS_START_FRAMES 5
-#define NUM_COPYRIGHT_FRAMES 5
+#define NUM_PRESS_START_FRAMES 3
+#define NUM_COPYRIGHT_FRAMES 7
 
 static const union AnimCmd *const sStartCopyrightBannerAnimTable[NUM_PRESS_START_FRAMES + NUM_COPYRIGHT_FRAMES] =
 {
     sAnim_PressStart_0,
     sAnim_PressStart_1,
     sAnim_PressStart_2,
-    sAnim_PressStart_3,
-    sAnim_PressStart_4,
     [NUM_PRESS_START_FRAMES] =
     sAnim_Copyright_0,
     sAnim_Copyright_1,
     sAnim_Copyright_2,
     sAnim_Copyright_3,
     sAnim_Copyright_4,
+    sAnim_Copyright_5,
+    sAnim_Copyright_6,
 };
 
 static const struct SpriteTemplate sStartCopyrightBannerSpriteTemplate =
@@ -427,7 +427,7 @@ static void CreatePressStartBanner(s16 x, s16 y)
     u8 i;
     u8 spriteId;
 
-    x -= 64;
+    x -= 37;
     for (i = 0; i < NUM_PRESS_START_FRAMES; i++, x += 32)
     {
         spriteId = CreateSprite(&sStartCopyrightBannerSpriteTemplate, x, y, 0);
@@ -441,7 +441,7 @@ static void CreateCopyrightBanner(s16 x, s16 y)
     u8 i;
     u8 spriteId;
 
-    x -= 64;
+    x -= 93;
     for (i = 0; i < NUM_COPYRIGHT_FRAMES; i++, x += 32)
     {
         spriteId = CreateSprite(&sStartCopyrightBannerSpriteTemplate, x, y, 0);
@@ -499,7 +499,7 @@ static void SpriteCB_PokemonLogoShine(struct Sprite *sprite)
              || sprite->x == DISPLAY_WIDTH / 2 + (4 * SHINE_SPEED)
              || sprite->x == DISPLAY_WIDTH / 2 + (5 * SHINE_SPEED)
              || sprite->x == DISPLAY_WIDTH / 2 + (6 * SHINE_SPEED))
-                gPlttBufferFaded[0] = RGB(24, 31, 12);
+                gPlttBufferFaded[0] = RGB(17, 14, 24);
             else
                 gPlttBufferFaded[0] = backgroundColor;
         }
@@ -860,8 +860,8 @@ static void UpdateLegendaryMarkingColor(u8 frameNum)
     {
         s32 intensity = Cos(frameNum, 128) + 128;
         s32 r = 31 - ((intensity * 32 - intensity) / 256);
-        s32 g = 31 - (intensity * 22 / 256);
-        s32 b = 12;
+        s32 g = 31 - (intensity * 26 / 256);
+        s32 b = 7;
 
         u16 color = RGB(r, g, b);
         LoadPalette(&color, BG_PLTT_ID(14) + 15, sizeof(color));

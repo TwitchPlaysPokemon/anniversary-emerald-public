@@ -19,7 +19,7 @@ EventScript_TryGetTrainerScript::
 EventScript_GotoTrainerScript::
 	gotobeatenscript
 	releaseall
-	end
+	chattyend
 
 EventScript_ObjectApproachPlayer::
 	lock

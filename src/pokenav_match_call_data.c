@@ -8,6 +8,7 @@
 #include "match_call.h"
 #include "pokenav.h"
 #include "strings.h"
+#include "chatty.h"
 #include "constants/region_map_sections.h"
 #include "constants/trainers.h"
 
@@ -21,7 +22,10 @@ enum
     MC_TYPE_WALLY,
     MC_TYPE_BIRCH,
     MC_TYPE_RIVAL,
-    MC_TYPE_LEADER
+    MC_TYPE_LEADER,
+    MC_TYPE_CHATTY,
+    MC_TYPE_CHATTY_LEADER,
+    MC_TYPE_CHATTY_NPC
 };
 
 // Static type declarations
@@ -141,11 +145,11 @@ static u32 MatchCall_GetRematchTableIdx_Wally(match_call_t);
 static u32 MatchCall_GetRematchTableIdx_Birch(match_call_t);
 static u32 MatchCall_GetRematchTableIdx_Rival(match_call_t);
 
-static void MatchCall_GetMessage_NPC(match_call_t, u8 *);
-static void MatchCall_GetMessage_Trainer(match_call_t, u8 *);
-static void MatchCall_GetMessage_Wally(match_call_t, u8 *);
-static void MatchCall_GetMessage_Birch(match_call_t, u8 *);
-static void MatchCall_GetMessage_Rival(match_call_t, u8 *);
+static void MatchCall_GetMessage_NPC(match_call_t);
+static void MatchCall_GetMessage_Trainer(match_call_t);
+static void MatchCall_GetMessage_Wally(match_call_t);
+static void MatchCall_GetMessage_Birch(match_call_t);
+static void MatchCall_GetMessage_Rival(match_call_t);
 
 static void MatchCall_GetNameAndDesc_NPC(match_call_t, const u8 **, const u8 **);
 static void MatchCall_GetNameAndDesc_Trainer(match_call_t, const u8 **, const u8 **);
@@ -153,8 +157,8 @@ static void MatchCall_GetNameAndDesc_Wally(match_call_t, const u8 **, const u8 *
 static void MatchCall_GetNameAndDesc_Birch(match_call_t, const u8 **, const u8 **);
 static void MatchCall_GetNameAndDesc_Rival(match_call_t, const u8 **, const u8 **);
 
-static void MatchCall_BufferCallMessageText(const match_call_text_data_t *, u8 *);
-static void MatchCall_BufferCallMessageTextByRematchTeam(const match_call_text_data_t *, u16, u8 *);
+static void MatchCall_BufferCallMessageText(const match_call_text_data_t *);
+static void MatchCall_BufferCallMessageTextByRematchTeam(const match_call_text_data_t *, u16);
 static void MatchCall_GetNameAndDescByRematchIdx(u32, const u8 **, const u8 **);
 
 // .rodata
@@ -362,7 +366,7 @@ static const struct MatchCallStructNPC sScottMatchCallHeader =
     .mapSec = MAPSEC_NONE,
     .flag = FLAG_ENABLE_SCOTT_MATCH_CALL,
     .desc = COMPOUND_STRING("ELUSIVE EYES"),
-    .name = COMPOUND_STRING("SCOTT"),
+    .name = COMPOUND_STRING("LOGAN"),
     .textData = sScottTextScripts
 };
 
@@ -376,7 +380,7 @@ static const match_call_text_data_t sRoxanneTextScripts[] = {
 
 static const struct MatchCallStructTrainer sRoxanneMatchCallHeader =
 {
-    .type = MC_TYPE_LEADER,
+    .type = MC_TYPE_CHATTY_LEADER,
     .mapSec = MAPSEC_RUSTBORO_CITY,
     .flag = FLAG_ENABLE_ROXANNE_MATCH_CALL,
     .rematchTableIdx = REMATCH_ROXANNE,
@@ -395,7 +399,7 @@ static const match_call_text_data_t sBrawlyTextScripts[] = {
 
 static const struct MatchCallStructTrainer sBrawlyMatchCallHeader =
 {
-    .type = MC_TYPE_LEADER,
+    .type = MC_TYPE_CHATTY_LEADER,
     .mapSec = MAPSEC_DEWFORD_TOWN,
     .flag = FLAG_ENABLE_BRAWLY_MATCH_CALL,
     .rematchTableIdx = REMATCH_BRAWLY,
@@ -414,7 +418,7 @@ static const match_call_text_data_t sWattsonTextScripts[] = {
 
 static const struct MatchCallStructTrainer sWattsonMatchCallHeader =
 {
-    .type = MC_TYPE_LEADER,
+    .type = MC_TYPE_CHATTY_LEADER,
     .mapSec = MAPSEC_MAUVILLE_CITY,
     .flag = FLAG_ENABLE_WATTSON_MATCH_CALL,
     .rematchTableIdx = REMATCH_WATTSON,
@@ -433,7 +437,7 @@ static const match_call_text_data_t sFlanneryTextScripts[] = {
 
 static const struct MatchCallStructTrainer sFlanneryMatchCallHeader =
 {
-    .type = MC_TYPE_LEADER,
+    .type = MC_TYPE_CHATTY_LEADER,
     .mapSec = MAPSEC_LAVARIDGE_TOWN,
     .flag = FLAG_ENABLE_FLANNERY_MATCH_CALL,
     .rematchTableIdx = REMATCH_FLANNERY,
@@ -452,7 +456,7 @@ static const match_call_text_data_t sWinonaTextScripts[] = {
 
 static const struct MatchCallStructTrainer sWinonaMatchCallHeader =
 {
-    .type = MC_TYPE_LEADER,
+    .type = MC_TYPE_CHATTY_LEADER,
     .mapSec = MAPSEC_FORTREE_CITY,
     .flag = FLAG_ENABLE_WINONA_MATCH_CALL,
     .rematchTableIdx = REMATCH_WINONA,
@@ -471,7 +475,7 @@ static const match_call_text_data_t sTateLizaTextScripts[] = {
 
 static const struct MatchCallStructTrainer sTateLizaMatchCallHeader =
 {
-    .type = MC_TYPE_LEADER,
+    .type = MC_TYPE_CHATTY_LEADER,
     .mapSec = MAPSEC_MOSSDEEP_CITY,
     .flag = FLAG_ENABLE_TATE_AND_LIZA_MATCH_CALL,
     .rematchTableIdx = REMATCH_TATE_AND_LIZA,
@@ -490,7 +494,7 @@ static const match_call_text_data_t sJuanTextScripts[] = {
 
 static const struct MatchCallStructTrainer sJuanMatchCallHeader =
 {
-    .type = MC_TYPE_LEADER,
+    .type = MC_TYPE_CHATTY_LEADER,
     .mapSec = MAPSEC_SOOTOPOLIS_CITY,
     .flag = FLAG_ENABLE_JUAN_MATCH_CALL,
     .rematchTableIdx = REMATCH_JUAN,
@@ -508,7 +512,7 @@ static const match_call_text_data_t sSidneyTextScripts[] = {
 
 static const struct MatchCallStructTrainer sSidneyMatchCallHeader =
 {
-    .type = MC_TYPE_LEADER,
+    .type = MC_TYPE_CHATTY_LEADER,
     .mapSec = MAPSEC_EVER_GRANDE_CITY,
     .flag = FLAG_REGISTERED_SIDNEY,
     .rematchTableIdx = REMATCH_SIDNEY,
@@ -524,7 +528,7 @@ static const match_call_text_data_t sPhoebeTextScripts[] = {
 
 static const struct MatchCallStructTrainer sPhoebeMatchCallHeader =
 {
-    .type = MC_TYPE_LEADER,
+    .type = MC_TYPE_CHATTY_LEADER,
     .mapSec = MAPSEC_EVER_GRANDE_CITY,
     .flag = FLAG_REGISTERED_PHOEBE,
     .rematchTableIdx = REMATCH_PHOEBE,
@@ -540,7 +544,7 @@ static const match_call_text_data_t sGlaciaTextScripts[] = {
 
 static const struct MatchCallStructTrainer sGlaciaMatchCallHeader =
 {
-    .type = MC_TYPE_LEADER,
+    .type = MC_TYPE_CHATTY_LEADER,
     .mapSec = MAPSEC_EVER_GRANDE_CITY,
     .flag = FLAG_REGISTERED_GLACIA,
     .rematchTableIdx = REMATCH_GLACIA,
@@ -556,7 +560,7 @@ static const match_call_text_data_t sDrakeTextScripts[] = {
 
 static const struct MatchCallStructTrainer sDrakeMatchCallHeader =
 {
-    .type = MC_TYPE_LEADER,
+    .type = MC_TYPE_CHATTY_LEADER,
     .mapSec = MAPSEC_EVER_GRANDE_CITY,
     .flag = FLAG_REGISTERED_DRAKE,
     .rematchTableIdx = REMATCH_DRAKE,
@@ -572,7 +576,7 @@ static const match_call_text_data_t sWallaceTextScripts[] = {
 
 static const struct MatchCallStructTrainer sWallaceMatchCallHeader =
 {
-    .type = MC_TYPE_LEADER,
+    .type = MC_TYPE_CHATTY_LEADER,
     .mapSec = MAPSEC_EVER_GRANDE_CITY,
     .flag = FLAG_REGISTERED_WALLACE,
     .rematchTableIdx = REMATCH_WALLACE,
@@ -645,7 +649,7 @@ static u32 (*const sMatchCall_GetRematchTableIdxFunctions[])(match_call_t) = {
     MatchCall_GetRematchTableIdx_Birch
 };
 
-static void (*const sMatchCall_GetMessageFunctions[])(match_call_t, u8 *) = {
+static void (*const sMatchCall_GetMessageFunctions[])(match_call_t) = {
     MatchCall_GetMessage_NPC,
     MatchCall_GetMessage_Trainer,
     MatchCall_GetMessage_Wally,
@@ -718,8 +722,11 @@ static u32 MatchCallGetFunctionIndex(match_call_t matchCall)
     switch (matchCall.common->type)
     {
         default:
+        case MC_TYPE_CHATTY_NPC:
         case MC_TYPE_NPC:
             return 0;
+        case MC_TYPE_CHATTY:
+        case MC_TYPE_CHATTY_LEADER:
         case MC_TYPE_TRAINER:
         case MC_TYPE_LEADER:
             return 1;
@@ -968,7 +975,7 @@ static u32 MatchCall_GetRematchTableIdx_Birch(match_call_t matchCall)
     return REMATCH_TABLE_ENTRIES;
 }
 
-void MatchCall_GetMessage(u32 idx, u8 *dest)
+void MatchCall_GetMessage(u32 idx)
 {
     match_call_t matchCall;
     u32 i;
@@ -977,39 +984,55 @@ void MatchCall_GetMessage(u32 idx, u8 *dest)
         return;
     matchCall = sMatchCallHeaders[idx];
     i = MatchCallGetFunctionIndex(matchCall);
-    sMatchCall_GetMessageFunctions[i](matchCall, dest);
+    sMatchCall_GetMessageFunctions[i](matchCall);
 }
 
-static void MatchCall_GetMessage_NPC(match_call_t matchCall, u8 *dest)
+static void MatchCall_GetMessage_NPC(match_call_t matchCall)
 {
-    MatchCall_BufferCallMessageText(matchCall.npc->textData, dest);
+    if (matchCall.common->type == MC_TYPE_CHATTY_NPC)
+        EnableChattyQuick();
+
+    MatchCall_BufferCallMessageText(matchCall.npc->textData);
+
+    if (matchCall.common->type == MC_TYPE_CHATTY_NPC)
+        DisableChatty();
 }
 
 // This is the one functional difference between MC_TYPE_TRAINER and MC_TYPE_LEADER
-static void MatchCall_GetMessage_Trainer(match_call_t matchCall, u8 *dest)
+static void MatchCall_GetMessage_Trainer(match_call_t matchCall)
 {
-    if (matchCall.common->type != MC_TYPE_LEADER)
-        MatchCall_BufferCallMessageText(matchCall.trainer->textData, dest);
+    if (matchCall.common->type == MC_TYPE_CHATTY || matchCall.common->type == MC_TYPE_CHATTY_LEADER || matchCall.common->type == MC_TYPE_TRAINER)
+        EnableChattyQuick();
+
+    if (matchCall.common->type != MC_TYPE_LEADER && matchCall.common->type != MC_TYPE_CHATTY_LEADER)
+        MatchCall_BufferCallMessageText(matchCall.trainer->textData);
     else
-        MatchCall_BufferCallMessageTextByRematchTeam(matchCall.leader->textData, matchCall.leader->rematchTableIdx, dest);
+        MatchCall_BufferCallMessageTextByRematchTeam(matchCall.leader->textData, matchCall.leader->rematchTableIdx);
+
+    if (matchCall.common->type == MC_TYPE_CHATTY || matchCall.common->type == MC_TYPE_CHATTY_LEADER || matchCall.common->type == MC_TYPE_TRAINER)
+        DisableChatty();
 }
 
-static void MatchCall_GetMessage_Wally(match_call_t matchCall, u8 *dest)
+static void MatchCall_GetMessage_Wally(match_call_t matchCall)
 {
-    MatchCall_BufferCallMessageText(matchCall.wally->textData, dest);
+    EnableChattyQuick();
+    MatchCall_BufferCallMessageText(matchCall.wally->textData);
+    DisableChatty();
 }
 
-static void MatchCall_GetMessage_Rival(match_call_t matchCall, u8 *dest)
+static void MatchCall_GetMessage_Rival(match_call_t matchCall)
 {
-    MatchCall_BufferCallMessageText(matchCall.rival->textData, dest);
+    EnableChattyQuick();
+    MatchCall_BufferCallMessageText(matchCall.rival->textData);
+    DisableChatty();
 }
 
-static void MatchCall_GetMessage_Birch(match_call_t matchCall, u8 *dest)
+static void MatchCall_GetMessage_Birch(match_call_t matchCall)
 {
-    BufferPokedexRatingForMatchCall(dest);
+    BufferPokedexRatingForMatchCall(gStringVar4);
 }
 
-static void MatchCall_BufferCallMessageText(const match_call_text_data_t *textData, u8 *dest)
+static void MatchCall_BufferCallMessageText(const match_call_text_data_t *textData)
 {
     u32 i;
     for (i = 0; textData[i].text != NULL; i++)
@@ -1024,10 +1047,10 @@ static void MatchCall_BufferCallMessageText(const match_call_text_data_t *textDa
     }
     if (textData[i].flag2 != 0xFFFF)
         FlagSet(textData[i].flag2);
-    StringExpandPlaceholders(dest, textData[i].text);
+    ChattyStringOrExpandPlaceholders(textData[i].text);
 }
 
-static void MatchCall_BufferCallMessageTextByRematchTeam(const match_call_text_data_t *textData, u16 idx, u8 *dest)
+static void MatchCall_BufferCallMessageTextByRematchTeam(const match_call_text_data_t *textData, u16 idx)
 {
 #if FREE_MATCH_CALL == FALSE
     u32 i;
@@ -1044,7 +1067,7 @@ static void MatchCall_BufferCallMessageTextByRematchTeam(const match_call_text_d
             i--;
         if (textData[i].flag2 != 0xFFFF)
             FlagSet(textData[i].flag2);
-        StringExpandPlaceholders(dest, textData[i].text);
+        ChattyStringOrExpandPlaceholders(textData[i].text);
     }
     else
     {
@@ -1061,7 +1084,7 @@ static void MatchCall_BufferCallMessageTextByRematchTeam(const match_call_text_d
             } while (0);
         }
 
-        StringExpandPlaceholders(dest, textData[i].text);
+        ChattyStringOrExpandPlaceholders(textData[i].text);
     }
 #endif //FREE_MATCH_CALL
 }

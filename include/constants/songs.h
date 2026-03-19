@@ -490,7 +490,6 @@
 #define MUS_RG_TRAINER_TOWER        556 // MUS_RG_T_TOWER
 #define MUS_RG_SLOW_PALLET          557 // MUS_RG_SLOWMASARA
 #define MUS_RG_TEACHY_TV_MENU       558 // MUS_RG_TVNOIZE
-#define END_MUS                     MUS_RG_TEACHY_TV_MENU
 
 // These PH_* constants are phoneme sounds used by the "bard" NPC (see src/bard_music.c and src/mauville_old_man.c).
 // Each comes in a triplet of PH_*_BLEND, PH_*_HELD, and PH_*_SOLO, and the name of each triplet incorporates the English phonetic sound it represents.
@@ -545,6 +544,22 @@
 #define PH_NURSE_BLEND              607
 #define PH_NURSE_HELD               608
 #define PH_NURSE_SOLO               609
+
+#define MUS_NEMONA                  610
+#define MUS_SWSHTOWER               611
+#define MUS_VS_SUS                  612
+#define MUS_SUSWORLD                613
+#define MUS_VS_KALOS_DP             614
+#define MUS_VS_UBE4                 615
+#define MUS_VS_ASV_GYM_LEADER       616
+#define MUS_VS_ORRE_R3              617
+#define MUS_VS_CHAMP_HGSS           618
+#define MUS_VS_ROCKET_HGSS          619
+#define MUS_VS_CYNTHIA              620
+#define MUS_VS_IRIS                 621
+#define MUS_VS_KAHUNA               622
+
+#define END_MUS                     MUS_VS_KAHUNA
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 

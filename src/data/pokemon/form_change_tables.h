@@ -1550,7 +1550,9 @@ static const struct FormChange sTerapagosFormChangeTable[] = {
 #if P_FAMILY_WOOPER
 static const struct FormChange sWooperFormChangeTable[] = {
 #if P_MEGA_EVOLUTIONS
+#if P_ALLOW_MEGA_INTO_OTHER_SPECIES
     {FORM_CHANGE_BATTLE_MEGA_EVOLUTION_ITEM, SPECIES_QUAGSIRE, ITEM_SAPPHIRE_MEGA},
+#endif
 #endif
     {FORM_CHANGE_TERMINATOR},
 };
