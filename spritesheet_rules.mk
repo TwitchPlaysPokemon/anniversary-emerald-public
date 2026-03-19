@@ -521,6 +521,9 @@ $(OBJEVENTGFXDIR)/people/hosts/green.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/hosts/adam.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+$(OBJEVENTGFXDIR)/people/hosts/azure.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 $(OBJEVENTGFXDIR)/people/hosts/red_red.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 

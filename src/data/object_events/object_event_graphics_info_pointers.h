@@ -289,6 +289,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Gloria;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Honey;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Green;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Adam;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Azure;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RedRed;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RedYellow;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Serena;
@@ -608,6 +609,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_HONEY] =                    &gObjectEventGraphicsInfo_Honey,
     [OBJ_EVENT_GFX_GREEN] =                    &gObjectEventGraphicsInfo_Green,
     [OBJ_EVENT_GFX_ADAM] =                     &gObjectEventGraphicsInfo_Adam,
+    [OBJ_EVENT_GFX_AZURE] =                     &gObjectEventGraphicsInfo_Azure,
     [OBJ_EVENT_GFX_RED_RED] =                  &gObjectEventGraphicsInfo_RedRed,
     [OBJ_EVENT_GFX_RED_YELLOW] =               &gObjectEventGraphicsInfo_RedYellow,
     [OBJ_EVENT_GFX_SERENA] =                   &gObjectEventGraphicsInfo_Serena,
