@@ -55,7 +55,7 @@ Route110_TrickHousePuzzle5_Basement_EventScript_AAA::
 	delay 30
 	applymovement 7 Route110_TrickHousePuzzle5_Basement_Movement_AAAEncounter
 	waitmovement 7
-	playse SE_WARP_OUT
+	playse SE_EXIT
 	removeobject 7
 	end
 
