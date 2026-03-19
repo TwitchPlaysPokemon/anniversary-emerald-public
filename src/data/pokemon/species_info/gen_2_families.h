@@ -8036,6 +8036,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .levelUpLearnset = sMiltankLevelUpLearnset,
         .teachableLearnset = sMiltankTeachableLearnset,
         .eggMoveLearnset = sMiltankEggMoveLearnset,
+        .formSpeciesIdTable = sMiltankFormSpeciesIdTable,
     },
 #endif //P_FAMILY_MILTANK
 

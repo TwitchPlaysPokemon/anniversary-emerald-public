@@ -3726,7 +3726,6 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
                             #else
                                 {EVO_SPLIT_FROM_EVO, SPECIES_NINJASK, SPECIES_SHEDINJA}),
                             #endif
-		.formSpeciesIdTable = sShedinjaFormSpeciesIdTable,
     },
 
     [SPECIES_NINJASK] =
@@ -3880,6 +3879,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         )
         .levelUpLearnset = sShedinjaLevelUpLearnset,
         .teachableLearnset = sShedinjaTeachableLearnset,
+		.formSpeciesIdTable = sShedinjaFormSpeciesIdTable,
     },
 #endif //P_FAMILY_NINCADA
 
