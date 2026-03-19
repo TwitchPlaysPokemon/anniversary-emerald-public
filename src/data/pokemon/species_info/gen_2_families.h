@@ -1792,6 +1792,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     #if P_GEN_4_CROSS_EVOS
         .evolutions = EVOLUTION({EVO_ITEM, ITEM_SHINY_STONE, SPECIES_TOGEKISS}),
     #endif
+		.formSpeciesIdTable = sTogeticFormSpeciesIdTable,
     },
 
 #if P_GEN_4_CROSS_EVOS
@@ -2481,6 +2482,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sMarillTeachableLearnset,
         .eggMoveLearnset = sMarillEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 18, SPECIES_AZUMARILL}),
+		.formSpeciesIdTable = sMarillFormSpeciesIdTable,
     },
 
     [SPECIES_AZUMARILL] =
@@ -3854,6 +3856,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     #if P_GEN_4_CROSS_EVOS
         .evolutions = EVOLUTION({EVO_ITEM, ITEM_DUSK_STONE, SPECIES_HONCHKROW}),
     #endif
+		.formSpeciesIdTable = sMurkrowFormSpeciesIdTable,
     },
 
 #if P_GEN_4_CROSS_EVOS

@@ -5537,6 +5537,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         .levelUpLearnset = sJigglypuffLevelUpLearnset,
         .teachableLearnset = sJigglypuffTeachableLearnset,
         .evolutions = EVOLUTION({EVO_ITEM, ITEM_MOON_STONE, SPECIES_WIGGLYTUFF}),
+		.formSpeciesIdTable = sJigglypuffFormSpeciesIdTable,
     },
 
 #if P_UPDATED_STATS >= GEN_6
@@ -6504,6 +6505,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         .teachableLearnset = sVenonatTeachableLearnset,
         .eggMoveLearnset = sVenonatEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 31, SPECIES_VENOMOTH}),
+		.formSpeciesIdTable = sVenonatFormSpeciesIdTable,
     },
 
     [SPECIES_VENOMOTH] =
@@ -7450,6 +7452,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         .teachableLearnset = sPsyduckTeachableLearnset,
         .eggMoveLearnset = sPsyduckEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 33, SPECIES_GOLDUCK}),
+		.formSpeciesIdTable = sPsyduckFormSpeciesIdTable,
     },
 
     [SPECIES_GOLDUCK] =
