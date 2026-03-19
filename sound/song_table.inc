@@ -629,6 +629,9 @@ gSongTable::
 	song mus_vs_cynthia, MUSIC_PLAYER_BGM, 0
 	song mus_vs_iris, MUSIC_PLAYER_BGM, 0
 	song mus_vs_kahuna, MUSIC_PLAYER_BGM, 0
+	song mus_vs_alder, MUSIC_PLAYER_BGM, 0
+	song mus_vs_vsby, MUSIC_PLAYER_BGM, 0
+	song mus_vs_gym_unova, MUSIC_PLAYER_BGM, 0
 
 	.align 2
 dummy_song_header:
