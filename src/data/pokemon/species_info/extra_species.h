@@ -998,6 +998,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .levelUpLearnset = sMetangLevelUpLearnset,
         .teachableLearnset = sMetangTeachableLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 45, SPECIES_METAGROSS}),
+        .formSpeciesIdTable = sMetangFormSpeciesIdTable,
     },
 #endif //P_FAMILY_BELDUM
 
