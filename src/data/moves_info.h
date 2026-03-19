@@ -21204,7 +21204,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Chatter"),
         .description = COMPOUND_STRING(
-            "Attacks with a Pokémon\n"
+            "Attacks with a POKéMON\n"
             "move chosen by chat."),
         .effect = EFFECT_CHATTY_CHATTER,
         .power = 0,
@@ -22838,9 +22838,9 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .ignoresProtect = TRUE,
         .battleAnimScript = gBattleAnimMove_GMaxRapidFlow,
     },
-	
+
 	// Extra moves
-	
+
     [MOVE_POWER_BALLAD] =
     {
         .name = COMPOUND_STRING("Power Ballad"),
@@ -22918,7 +22918,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboMoves = {0},
         .battleAnimScript = gBattleAnimMove_MustardGas,
     },
-	
+
     [MOVE_LAVA_POOL] =
     {
         .name = COMPOUND_STRING("Lava Pool"),
@@ -22945,7 +22945,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboMoves = {0},
         .battleAnimScript = gBattleAnimMove_LavaPool,
     },
-	
+
     [MOVE_CRYSTAL_BOLT] =
     {
         .name = COMPOUND_STRING("Crystal Bolt"),
@@ -22967,7 +22967,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboMoves = {0},
         .battleAnimScript = gBattleAnimMove_CrystalBolt,
     },
-	
+
     [MOVE_TRI_ATTACK_TRI] =
     {
         .name = COMPOUND_STRING("Tri Attack"),
@@ -22997,7 +22997,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_TriAttack,
         .validApprenticeMove = TRUE,
     },
-	
+
     [MOVE_DOUBLE_SLAP_FAIRY] =
     {
         .name = COMPOUND_STRING("Double Slap"),
@@ -23019,7 +23019,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboMoves = {COMBO_STARTER_POUND},
         .battleAnimScript = gBattleAnimMove_DoubleSlap,
     },
-	
+
     [MOVE_KINGS_GUARD] =
     {
         .name = COMPOUND_STRING("King's Guard"),
@@ -23048,7 +23048,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboMoves = {0},
         .battleAnimScript = gBattleAnimMove_KingsShield,
     },
-	
+
     [MOVE_FLAME_OF_RAGE] =
     {
         .name = COMPOUND_STRING("Flame of Rage"),
@@ -23074,7 +23074,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboMoves = {0},
         .battleAnimScript = gBattleAnimMove_FlameOfRage,
     },
-	
+
     [MOVE_SHADOW_FLAME] =
     {
         .name = COMPOUND_STRING("Shadow Flame"),
@@ -23101,7 +23101,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboMoves = {COMBO_STARTER_CURSE},
         .battleAnimScript = gBattleAnimMove_ShadowFlame,
     },
-	
+
     [MOVE_ICEBERG] =
     {
         .name = COMPOUND_STRING("Iceberg"),
@@ -23130,7 +23130,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboMoves = {0},
         .battleAnimScript = gBattleAnimMove_SheerCold,
     },
-	
+
     [MOVE_CUT_GRASS] =
     {
         .name = COMPOUND_STRING("Cut"),
@@ -23154,7 +23154,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboMoves = {COMBO_STARTER_SWORDS_DANCE},
         .battleAnimScript = gBattleAnimMove_Cut,
     },
-	
+
     [MOVE_BOLT_BLITZ] =
     {
         .name = COMPOUND_STRING("Bolt Blitz"),
@@ -23206,7 +23206,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboMoves = {0},
         .battleAnimScript = gBattleAnimMove_Virugait,
     },
-	
+
     [MOVE_CUT_STEEL] =
     {
         .name = COMPOUND_STRING("Cut"),
@@ -23230,7 +23230,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboMoves = {COMBO_STARTER_SWORDS_DANCE},
         .battleAnimScript = gBattleAnimMove_Cut,
     },
-	
+
     [MOVE_DAZZLE_DUST] =
     {
         .name = COMPOUND_STRING("Dazzle Dust"),
@@ -23252,7 +23252,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboMoves = {0},
         .battleAnimScript = gBattleAnimMove_DazzleDust,
     },
-	
+
     [MOVE_CUT_BUG] =
     {
         .name = COMPOUND_STRING("Cut"),
@@ -23301,7 +23301,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboMoves = {0},
         .battleAnimScript = gBattleAnimMove_Paleobreath,
     },
-	
+
     [MOVE_AQUA_BOLT] =
     {
         .name = COMPOUND_STRING("Aqua Bolt"),
@@ -23326,7 +23326,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboMoves = {0},
         .battleAnimScript = gBattleAnimMove_AquaBolt,
     },
-	
+
     [MOVE_TYPHOON] =
     {
         .name = COMPOUND_STRING("Typhoon"),
@@ -23369,7 +23369,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboMoves = {0},
         .battleAnimScript = gBattleAnimMove_Typhoon,
     },
-	
+
     [MOVE_GIGA_SPARK] =
     {
         .name = COMPOUND_STRING("Giga Spark"),
@@ -23395,7 +23395,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboMoves = {0},
         .battleAnimScript = gBattleAnimMove_GigaSpark,
     },
-	
+
     [MOVE_DIAMOND_BLAST] =
     {
         .name = COMPOUND_STRING("Diamond Blast"),
@@ -23421,7 +23421,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboMoves = {0},
         .battleAnimScript = gBattleAnimMove_DiamondBlast,
     },
-	
+
     [MOVE_RAZE_EARTH] =
     {
         .name = COMPOUND_STRING("Raze Earth"),
@@ -23444,7 +23444,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboMoves = {0},
         .battleAnimScript = gBattleAnimMove_Eruption,
     },
-	
+
     [MOVE_COVET_FAIRY] =
     {
         .name = COMPOUND_STRING("Covet"),
@@ -23471,7 +23471,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_Covet,
         .validApprenticeMove = TRUE,
     },
-	
+
     [MOVE_GULP_MISSILE] =
     {
         .name = COMPOUND_STRING("Gulp Missile"),
@@ -23493,16 +23493,16 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestComboMoves = {0},
         .battleAnimScript = gBattleAnimMove_GulpMissileMove,
     },
-	
+
     [MOVE_SUPER_GLITCH] =
     {
         .name = COMPOUND_STRING("Super Glitch"),
         .description = COMPOUND_STRING(
-            "Causes glitches in the fabric\n"
+            "Fractures reality.\n"
         #if B_USE_FROSTBITE == TRUE
-            "of reality. Often frostbites."),
+            "Often frostbites."),
         #else
-            "of reality. Often freezes."),
+            "Often freezes."),
         #endif
         .effect = EFFECT_HIT,
         .power = 75,
@@ -23522,7 +23522,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_SuperGlitch,
         .validApprenticeMove = TRUE,
     },
-	
+
     [MOVE_SHADOW_RUSH] =
     {
         .name = COMPOUND_STRING("Shadow Rush"),
