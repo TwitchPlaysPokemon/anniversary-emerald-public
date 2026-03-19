@@ -1746,8 +1746,8 @@
 #define SPECIES_BUTTERFREE_MOE                          1619
 #define SPECIES_PIDGEOT_MOE                             1620
 #define SPECIES_DUGTRIO_MOE                             1621
-#define SPECIES_ELECTABUZZ                              1622
-#define SPECIES_VAPOREON                                1623
+#define SPECIES_ELECTABUZZ_MOE                          1622
+#define SPECIES_VAPOREON_MOE                            1623
 
 // Extra - Brown
 #define SPECIES_PORYGON_ABNORMAL                        1624
