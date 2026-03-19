@@ -42419,4 +42419,28 @@ static const u16 sCrazymadioTeachableLearnset[] = {
     MOVE_THUNDER_PUNCH,
     MOVE_UNAVAILABLE,
 };
+
+static const u16 sSeamadioTeachableLearnset[] = {
+    MOVE_CALM_MIND,
+    MOVE_DIVE,
+    MOVE_FLASH,
+    MOVE_HAIL,
+    MOVE_HYPER_BEAM,
+    MOVE_ICE_BEAM,
+    MOVE_LIGHT_SCREEN,
+    MOVE_PROTECT,
+    MOVE_RAIN_DANCE,
+    MOVE_REST,
+    MOVE_ROAR,
+    MOVE_SHADOW_BALL,
+    MOVE_SNATCH,
+    MOVE_SUNNY_DAY,
+    MOVE_SURF,
+    MOVE_SWIFT,
+    MOVE_TAUNT,
+    MOVE_TOXIC,
+    MOVE_WATERFALL,
+    MOVE_WATER_PULSE,
+    MOVE_UNAVAILABLE,
+};
 #endif //P_FAMILY_MADIO
