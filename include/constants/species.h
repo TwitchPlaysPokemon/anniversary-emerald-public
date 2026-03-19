@@ -1871,8 +1871,15 @@
 #define SPECIES_EARTHMADIO                              1704
 #define SPECIES_BONEMADIO                               1705
 #define SPECIES_CRAZYMADIO                              1706
+#define SPECIES_SEAMADIO                                1707
+#define SPECIES_BURSTMADIO                              1708
+#define SPECIES_BLASTMADIO                              1709
+#define SPECIES_TREEMADIO                               1710
+#define SPECIES_AEROMADIO                               1711
+#define SPECIES_NORMADIO                                1712
+#define SPECIES_KINGMADIO                               1713
 
-#define SPECIES_EGG                                     (SPECIES_CRAZYMADIO + 1)
+#define SPECIES_EGG                                     (SPECIES_KINGMADIO + 1)
 
 #define NUM_SPECIES SPECIES_EGG
 

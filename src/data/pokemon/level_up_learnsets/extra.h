@@ -22721,4 +22721,16 @@ static const struct LevelUpMove sCrazymadioLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 64, MOVE_MACH_PUNCH),
     LEVEL_UP_END
 };
+static const struct LevelUpMove sSeamadioLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 1, MOVE_TELEPORT),
+    LEVEL_UP_MOVE( 7, MOVE_LEER),
+    LEVEL_UP_MOVE( 14, MOVE_ASTONISH),
+    LEVEL_UP_MOVE( 17, MOVE_GLARE),
+    LEVEL_UP_MOVE( 24, MOVE_WATER_PULSE),
+    LEVEL_UP_MOVE( 32, MOVE_SWIFT),
+    LEVEL_UP_MOVE( 44, MOVE_SURF),
+    LEVEL_UP_MOVE( 50, MOVE_MEAN_LOOK),
+//    LEVEL_UP_MOVE( 60, MOVE_SHADOW_SWIPE),
+    LEVEL_UP_END
+};
 #endif //P_FAMILY_MADIO

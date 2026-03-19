@@ -6272,6 +6272,10 @@ Cry_Bonemadio::
 		.align 2
 Cry_Crazymadio::
 	.incbin "sound/direct_sound_samples/cries/crazymadio.bin"
+
+		.align 2
+Cry_Seamadio::
+	.incbin "sound/direct_sound_samples/cries/seamadio.bin"
 .endif @ P_FAMILY_MADIO
 	
 .endif @ P_CRIES_ENABLED
