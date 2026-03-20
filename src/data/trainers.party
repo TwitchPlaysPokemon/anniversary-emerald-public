@@ -9730,7 +9730,7 @@ IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 === TRAINER_VICKY ===
 Name: MILTON
 Class: Winstrate
-Pic: Brendan
+Pic: Brendan Em
 Gender: Male
 Music: Intense
 Double Battle: No
@@ -17502,7 +17502,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_VIVI ===
 Name: C
 Class: Winstrate
-Pic: Brendan
+Pic: Brendan Em
 Gender: Male
 Music: Female
 Double Battle: No
@@ -24846,7 +24846,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_DREAM_BATTLE ===
 Name: A
 Class: Dream Girl
-Pic: May
+Pic: May Em
 Gender: Female
 Music: Female
 Double Battle: No
