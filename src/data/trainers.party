@@ -7853,7 +7853,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_WATTSON_1 ===
 Name: QZO  $
-Class: Leader
+Class: Unova Leader
 Pic: Hilbert
 Gender: Male
 Music: Male
@@ -8327,7 +8327,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 === TRAINER_WALLACE_GYM ===
 Name: .      $
-Class: Leader
+Class: Sinnoh Leader
 Pic: Lucas
 Gender: Male
 Music: Male
@@ -22175,7 +22175,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_WATTSON_5 ===
 Name: QZO  $
-Class: Leader
+Class: Unova Leader
 Pic: Hilbert
 Gender: Male
 Music: Male

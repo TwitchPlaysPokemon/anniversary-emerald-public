@@ -380,6 +380,8 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_ROCKET_ADMIN] = { _("AQUA ADMIN"), 10 },
     [TRAINER_CLASS_CIPHER_ADMIN] = { _("MAGMA ADMIN"), 10 },
     [TRAINER_CLASS_JOHTO_LEADER] = { _("LEADER"), 25 },
+    [TRAINER_CLASS_SINNOH_LEADER] = { _("LEADER"), 25 },
+    [TRAINER_CLASS_UNOVA_LEADER] = { _("LEADER"), 25 },
     [TRAINER_CLASS_TOHOAK_LEADER] = { _("LEADER"), 25 },
     [TRAINER_CLASS_CYENN_ELITE] = { _("ELITE FOUR"), 25, BALL_ULTRA },
     [TRAINER_CLASS_ORRE_ELITE] = { _("ELITE FOUR"), 25, BALL_ULTRA },
@@ -5495,6 +5497,8 @@ static void HandleEndTurn_BattleWon(void)
             break;
         case TRAINER_CLASS_LEADER:
         case TRAINER_CLASS_JOHTO_LEADER:
+        case TRAINER_CLASS_SINNOH_LEADER:
+        case TRAINER_CLASS_UNOVA_LEADER:
         case TRAINER_CLASS_TOHOAK_LEADER:
             PlayBGM(MUS_VICTORY_GYM_LEADER);
             break;
