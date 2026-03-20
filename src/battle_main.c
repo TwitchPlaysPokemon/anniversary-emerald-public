@@ -382,6 +382,7 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_CYENN_ELITE] = { _("ELITE FOUR"), 25, BALL_ULTRA },
     [TRAINER_CLASS_ORRE_ELITE] = { _("ELITE FOUR"), 25, BALL_ULTRA },
     [TRAINER_CLASS_PALDEA_ELITE] = { _("ELITE FOUR"), 25, BALL_ULTRA },
+    [TRAINER_CLASS_WORLD_ELITE] = { _("ELITE FOUR"), 25, BALL_ULTRA },
     [TRAINER_CLASS_UNOVA_CHAMPION] = { _("{PKMN} TRAINER"), 15 },
 };
 
@@ -5474,6 +5475,7 @@ static void HandleEndTurn_BattleWon(void)
         case TRAINER_CLASS_CYENN_ELITE:
         case TRAINER_CLASS_ORRE_ELITE:
         case TRAINER_CLASS_PALDEA_ELITE:
+        case TRAINER_CLASS_WORLD_ELITE:
         case TRAINER_CLASS_CHAMPION:
             PlayBGM(MUS_VICTORY_LEAGUE);
             break;

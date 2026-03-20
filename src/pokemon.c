@@ -5316,6 +5316,7 @@ void AdjustFriendship(struct Pokemon *mon, u8 event)
                 || opponentTrainerClass == TRAINER_CLASS_CYENN_ELITE
                 || opponentTrainerClass == TRAINER_CLASS_ORRE_ELITE
                 || opponentTrainerClass == TRAINER_CLASS_PALDEA_ELITE
+                || opponentTrainerClass == TRAINER_CLASS_WORLD_ELITE
                 || opponentTrainerClass == TRAINER_CLASS_CHAMPION))
                 return;
         }
@@ -6113,6 +6114,8 @@ u16 GetBattleBGM(void)
             return MUS_VS_ORRE_R3;
         case TRAINER_CLASS_PALDEA_ELITE:
             return MUS_NEMONA;
+        case TRAINER_CLASS_WORLD_ELITE:
+            return MUS_VS_WORLD;
         case TRAINER_CLASS_SALON_MAIDEN:
         case TRAINER_CLASS_DOME_ACE:
         case TRAINER_CLASS_PALACE_MAVEN:

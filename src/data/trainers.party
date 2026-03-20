@@ -7648,7 +7648,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 === TRAINER_DRAKE ===
 Name: EVAN
-Class: Elite Four
+Class: World Elite
 Pic: Evan
 Gender: Male
 Music: Elite Four
@@ -10347,7 +10347,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Force Setup First Turn
 Mugshot: Green
 
 Saa{MN}{MN}r (Torkoal Gas) (F) @ Leftovers
