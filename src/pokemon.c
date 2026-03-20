@@ -5313,6 +5313,7 @@ void AdjustFriendship(struct Pokemon *mon, u8 event)
             if (!(opponentTrainerClass == TRAINER_CLASS_LEADER
                 || opponentTrainerClass == TRAINER_CLASS_JOHTO_LEADER
                 || opponentTrainerClass == TRAINER_CLASS_SINNOH_LEADER
+                || opponentTrainerClass == TRAINER_CLASS_SINNOH_LEADER_2
                 || opponentTrainerClass == TRAINER_CLASS_UNOVA_LEADER
                 || opponentTrainerClass == TRAINER_CLASS_TOHOAK_LEADER
                 || opponentTrainerClass == TRAINER_CLASS_ELITE_FOUR
@@ -6101,6 +6102,8 @@ u16 GetBattleBGM(void)
             return MUS_VS_GYM_JOHTO;
         case TRAINER_CLASS_SINNOH_LEADER:
             return MUS_VS_GYM_SINNOH;
+        case TRAINER_CLASS_SINNOH_LEADER_2:
+            return MUS_VS_CYNTHIA;
         case TRAINER_CLASS_UNOVA_LEADER:
             return MUS_VS_GYM_UNOVA;
         case TRAINER_CLASS_TOHOAK_LEADER:

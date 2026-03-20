@@ -679,6 +679,7 @@ static u8 GetBattleEnvironmentOverride(void)
         if (trainerClass == TRAINER_CLASS_LEADER 
 		|| trainerClass == TRAINER_CLASS_JOHTO_LEADER
 		|| trainerClass == TRAINER_CLASS_SINNOH_LEADER
+		|| trainerClass == TRAINER_CLASS_SINNOH_LEADER_2
 		|| trainerClass == TRAINER_CLASS_UNOVA_LEADER
 		|| trainerClass == TRAINER_CLASS_TOHOAK_LEADER)
             return BATTLE_ENVIRONMENT_LEADER;
@@ -1082,6 +1083,7 @@ void DrawBattleEntryBackground(void)
             if (trainerClass == TRAINER_CLASS_LEADER 
 			|| trainerClass == TRAINER_CLASS_JOHTO_LEADER
 			|| trainerClass == TRAINER_CLASS_SINNOH_LEADER
+			|| trainerClass == TRAINER_CLASS_SINNOH_LEADER_2
 			|| trainerClass == TRAINER_CLASS_UNOVA_LEADER
 			|| trainerClass == TRAINER_CLASS_TOHOAK_LEADER)
             {

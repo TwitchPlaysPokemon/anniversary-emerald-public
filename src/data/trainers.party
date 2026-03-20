@@ -8256,7 +8256,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 === TRAINER_JUAN_1 ===
 Name: 2
-Class: Leader
+Class: Sinnoh Leader
 Pic: Akari
 Gender: Female
 Music: Male
@@ -8327,7 +8327,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 === TRAINER_WALLACE_GYM ===
 Name: .      $
-Class: Sinnoh Leader
+Class: Sinnoh Leader 2
 Pic: Lucas
 Gender: Male
 Music: Male
@@ -23321,7 +23321,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_JUAN_5 ===
 Name: 2
-Class: Leader
+Class: Sinnoh Leader
 Pic: Akari
 Gender: Female
 Music: Male
