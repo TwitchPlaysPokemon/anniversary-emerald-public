@@ -564,8 +564,9 @@
 #define MUS_VS_GYM_SINNOH           626
 #define MUS_VS_GYM_JOHTO            627
 #define MUS_VS_CIPHER_ADMIN         628
+#define MUS_VS_WORLD                629
 
-#define END_MUS                     MUS_VS_CIPHER_ADMIN
+#define END_MUS                     MUS_VS_WORLD
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 
