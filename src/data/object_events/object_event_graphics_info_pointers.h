@@ -303,6 +303,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Juliana;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_JulianaUva;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SerenaFair;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SerenaPale;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BronzeF;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanEm;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_MayEm;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Rei;
@@ -623,6 +624,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_JULIANA_UVA] =              &gObjectEventGraphicsInfo_JulianaUva,
     [OBJ_EVENT_GFX_SERENA_FAIR] =              &gObjectEventGraphicsInfo_SerenaFair,
     [OBJ_EVENT_GFX_SERENA_PALE] =              &gObjectEventGraphicsInfo_SerenaPale,
+    [OBJ_EVENT_GFX_BRONZE_F] =              &gObjectEventGraphicsInfo_BronzeF,
     [OBJ_EVENT_GFX_BRENDAN_EM] =               &gObjectEventGraphicsInfo_BrendanEm,
     [OBJ_EVENT_GFX_MAY_EM] =                   &gObjectEventGraphicsInfo_MayEm,
     [OBJ_EVENT_GFX_REI] =                      &gObjectEventGraphicsInfo_Rei,
