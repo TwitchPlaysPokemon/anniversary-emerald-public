@@ -6114,6 +6114,10 @@ u16 GetBattleBGM(void)
             return MUS_VS_CHAMPION;
         case TRAINER_CLASS_UNOVA_CHAMPION:
             return MUS_VS_IRIS;
+        case TRAINER_CLASS_KANTO_WINSTRATE:
+            return MUS_RG_VS_TRAINER;
+        case TRAINER_CLASS_UNOVA_WINSTRATE:
+            return MUS_VS_ALDER;
         case TRAINER_CLASS_KANTO_INTERVIEWER:
             return MUS_RG_VS_GYM_LEADER;
         case TRAINER_CLASS_RIVAL:
