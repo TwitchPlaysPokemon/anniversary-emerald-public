@@ -312,23 +312,24 @@
 #define OBJ_EVENT_GFX_TORCHICK                   304
 #define OBJ_EVENT_GFX_MUDKID                     305
 #define OBJ_EVENT_GFX_ETHAN_HGSS                 306
+#define OBJ_EVENT_GFX_GREEN_RED                  307
 // Extra NPCs
-#define OBJ_EVENT_GFX_LISIA                      307
-#define OBJ_EVENT_GFX_JASMINE                    308
-#define OBJ_EVENT_GFX_DAISY                      309
-#define OBJ_EVENT_GFX_FANTINA                    310
-#define OBJ_EVENT_GFX_NAOMI                      311
-#define OBJ_EVENT_GFX_JOHANNA                    312
-#define OBJ_EVENT_GFX_CASEY                      313
-#define OBJ_EVENT_GFX_LYDIA                      314
-#define OBJ_EVENT_GFX_PUMBLOOM                   315
-#define OBJ_EVENT_GFX_LOGAN                      316
-#define OBJ_EVENT_GFX_TRICK_MASTER               317
+#define OBJ_EVENT_GFX_LISIA                      308
+#define OBJ_EVENT_GFX_JASMINE                    309
+#define OBJ_EVENT_GFX_DAISY                      310
+#define OBJ_EVENT_GFX_FANTINA                    311
+#define OBJ_EVENT_GFX_NAOMI                      312
+#define OBJ_EVENT_GFX_JOHANNA                    313
+#define OBJ_EVENT_GFX_CASEY                      314
+#define OBJ_EVENT_GFX_LYDIA                      315
+#define OBJ_EVENT_GFX_PUMBLOOM                   316
+#define OBJ_EVENT_GFX_LOGAN                      317
+#define OBJ_EVENT_GFX_TRICK_MASTER               318
 
 // NOTE: The maximum amount of object events has been expanded from 255 to 65535.
 // Since dynamic graphics ids still require at least 16 free values, the actual limit
 // is 65519, but even considering follower Pokémon, this should be more than enough :)
-#define NUM_OBJ_EVENT_GFX                        318
+#define NUM_OBJ_EVENT_GFX                        319
 
 
 // These are dynamic object gfx ids.
@@ -519,6 +520,7 @@
 #define OBJ_EVENT_PAL_TAG_TORCHICK                0x115E
 #define OBJ_EVENT_PAL_TAG_MUDKID                  0x115F
 #define OBJ_EVENT_PAL_TAG_ETHAN_HGSS              0x1160
+#define OBJ_EVENT_PAL_TAG_GREEN_RED               0x1161
 // Extra NPCs
 #define OBJ_EVENT_PAL_TAG_LISIA                   0x1180
 #define OBJ_EVENT_PAL_TAG_JASMINE                 0x1181
