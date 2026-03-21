@@ -112,12 +112,12 @@ voice_group mezmerkaiser
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
-	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 63, 64, DirectSoundWaveData_sd90_cowbell, 255, 0, 255, 0
 	voice_directsound 63, 64, DirectSoundWaveData_SMWsteeldrum52, 255, 0, 255, 0
-	voice_directsound 60, 0, DirectSoundWaveData_SMWsteeldrum52, 255, 0, 255, 165  
-	voice_directsound 63, 64, DirectSoundWaveData_sc88pro_taiko, 255, 0, 255, 0
+	voice_directsound 60, 0, DirectSoundWaveData_ethnic_flavours_kotsuzumi, 255, 0, 255, 165  
+	voice_directsound 63, 64, DirectSoundWaveData_sc88pro_taiko, 255, 0, 255, 0 
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
-	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 63, 64, DirectSoundWaveData_unknown_synth_snare, 255, 0, 255, 0
 	voice_directsound 63, 64, DirectSoundWaveData_dp_ridecynbal, 255, 0, 255, 0
 	voice_directsound 63, 64, DirectSoundWaveData_sc88pro_orchestra_cymbal_crash, 255, 235, 0, 231
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
