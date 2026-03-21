@@ -678,9 +678,11 @@ static u8 GetBattleEnvironmentOverride(void)
         u32 trainerClass = GetTrainerClassFromId(TRAINER_BATTLE_PARAM.opponentA);
         if (trainerClass == TRAINER_CLASS_LEADER 
 		|| trainerClass == TRAINER_CLASS_JOHTO_LEADER
+		|| trainerClass == TRAINER_CLASS_ORRE_LEADER
 		|| trainerClass == TRAINER_CLASS_SINNOH_LEADER
 		|| trainerClass == TRAINER_CLASS_SINNOH_LEADER_2
 		|| trainerClass == TRAINER_CLASS_UNOVA_LEADER
+		|| trainerClass == TRAINER_CLASS_ALOLA_LEADER
 		|| trainerClass == TRAINER_CLASS_TOHOAK_LEADER)
             return BATTLE_ENVIRONMENT_LEADER;
         else if (trainerClass == TRAINER_CLASS_CHAMPION)
@@ -1082,9 +1084,11 @@ void DrawBattleEntryBackground(void)
             enum TrainerClassID trainerClass = GetTrainerClassFromId(TRAINER_BATTLE_PARAM.opponentA);
             if (trainerClass == TRAINER_CLASS_LEADER 
 			|| trainerClass == TRAINER_CLASS_JOHTO_LEADER
+			|| trainerClass == TRAINER_CLASS_ORRE_LEADER
 			|| trainerClass == TRAINER_CLASS_SINNOH_LEADER
 			|| trainerClass == TRAINER_CLASS_SINNOH_LEADER_2
 			|| trainerClass == TRAINER_CLASS_UNOVA_LEADER
+			|| trainerClass == TRAINER_CLASS_ALOLA_LEADER
 			|| trainerClass == TRAINER_CLASS_TOHOAK_LEADER)
             {
                 LoadBattleEnvironmentEntryGfx(BATTLE_ENVIRONMENT_BUILDING);

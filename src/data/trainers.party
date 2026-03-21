@@ -7719,7 +7719,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_ROXANNE_1 ===
 Name: Rrwq:
-Class: Leader
+Class: Alola Leader
 Pic: Elio Ultra
 Gender: Male
 Music: Female
@@ -7993,7 +7993,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_NORMAN_1 ===
 Name: Stars
-Class: Leader
+Class: Orre Leader
 Pic: Michael
 Gender: Male
 Music: Male
@@ -8063,7 +8063,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 === TRAINER_WINONA_1 ===
 Name: d76o6yttr?
-Class: Leader
+Class: Alola Leader
 Pic: Elio Blonde
 Gender: Male
 Music: Female
@@ -21758,7 +21758,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_ROXANNE_5 ===
 Name: Rrwq:
-Class: Leader
+Class: Alola Leader
 Pic: Elio Ultra
 Gender: Male
 Music: Female
@@ -22608,7 +22608,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_NORMAN_5 ===
 Name: Stars
-Class: Leader
+Class: Orre Leader
 Pic: Michael
 Gender: Male
 Music: Male
@@ -22844,7 +22844,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_WINONA_5 ===
 Name: d76o6yttr?
-Class: Leader
+Class: Alola Leader
 Pic: Elio Blonde
 Gender: Male
 Music: Female
