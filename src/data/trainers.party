@@ -2301,22 +2301,74 @@ Marill
 Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_RICKY_2 ===
-Name: RICKY
-Class: Tuber M
-Pic: Tuber M
+=== TRAINER_EXTRA_PETALBURG ===
+Name: DAVID
+Class: Orre Trainer
+Pic: Michael
 Gender: Male
-Music: Girl
-Double Battle: No
+Music: Rich
+Double Battle: Yes
 AI: Check Bad Move
 
-Linoone
-Level: 27
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-- Sand Attack
-- Pin Missile
-- Tail Whip
-- Surf
+BIDE (Snorlax) (M) @ Lum Berry
+Level: 90
+Ability: Thick Fat
+Ball: Timer Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Body Slam
+- Shadow Ball
+- Self-Destruct
+- Curse
+
+WingG (Dusclops) (F) @ Focus Band
+Level: 90
+Ability: Pressure
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Ball
+- Icy Wind
+- Will-O-Wisp
+- Helping Hand
+
+ARYYYYYYYY (Latios) (M) @ Quick Claw
+Level: 90
+Ability: Levitate
+Ball: Ultra Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Dragon Claw
+- Thunderbolt
+- Protect
+
+Fh  Ddcy/o (Metagross) @ Choice Band
+Level: 90
+Ability: Clear Body
+Ball: Master Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Meteor Mash
+- Sludge Bomb
+- Shadow Ball
+- Brick Break
+
+vvvjj (Latias) (F) @ Bright Powder
+Level: 90
+Ability: Levitate
+Ball: Ultra Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Thunderbolt
+- Ice Beam
+- Recover
+
+LMCXXX  $ (Suicune) @ Leftovers
+Level: 90
+Ability: Pressure
+Ball: Ultra Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hydro Pump
+- Ice Beam
+- Reflect
+- Calm Mind
 
 === TRAINER_RICKY_3 ===
 Name: RICKY
