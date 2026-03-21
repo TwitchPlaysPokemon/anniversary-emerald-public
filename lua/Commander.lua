@@ -15,7 +15,7 @@
 
 local forceNicknames = true -- Commander Mode will select Yes in response to any command if the Nicknaming prompt is open
 local randomizeNicknames = true -- Commander Mode will randomly move the cursor in response to any command if the Nickname screen is open
-local debug = true -- Commander Mode will tell you why it chose the button it did
+local debug = false -- Commander Mode will tell you why it chose the button it did
 
 Utils = (loadfile "G3Utils.lua")() -- Required file (Place in same directory)
 Lookup = (loadfile "G3Lookups.lua")()  -- Required file (Place in same directory)
