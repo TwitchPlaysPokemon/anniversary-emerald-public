@@ -558,10 +558,16 @@
 #define MUS_VS_CYNTHIA              620
 #define MUS_VS_IRIS                 621
 #define MUS_VS_KAHUNA               622
-#define MUS_VS_YUMEGATARI           623
+#define MUS_VS_ALDER                623
+#define MUS_VS_VSBY                 624
+#define MUS_VS_GYM_UNOVA            625
+#define MUS_VS_GYM_SINNOH           626
+#define MUS_VS_GYM_JOHTO            627
+#define MUS_VS_CIPHER_ADMIN         628
+#define MUS_VS_WORLD                629
+#define MUS_VS_YUMEGATARI           630
 
 #define END_MUS                     MUS_VS_YUMEGATARI
-
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 

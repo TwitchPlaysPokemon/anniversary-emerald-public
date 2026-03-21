@@ -1,17 +1,26 @@
--- 02000960 g 000003e8 gChattyString
--- 0300015c g 00000001 sChattyReady
--- 03000978 g 00000002 sChattyEnemyChatterMove
--- 0300097a g 00000002 sChattyChatterMove
--- 0300097c g 00000001 sChattyEnemyHPPower
--- 0300097d g 00000001 sChattyEnemyHPType
--- 0300097e g 00000001 sChattyHPPower
--- 0300097f g 00000001 sChattyHPType
--- 03000980 g 00000004 sChattyWeatherType
-
 gChattyString = 0x0200095c
-gChattyReady = 0x0300015c
+sChattyReady = 0x0300015c
 
 local chattyRequestEndpoint = "http://localhost:5000/simulate_chat_message/5/64/10"
+
+function FindRomHeader()
+    local headerAddress = 0x0100
+    while headerAddress < 0x1000 do
+        if memory.read_u32_be(headerAddress, 'ROM') == 0x52484845 then -- "RHHE"
+            return headerAddress
+        end
+        headerAddress = headerAddress + 4
+    end
+    return nil
+end
+
+local romHeader = FindRomHeader()
+if romHeader ~= nil then
+    gChattyString = memory.read_u32_le(romHeader + 0x18, 'ROM')
+    sChattyReady = memory.read_u32_le(romHeader + 0x1C, 'ROM')
+else
+    print("Warning: Could not find ROM header. Using default addresses for Chatty.")
+end
 
 GBText = (loadfile "GBText.lua")()
 Gen3Charmap = (loadfile "Charmap.lua")()
@@ -93,15 +102,15 @@ end
 
 event.unregisterbyname("UpdateChatty")
 event.onframeend(function ()
-    if (memory.readbyte(gChattyReady, "System Bus") < 1) then
+    if (memory.readbyte(sChattyReady, "System Bus") < 1) then
         local quote = getQuote()
             if quote ~= nil then
             GBText.Write(gChattyString, ChopString(quote), 0x3E0, Gen3Charmap, "System Bus")
-            memory.writebyte(gChattyReady, 1, "System Bus")
+            memory.writebyte(sChattyReady, 1, "System Bus")
             --print("Chatty Text updated: " .. quote)
         end
     end
 end, "UpdateChatty")
 
 print("Ready to update Chatty")
-memory.writebyte(gChattyReady, 0, "System Bus")
+memory.writebyte(sChattyReady, 0, "System Bus")
