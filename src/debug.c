@@ -2086,7 +2086,7 @@ static void Debug_Display_ItemInfo(u32 itemId, u32 digit, u8 windowId)
     else if (CheckIfItemIsTMHMOrEvolutionStone(itemId) == 1)
     {
         end = StringCopy(end, COMPOUND_STRING(" None"));
-    } 
+    }
 
     WrapFontIdToFit(gStringVar1, end, DEBUG_MENU_FONT, WindowWidthPx(windowId));
     StringCopyPadded(gStringVar1, gStringVar1, CHAR_SPACE, 15);
@@ -3668,7 +3668,8 @@ static void DebugAction_DestroyFollowerNPC(u8 taskId)
     X(MUS_VS_GYM_SINNOH)            \
     X(MUS_VS_GYM_JOHTO)             \
     X(MUS_VS_CIPHER_ADMIN)          \
-    X(MUS_VS_WORLD)
+    X(MUS_VS_WORLD)                 \
+    X(MUS_VS_YUMEGATARI)
 
 #define SOUND_LIST_SE               \
     X(SE_USE_ITEM)                  \

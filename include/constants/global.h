@@ -16,14 +16,6 @@
 #define DISABLED_ON_RELEASE TRUE
 #endif
 
-#ifdef TEST
-#define ENABLED_FOR_TEST TRUE
-#define DISABLED_FOR_TEST FALSE
-#else
-#define ENABLED_FOR_TEST FALSE
-#define DISABLED_FOR_TEST TRUE
-#endif
-
 #include "config/ai.h"
 #include "config/battle.h"
 #include "config/caps.h"
