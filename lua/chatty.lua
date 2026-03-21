@@ -46,7 +46,9 @@ local function getQuote()
     if chattyRequestEndpoint ~= nil then
         local response = comm.httpGetAsyncResult(chattyRequestEndpoint)
         comm.httpGetAsync(chattyRequestEndpoint)
-        return response
+        if response then
+            return response
+        end
     end
     quotesPtr = quotesPtr + 1
     if (quotesPtr > #quotes) then
