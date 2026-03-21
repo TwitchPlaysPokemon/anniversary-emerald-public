@@ -1679,7 +1679,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 === TRAINER_GABBY_1 ===
 Name: XXWWNN{PK}
 Class: Kanto Interviewer
-Pic: Green
+Pic: Green Blue
 Gender: Female
 Music: Interviewer
 Double Battle: No
@@ -1751,7 +1751,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 === TRAINER_GABBY_2 ===
 Name: XXWWNN{PK}
 Class: Kanto Interviewer
-Pic: Green
+Pic: Green Blue
 Gender: Female
 Music: Interviewer
 Double Battle: No
@@ -1828,7 +1828,7 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 === TRAINER_GABBY_3 ===
 Name: XXWWNN{PK}
 Class: Kanto Interviewer
-Pic: Green
+Pic: Green Blue
 Gender: Female
 Music: Interviewer
 Double Battle: No
@@ -7016,7 +7016,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_JACKI_1 ===
 Name: BBBBBa
 Class: PkMn Trainer 1
-Pic: Green
+Pic: Green Blue
 Gender: Female
 Music: Intense
 Double Battle: No
@@ -7136,7 +7136,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 === TRAINER_JACKI_5 ===
 Name: BBBBBa
 Class: PkMn Trainer 1
-Pic: Green
+Pic: Green Blue
 Gender: Female
 Music: Intense
 Double Battle: No

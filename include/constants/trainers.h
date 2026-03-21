@@ -174,8 +174,9 @@
 #define TRAINER_PIC_MUDKID               156
 #define TRAINER_PIC_ETHAN_HGSS           157
 #define TRAINER_PIC_TRICK_MASTER         158
+#define TRAINER_PIC_GREEN_BLUE           159
 // End Hosts
-#define TRAINER_PIC_COUNT                159
+#define TRAINER_PIC_COUNT                160
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0

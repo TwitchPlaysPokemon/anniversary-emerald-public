@@ -5020,7 +5020,7 @@ static void TryAddInterviewObjectEvents(void)
         graphicsId = OBJ_EVENT_GFX_BOY_1;
         break;
     case EASY_CHAT_PERSON_GREEN:
-        graphicsId = OBJ_EVENT_GFX_GREEN;
+        graphicsId = OBJ_EVENT_GFX_GREEN_RED;
         break;
     default:
         return;
