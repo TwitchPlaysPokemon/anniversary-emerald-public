@@ -26,9 +26,6 @@ struct RHHRomHeader
     /*0x14*/ u16 itemsCount;
     /*0x16*/ u8 itemNameLength;
     /*0x17*/ u8 padding;
-    /*0x18*/ u32 ChattyStringLocation; // Pointer to the gChattyString variable in chatty.c, so that external programs can write to it.
-    /*0x1C*/ u32 ChattyReadyLocation; // Pointer to the sChattyReady variable in chatty.c, so that external programs can set it to true when they have finished writing to gChattyString.
-
 };
 
 __attribute__((section(".text.header_rhh"))) USED static const struct RHHRomHeader sRHHRomHeader =
@@ -44,6 +41,4 @@ __attribute__((section(".text.header_rhh"))) USED static const struct RHHRomHead
     .abilities = gAbilitiesInfo,
     .itemsCount = ITEMS_COUNT,
     .itemNameLength = ITEM_NAME_LENGTH,
-    .ChattyStringLocation = (u32) &gChattyString,
-    .ChattyReadyLocation = (u32) &sChattyReady,
 };

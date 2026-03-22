@@ -6,7 +6,7 @@ local chattyRequestEndpoint = "http://localhost:5000/simulate_chat_message/5/64/
 function FindRomHeader()
     local headerAddress = 0x0100
     while headerAddress < 0x1000 do
-        if memory.read_u32_be(headerAddress, 'ROM') == 0x52484845 then -- "RHHE"
+        if memory.read_u32_be(headerAddress, 'ROM') == 0x54505020 then -- "TPP "
             return headerAddress
         end
         headerAddress = headerAddress + 4
@@ -16,8 +16,8 @@ end
 
 local romHeader = FindRomHeader()
 if romHeader ~= nil then
-    gChattyString = memory.read_u32_le(romHeader + 0x18, 'ROM')
-    sChattyReady = memory.read_u32_le(romHeader + 0x1C, 'ROM')
+    gChattyString = memory.read_u32_le(romHeader + 4, 'ROM')
+    sChattyReady = memory.read_u32_le(romHeader + 8, 'ROM')
 else
     print("Warning: Could not find ROM header. Using default addresses for Chatty.")
 end
