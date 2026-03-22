@@ -57,6 +57,60 @@ enum
     PAGE_EXECUTIVE_DIRECTOR,
     PAGE_EXECUTIVE_PRODUCERS_1,
     PAGE_EXECUTIVE_PRODUCERS_2,
+    PAGE_ATITLE,
+    PAGE_CONTRIBUTIONS,
+    PAGE_CONTRIBUTIONS2,
+    PAGE_CONTENT,
+    PAGE_EXPANSION1,
+    PAGE_EXPANSION2,
+    PAGE_EXPANSION3,
+    PAGE_EXPANSION4,
+    PAGE_EXPANSION5,
+    PAGE_EXPANSION6,
+    PAGE_EXPANSION7,
+    PAGE_EXPANSION8,
+    PAGE_EXPANSION9,
+    PAGE_EXPANSION10,
+    PAGE_EXPANSION11,
+    PAGE_EXPANSION12,
+    PAGE_AQUA1,
+    PAGE_AQUA2,
+    PAGE_AQUA3,
+    PAGE_TPPHACKS1,
+    PAGE_TPPHACKS2,
+    PAGE_HACKS1,
+    PAGE_HACKS2,
+    PAGE_HACKS3,
+    PAGE_HACKS4,
+    PAGE_HACKS5,
+    PAGE_HACKS6,
+    PAGE_HACKS7,
+    PAGE_KEP1,
+    PAGE_KEP2,
+    PAGE_HACKS8,
+    PAGE_HACKS9,
+    PAGE_HACKS10,
+    PAGE_SUS1,
+    PAGE_SUS2,
+    PAGE_HACKS11,
+    PAGE_HACKS12,
+    PAGE_HACKS13,
+    PAGE_HACKS14,
+    PAGE_SW97R1,
+    PAGE_SW97R2,
+    PAGE_SW97R3,
+    PAGE_HACKS15,
+    PAGE_HACKS16,
+    PAGE_HACKS17,
+    PAGE_HACKS18,
+    PAGE_HACKS19,
+    PAGE_HACKS20,
+    PAGE_HACKS21,
+    PAGE_HACKS22,
+    PAGE_HACKS23,
+    PAGE_HACKS24,
+    PAGE_HACKS25,
+    PAGE_REQUEST,
     PAGE_COUNT
 };
 
@@ -222,30 +276,31 @@ static const u8 sCreditsText_MotoyasuTojima[]                 = _("Motoyasu Toji
 static const u8 sCreditsText_NicolaPrattBarlow[]              = _("Nicola Pratt-Barlow");
 static const u8 sCreditsText_ShellieDow[]                     = _("Shellie Dow");
 static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
+static const u8 sCreditsText_TPPDevs[]                        = _("TPP Devs");
 static const u8 sCreditsText_YugnatZero[]                     = _("YugnatZero");
 static const u8 sCreditsText_SolarisSect[]                    = _("SolarisSect");
 static const u8 sCreditsText_MyRattata[]                      = _("MyRattata");
 static const u8 sCreditsText_M4[]                             = _("M4_used_Rollout");
 static const u8 sCreditsText_Krizste[]                        = _("Krizste");
-static const u8 sCreditsText_WithContributions[]              = _("With contributions by");
+static const u8 sCreditsText_WithContributions[]              = _("With contributions and or content by");
 static const u8 sCreditsText_WithContent[]                    = _("With content from");
 static const u8 sCreditsText_Tustin2121[]                     = _("Tustin2121");
 static const u8 sCreditsText_MezmerKaiser[]                   = _("MezmerKaiser");
 static const u8 sCreditsText_PokeemeraldExpansion[]           = _("Pokeemerald Expansion by Rom Hacking Hideout");
-static const u8 sCreditsText_AugustinGDLV[]                    = _("AugustinGDLV");
-static const u8 sCreditsText_Alex[]                    = _("Alex");
-static const u8 sCreditsText_Bassoonian[]                    = _("Bassoonian");
-static const u8 sCreditsText_DizzyEggg[]                    = _("DizzyEggg");
-static const u8 sCreditsText_ghoulslash[]                    = _("ghoulslash");
-static const u8 sCreditsText_hedara90[]                    = _("hedara90");
-static const u8 sCreditsText_MartinGriffin[]                    = _("Martin Griffin");
-static const u8 sCreditsText_Pawkkie[]                    = _("Pawkkie");
+static const u8 sCreditsText_AugustinGDLV[]                   = _("AugustinGDLV");
+static const u8 sCreditsText_Alex[]                           = _("Alex");
+static const u8 sCreditsText_Bassoonian[]                     = _("Bassoonian");
+static const u8 sCreditsText_DizzyEggg[]                      = _("DizzyEggg");
+static const u8 sCreditsText_ghoulslash[]                     = _("ghoulslash");
+static const u8 sCreditsText_hedara90[]                       = _("hedara90");
+static const u8 sCreditsText_MartinGriffin[]                  = _("Martin Griffin");
+static const u8 sCreditsText_Pawkkie[]                        = _("Pawkkie");
 static const u8 sCreditsText_PhilippAUER[]                    = _("Philipp AUER");
-static const u8 sCreditsText_tertu[]                    = _("tertu");
-static const u8 sCreditsText_psf[]                    = _("psf");
-static const u8 sCreditsText_wiz1989[]                    = _("wiz1989");
-static const u8 sCreditsText_PCG[]                    = _("PCG");
-static const u8 sCreditsText_kittenchilly[]                    = _("kittenchilly");
+static const u8 sCreditsText_tertu[]                          = _("tertu");
+static const u8 sCreditsText_psf[]                            = _("psf");
+static const u8 sCreditsText_wiz1989[]                        = _("wiz1989");
+static const u8 sCreditsText_PCG[]                            = _("PCG");
+static const u8 sCreditsText_kittenchilly[]                   = _("kittenchilly");
 static const u8 sCreditsText_ExpoSeed[]                    = _("ExpoSeed");
 static const u8 sCreditsText_Linathan[]                    = _("Linathan");
 static const u8 sCreditsText_EduardoQuezada[]                    = _("Eduardo Quezada");
@@ -284,24 +339,25 @@ static const u8 sCreditsText_Kasen[]                    = _("Kasen");
 static const u8 sCreditsText_PurrfectDoodle[]                    = _("PurrfectDoodle");
 static const u8 sCreditsText_Lisnovski[]                    = _("Lisnovski");
 static const u8 sCreditsText_Fanof4869[]                    = _("Fan of 4869");
-static const u8 sCreditsText_hyo-oppa[]                    = _("hyo-oppa");
+static const u8 sCreditsText_hyooppa[]                    = _("hyo-oppa");
 static const u8 sCreditsText_kwenio[]                    = _("kwenio");
 static const u8 sCreditsText_Ringloom[]                    = _("Ringloom");
 static const u8 sCreditsText_Lhea[]                    = _("Lhea");
 static const u8 sCreditsText_nico[]                    = _("nico");
 static const u8 sCreditsText_PKMNVega[]                    = _("POKéMON Vega, Sirius, and Altair");
 static const u8 sCreditsText_Anon[]                    = _("The team behind which is anonymous");
-static const u8 sCreditsText_PKMNBlazedGlazed[]                    = _("PKMN Blazed Glazed");
+static const u8 sCreditsText_PKMNBlazedGlazed[]                    = _("POKéMON Blazed Glazed");
 static const u8 sCreditsText_Lucbui[]                    = _("Lucbui");
 static const u8 sCreditsText_tudou[]                    = _("tudou");
-static const u8 sCreditsText_PKMNBlazingEmerald[]                    = _("PKMN Blazing Emerald");
+static const u8 sCreditsText_PKMNBlazingEmerald[]                    = _("POKéMON Blazing Emerald");
 static const u8 sCreditsText_Strudelmuffin[]                    = _("Strudelmuffin");
 static const u8 sCreditsText_wednesday[]                    = _("wednesday");
 static const u8 sCreditsText_HarvestCraft[]                    = _("HarvestCraft");
 static const u8 sCreditsText_RuFF[]                    = _("RuFF");
-static const u8 sCreditsText_TouhoumonPuppetPlay1.8[]                    = _("Touhoumon Puppet Play 1.8 Enhanced");
+static const u8 sCreditsText_TouhoumonPuppetPlay18[]                    = _("Touhoumon Puppet Play 1.8 Enhanced");
 static const u8 sCreditsText_HemoglobinA1c[]                    = _("HemoglobinA1c");
 static const u8 sCreditsText_AichiyaSanae[]                    = _("AichiyaSanae");
+static const u8 sCreditsText_TUMENECO[]                    = _("TUMENECO");
 static const u8 sCreditsText_TPPBurningRed[]                    = _("TPP Burning Red");
 static const u8 sCreditsText_MegamanOmega[]                    = _("MegamanOmega");
 static const u8 sCreditsText_TWWSC[]                    = _("The Wooper Who Saved Christmas 1 and 2");
@@ -314,101 +370,103 @@ static const u8 sCreditsText_NobodyElse[]                    = _("and nobody els
 static const u8 sCreditsText_TPPAnniCrys[]                    = _("TPP Anniversary Crystal");
 static const u8 sCreditsText_pioxys[]                    = _("pioxys");
 static const u8 sCreditsText_Eraclito[]                    = _("Eraclito");
-static const u8 sCreditsText_PKMNBW3[]                    = _("PKMN Black and White 3: Genesis");
+static const u8 sCreditsText_PKMNBW3[]                    = _("POKéMON Black and White 3: Genesis");
 static const u8 sCreditsText_AzureKeys[]                    = _("Azure_Keys");
 static const u8 sCreditsText_TPPCYell[]                    = _("TPP Chatty Yellow");
-static const u8 sCreditsText_PKMNPrism[]                    = _("PKMN Prism");
+static const u8 sCreditsText_PKMNPrism[]                    = _("POKéMON Prism");
 static const u8 sCreditsText_koolboyman[]                    = _("koolboyman");
 static const u8 sCreditsText_RainbowDevs[]                    = _("RainbowDevs");
-static const u8 sCreditsText_PKMNUltra[]                    = _("PKMN Ultra");
-static const u8 sCreditsText_PKMNRocketEdition[]                    = _("PKMN Rocket Edition");
+static const u8 sCreditsText_PKMNUltra[]                    = _("POKéMON Ultra");
+static const u8 sCreditsText_PKMNRocketEdition[]                    = _("POKéMON Rocket Edition");
 static const u8 sCreditsText_colonelsalt[]                    = _("colonelsalt");
 static const u8 sCreditsText_strange_kid[]                    = _("strange_kid");
-static const u8 sCreditsText_PKMNSnakewood[]                    = _("PKMN Snakewood");
+static const u8 sCreditsText_PKMNSnakewood[]                    = _("POKéMON Snakewood");
 static const u8 sCreditsText_TheCutlerine[]                    = _("The Cutlerine");
-static const u8 sCreditsText_PKMNUnbound[]                    = _("PKMN Unbound");
+static const u8 sCreditsText_PKMNUnbound[]                    = _("POKéMON Unbound");
 static const u8 sCreditsText_Skeli[]                    = _("Skeli");
 static const u8 sCreditsText_trietnio[]                    = _("trietnio");
 static const u8 sCreditsText_Criminon[]                    = _("Criminon");
 static const u8 sCreditsText_PascalvandenBos[]                    = _("Pascal van den Bos");
-static const u8 sCreditsText_PKMNTriHardEmerald[]                    = _("PKMN TriHard Emerald");
+static const u8 sCreditsText_PKMNTriHardEmerald[]                    = _("POKéMON TriHard Emerald");
 static const u8 sCreditsText_ToTH[]                    = _("Trick or Treat House");
-static const u8 sCreditsText_PKMNVF[]                    = _("PKMN Victory Fire");
-static const u8 sCreditsText_PKMNResolute[]                    = _("PKMN Resolute");
-static const u8 sCreditsText_PKMNMegaPower[]                    = _("PKMNMegaPower");
-static const u8 sCreditsText_PKMNNameless[]                    = _("PKMNNameless");
+static const u8 sCreditsText_PKMNVF[]                    = _("POKéMON Victory Fire");
+static const u8 sCreditsText_PKMNResolute[]                    = _("POKéMON Resolute");
+static const u8 sCreditsText_PKMNMegaPower[]                    = _("POKéMON Mega Power");
+static const u8 sCreditsText_PKMNNameless[]                    = _("POKéMONNameless");
 static const u8 sCreditsText_Wind1158[]                    = _("Wind1158");
-static const u8 sCreditsText_PKMNBronze[]                    = _("PKMN Bronze");
+static const u8 sCreditsText_PKMNBronze[]                    = _("POKéMON Bronze");
 static const u8 sCreditsText_Freako[]                    = _("Freako");
-static const u8 sCreditsText_PKMNBrown[]                    = _("PKMNBrown");
-static const u8 sCreditsText_PKMNDarkGraystone[]                    = _("PKMN Dark Graystone");
+static const u8 sCreditsText_PKMNBrown[]                    = _("POKéMON Brown");
+static const u8 sCreditsText_PKMNDarkGraystone[]                    = _("POKéMON Dark Graystone");
 static const u8 sCreditsText_KEP[]                    = _("Kanto Expansion Pak");
 static const u8 sCreditsText_PvK[]                    = _("Plague von Karma");
 static const u8 sCreditsText_Albatross[]                    = _("Albatross");
 static const u8 sCreditsText_RussellBriggs[]                    = _("Russell Briggs");
 static const u8 sCreditsText_MementoMartha[]                    = _("MementoMartha");
 static const u8 sCreditsText_Zeta_Null[]                    = _("Zeta_Null");
-static const u8 sCreditsText_PKMNStar[]                    = _("PKMN Star");
+static const u8 sCreditsText_PKMNStar[]                    = _("POKéMON Star");
 static const u8 sCreditsText_Rusyaas[]                    = _("Rusyaas");
 static const u8 sCreditsText_TPPAnniRed[]                    = _("TPP Anniversary Red");
-static const u8 sCreditsText_PKMNBlazeBlack2[]                    = _("PKMN Blaze Black 2");
+static const u8 sCreditsText_PKMNBlazeBlack2[]                    = _("POKéMON Blaze Black 2");
 static const u8 sCreditsText_Drayano[]                    = _("Drayano");
-static const u8 sCreditsText_PKMNStormSilver[]                    = _("PKMN Storm Silver");
-static const u8 sCreditsText_PKMNRenegadePlatinum[]                    = _("PKMN Renegade Platinum");
-static const u8 sCreditsText_PKMNVoltWhite[]                    = _("PKMN Volt White");
-static const u8 sCreditsText_PKMNVoltWhite2R[]                    = _("PKMN Volt White 2 Redux");
+static const u8 sCreditsText_PKMNStormSilver[]                    = _("POKéMON Storm Silver");
+static const u8 sCreditsText_PKMNRenegadePlatinum[]                    = _("POKéMON Renegade Platinum");
+static const u8 sCreditsText_PKMNVoltWhite[]                    = _("POKéMON Volt White");
+static const u8 sCreditsText_PKMNVoltWhite2R[]                    = _("POKéMON Volt White 2 Redux");
 static const u8 sCreditsText_AphexCubed[]                    = _("AphexCubed");
 static const u8 sCreditsText_TPPCCrys[]                    = _("TPP Chatty Crystal");
 static const u8 sCreditsText_SanquiRando[]                    = _("Sanqui.net Randomizer");
 static const u8 sCreditsText_Sanqui[]                    = _("Sanqui");
-static const u8 sCreditsText_PKMNFloraSky[]                    = _("PKMN Flora Sky");
+static const u8 sCreditsText_PKMNFloraSky[]                    = _("POKéMON Flora Sky");
 static const u8 sCreditsText_SKY[]                    = _("SKY");
 static const u8 sCreditsText_TPPFCrys[]                    = _("TPP Fused Crystal");
 static const u8 sCreditsText_Legtendga[]                    = _("Legtendga");
-static const u8 sCreditsText_PKMNGrandColo[]                    = _("PKMN Grand Colosseum");
+static const u8 sCreditsText_PKMNGrandColo[]                    = _("POKéMON Grand Colosseum");
 static const u8 sCreditsText_Kya[]                    = _("Kya");
 static const u8 sCreditsText_HypnosLullaby[]                    = _("Hypno’s Lullaby");
 static const u8 sCreditsText_Moemon[]                    = _("Moemon Fire Red Revival");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
-static const u8 sCreditsText_ErikJohnson[]                    = _("ErikJohnson");
+static const u8 sCreditsText_Moetal[]                    = _("Moetal");
+static const u8 sCreditsText_PKMNNavyBlue[]                    = _("POKéMON Navy Blue");
+static const u8 sCreditsText_Omonox[]                    = _("Omonox");
+static const u8 sCreditsText_PKMNNESYellow[]                    = _("POKéMON Yellow NES");
+static const u8 sCreditsText_Shenzen[]                    = _("Shenzhen Nanjing Technology Co., Ltd.");
+static const u8 sCreditsText_Lugia2009[]                    = _("Lugia2009");
+static const u8 sCreditsText_PKMNPhotoSun[]                    = _("POKéMON Photonic Sun");
+static const u8 sCreditsText_BuffelSaft[]                    = _("Buffel Saft");
+static const u8 sCreditsText_PKMNPyrite[]                    = _("POKéMON Pyrite");
+static const u8 sCreditsText_Crystal_[]                    = _("Crystal_");
+static const u8 sCreditsText_PKMNVioPlus[]                    = _("POKéMON Violet +");
+static const u8 sCreditsText_Inidar[]                    = _("Inidar");
+static const u8 sCreditsText_PKMNRisingRuby[]                    = _("POKéMON Rising Ruby");
+static const u8 sCreditsText_PKMNSW97R[]                    = _("POKéMON SpaceWorld Gold Reforged");
+static const u8 sCreditsText_SourApple[]                    = _("SourApple");
+static const u8 sCreditsText_Cam[]                    = _("Cam");
+static const u8 sCreditsText_Lvl3[]                    = _("Lvl3");
+static const u8 sCreditsText_Rool[]                    = _("Rool");
+static const u8 sCreditsText_Smalls[]                    = _("Smalls");
+static const u8 sCreditsText_Pik[]                    = _("Pik");
+static const u8 sCreditsText_SamTheSalmon[]                    = _("Sam the Salmon");
+static const u8 sCreditsText_Nuuk[]                    = _("Nuuk");
+static const u8 sCreditsText_Bencc[]                    = _("Bencc");
+static const u8 sCreditsText_Scarlax[]                    = _("Scarlax");
+static const u8 sCreditsText_PKMNTEEX[]                    = _("POKéMON Theta Emerald EX");
+static const u8 sCreditsText_LCCoolJ95[]                    = _("LCCoolJ95");
+static const u8 sCreditsText_PKMNWaningMoon[]                    = _("POKéMON Waning Moon");
+static const u8 sCreditsText_Kobazco[]                    = _("Kobazco");
+static const u8 sCreditsText_PKMNWasteland[]                    = _("POKéMON Wasteland");
+static const u8 sCreditsText_z3bra[]                    = _("z3bra");
+static const u8 sCreditsText_PKMNWiltingY[]                    = _("POKéMON Wilting Y");
+static const u8 sCreditsText_PKMNXG[]                    = _("POKéMON XG");
+static const u8 sCreditsText_StarsMmd[]                    = _("StarsMmd");
+static const u8 sCreditsText_PKMNXGR[]                    = _("POKéMON XG Remix");
+static const u8 sCreditsText_Cheeseboy100[]                    = _("Cheeseboy100");
+static const u8 sCreditsText_PKMNYellowCramorant[]                    = _("POKéMON Yellow: Cramorant Edition");
+static const u8 sCreditsText_CramODev[]                    = _("Cram-o-dev");
+static const u8 sCreditsText_Unk[]                    = _("Developer Unknown");
+static const u8 sCreditsText_Request[]                    = _("If you believe you should be here,");
+static const u8 sCreditsText_Request2[]                    = _("please, contact us.");
+static const u8 sCreditsText_EveryoneHere[]                    = _("To everyone here with us now,");
+static const u8 sCreditsText_EveryoneGotUs[]                    = _("and everyone who got us here.");
 static const struct CreditsEntry sCreditsEntry_EmptyString                      = { 0, FALSE, sCreditsText_EmptyString};
 static const struct CreditsEntry sCreditsEntry_PkmnEmeraldVersion               = { 7,  TRUE, sCreditsText_PkmnEmeraldVersion};
 static const struct CreditsEntry sCreditsEntry_PkmnAEmeraldVersion               = { 7,  TRUE, sCreditsText_PkmnAEmeraldVersion};
@@ -569,6 +627,197 @@ static const struct CreditsEntry sCreditsEntry_MotoyasuTojima                   
 static const struct CreditsEntry sCreditsEntry_NicolaPrattBarlow                = { 0, FALSE, sCreditsText_NicolaPrattBarlow};
 static const struct CreditsEntry sCreditsEntry_ShellieDow                       = { 0, FALSE, sCreditsText_ShellieDow};
 static const struct CreditsEntry sCreditsEntry_ErikJohnson                      = { 0, FALSE, sCreditsText_ErikJohnson};
+static const struct CreditsEntry sCreditsEntry_TPPDevs                          = { 0,  TRUE, sCreditsText_TPPDevs};
+static const struct CreditsEntry sCreditsEntry_YugnatZero                       = { 11,  FALSE, sCreditsText_YugnatZero};
+static const struct CreditsEntry sCreditsEntry_SolarisSect                      = { 11,  FALSE, sCreditsText_SolarisSect};
+static const struct CreditsEntry sCreditsEntry_MyRattata                        = { 11,  FALSE, sCreditsText_MyRattata};
+static const struct CreditsEntry sCreditsEntry_M4                               = { 11,  FALSE, sCreditsText_M4};
+static const struct CreditsEntry sCreditsEntry_Krizste                          = { 11,  FALSE, sCreditsText_Krizste};
+static const struct CreditsEntry sCreditsEntry_WithContributions                = { 0,  TRUE, sCreditsText_WithContributions};
+static const struct CreditsEntry sCreditsEntry_WithContent                      = { 0,  TRUE, sCreditsText_WithContent};
+static const struct CreditsEntry sCreditsEntry_Tustin2121                       = { 11,  FALSE, sCreditsText_Tustin2121};
+static const struct CreditsEntry sCreditsEntry_MezmerKaiser                     = { 11,  FALSE, sCreditsText_MezmerKaiser};
+static const struct CreditsEntry sCreditsEntry_PokeemeraldExpansion             = { 0,  TRUE, sCreditsText_PokeemeraldExpansion};
+static const struct CreditsEntry sCreditsEntry_AugustinGDLV                     = { 11,  FALSE, sCreditsText_AugustinGDLV};
+static const struct CreditsEntry sCreditsEntry_Alex                             = { 11,  FALSE, sCreditsText_Alex};
+static const struct CreditsEntry sCreditsEntry_Bassoonian                       = { 11,  FALSE, sCreditsText_Bassoonian};
+static const struct CreditsEntry sCreditsEntry_DizzyEggg                        = { 11,  FALSE, sCreditsText_DizzyEggg};
+static const struct CreditsEntry sCreditsEntry_ghoulslash                       = { 11,  FALSE, sCreditsText_ghoulslash};
+static const struct CreditsEntry sCreditsEntry_hedara90                         = { 11,  FALSE, sCreditsText_hedara90};
+static const struct CreditsEntry sCreditsEntry_MartinGriffin                    = { 11,  FALSE, sCreditsText_MartinGriffin};
+static const struct CreditsEntry sCreditsEntry_Pawkkie                          = { 11,  FALSE, sCreditsText_Pawkkie};
+static const struct CreditsEntry sCreditsEntry_PhilippAUER                      = { 11,  FALSE, sCreditsText_PhilippAUER};
+static const struct CreditsEntry sCreditsEntry_tertu                            = { 11,  FALSE, sCreditsText_tertu};
+static const struct CreditsEntry sCreditsEntry_psf                              = { 11,  FALSE, sCreditsText_psf};
+static const struct CreditsEntry sCreditsEntry_wiz1989                          = { 11,  FALSE, sCreditsText_wiz1989};
+static const struct CreditsEntry sCreditsEntry_PCG                              = { 11,  FALSE, sCreditsText_PCG};
+static const struct CreditsEntry sCreditsEntry_kittenchilly                     = { 11,  FALSE, sCreditsText_kittenchilly};
+static const struct CreditsEntry sCreditsEntry_ExpoSeed                         = { 11,  FALSE, sCreditsText_ExpoSeed};
+static const struct CreditsEntry sCreditsEntry_Linathan                         = { 11,  FALSE, sCreditsText_Linathan};
+static const struct CreditsEntry sCreditsEntry_EduardoQuezada                   = { 11,  FALSE, sCreditsText_EduardoQuezada};
+static const struct CreditsEntry sCreditsEntry_khbsd                            = { 11,  FALSE, sCreditsText_khbsd};
+static const struct CreditsEntry sCreditsEntry_Cafe                             = { 11,  FALSE, sCreditsText_Cafe};
+static const struct CreditsEntry sCreditsEntry_agsmgmaster64                    = { 11,  FALSE, sCreditsText_agsmgmaster64};
+static const struct CreditsEntry sCreditsEntry_Ruby                             = { 11,  FALSE, sCreditsText_Ruby};
+static const struct CreditsEntry sCreditsEntry_mudskipper13                     = { 11,  FALSE, sCreditsText_mudskipper13};
+static const struct CreditsEntry sCreditsEntry_surskitty                        = { 11,  FALSE, sCreditsText_surskitty};
+static const struct CreditsEntry sCreditsEntry_grintoul                         = { 11,  FALSE, sCreditsText_grintoul};
+static const struct CreditsEntry sCreditsEntry_bassforte123                     = { 11,  FALSE, sCreditsText_bassforte123};
+static const struct CreditsEntry sCreditsEntry_iriv24   = { 11,  FALSE, sCreditsText_iriv24};
+static const struct CreditsEntry sCreditsEntry_Bivurnum   = { 11,  FALSE, sCreditsText_Bivurnum};
+static const struct CreditsEntry sCreditsEntry_EmiliaDaelman   = { 11,  FALSE, sCreditsText_EmiliaDaelman};
+static const struct CreditsEntry sCreditsEntry_RavePossum   = { 11,  FALSE, sCreditsText_RavePossum};
+static const struct CreditsEntry sCreditsEntry_Zatsu   = { 11,  FALSE, sCreditsText_Zatsu};
+static const struct CreditsEntry sCreditsEntry_poetahto   = { 11,  FALSE, sCreditsText_poetahto};
+static const struct CreditsEntry sCreditsEntry_lordraindance2   = { 11,  FALSE, sCreditsText_lordraindance2};
+static const struct CreditsEntry sCreditsEntry_PabloPena   = { 11,  FALSE, sCreditsText_PabloPena};
+static const struct CreditsEntry sCreditsEntry_Phantonomy   = { 11,  FALSE, sCreditsText_Phantonomy};
+static const struct CreditsEntry sCreditsEntry_EnricoDrango   = { 11,  FALSE, sCreditsText_EnricoDrango};
+static const struct CreditsEntry sCreditsEntry_Pyredrid   = { 11,  FALSE, sCreditsText_Pyredrid};
+static const struct CreditsEntry sCreditsEntry_mv   = { 11,  FALSE, sCreditsText_mv};
+static const struct CreditsEntry sCreditsEntry_Avara   = { 11,  FALSE, sCreditsText_Avara};
+static const struct CreditsEntry sCreditsEntry_Doesnty   = { 11,  FALSE, sCreditsText_Doesnty};
+static const struct CreditsEntry sCreditsEntry_FosterProgramming   = { 11,  FALSE, sCreditsText_FosterProgramming};
+static const struct CreditsEntry sCreditsEntry_Squeetz   = { 11,  FALSE, sCreditsText_Squeetz};
+static const struct CreditsEntry sCreditsEntry_ghostyboyy97   = { 11,  FALSE, sCreditsText_ghostyboyy97};
+static const struct CreditsEntry sCreditsEntry_Marky   = { 11,  FALSE, sCreditsText_Marky};
+static const struct CreditsEntry sCreditsEntry_MandL27   = { 11,  FALSE, sCreditsText_MandL27};
+static const struct CreditsEntry sCreditsEntry_cawtds   = { 11,  FALSE, sCreditsText_cawtds};
+static const struct CreditsEntry sCreditsEntry_FrankDeBlasio   = { 11,  FALSE, sCreditsText_FrankDeBlasio};
+static const struct CreditsEntry sCreditsEntry_leo60228   = { 11,  FALSE, sCreditsText_leo60228};
+static const struct CreditsEntry sCreditsEntry_TeamAquasAssetRepo   = { 0,  TRUE, sCreditsText_TeamAquasAssetRepo};
+static const struct CreditsEntry sCreditsEntry_Kasen   = { 11,  FALSE, sCreditsText_Kasen};
+static const struct CreditsEntry sCreditsEntry_PurrfectDoodle   = { 11,  FALSE, sCreditsText_PurrfectDoodle};
+static const struct CreditsEntry sCreditsEntry_Lisnovski   = { 11,  FALSE, sCreditsText_Lisnovski};
+static const struct CreditsEntry sCreditsEntry_Fanof4869   = { 11,  FALSE, sCreditsText_Fanof4869};
+static const struct CreditsEntry sCreditsEntry_hyooppa   = { 11,  FALSE, sCreditsText_hyooppa};
+static const struct CreditsEntry sCreditsEntry_kwenio   = { 11,  FALSE, sCreditsText_kwenio};
+static const struct CreditsEntry sCreditsEntry_Ringloom   = { 11,  FALSE, sCreditsText_Ringloom};
+static const struct CreditsEntry sCreditsEntry_Lhea   = { 11,  FALSE, sCreditsText_Lhea};
+static const struct CreditsEntry sCreditsEntry_nico   = { 11,  FALSE, sCreditsText_nico};
+static const struct CreditsEntry sCreditsEntry_PKMNVega   = { 0,  TRUE, sCreditsText_PKMNVega};
+static const struct CreditsEntry sCreditsEntry_Anon   = { 11,  FALSE, sCreditsText_Anon};
+static const struct CreditsEntry sCreditsEntry_PKMNBlazedGlazed   = { 0,  TRUE, sCreditsText_PKMNBlazedGlazed};
+static const struct CreditsEntry sCreditsEntry_Lucbui   = { 11,  FALSE, sCreditsText_Lucbui};
+static const struct CreditsEntry sCreditsEntry_tudou   = { 11,  FALSE, sCreditsText_tudou};
+static const struct CreditsEntry sCreditsEntry_PKMNBlazingEmerald   = { 0,  TRUE, sCreditsText_PKMNBlazingEmerald};
+static const struct CreditsEntry sCreditsEntry_Strudelmuffin   = { 11,  FALSE, sCreditsText_Strudelmuffin};
+static const struct CreditsEntry sCreditsEntry_wednesday   = { 11,  FALSE, sCreditsText_wednesday};
+static const struct CreditsEntry sCreditsEntry_HarvestCraft   = { 0,  TRUE, sCreditsText_HarvestCraft};
+static const struct CreditsEntry sCreditsEntry_RuFF   = { 11,  FALSE, sCreditsText_RuFF};
+static const struct CreditsEntry sCreditsEntry_TouhoumonPuppetPlay18   = { 0,  TRUE, sCreditsText_TouhoumonPuppetPlay18};
+static const struct CreditsEntry sCreditsEntry_HemoglobinA1c   = { 11,  FALSE, sCreditsText_HemoglobinA1c};
+static const struct CreditsEntry sCreditsEntry_AichiyaSanae   = { 11,  FALSE, sCreditsText_AichiyaSanae};
+static const struct CreditsEntry sCreditsEntry_TUMENECO   = { 11,  FALSE, sCreditsText_TUMENECO};
+static const struct CreditsEntry sCreditsEntry_TPPBurningRed   = { 0,  TRUE, sCreditsText_TPPBurningRed};
+static const struct CreditsEntry sCreditsEntry_MegamanOmega   = { 11,  FALSE, sCreditsText_MegamanOmega};
+static const struct CreditsEntry sCreditsEntry_TWWSC   = { 0,  TRUE, sCreditsText_TWWSC};
+static const struct CreditsEntry sCreditsEntry_Joexv   = { 11,  FALSE, sCreditsText_Joexv};
+static const struct CreditsEntry sCreditsEntry_Pokesus   = { 0,  TRUE, sCreditsText_Pokesus};
+static const struct CreditsEntry sCreditsEntry_susieqt   = { 11,  FALSE, sCreditsText_susieqt};
+static const struct CreditsEntry sCreditsEntry_ZoomTen   = { 11,  FALSE, sCreditsText_ZoomTen};
+static const struct CreditsEntry sCreditsEntry_Innersloth   = { 11,  FALSE, sCreditsText_Innersloth};
+static const struct CreditsEntry sCreditsEntry_NobodyElse   = { 11,  FALSE, sCreditsText_NobodyElse};
+static const struct CreditsEntry sCreditsEntry_TPPAnniCrys   = { 0,  TRUE, sCreditsText_TPPAnniCrys};
+static const struct CreditsEntry sCreditsEntry_pioxys   = { 11,  FALSE, sCreditsText_pioxys};
+static const struct CreditsEntry sCreditsEntry_Eraclito   = { 11,  FALSE, sCreditsText_Eraclito};
+static const struct CreditsEntry sCreditsEntry_PKMNBW3   = { 0,  TRUE, sCreditsText_PKMNBW3};
+static const struct CreditsEntry sCreditsEntry_AzureKeys   = { 11,  FALSE, sCreditsText_AzureKeys};
+static const struct CreditsEntry sCreditsEntry_TPPCYell   = { 0,  TRUE, sCreditsText_TPPCYell};
+static const struct CreditsEntry sCreditsEntry_PKMNPrism   = { 0,  TRUE, sCreditsText_PKMNPrism};
+static const struct CreditsEntry sCreditsEntry_koolboyman   = { 11,  FALSE, sCreditsText_koolboyman};
+static const struct CreditsEntry sCreditsEntry_RainbowDevs   = { 11,  FALSE, sCreditsText_RainbowDevs};
+static const struct CreditsEntry sCreditsEntry_PKMNUltra   = { 0,  TRUE, sCreditsText_PKMNUltra};
+static const struct CreditsEntry sCreditsEntry_PKMNRocketEdition   = { 0,  TRUE, sCreditsText_PKMNRocketEdition};
+static const struct CreditsEntry sCreditsEntry_colonelsalt   = { 11,  FALSE, sCreditsText_colonelsalt};
+static const struct CreditsEntry sCreditsEntry_strange_kid   = { 11,  FALSE, sCreditsText_strange_kid};
+static const struct CreditsEntry sCreditsEntry_PKMNSnakewood   = { 0,  TRUE, sCreditsText_PKMNSnakewood};
+static const struct CreditsEntry sCreditsEntry_TheCutlerine   = { 11,  FALSE, sCreditsText_TheCutlerine};
+static const struct CreditsEntry sCreditsEntry_PKMNUnbound   = { 0,  TRUE, sCreditsText_PKMNUnbound};
+static const struct CreditsEntry sCreditsEntry_Skeli   = { 11,  FALSE, sCreditsText_Skeli};
+static const struct CreditsEntry sCreditsEntry_trietnio   = { 11,  FALSE, sCreditsText_trietnio};
+static const struct CreditsEntry sCreditsEntry_Criminon   = { 11,  FALSE, sCreditsText_Criminon};
+static const struct CreditsEntry sCreditsEntry_PascalvandenBos   = { 11,  FALSE, sCreditsText_PascalvandenBos};
+static const struct CreditsEntry sCreditsEntry_PKMNTriHardEmerald   = { 0,  TRUE, sCreditsText_PKMNTriHardEmerald};
+static const struct CreditsEntry sCreditsEntry_ToTH   = { 0,  TRUE, sCreditsText_ToTH};
+static const struct CreditsEntry sCreditsEntry_PKMNVF   = { 0,  TRUE, sCreditsText_PKMNVF};
+static const struct CreditsEntry sCreditsEntry_PKMNResolute   = { 0,  TRUE, sCreditsText_PKMNResolute};
+static const struct CreditsEntry sCreditsEntry_PKMNMegaPower   = { 0,  TRUE, sCreditsText_PKMNMegaPower};
+static const struct CreditsEntry sCreditsEntry_PKMNNameless   = { 0,  TRUE, sCreditsText_PKMNNameless};
+static const struct CreditsEntry sCreditsEntry_Wind1158   = { 11,  FALSE, sCreditsText_Wind1158};
+static const struct CreditsEntry sCreditsEntry_PKMNBronze   = { 0,  TRUE, sCreditsText_PKMNBronze};
+static const struct CreditsEntry sCreditsEntry_Freako   = { 11,  FALSE, sCreditsText_Freako};
+static const struct CreditsEntry sCreditsEntry_PKMNBrown   = { 0,  TRUE, sCreditsText_PKMNBrown};
+static const struct CreditsEntry sCreditsEntry_PKMNDarkGraystone   = { 0,  TRUE, sCreditsText_PKMNDarkGraystone};
+static const struct CreditsEntry sCreditsEntry_KEP   = { 0,  TRUE, sCreditsText_KEP};
+static const struct CreditsEntry sCreditsEntry_PvK   = { 11,  FALSE, sCreditsText_PvK};
+static const struct CreditsEntry sCreditsEntry_Albatross   = { 11,  FALSE, sCreditsText_Albatross};
+static const struct CreditsEntry sCreditsEntry_RussellBriggs   = { 11,  FALSE, sCreditsText_RussellBriggs};
+static const struct CreditsEntry sCreditsEntry_MementoMartha   = { 11,  FALSE, sCreditsText_MementoMartha};
+static const struct CreditsEntry sCreditsEntry_Zeta_Null   = { 11,  FALSE, sCreditsText_Zeta_Null};
+static const struct CreditsEntry sCreditsEntry_PKMNStar   = { 0,  TRUE, sCreditsText_PKMNStar};
+static const struct CreditsEntry sCreditsEntry_Rusyaas   = { 11,  FALSE, sCreditsText_Rusyaas};
+static const struct CreditsEntry sCreditsEntry_TPPAnniRed   = { 0,  TRUE, sCreditsText_TPPAnniRed};
+static const struct CreditsEntry sCreditsEntry_PKMNBlazeBlack2   = { 0,  TRUE, sCreditsText_PKMNBlazeBlack2};
+static const struct CreditsEntry sCreditsEntry_Drayano   = { 11,  FALSE, sCreditsText_Drayano};
+static const struct CreditsEntry sCreditsEntry_PKMNStormSilver   = { 0,  TRUE, sCreditsText_PKMNStormSilver};
+static const struct CreditsEntry sCreditsEntry_PKMNRenegadePlatinum   = { 0,  TRUE, sCreditsText_PKMNRenegadePlatinum};
+static const struct CreditsEntry sCreditsEntry_PKMNVoltWhite   = { 0,  TRUE, sCreditsText_PKMNVoltWhite};
+static const struct CreditsEntry sCreditsEntry_PKMNVoltWhite2R   = { 0,  TRUE, sCreditsText_PKMNVoltWhite2R};
+static const struct CreditsEntry sCreditsEntry_AphexCubed   = { 11,  FALSE, sCreditsText_AphexCubed};
+static const struct CreditsEntry sCreditsEntry_TPPCCrys   = { 0,  TRUE, sCreditsText_TPPCCrys};
+static const struct CreditsEntry sCreditsEntry_SanquiRando   = { 0,  TRUE, sCreditsText_SanquiRando};
+static const struct CreditsEntry sCreditsEntry_Sanqui   = { 11,  FALSE, sCreditsText_Sanqui};
+static const struct CreditsEntry sCreditsEntry_PKMNFloraSky   = { 0,  TRUE, sCreditsText_PKMNFloraSky};
+static const struct CreditsEntry sCreditsEntry_SKY   = { 11,  FALSE, sCreditsText_SKY};
+static const struct CreditsEntry sCreditsEntry_TPPFCrys   = { 0,  TRUE, sCreditsText_TPPFCrys};
+static const struct CreditsEntry sCreditsEntry_Legtendga   = { 11,  FALSE, sCreditsText_Legtendga};
+static const struct CreditsEntry sCreditsEntry_PKMNGrandColo   = { 0,  TRUE, sCreditsText_PKMNGrandColo};
+static const struct CreditsEntry sCreditsEntry_Kya   = { 11,  FALSE, sCreditsText_Kya};
+static const struct CreditsEntry sCreditsEntry_HypnosLullaby   = { 0,  TRUE, sCreditsText_HypnosLullaby};
+static const struct CreditsEntry sCreditsEntry_Moemon   = { 0,  TRUE, sCreditsText_Moemon};
+static const struct CreditsEntry sCreditsEntry_Moetal   = { 11,  FALSE, sCreditsText_Moetal};
+static const struct CreditsEntry sCreditsEntry_PKMNNavyBlue   = { 0,  TRUE, sCreditsText_PKMNNavyBlue};
+static const struct CreditsEntry sCreditsEntry_Omonox   = { 11,  FALSE, sCreditsText_Omonox};
+static const struct CreditsEntry sCreditsEntry_PKMNNESYellow   = { 0,  TRUE, sCreditsText_PKMNNESYellow};
+static const struct CreditsEntry sCreditsEntry_Shenzen   = { 11,  FALSE, sCreditsText_Shenzen};
+static const struct CreditsEntry sCreditsEntry_Lugia2009   = { 11,  FALSE, sCreditsText_Lugia2009};
+static const struct CreditsEntry sCreditsEntry_PKMNPhotoSun   = { 0,  TRUE, sCreditsText_PKMNPhotoSun};
+static const struct CreditsEntry sCreditsEntry_BuffelSaft   = { 11,  FALSE, sCreditsText_BuffelSaft};
+static const struct CreditsEntry sCreditsEntry_PKMNPyrite   = { 0,  TRUE, sCreditsText_PKMNPyrite};
+static const struct CreditsEntry sCreditsEntry_Crystal_   = { 11,  FALSE, sCreditsText_Crystal_};
+static const struct CreditsEntry sCreditsEntry_PKMNVioPlus   = { 0,  TRUE, sCreditsText_PKMNVioPlus};
+static const struct CreditsEntry sCreditsEntry_Inidar   = { 11,  FALSE, sCreditsText_Inidar};
+static const struct CreditsEntry sCreditsEntry_PKMNRisingRuby   = { 0,  TRUE, sCreditsText_PKMNRisingRuby};
+static const struct CreditsEntry sCreditsEntry_PKMNSW97R   = { 0,  TRUE, sCreditsText_PKMNSW97R};
+static const struct CreditsEntry sCreditsEntry_SourApple   = { 11,  FALSE, sCreditsText_SourApple};
+static const struct CreditsEntry sCreditsEntry_Cam   = { 11,  FALSE, sCreditsText_Cam};
+static const struct CreditsEntry sCreditsEntry_Lvl3   = { 11,  FALSE, sCreditsText_Lvl3};
+static const struct CreditsEntry sCreditsEntry_Rool   = { 11,  FALSE, sCreditsText_Rool};
+static const struct CreditsEntry sCreditsEntry_Smalls   = { 11,  FALSE, sCreditsText_Smalls};
+static const struct CreditsEntry sCreditsEntry_Pik   = { 11,  FALSE, sCreditsText_Pik};
+static const struct CreditsEntry sCreditsEntry_SamTheSalmon   = { 11,  FALSE, sCreditsText_SamTheSalmon};
+static const struct CreditsEntry sCreditsEntry_Nuuk   = { 11,  FALSE, sCreditsText_Nuuk};
+static const struct CreditsEntry sCreditsEntry_Bencc   = { 11,  FALSE, sCreditsText_Bencc};
+static const struct CreditsEntry sCreditsEntry_Scarlax   = { 11,  FALSE, sCreditsText_Scarlax};
+static const struct CreditsEntry sCreditsEntry_PKMNTEEX   = { 0,  TRUE, sCreditsText_PKMNTEEX};
+static const struct CreditsEntry sCreditsEntry_LCCoolJ95   = { 11,  FALSE, sCreditsText_LCCoolJ95};
+static const struct CreditsEntry sCreditsEntry_PKMNWaningMoon   = { 0,  TRUE, sCreditsText_PKMNWaningMoon};
+static const struct CreditsEntry sCreditsEntry_Kobazco   = { 11,  FALSE, sCreditsText_Kobazco};
+static const struct CreditsEntry sCreditsEntry_PKMNWasteland   = { 0,  TRUE, sCreditsText_PKMNWasteland};
+static const struct CreditsEntry sCreditsEntry_z3bra   = { 11,  FALSE, sCreditsText_z3bra};
+static const struct CreditsEntry sCreditsEntry_PKMNWiltingY   = { 0,  TRUE, sCreditsText_PKMNWiltingY};
+static const struct CreditsEntry sCreditsEntry_PKMNXG   = { 0,  TRUE, sCreditsText_PKMNXG};
+static const struct CreditsEntry sCreditsEntry_StarsMmd   = { 11,  FALSE, sCreditsText_StarsMmd};
+static const struct CreditsEntry sCreditsEntry_PKMNXGR   = { 0,  TRUE, sCreditsText_PKMNXGR};
+static const struct CreditsEntry sCreditsEntry_Cheeseboy100   = { 11,  FALSE, sCreditsText_Cheeseboy100};
+static const struct CreditsEntry sCreditsEntry_PKMNYellowCramorant   = { 0,  TRUE, sCreditsText_PKMNYellowCramorant};
+static const struct CreditsEntry sCreditsEntry_CramODev   = { 11,  FALSE, sCreditsText_CramODev};
+static const struct CreditsEntry sCreditsEntry_Unk   = { 11,  FALSE, sCreditsText_Unk};
+static const struct CreditsEntry sCreditsEntry_Request   = { 0,  TRUE, sCreditsText_Request};
+static const struct CreditsEntry sCreditsEntry_Request2   = { 11,  FALSE, sCreditsText_Request2};
+static const struct CreditsEntry sCreditsEntry_EveryoneHere   = { 11,  FALSE, sCreditsText_EveryoneHere};
+static const struct CreditsEntry sCreditsEntry_EveryoneGotUs   = { 11,  FALSE, sCreditsText_EveryoneGotUs};
 
 #define _ &sCreditsEntry_EmptyString
 static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][ENTRIES_PER_PAGE] =
@@ -971,6 +1220,384 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
         &sCreditsEntry_TsunekazIshihara,
         _,
         _,
+    },
+    [PAGE_ATITLE] = {
+        _,
+        &sCreditsEntry_PkmnAEmeraldVersion,
+        &sCreditsEntry_Credits,
+        _,
+        _
+    },
+    [PAGE_CONTRIBUTIONS] = {
+        &sCreditsEntry_TPPDevs,
+        _,
+        &sCreditsEntry_YugnatZero,
+        &sCreditsEntry_SolarisSect,
+        &sCreditsEntry_M4
+    },
+    [PAGE_CONTRIBUTIONS2] = {
+        &sCreditsEntry_TPPDevs,
+        _,
+        &sCreditsEntry_MyRattata,
+        &sCreditsEntry_Krizste,
+        &sCreditsEntry_Tustin2121
+    },
+    [PAGE_CONTENT] = {
+        _,
+        _,
+        &sCreditsEntry_WithContent,
+        _,
+        _
+    },
+    [PAGE_EXPANSION1] = {
+        &sCreditsEntry_PokeemeraldExpansion,
+        &sCreditsEntry_AugustinGDLV,
+        &sCreditsEntry_Bassoonian,
+        &sCreditsEntry_DizzyEggg,
+        &sCreditsEntry_ghoulslash 
+    },
+    [PAGE_EXPANSION2] = {
+        &sCreditsEntry_PokeemeraldExpansion,
+        &sCreditsEntry_hedara90,
+        &sCreditsEntry_MartinGriffin,
+        &sCreditsEntry_Pawkkie,
+        &sCreditsEntry_PhilippAUER 
+    },
+    [PAGE_EXPANSION3] = {
+        &sCreditsEntry_PokeemeraldExpansion,
+        &sCreditsEntry_tertu,
+        &sCreditsEntry_psf,
+        &sCreditsEntry_wiz1989,
+        &sCreditsEntry_PCG 
+    },
+    [PAGE_EXPANSION4] = {
+        &sCreditsEntry_PokeemeraldExpansion,
+        &sCreditsEntry_kittenchilly,
+        &sCreditsEntry_ExpoSeed,
+        &sCreditsEntry_Linathan,
+        &sCreditsEntry_EduardoQuezada 
+    },
+    [PAGE_EXPANSION5] = {
+        &sCreditsEntry_PokeemeraldExpansion,
+        &sCreditsEntry_khbsd,
+        &sCreditsEntry_Cafe,
+        &sCreditsEntry_agsmgmaster64,
+        &sCreditsEntry_Ruby 
+    },
+    [PAGE_EXPANSION6] = {
+        &sCreditsEntry_PokeemeraldExpansion,
+        &sCreditsEntry_mudskipper13,
+        &sCreditsEntry_surskitty,
+        &sCreditsEntry_grintoul,
+        &sCreditsEntry_bassforte123 
+    },
+    [PAGE_EXPANSION7] = {
+        &sCreditsEntry_PokeemeraldExpansion,
+        &sCreditsEntry_iriv24,
+        &sCreditsEntry_Bivurnum,
+        &sCreditsEntry_EmiliaDaelman,
+        &sCreditsEntry_RavePossum 
+    },
+    [PAGE_EXPANSION8] = {
+        &sCreditsEntry_PokeemeraldExpansion,
+        &sCreditsEntry_Zatsu,
+        &sCreditsEntry_poetahto,
+        &sCreditsEntry_lordraindance2,
+        &sCreditsEntry_PabloPena 
+    },
+    [PAGE_EXPANSION9] = {
+        &sCreditsEntry_PokeemeraldExpansion,
+        &sCreditsEntry_Phantonomy,
+        &sCreditsEntry_EnricoDrango,
+        &sCreditsEntry_Pyredrid,
+        &sCreditsEntry_mv 
+    },
+    [PAGE_EXPANSION10] = {
+        &sCreditsEntry_PokeemeraldExpansion,
+        &sCreditsEntry_Avara,
+        &sCreditsEntry_Doesnty,
+        &sCreditsEntry_FosterProgramming,
+        &sCreditsEntry_Squeetz 
+    },
+    [PAGE_EXPANSION11] = {
+        &sCreditsEntry_PokeemeraldExpansion,
+        &sCreditsEntry_ghostyboyy97,
+        &sCreditsEntry_Marky,
+        &sCreditsEntry_MandL27,
+        &sCreditsEntry_cawtds 
+    },
+    [PAGE_EXPANSION12] = {
+        &sCreditsEntry_PokeemeraldExpansion,
+        _,
+        &sCreditsEntry_FrankDeBlasio,
+        _,
+        &sCreditsEntry_leo60228 
+    },
+    [PAGE_AQUA1] = {
+        &sCreditsEntry_TeamAquasAssetRepo,
+        &sCreditsEntry_Kasen,
+        &sCreditsEntry_PurrfectDoodle,
+        &sCreditsEntry_Lisnovski,
+        &sCreditsEntry_Fanof4869 
+    },
+    [PAGE_AQUA2] = {
+        &sCreditsEntry_TeamAquasAssetRepo,
+        &sCreditsEntry_hyooppa,
+        &sCreditsEntry_kwenio,
+        &sCreditsEntry_Ringloom,
+        &sCreditsEntry_Lhea 
+    },
+    [PAGE_AQUA3] = {
+        &sCreditsEntry_TeamAquasAssetRepo,
+        &sCreditsEntry_nico,
+        _,
+        &sCreditsEntry_WithContent,
+        &sCreditsEntry_MezmerKaiser 
+    },
+    [PAGE_TPPHACKS1] = {
+        &sCreditsEntry_TPPAnniCrys,
+        &sCreditsEntry_TPPAnniRed,
+        &sCreditsEntry_TPPBurningRed,
+        &sCreditsEntry_TPPCCrys,
+        &sCreditsEntry_TPPCYell
+    },
+    [PAGE_TPPHACKS2] = {
+        &sCreditsEntry_TPPFCrys,
+        _,
+        &sCreditsEntry_ToTH,
+        _,
+        &sCreditsEntry_PKMNTriHardEmerald 
+    },
+    [PAGE_HACKS1] = {
+        &sCreditsEntry_PKMNBW3,
+        &sCreditsEntry_AzureKeys,
+        _,
+        &sCreditsEntry_PKMNBlazeBlack2,
+        &sCreditsEntry_Drayano 
+    },
+    [PAGE_HACKS2] = {
+        &sCreditsEntry_PKMNBlazedGlazed,
+        _,
+        &sCreditsEntry_Lucbui,
+        &sCreditsEntry_tudou,
+        _ 
+    },
+    [PAGE_HACKS3] = {
+        &sCreditsEntry_PKMNBlazingEmerald,
+        &sCreditsEntry_Strudelmuffin,
+        &sCreditsEntry_wednesday,
+        &sCreditsEntry_PKMNBronze,
+        &sCreditsEntry_Freako 
+    },
+    [PAGE_HACKS4] = {
+        &sCreditsEntry_PKMNBrown,
+        &sCreditsEntry_koolboyman,
+        _,
+        &sCreditsEntry_PKMNDarkGraystone,
+        &sCreditsEntry_Freako 
+    },
+    [PAGE_HACKS5] = {
+        &sCreditsEntry_SanquiRando,
+        &sCreditsEntry_Sanqui,
+        _,
+        &sCreditsEntry_PKMNFloraSky,
+        &sCreditsEntry_SKY 
+    },
+    [PAGE_HACKS6] = {
+        &sCreditsEntry_PKMNGrandColo,
+        &sCreditsEntry_Kya,
+        _,
+        &sCreditsEntry_HarvestCraft,
+        &sCreditsEntry_RuFF 
+    },
+    [PAGE_HACKS7] = {
+        &sCreditsEntry_HypnosLullaby,
+        &sCreditsEntry_Unk,
+        _,
+        _,
+        _ 
+    },
+    [PAGE_KEP1] = {
+        &sCreditsEntry_KEP,
+        _,
+        &sCreditsEntry_PvK,
+        &sCreditsEntry_Albatross,
+        &sCreditsEntry_RussellBriggs
+    },
+    [PAGE_KEP2] = {
+        &sCreditsEntry_KEP,
+        _,
+        &sCreditsEntry_MementoMartha,
+        &sCreditsEntry_Zeta_Null,
+        _
+    },
+    [PAGE_HACKS8] = {
+        &sCreditsEntry_PKMNMegaPower,
+        &sCreditsEntry_Wind1158,
+        _,
+        &sCreditsEntry_Moemon,
+        &sCreditsEntry_Moetal 
+    },
+    [PAGE_HACKS9] = {
+        &sCreditsEntry_PKMNNameless,
+        &sCreditsEntry_Wind1158,
+        _,
+        &sCreditsEntry_PKMNNavyBlue,
+        &sCreditsEntry_Omonox 
+    },
+    [PAGE_HACKS10] = {
+        &sCreditsEntry_PKMNNESYellow,
+        &sCreditsEntry_Shenzen,
+        &sCreditsEntry_Lugia2009,
+        &sCreditsEntry_PKMNPhotoSun,
+        &sCreditsEntry_BuffelSaft 
+    },
+    [PAGE_SUS1] = {
+        &sCreditsEntry_Pokesus,
+        &sCreditsEntry_susieqt,
+        &sCreditsEntry_ZoomTen,
+        &sCreditsEntry_Innersloth,
+        _ 
+    },
+    [PAGE_SUS2] = {
+        &sCreditsEntry_Pokesus,
+        _,
+        &sCreditsEntry_NobodyElse,
+        _,
+        _ 
+    },
+    [PAGE_HACKS11] = {
+        &sCreditsEntry_PKMNPrism,
+        &sCreditsEntry_koolboyman,
+        &sCreditsEntry_RainbowDevs,
+        &sCreditsEntry_PKMNPyrite,
+        &sCreditsEntry_Crystal_ 
+    },
+    [PAGE_HACKS12] = {
+        &sCreditsEntry_PKMNPrism,
+        &sCreditsEntry_koolboyman,
+        &sCreditsEntry_RainbowDevs,
+        &sCreditsEntry_PKMNPyrite,
+        &sCreditsEntry_Crystal_ 
+    },
+    [PAGE_HACKS13] = {
+        &sCreditsEntry_PKMNRenegadePlatinum,
+        &sCreditsEntry_Drayano,
+        _,
+        &sCreditsEntry_PKMNResolute,
+        &sCreditsEntry_Wind1158 
+    },
+    [PAGE_HACKS14] = {
+        &sCreditsEntry_PKMNRisingRuby,
+        &sCreditsEntry_Drayano,
+        _,
+        &sCreditsEntry_PKMNSnakewood,
+        &sCreditsEntry_TheCutlerine 
+    },
+    [PAGE_SW97R1] = {
+        &sCreditsEntry_PKMNSW97R,
+        &sCreditsEntry_SourApple,
+        &sCreditsEntry_Cam,
+        &sCreditsEntry_Lvl3,
+        &sCreditsEntry_Rool 
+    },
+    [PAGE_SW97R2] = {
+        &sCreditsEntry_PKMNSW97R,
+        &sCreditsEntry_Smalls,
+        &sCreditsEntry_Pik,
+        &sCreditsEntry_SamTheSalmon,
+        &sCreditsEntry_Nuuk 
+    },
+    [PAGE_SW97R3] = {
+        &sCreditsEntry_PKMNSW97R,
+        _,
+        &sCreditsEntry_Bencc,
+        &sCreditsEntry_Scarlax,
+        _ 
+    },
+    [PAGE_HACKS15] = {
+        &sCreditsEntry_PKMNStar,
+        &sCreditsEntry_Rusyaas,
+        _,
+        &sCreditsEntry_PKMNStormSilver,
+        &sCreditsEntry_Drayano 
+    },
+    [PAGE_HACKS16] = {
+        &sCreditsEntry_TWWSC,
+        &sCreditsEntry_Joexv,
+        _,
+        &sCreditsEntry_PKMNTEEX,
+        &sCreditsEntry_LCCoolJ95 
+    },
+    [PAGE_HACKS17] = {
+        &sCreditsEntry_TouhoumonPuppetPlay18,
+        _,
+        &sCreditsEntry_HemoglobinA1c,
+        &sCreditsEntry_AichiyaSanae,
+        &sCreditsEntry_TUMENECO 
+    },
+    [PAGE_HACKS18] = {
+        &sCreditsEntry_PKMNUltra,
+        &sCreditsEntry_Unk,
+        _,
+        _,
+        _
+    },
+    [PAGE_HACKS19] = {
+        &sCreditsEntry_PKMNUnbound,
+        &sCreditsEntry_Skeli,
+        &sCreditsEntry_trietnio,
+        &sCreditsEntry_Criminon,
+        &sCreditsEntry_PascalvandenBos 
+    },
+    [PAGE_HACKS20] = {
+        &sCreditsEntry_PKMNVega,
+        &sCreditsEntry_Anon,
+        _,
+        &sCreditsEntry_PKMNVF,
+        &sCreditsEntry_Wind1158
+    },
+    [PAGE_HACKS21] = {
+        &sCreditsEntry_PKMNVioPlus,
+        &sCreditsEntry_Inidar,
+        _,
+        &sCreditsEntry_PKMNVoltWhite,
+        &sCreditsEntry_Drayano
+    },
+    [PAGE_HACKS22] = {
+        &sCreditsEntry_PKMNVoltWhite2R,
+        &sCreditsEntry_AphexCubed,
+        &sCreditsEntry_Drayano,
+        &sCreditsEntry_PKMNWaningMoon,
+        &sCreditsEntry_Kobazco
+    },
+    [PAGE_HACKS23] = {
+        &sCreditsEntry_PKMNWasteland,
+        &sCreditsEntry_z3bra,
+        _,
+        &sCreditsEntry_PKMNWiltingY,
+        &sCreditsEntry_BuffelSaft 
+    },
+    [PAGE_HACKS24] = {
+        &sCreditsEntry_PKMNXG,
+        &sCreditsEntry_StarsMmd,
+        &sCreditsEntry_PKMNXGR,
+        &sCreditsEntry_Cheeseboy100,
+        &sCreditsEntry_StarsMmd 
+    },
+    [PAGE_HACKS25] = {
+        _,
+        &sCreditsEntry_PKMNYellowCramorant,
+        _,
+        &sCreditsEntry_CramODev,
+        _ 
+    },
+    [PAGE_REQUEST] = {
+        &sCreditsEntry_Request,
+        &sCreditsEntry_Request2,
+        &sCreditsEntry_SpecialThanks,
+        &sCreditsEntry_EveryoneHere,
+        &sCreditsEntry_EveryoneGotUs,  
     },
 };
 #undef _
