@@ -2,9 +2,10 @@ MtPyre_6F_MapScripts::
 	.byte 0
 
 MtPyre_6F_EventScript_Valerie::
-	trainerbattle_single TRAINER_VALERIE_1, MtPyre_6F_Text_ValerieIntro, MtPyre_6F_Text_ValerieDefeat, MtPyre_6F_EventScript_RegisterValerie
+	chattybattle_single TRAINER_VALERIE_1, MtPyre_6F_Text_ValerieIntro, MtPyre_6F_Text_ValerieDefeat, MtPyre_6F_EventScript_RegisterValerie
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, MtPyre_6F_EventScript_RematchValerie
+	chattyenable
 	msgbox MtPyre_6F_Text_ValeriePostBattle, MSGBOX_DEFAULT
 	release
 	end
@@ -12,7 +13,9 @@ MtPyre_6F_EventScript_Valerie::
 MtPyre_6F_EventScript_RegisterValerie::
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
+	chattyenable
 	msgbox MtPyre_6F_Text_ValerieRegister, MSGBOX_DEFAULT
+	chattydisable
 	register_matchcall TRAINER_VALERIE_1
 	call MtPyre_6F_EventScript_GiveDuskStone
 	release
@@ -21,13 +24,17 @@ MtPyre_6F_EventScript_RegisterValerie::
 MtPyre_6F_EventScript_RematchValerie::
 	setflag FLAG_RUN_POST_MATCH_SCRIPT_IMMEDIATELY
 	trainerbattle_rematch TRAINER_VALERIE_1, MtPyre_6F_Text_ValerieRematchIntro, MtPyre_6F_Text_ValerieRematchDefeat
+	chattyenable
 	msgbox MtPyre_6F_Text_ValeriePostRematch, MSGBOX_AUTOCLOSE
+	chattydisable
 	call_if_set FLAG_TEMP_FOUGHT_TRAINER, MtPyre_6F_EventScript_GiveDuskStone
 	release
 	end
 
 MtPyre_6F_EventScript_GiveDuskStone:
+	chattyenable
 	msgbox MyPyre_6F_Text_ValerieDuskStone, MSGBOX_AUTOCLOSE
+	chattydisable
 	giveitem ITEM_DUSK_STONE
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	return
