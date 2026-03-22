@@ -117,6 +117,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "NewMauville_Inside_EventScript_Voltorb3",
       "flag": "FLAG_HIDE_NEW_MAUVILLE_VOLTORB_3"
+    },
+    {
+      "local_id": "LOCALID_ROBORED",
+      "graphics_id": "OBJ_EVENT_GFX_ROBORED",
+      "x": 25,
+      "y": 2,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WALK_RIGHT_AND_LEFT",
+      "movement_range_x": 3,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_SEE_ALL_DIRECTIONS",
+      "trainer_sight_or_berry_tree_id": "6",
+      "script": "NewMauville_Inside_EventScript_Robored",
+      "flag": "0"
     }
   ],
   "warp_events": [

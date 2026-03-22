@@ -316,6 +316,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Torchick;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Mudkid;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_EthanHGSS;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_GreenRed;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Robored;
 // Extra NPCs
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lisia;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jasmine;
@@ -638,6 +639,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_MUDKID] =                   &gObjectEventGraphicsInfo_Mudkid,
     [OBJ_EVENT_GFX_ETHAN_HGSS] =               &gObjectEventGraphicsInfo_EthanHGSS,
     [OBJ_EVENT_GFX_GREEN_RED] =                &gObjectEventGraphicsInfo_GreenRed,
+    [OBJ_EVENT_GFX_ROBORED] =                  &gObjectEventGraphicsInfo_Robored,
 	// Extra NPCs
     [OBJ_EVENT_GFX_LISIA] =                    &gObjectEventGraphicsInfo_Lisia,
     [OBJ_EVENT_GFX_JASMINE] =                  &gObjectEventGraphicsInfo_Jasmine,

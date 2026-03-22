@@ -675,8 +675,8 @@
 #define FLAG_HIDE_CONTEST_HALL_LISIA         0x26E // Previously Unused Flag
 #define FLAG_RECEIVED_EON_TICKET             0x26F // Previously Unused Flag
 #define FLAG_REMATCH_LIZA_NEXT               0x270 // Previously Unused Flag
+#define FLAG_HIDE_SANCTUARY_TRAINER          0x271 // Previously Unused Flag
 
-#define FLAG_UNUSED_0x271  0x271 // Unused Flag
 #define FLAG_UNUSED_0x272  0x272 // Unused Flag
 #define FLAG_UNUSED_0x273  0x273 // Unused Flag
 #define FLAG_UNUSED_0x274  0x274 // Unused Flag
@@ -1243,7 +1243,7 @@
 #define FLAG_UNUSED_0x49D                                           0x49D // Unused Flag
 #define FLAG_UNUSED_0x49E                                           0x49E // Unused Flag
 #define FLAG_UNUSED_0x49F                                           0x49F // Unused Flag
-#define FLAG_UNUSED_0x4A0                                           0x4A0 // Unused Flag
+#define FLAG_PETALBURG_SANCTUARY_LUM_BERRY                          0x4A0 // Unused Flag
 #define FLAG_UNUSED_0x4A1                                           0x4A1 // Unused Flag
 #define FLAG_UNUSED_0x4A2                                           0x4A2 // Unused Flag
 #define FLAG_UNUSED_0x4A3                                           0x4A3 // Unused Flag

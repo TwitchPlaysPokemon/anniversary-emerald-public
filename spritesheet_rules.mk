@@ -602,6 +602,9 @@ $(OBJEVENTGFXDIR)/people/hosts/ethan_hgss.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/hosts/green_red.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+$(OBJEVENTGFXDIR)/people/hosts/robored.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 
 $(OBJEVENTGFXDIR)/people/contestants/lisia.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4

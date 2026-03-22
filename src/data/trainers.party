@@ -2301,39 +2301,143 @@ Marill
 Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_RICKY_2 ===
-Name: RICKY
-Class: Tuber M
-Pic: Tuber M
+=== TRAINER_EXTRA_PETALBURG ===
+Name: DAVID
+Class: Orre Trainer
+Pic: Michael
 Gender: Male
-Music: Girl
+Music: Rich
+Double Battle: Yes
+AI: Check Bad Move
+
+BIDE (Snorlax) (M) @ Lum Berry
+Level: 90
+Ability: Thick Fat
+Ball: Timer Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Body Slam
+- Shadow Ball
+- Self-Destruct
+- Curse
+
+WingG (Dusclops) (F) @ Focus Band
+Level: 90
+Ability: Pressure
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Ball
+- Icy Wind
+- Will-O-Wisp
+- Helping Hand
+
+ARYYYYYYYY (Latios) (M) @ Quick Claw
+Level: 90
+Ability: Levitate
+Ball: Ultra Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Dragon Claw
+- Thunderbolt
+- Protect
+
+Fh  Ddcy/o (Metagross) @ Choice Band
+Level: 90
+Ability: Clear Body
+Ball: Master Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Meteor Mash
+- Sludge Bomb
+- Shadow Ball
+- Brick Break
+
+vvvjj (Latias) (F) @ Bright Powder
+Level: 90
+Ability: Levitate
+Ball: Ultra Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Thunderbolt
+- Ice Beam
+- Recover
+
+LMCXXX  $ (Suicune) @ Leftovers
+Level: 90
+Ability: Pressure
+Ball: Ultra Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hydro Pump
+- Ice Beam
+- Reflect
+- Calm Mind
+
+=== TRAINER_EXTRA_NEW_MAUVILLE ===
+Name: ×{MN}(?
+Class: Kanto Interviewer
+Pic: Robored
+Gender: Male
+Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Linoone
-Level: 27
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-- Sand Attack
-- Pin Missile
-- Tail Whip
-- Surf
+-SJJJJ×  {MN} (Venusaur) (M) @ Persim Berry
+Level: 36
+Ability: Chlorophyll
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Solar Beam
+- Leech Seed
+- Cut
+- Razor Leaf
 
-=== TRAINER_RICKY_3 ===
-Name: RICKY
-Class: Tuber M
-Pic: Tuber M
-Gender: Male
-Music: Girl
-Double Battle: No
-AI: Check Bad Move
+IAS       $ (Raichu) (F) @ Gold Leaf
+Level: 37
+Ability: Lightning Rod
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Thunderbolt
+- Thunder Wave
+- Quick Attack
+- Body Slam
 
-Linoone
-Level: 30
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-- Sand Attack
-- Pin Missile
-- Tail Whip
+IGGGGGGFCC (Dugtrio) (M) @ Sitrus Berry
+Level: 37
+Ability: Sand Force
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Dig
+- Earthquake
+- Slash
+- Cut
+
+AJJJTUUUUU (Gyarados) (F) @ Persim Berry
+Level: 37
+Ability: Moxie
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Strength
+- Hydro Pump
 - Surf
+- Bite
+
+IZZZZZZZZQ (Wigglytuff) (M) @ Sitrus Berry
+Level: 38
+Ability: Frisk
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Strength
+- Rest
+- Double Team
+- Psychic
+
+AAAAAAaaaa (Chatot) (F) @ Light Ball
+Level: 38
+Ability: Big Pecks
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Chatty Chatter
+- Fly
+- Peck
+- Mirror Move
 
 === TRAINER_RICKY_4 ===
 Name: RICKY
