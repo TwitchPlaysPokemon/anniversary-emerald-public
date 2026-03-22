@@ -7,12 +7,16 @@
 #include "rtc.h"
 #include "item.h"
 #include "constants/songs.h"
+#include "constants/pokemon.h"
 #include "event_data.h"
 #include "wild_encounter.h"
+#include "data.h"
+#include "region_map.h"
 
 extern u16 sCurrentMapMusic;
 extern const struct MapHeader *const *const gMapGroups[];
-
+extern const struct TypeInfo gTypesInfo[];
+extern const struct ContestEffect gContestEffects[];
 
 // Similar to the GF ROM header, this struct allows the HUD and Chatty to get their addresses.
 struct TPPRomHeader
@@ -44,6 +48,18 @@ struct TPPRomHeader
     /*0x60*/ u32 gTMHMItemMoveIds; // The address of the gTMHMItemMoveIds array.
     /*0x64*/ u32 gMapGroupsAddr; // The address of the gMapGroups array, which is an array of pointers to arrays of pointers to MapHeader structs. The first index is the map group, and the second index is the map number within that group.
     /*0x68*/ u32 gWildMonHeadersAddr; // The address of the gWildMonHeaders array, which is an array of pointers to arrays of pointers to WildMonHeader structs. The first index is the map group, and the second index is the map number within that group.
+    /*0x6C*/ u32 gTrainersAddr; // The address of the gTrainers 2D array, which is an array of arrays of Trainer structs. The first index is the difficulty level, and the second index is the trainer ID within that difficulty level.
+    /*0x70*/ u32 gTrainerClassesAddr; // The address of the gTrainerClasses array, which is an array of TrainerClass structs indexed by trainer class.
+    /*0x74*/ u32 TrainerCount; // The number of trainers in each difficulty level (the size of the second dimension of the gTrainers array).
+    /*0x78*/ u32 TrainerClassCount; // The number of trainer classes (the size of the gTrainerClasses array).
+    /*0x7C*/ u32 gTrainerSpritesAddr; // The address of the gTrainerSprites array, which is an array of TrainerSprite structs indexed by trainer class.
+    /*0x80*/ u32 gTypesInfo; // The address of the gTypesInfo array, which is an array of type data
+    /*0x84*/ u8  TypesCount; // The number of types.
+    /*0x85*/ u8  TypeNameLength; // The length of a type name
+    /*0x86*/ u16 TypeInfoSize; // The size of TypeInfo in bytes.
+    /*0x88*/ u32 gContestEffects; // The address of gContestEffects
+    /*0x8C*/ u32 gRegionMapEntries;
+    /*0x90*/ u32 RegionCount;
 };
 
 #define member_size(type, member) (sizeof( ((type *)0)->member )) // https://stackoverflow.com/questions/3553296/sizeof-single-struct-member-in-c
@@ -77,4 +93,16 @@ __attribute__((section(".text.header_tpp"))) USED static const struct TPPRomHead
     .gTMHMItemMoveIds = (u32) &gTMHMItemMoveIds,
     .gMapGroupsAddr = (u32) &gMapGroups,
     .gWildMonHeadersAddr = (u32) &gWildMonHeaders,
+    .gTrainersAddr = (u32) &gTrainers,
+    .gTrainerClassesAddr = (u32) &gTrainerClasses,
+    .TrainerCount = TRAINERS_COUNT,
+    .TrainerClassCount = TRAINER_CLASS_COUNT,
+    .gTrainerSpritesAddr = (u32) &gTrainerSprites,
+    .gTypesInfo = (u32) &gTypesInfo,
+    .TypesCount = NUMBER_OF_MON_TYPES,
+    .TypeNameLength = TYPE_NAME_LENGTH,
+    .TypeInfoSize = sizeof(struct TypeInfo),
+    .gContestEffects = (u32) &gContestEffects,
+    .gRegionMapEntries = (u32) &gRegionMapEntries,
+    .RegionCount = MAPSEC_COUNT,
 };
