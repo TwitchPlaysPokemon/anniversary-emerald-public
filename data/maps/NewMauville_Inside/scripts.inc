@@ -24,6 +24,11 @@ NewMauville_Inside_OnTransition:
 	call_if_unset FLAG_DEFEATED_VOLTORB_3_NEW_MAUVILLE, NewMauville_Inside_EventScript_ShowVoltorb3
 	end
 
+NewMauville_Inside_EventScript_Robored::
+	trainerbattle_single TRAINER_EXTRA_NEW_MAUVILLE, NewMauville_Inside_Text_RoboredIntro, NewMauville_Inside_Text_RoboredDefeat
+	msgbox NewMauville_Inside_Text_RoboredPostBattle, MSGBOX_AUTOCLOSE
+	end
+	
 NewMauville_Inside_EventScript_ShowVoltorb1::
 	clearflag FLAG_HIDE_NEW_MAUVILLE_VOLTORB_1
 	return
@@ -261,3 +266,23 @@ NewMauville_Inside_Text_SteppedOnSwitchGeneratorStopped:
 	.string "… … … … … … … …\p"
 	.string "The generator appears to have\n"
 	.string "stopped…$"
+
+NewMauville_Inside_Text_RoboredIntro:
+	.string "WORDS OF OQT: This may be useful\n"
+	.string "sometime!$"
+	
+NewMauville_Inside_Text_RoboredDefeat:
+	.string "SELECT$"
+	
+NewMauville_Inside_Text_RoboredPostBattle:
+	.string "I'd just like to interject for a moment.\p"
+	.string "What you're refering to as Linux, is\n"
+	.string "in fact, GNU/Linux, or as I've recently\l"
+	.string "taken to calling it, GNU plus Linux.\p"
+	.string "Linux is not an operating system\n"
+	.string "unto itself, but rather another free\l"
+	.string "component of a fully functioning GNU\l"
+	.string "system made useful by the GNU corelibs,\l"
+	.string "shell utilities and vital system\l"
+	.string "components comprising a full OS as\l"
+	.string "defined by POSIX.$"

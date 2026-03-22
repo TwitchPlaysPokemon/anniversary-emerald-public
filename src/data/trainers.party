@@ -2370,22 +2370,74 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Reflect
 - Calm Mind
 
-=== TRAINER_RICKY_3 ===
-Name: RICKY
-Class: Tuber M
-Pic: Tuber M
+=== TRAINER_EXTRA_NEW_MAUVILLE ===
+Name: ×{MN}(?
+Class: Kanto Interviewer
+Pic: Robored
 Gender: Male
-Music: Girl
+Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Linoone
-Level: 30
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-- Sand Attack
-- Pin Missile
-- Tail Whip
+-SJJJJ×  {MN} (Venusaur) (M) @ Persim Berry
+Level: 36
+Ability: Chlorophyll
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Solar Beam
+- Leech Seed
+- Cut
+- Razor Leaf
+
+IAS       $ (Raichu) (F) @ Gold Leaf
+Level: 37
+Ability: Lightning Rod
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Thunderbolt
+- Thunder Wave
+- Quick Attack
+- Body Slam
+
+IGGGGGGFCC (Dugtrio) (M) @ Sitrus Berry
+Level: 37
+Ability: Sand Force
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Dig
+- Earthquake
+- Slash
+- Cut
+
+AJJJTUUUUU (Gyarados) (F) @ Persim Berry
+Level: 37
+Ability: Moxie
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Strength
+- Hydro Pump
 - Surf
+- Bite
+
+IZZZZZZZZQ (Wigglytuff) (M) @ Sitrus Berry
+Level: 38
+Ability: Frisk
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Strength
+- Rest
+- Double Team
+- Psychic
+
+AAAAAAaaaa (Chatot) (F) @ Light Ball
+Level: 38
+Ability: Big Pecks
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Chatty Chatter
+- Fly
+- Peck
+- Mirror Move
 
 === TRAINER_RICKY_4 ===
 Name: RICKY
