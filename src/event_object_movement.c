@@ -585,6 +585,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Mudkid,                OBJ_EVENT_PAL_TAG_MUDKID},
     {gObjectEventPal_EthanHGSS,             OBJ_EVENT_PAL_TAG_ETHAN_HGSS},
     {gObjectEventPal_GreenRed,              OBJ_EVENT_PAL_TAG_GREEN_RED},
+    {gObjectEventPal_Robored,               OBJ_EVENT_PAL_TAG_ROBORED},
 	//Extra NPCs
     {gObjectEventPal_Lisia,                 OBJ_EVENT_PAL_TAG_LISIA},
     {gObjectEventPal_Jasmine,               OBJ_EVENT_PAL_TAG_JASMINE},
