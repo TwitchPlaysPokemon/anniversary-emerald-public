@@ -2433,7 +2433,7 @@
           "base_label": "gGraniteCave_B2F",
           "land_mons": {
             "encounter_rate": 10,
-             "mons": [
+            "mons": [
               {
                 "min_level": 14,
                 "max_level": 16,
@@ -4591,7 +4591,7 @@
           "base_label": "gGraniteCave_StevensRoom",
           "land_mons": {
             "encounter_rate": 10,
-             "mons": [
+            "mons": [
               {
                 "min_level": 14,
                 "max_level": 16,

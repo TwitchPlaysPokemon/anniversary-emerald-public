@@ -565,6 +565,9 @@ MauvilleCity_Text_UncleVisitUsSometime:
 
 
 MauvilleCity_Text_WallyPokenavCall:
+	.string "start+a$"
+	
+MauvilleCity_Text_WallyPokenavCallOld:
 	.string "… … … … … …\n"
 	.string "… … … … … Beep!\p"
 	.string "WALLY: Oh, hello, {PLAYER}!\p"
