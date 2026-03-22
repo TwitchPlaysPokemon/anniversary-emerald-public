@@ -1060,6 +1060,7 @@ gText_LegendaryFlewAway::
 	.include "data/text/abnormal_weather.inc"
 
 EventScript_SelectWithoutRegisteredItem::
+	chattyenable
 	msgbox gText_SelectWithoutRegisteredItem, MSGBOX_SIGN
 	end
 
