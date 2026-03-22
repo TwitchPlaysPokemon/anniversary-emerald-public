@@ -202,7 +202,7 @@
 .include "sound/voicegroups/rg_sevii_67.inc"
 .include "sound/voicegroups/drumsets/rg_credits.inc"
 
-@ ANNIVERSARY DRUMSETS 
+@ ANNIVERSARY DRUMSETS
 .include "sound/voicegroups/drumsets/dpdrums.inc"
 .include "sound/voicegroups/drumsets/drum1_bw2.inc"
 .include "sound/voicegroups/drumsets/drum2_bw2.inc"
@@ -221,3 +221,4 @@
 .include "sound/voicegroups/vs_kalos_dp.inc"
 .include "sound/voicegroups/vs_ube4.inc"
 .include "sound/voicegroups/mezmerkaiser.inc"
+.include "sound/voicegroups/vs_yumegatari.inc"
