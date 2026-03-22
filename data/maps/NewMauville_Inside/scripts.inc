@@ -25,7 +25,8 @@ NewMauville_Inside_OnTransition:
 	end
 
 NewMauville_Inside_EventScript_Robored::
-	trainerbattle_single TRAINER_EXTRA_NEW_MAUVILLE, NewMauville_Inside_Text_RoboredIntro, NewMauville_Inside_Text_RoboredDefeat
+	chattybattle_single TRAINER_EXTRA_NEW_MAUVILLE, NewMauville_Inside_Text_RoboredIntro, NewMauville_Inside_Text_RoboredDefeat
+	chattyenable
 	msgbox NewMauville_Inside_Text_RoboredPostBattle, MSGBOX_AUTOCLOSE
 	end
 	
