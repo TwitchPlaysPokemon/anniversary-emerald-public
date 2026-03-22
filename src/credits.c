@@ -60,7 +60,7 @@ enum {
 #define tPrintedPage       data[14]
 #define tTaskId_UpdatePage data[15]
 
-#define NUM_MON_SLIDES 71
+#define NUM_MON_SLIDES 146
 
 struct CreditsData
 {
@@ -818,7 +818,7 @@ static void Task_UpdatePage(u8 taskId)
 
 #undef tDelay
 
-#define PAGE_INTERVAL (PAGE_COUNT / 9) // 9 scenes (5 bike scenes, 4 Pokémon interludes)
+#define PAGE_INTERVAL (PAGE_COUNT / 11) // 9 scenes (5 bike scenes, 4 Pokémon interludes)
 
 static u8 CheckChangeScene(u8 page, u8 taskId)
 {
@@ -870,6 +870,19 @@ static u8 CheckChangeScene(u8 page, u8 taskId)
     }
 
     if (page == PAGE_INTERVAL * 8)
+    {
+        // Bike + town + night
+        gTasks[taskId].tSceneNum = SCENE_CITY_NIGHT;
+        gTasks[taskId].tNextMode = MODE_BIKE_SCENE;
+    }
+
+    if (page == PAGE_INTERVAL * 9)
+    {
+        // Pokémon interlude
+        gTasks[taskId].tNextMode = MODE_SHOW_MONS;
+    }
+
+    if (page == PAGE_INTERVAL * 10)
     {
         // Bike + town + night
         gTasks[taskId].tSceneNum = SCENE_CITY_NIGHT;
