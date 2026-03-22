@@ -38,8 +38,9 @@ VictoryRoad_1F_EventScript_WallyBattleTrigger2::
 VictoryRoad_1F_EventScript_WallyEntranceBattle::
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
+	chattyenable
 	msgbox VictoryRoad_1F_Text_WallyNotGoingToLoseAnymore, MSGBOX_DEFAULT
-	trainerbattle_no_intro TRAINER_WALLY_VR_1, VictoryRoad_1F_Text_WallyEntranceDefeat
+	chattybattle_no_intro TRAINER_WALLY_VR_1, VictoryRoad_1F_Text_WallyEntranceDefeat
 	msgbox VictoryRoad_1F_Text_WallyPostEntranceBattle, MSGBOX_DEFAULT
 	clearflag FLAG_HIDE_VICTORY_ROAD_ENTRANCE_WALLY
 	copyobjectxytoperm LOCALID_VICTORY_ROAD_ENTRANCE_WALLY
@@ -51,6 +52,7 @@ VictoryRoad_1F_EventScript_WallyEntranceBattle::
 VictoryRoad_1F_EventScript_RivalBattleTrigger1::
 	lockall
 	addobject LOCALID_VICTORY_ROAD_RIVAL
+	chattyenable
 	msgbox VictoryRoad_1F_Text_RivalHoldOn, MSGBOX_DEFAULT
 	waitmessage
 	applymovement LOCALID_VICTORY_ROAD_RIVAL, VictoryRoad_1F_Movement_RivalApproachPlayer1
@@ -61,6 +63,7 @@ VictoryRoad_1F_EventScript_RivalBattleTrigger1::
 VictoryRoad_1F_EventScript_RivalBattleTrigger2::
 	lockall
 	addobject LOCALID_VICTORY_ROAD_RIVAL
+	chattyenable
 	msgbox VictoryRoad_1F_Text_RivalHoldOn, MSGBOX_DEFAULT
 	waitmessage
 	applymovement LOCALID_VICTORY_ROAD_RIVAL, VictoryRoad_1F_Movement_RivalApproachPlayer2
@@ -71,14 +74,16 @@ VictoryRoad_1F_EventScript_RivalBattleTrigger2::
 VictoryRoad_1F_EventScript_RivalBattle::
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
+	chattyenable
 	msgbox VictoryRoad_1F_Text_RivalDidYouThink, MSGBOX_DEFAULT
-	trainerbattle_no_intro TRAINER_MAY_VICTORY_ROAD, VictoryRoad_1F_Text_RivalDefeat
+	chattybattle_no_intro TRAINER_MAY_VICTORY_ROAD, VictoryRoad_1F_Text_RivalDefeat
 	setvar VAR_VICTORY_ROAD_RIVAL_STATE, 1
 	goto VictoryRoad_1F_EventScript_RivalPostBattle
 	releaseall
 	end
 
 VictoryRoad_1F_EventScript_RivalPostBattle::
+	chattyenable
 	msgbox VictoryRoad_1F_Text_RivalPostBattle, MSGBOX_DEFAULT
 	releaseall
 	end
@@ -140,19 +145,22 @@ VictoryRoad_1F_Movement_RivalApproachPlayer2:
 
 @ This Wally appears near the entrance once his battle is triggered and remains there until the Hall of Fame is entered
 VictoryRoad_1F_EventScript_EntranceWally::
+	chattyenable
 	msgbox VictoryRoad_1F_Text_WallyPostEntranceBattle, MSGBOX_NPC
 	end
 
 @ This Wally appears and remains at the exit after the Hall of Fame is entered
 VictoryRoad_1F_EventScript_ExitWally::
-	trainerbattle_single TRAINER_WALLY_VR_2, VictoryRoad_1F_Text_WallyIntro, VictoryRoad_1F_Text_WallyDefeat
+	chattybattle_single TRAINER_WALLY_VR_2, VictoryRoad_1F_Text_WallyIntro, VictoryRoad_1F_Text_WallyDefeat
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, VictoryRoad_1F_EventScript_RematchWally
+	chattyenable
 	msgbox VictoryRoad_1F_Text_WallyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 VictoryRoad_1F_EventScript_RematchWally::
-	trainerbattle_rematch TRAINER_WALLY_VR_2, VictoryRoad_1F_Text_WallyIntro, VictoryRoad_1F_Text_WallyDefeat
+	chattybattle_rematch TRAINER_WALLY_VR_2, VictoryRoad_1F_Text_WallyIntro, VictoryRoad_1F_Text_WallyDefeat
+	chattyenable
 	msgbox VictoryRoad_1F_Text_WallyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
