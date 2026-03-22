@@ -310,6 +310,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Rei;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Paul;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lyra;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Hilda;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Harmony;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Alma;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Treekid;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Torchick;
@@ -633,6 +634,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_PAUL] =                     &gObjectEventGraphicsInfo_Paul,
     [OBJ_EVENT_GFX_LYRA] =                     &gObjectEventGraphicsInfo_Lyra,
     [OBJ_EVENT_GFX_HILDA] =                    &gObjectEventGraphicsInfo_Hilda,
+    [OBJ_EVENT_GFX_HARMONY] =                  &gObjectEventGraphicsInfo_Harmony,
     [OBJ_EVENT_GFX_ALMA] =                     &gObjectEventGraphicsInfo_Alma,
     [OBJ_EVENT_GFX_TREEKID] =                  &gObjectEventGraphicsInfo_Treekid,
     [OBJ_EVENT_GFX_TORCHICK] =                 &gObjectEventGraphicsInfo_Torchick,

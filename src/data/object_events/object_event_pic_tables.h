@@ -1595,6 +1595,10 @@ static const struct SpriteFrameImage sPicTable_Hilda[] = {
     overworld_ascending_frames(gObjectEventPic_Hilda, 2, 4),
 };
 
+static const struct SpriteFrameImage sPicTable_Harmony[] = {
+    overworld_ascending_frames(gObjectEventPic_Harmony, 2, 4),
+};
+
 static const struct SpriteFrameImage sPicTable_Alma[] = {
     overworld_ascending_frames(gObjectEventPic_Alma, 2, 4),
 };
