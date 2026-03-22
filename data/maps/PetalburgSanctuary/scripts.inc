@@ -2,7 +2,8 @@ PetalburgSanctuary_MapScripts::
 	.byte 0
 
 PetalburgSanctuary_EventScript_David::
-	trainerbattle_single TRAINER_EXTRA_PETALBURG, PetalburgSanctuary_Text_DavidIntro, PetalburgSanctuary_Text_DavidDefeat
+	chattybattle_single TRAINER_EXTRA_PETALBURG, PetalburgSanctuary_Text_DavidIntro, PetalburgSanctuary_Text_DavidDefeat
+	chattyenable
 	msgbox PetalburgSanctuary_Text_DavidPostBattle, MSGBOX_AUTOCLOSE
 	end
 	

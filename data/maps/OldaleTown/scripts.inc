@@ -262,14 +262,12 @@ OldaleTown_EventScript_ShowRivalMessage::
 OldaleTown_EventScript_ShowMayMessage::
 	chattyenable
 	msgbox OldaleTown_Text_MayLetsGoBack, MSGBOX_DEFAULT
-	chattydisable
 	goto OldaleTown_EventScript_RivalFinish
 	end
 
 OldaleTown_EventScript_ShowBrendanMessage::
 	chattyenable
 	msgbox OldaleTown_Text_BrendanLetsGoBack, MSGBOX_DEFAULT
-	chattydisable
 	goto OldaleTown_EventScript_RivalFinish
 	end
 

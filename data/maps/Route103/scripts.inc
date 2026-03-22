@@ -37,7 +37,6 @@ Route103_EventScript_RivalMay::
 	applymovement LOCALID_ROUTE103_RIVAL, Common_Movement_Delay48
 	waitmovement 0
 	msgbox Route103_Text_MayLetsBattle, MSGBOX_DEFAULT
-	chattydisable
 	@switch VAR_STARTER_MON
 	@case 0, Route103_EventScript_StartMayBattleTreecko
 	@case 1, Route103_EventScript_StartMayBattleTorchic
@@ -57,7 +56,6 @@ Route103_EventScript_RivalBrendan::
 	applymovement LOCALID_ROUTE103_RIVAL, Common_Movement_Delay48
 	waitmovement 0
 	msgbox Route103_Text_BrendanLetsBattle, MSGBOX_DEFAULT
-	chattydisable
 	switch VAR_STARTER_MON
 	@case 0, Route103_EventScript_StartBrendanBattleTreecko
 	@case 1, Route103_EventScript_StartBrendanBattleTorchic
@@ -98,14 +96,12 @@ Route103_EventScript_StartBrendanBattleMudkip::
 Route103_EventScript_AfterMayBattle::
 	chattyenable
 	msgbox Route103_Text_MayTimeToHeadBack, MSGBOX_DEFAULT
-	chattydisable
 	goto Route103_EventScript_RivalExit
 	end
 
 Route103_EventScript_AfterBrendanBattle::
 	chattyenable
 	msgbox Route103_Text_BrendanTimeToHeadBack, MSGBOX_DEFAULT
-	chattydisable
 	goto Route103_EventScript_RivalExit
 	end
 
