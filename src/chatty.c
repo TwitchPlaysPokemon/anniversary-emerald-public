@@ -38,7 +38,7 @@ void PreloadChatty(void)
 }
 
 void Script_ChattyEnable(struct ScriptContext *ctx) {
-    EnableChatty();
+    EnableChattyQuick();
 }
 
 void Script_ChattyDisable(struct ScriptContext *ctx) {
