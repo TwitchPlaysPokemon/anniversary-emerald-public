@@ -98,9 +98,9 @@ RustboroCity_Gym_EventScript_RegisterRoxanne::
 	lockall
 	chattyenable
 	pokenavcall RustboroCity_Gym_Text_RoxanneRegisterCall
-	chattydisable
 	waitmessage
 	delay 30
+	chattydisable
 	playfanfare MUS_REGISTER_MATCH_CALL
 	msgbox RustboroCity_Gym_Text_RegisteredRoxanne, MSGBOX_DEFAULT
 	waitfanfare
@@ -240,6 +240,9 @@ RustboroCity_Gym_Text_GymStatueCertified:
 	.string "{PLAYER}$"
 
 RustboroCity_Gym_Text_RoxanneRegisterCall:
+	.string "b+down$"
+
+RustboroCity_Gym_Text_RoxanneRegisterCallOld:
 	.string "… … … … … …\n"
 	.string "… … … … … Beep!\p"
 	.string "Rrwq:: Oh, hello, {PLAYER}?\n"
