@@ -48,6 +48,7 @@ enum
     PAGE_PRODUCERS,
     PAGE_EXECUTIVE_DIRECTOR,
     PAGE_ATITLE,
+    PAGE_THISSONG,
     PAGE_CONTRIBUTIONS,
     PAGE_CONTRIBUTIONS2,
     PAGE_CONTENT,
@@ -81,7 +82,6 @@ enum
     PAGE_HACKS9,
     PAGE_HACKS10,
     PAGE_SUS1,
-    PAGE_SUS2,
     PAGE_HACKS11,
     PAGE_HACKS12,
     PAGE_HACKS13,
@@ -275,6 +275,7 @@ static const u8 sCreditsText_WithContributions[]              = _("With contribu
 static const u8 sCreditsText_WithContent[]                    = _("With content from");
 static const u8 sCreditsText_Tustin2121[]                     = _("Tustin2121");
 static const u8 sCreditsText_MezmerKaiser[]                   = _("MezmerKaiser");
+static const u8 sCreditsText_ShinkoNetCavy[]                    = _("ShinkoNetCavy");
 static const u8 sCreditsText_PokeemeraldExpansion[]           = _("Pokeemerald Expansion by Rom Hacking Hideout");
 static const u8 sCreditsText_AugustinGDLV[]                   = _("AugustinGDLV");
 static const u8 sCreditsText_Alex[]                           = _("Alex");
@@ -453,6 +454,10 @@ static const u8 sCreditsText_PKMNYellowCramorant[]                    = _("POKé
 static const u8 sCreditsText_CramODev[]                    = _("Cram-o-dev");
 static const u8 sCreditsText_Kurausukun[]                    = _("Kurausukun");
 static const u8 sCreditsText_ipatix[]                    = _("ipatix");
+static const u8 sCreditsText_CreditsMusic[]                    = _("Custom Credits Music");
+static const u8 sCreditsText_Arranged[]                    = _("Arranged by");
+static const u8 sCreditsText_DarrenAng[]                    = _("Darren Ang");
+static const u8 sCreditsText_MusicMike[]                    = _("MusicMike512");
 static const u8 sCreditsText_Unk[]                    = _("Developer Unknown");
 static const u8 sCreditsText_Request[]                    = _("If you believe you should be here,");
 static const u8 sCreditsText_Request2[]                    = _("please, contact us.");
@@ -621,6 +626,7 @@ static const struct CreditsEntry sCreditsEntry_ErikJohnson                      
 static const struct CreditsEntry sCreditsEntry_TPPDevs                          = { 0,  TRUE, sCreditsText_TPPDevs};
 static const struct CreditsEntry sCreditsEntry_YugnatZero                       = { 11,  FALSE, sCreditsText_YugnatZero};
 static const struct CreditsEntry sCreditsEntry_SolarisSect                      = { 11,  FALSE, sCreditsText_SolarisSect};
+static const struct CreditsEntry sCreditsEntry_ShinkoNetCavy                      = { 11,  FALSE, sCreditsText_ShinkoNetCavy};
 static const struct CreditsEntry sCreditsEntry_MyRattata                        = { 11,  FALSE, sCreditsText_MyRattata};
 static const struct CreditsEntry sCreditsEntry_M4                               = { 11,  FALSE, sCreditsText_M4};
 static const struct CreditsEntry sCreditsEntry_Krizste                          = { 11,  FALSE, sCreditsText_Krizste};
@@ -805,6 +811,10 @@ static const struct CreditsEntry sCreditsEntry_Cheeseboy100   = { 11,  FALSE, sC
 static const struct CreditsEntry sCreditsEntry_PKMNYellowCramorant   = { 0,  TRUE, sCreditsText_PKMNYellowCramorant};
 static const struct CreditsEntry sCreditsEntry_CramODev   = { 11,  FALSE, sCreditsText_CramODev};
 static const struct CreditsEntry sCreditsEntry_ipatix   = { 11,  FALSE, sCreditsText_ipatix};
+static const struct CreditsEntry sCreditsEntry_CreditsMusic   = { 0,  TRUE, sCreditsText_CreditsMusic};
+static const struct CreditsEntry sCreditsEntry_Arranged   = { 0,  TRUE, sCreditsText_Arranged};
+static const struct CreditsEntry sCreditsEntry_DarrenAng   = { 11,  FALSE, sCreditsText_DarrenAng};
+static const struct CreditsEntry sCreditsEntry_MusicMike   = { 11,  FALSE, sCreditsText_MusicMike};
 static const struct CreditsEntry sCreditsEntry_Kurausukun   = { 11,  FALSE, sCreditsText_Kurausukun};
 static const struct CreditsEntry sCreditsEntry_Unk   = { 11,  FALSE, sCreditsText_Unk};
 static const struct CreditsEntry sCreditsEntry_Request   = { 0,  TRUE, sCreditsText_Request};
@@ -1169,8 +1179,16 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
         &sCreditsEntry_WithContent,
         &sCreditsEntry_MezmerKaiser,
         &sCreditsEntry_Kurausukun, 
-        &sCreditsEntry_ipatix,
+        &sCreditsEntry_ipatix, 
+        &sCreditsEntry_ShinkoNetCavy
         _
+    },
+    [PAGE_THISSONG] = {
+        &sCreditsEntry_CreditsMusic,
+        &sCreditsEntry_Arranged,
+        &sCreditsEntry_DarrenAng,
+        &sCreditsEntry_MusicMike,
+        &sCreditsEntry_Tustin2121
     },
     [PAGE_EXPANSION1] = {
         &sCreditsEntry_PokeemeraldExpansion,
@@ -1381,14 +1399,7 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
         &sCreditsEntry_susieqt,
         &sCreditsEntry_ZoomTen,
         &sCreditsEntry_Innersloth,
-        _ 
-    },
-    [PAGE_SUS2] = {
-        &sCreditsEntry_Pokesus,
-        _,
-        &sCreditsEntry_NobodyElse,
-        _,
-        _ 
+        &sCreditsEntry_NobodyElse
     },
     [PAGE_HACKS11] = {
         &sCreditsEntry_PKMNPrism,
