@@ -40,14 +40,20 @@ LilycoveCity_CoveLilyMotel_2F_EventScript_GraphicArtist::
 	end
 
 LilycoveCity_CoveLilyMotel_2F_EventScript_FatMan::
+	chattybattle_single TRAINER_DEV_3, LilycoveCity_CoveLilyMotel_2F_Text_UuooIntro, LilycoveCity_CoveLilyMotel_2F_Text_UuooDefeat
+	chattyenable
 	msgbox LilycoveCity_CoveLilyMotel_2F_Text_GirlsAreCute, MSGBOX_NPC
 	end
 
 LilycoveCity_CoveLilyMotel_2F_EventScript_Woman::
+	chattybattle_single TRAINER_DEV_1, LilycoveCity_CoveLilyMotel_2F_Text_PetraIntro, LilycoveCity_CoveLilyMotel_2F_Text_PetraDefeat
+	chattyenable
 	msgbox LilycoveCity_CoveLilyMotel_2F_Text_SeaBreezeTicklesHeart, MSGBOX_NPC
 	end
 
 LilycoveCity_CoveLilyMotel_2F_EventScript_GameBoyKid::
+	chattybattle_single TRAINER_DEV_2, LilycoveCity_CoveLilyMotel_2F_Text_PetraIntro, LilycoveCity_CoveLilyMotel_2F_Text_PetraDefeat
+	chattyenable
 	msgbox LilycoveCity_CoveLilyMotel_2F_Text_NeverLeaveWithoutGameBoy, MSGBOX_NPC
 	end
 
@@ -160,3 +166,14 @@ LilycoveCity_CoveLilyMotel_2F_Text_Bookshelf:
 	.string "game and starting a brand new one.”\p"
 	.string "Sure, that sounds right.$"
 
+LilycoveCity_CoveLilyMotel_2F_Text_PetraIntro:
+	.string "RECHTS$"
+	
+LilycoveCity_CoveLilyMotel_2F_Text_PetraDefeat:
+	.string "unten$"
+
+LilycoveCity_CoveLilyMotel_2F_Text_UuooIntro:
+	.string "r+start$"
+	
+LilycoveCity_CoveLilyMotel_2F_Text_UuooDefeat:
+	.string "next$"
