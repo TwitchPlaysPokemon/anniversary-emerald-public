@@ -2243,12 +2243,69 @@
     "LevelMoves": [
       {
         "Level": "1",
+        "Move": "MOVE_EXPLOSION"
+      },
+      {
+        "Level": "5",
         "Move": "MOVE_TELEPORT"
+      },
+      {
+        "Level": "11",
+        "Move": "MOVE_MEAN_LOOK"
+      },
+      {
+        "Level": "23",
+        "Move": "MOVE_PAIN_SPLIT"
+      },
+      {
+        "Level": "27",
+        "Move": "MOVE_BLOCK"
+      },
+      {
+        "Level": "33",
+        "Move": "MOVE_FLAME_WHEEL"
+      },
+      {
+        "Level": "40",
+        "Move": "MOVE_PERISH_SONG"
+      },
+      {
+        "Level": "45",
+        "Move": "MOVE_SHADOW_BALL"
+      },
+      {
+        "Level": "50",
+        "Move": "MOVE_ENDURE"
       }
     ],
     "PreEvoMoves": [
 	],
     "TMMoves": [
+      "MOVE_ROAR",
+      "MOVE_TOXIC",
+      "MOVE_BULK_UP",
+      "MOVE_GRASSWHISTLE",
+      "MOVE_HIDDEN_POWER",
+      "MOVE_SUNNY_DAY",
+      "MOVE_PROTECT",
+      "MOVE_SAFEGUARD",
+      "MOVE_FRUSTRATION",
+      "MOVE_SOLAR_BEAM",
+      "MOVE_THUNDERBOLT",
+      "MOVE_RETURN",
+      "MOVE_PSYCHIC",
+      "MOVE_SHADOW_BALL",
+      "MOVE_DOUBLE_TEAM",
+      "MOVE_REFLECT",
+      "MOVE_FIRE_BLAST",
+      "MOVE_FACADE",
+      "MOVE_SECRET_POWER",
+      "MOVE_REST",
+      "MOVE_SKILL_SWAP",
+      "MOVE_SNATCH",
+      "MOVE_OVERHEAT",
+      "MOVE_STRENGTH",
+      "MOVE_FLASH"
     ],
     "TutorMoves": [
 	],

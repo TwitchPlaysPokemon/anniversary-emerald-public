@@ -27430,6 +27430,22 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u16 gShinyOverworldPalette_Seamadio[] = INCBIN_U16("graphics/pokemon/seamadio/overworld_shiny.gbapal");
 #endif //OW_PKMN_OBJECTS_SHARE_PALETTES
 #endif //OW_POKEMON_OBJECT_EVENTS
+
+    const u32 gMonFrontPic_Burstmadio[] = INCBIN_U32("graphics/pokemon/burstmadio/anim_front.4bpp.smol");
+    const u16 gMonPalette_Burstmadio[] = INCBIN_U16("graphics/pokemon/burstmadio/normal.gbapal");
+    const u32 gMonBackPic_Burstmadio[] = INCBIN_U32("graphics/pokemon/burstmadio/back.4bpp.smol");
+    const u16 gMonShinyPalette_Burstmadio[] = INCBIN_U16("graphics/pokemon/burstmadio/shiny.gbapal");
+    const u8 gMonIcon_Burstmadio[] = INCBIN_U8("graphics/pokemon/burstmadio/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Burstmadio[] = INCBIN_U8("graphics/pokemon/burstmadio/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Burstmadio[] = INCBIN_COMP("graphics/pokemon/burstmadio/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Burstmadio[] = INCBIN_U16("graphics/pokemon/burstmadio/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Burstmadio[] = INCBIN_U16("graphics/pokemon/burstmadio/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_MADIO
 // Extra Pokémon - End
 
