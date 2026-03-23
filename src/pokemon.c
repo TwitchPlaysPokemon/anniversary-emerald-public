@@ -6142,6 +6142,7 @@ u16 GetBattleBGM(void)
             return MUS_VS_ORRE_R3;
         case TRAINER_CLASS_PALDEA_ELITE:
             return MUS_NEMONA;
+        case TRAINER_CLASS_PROF:
         case TRAINER_CLASS_WORLD_ELITE:
             return MUS_VS_WORLD;
         case TRAINER_CLASS_SALON_MAIDEN:
