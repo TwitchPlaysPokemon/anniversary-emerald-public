@@ -1,6 +1,6 @@
 voice_group credits
 	voice_keysplit_all voicegroup_rs_drumset
-	voice_keysplit voicegroup_piano_keysplit, keysplit_piano
+	voice_keysplit voicegroup_extra_keysplit, keysplit_extra
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1_alt 60, 0, 0, 1, 1, 5, 2, 4

@@ -213,6 +213,7 @@
 .include "sound/voicegroups/keysplits/synth_bass_hg.inc"
 .include "sound/voicegroups/keysplits/trumpet_hg.inc"
 .include "sound/voicegroups/keysplits/piano_bw.inc"
+.include "sound/voicegroups/keysplits/extra.inc"
 
 @ ANNIVERSARY SONGS
 .include "sound/voicegroups/nemona.inc"

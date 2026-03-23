@@ -57,3 +57,10 @@ keysplit flute_hg, 0
 	split 1, 75
 	split 2, 83
 	split 3, 127
+
+keysplit extra, 0
+	split 0, 36
+	split 1, 55
+	split 2, 70
+	split 3, 91
+	split 4, 108
