@@ -2429,6 +2429,10 @@ gCryTable::
 	cry Cry_Libabeel
 .endif @ P_FAMILY_LIBABEEL
 
+.if P_FAMILY_PHANCERO == TRUE
+	cry Cry_Phancero
+.endif @ P_FAMILY_PHANCERO
+
 .if P_FAMILY_PIKACHU == TRUE
 	cry Cry_Machu
 .endif @ P_FAMILY_PIKACHU
@@ -4912,6 +4916,10 @@ gCryTable_Reverse::
 .if P_FAMILY_LIBABEEL == TRUE
 	cry_reverse Cry_Libabeel
 .endif @ P_FAMILY_LIBABEEL
+
+.if P_FAMILY_PHANCERO == TRUE
+	cry_reverse Cry_Phancero
+.endif @ P_FAMILY_PHANCERO
 
 .if P_FAMILY_PIKACHU == TRUE
 	cry_reverse Cry_Machu

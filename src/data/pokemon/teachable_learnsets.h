@@ -42227,6 +42227,13 @@ static const u16 sLibabeelTeachableLearnset[] = {
 };
 #endif //P_FAMILY_LIBABEEL
 
+#if P_FAMILY_PHANCERO
+static const u16 sPhanceroTeachableLearnset[] = {
+    MOVE_AERIAL_ACE,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_PHANCERO
+
 #if P_FAMILY_M
 static const u16 sAnedepamiTeachableLearnset[] = {
     MOVE_BODY_SLAM,

@@ -385,6 +385,82 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_LIBABEEL
 
+#if P_FAMILY_PHANCERO
+    [SPECIES_PHANCERO] =
+    {
+        .baseHP        = 178,
+        .baseAttack    = 137,
+        .baseDefense   = 57,
+        .baseSpeed     = 128,
+        .baseSpAttack  = 85,
+        .baseSpDefense = 128,
+        .types = MON_TYPES(TYPE_FLYING, TYPE_GHOST),
+        .catchRate = 3,
+        .expYield = 216,
+        .evYield_HP = 0,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 20,
+        .friendship = 70,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_CACOPHONY, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_PURPLE,
+        .speciesName = _("Phancero"),
+        .cryId = CRY_PHANCERO,
+        .natDexNum = NATIONAL_DEX_PHANCERO,
+        .categoryName = _("Glitchbird"),
+        .height = 15,
+        .weight = 468,
+        .description = COMPOUND_STRING(
+            "A lost bird that creates illusions to\n"
+			"protect itself. It has rarely been seen\n"
+			"in reality."),
+        .pokemonScale = 269,
+        .pokemonOffset = -2,
+        .trainerScale = 256,
+        .trainerOffset = -2,
+        .frontPic = gMonFrontPic_Phancero,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 50),
+        ),
+        .enemyMonElevation = 6,
+        .frontAnimId = ANIM_CIRCULAR_VIBRATE,
+        .backPic = gMonBackPic_Phancero,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_H_VIBRATE,
+        .palette = gMonPalette_Phancero,
+        .shinyPalette = gMonShinyPalette_Phancero,
+        .iconSprite = gMonIcon_Phancero,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(1, 17, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Phancero)
+        /*OVERWORLD(
+            sPicTable_Phancero,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Phancero,
+            gShinyOverworldPalette_Phancero
+        )*/
+        .isLegendary = TRUE,
+        .isFrontierBanned = TRUE,
+        .perfectIVCount = LEGENDARY_PERFECT_IV_COUNT,
+        .levelUpLearnset = sPhanceroLevelUpLearnset,
+        .teachableLearnset = sPhanceroTeachableLearnset,
+    },
+#endif //P_FAMILY_PHANCERO
+
 // Bronze
 
 #if P_FAMILY_MISSINGNO
