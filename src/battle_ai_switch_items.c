@@ -557,6 +557,7 @@ static bool32 FindMonThatAbsorbsOpponentsMove(u32 battler)
     else if (IsSoundMove(incomingMove) || (isOpposingBattlerChargingOrInvulnerable && IsSoundMove(incomingMove)))
     {
         absorbingTypeAbilities[numAbsorbingAbilities++] = ABILITY_SOUNDPROOF;
+        absorbingTypeAbilities[numAbsorbingAbilities++] = ABILITY_CACOPHONY;
     }
     else if (IsBallisticMove(incomingMove) || (isOpposingBattlerChargingOrInvulnerable && IsBallisticMove(incomingMove)))
     {
@@ -677,6 +678,7 @@ static bool32 ShouldSwitchIfBadlyStatused(u32 battler)
     if (gBattleMons[battler].volatiles.perishSong
         && gDisableStructs[battler].perishSongTimer == 0
         && monAbility != ABILITY_SOUNDPROOF
+        && monAbility != ABILITY_CACOPHONY
         && RandomPercentage(RNG_AI_SWITCH_PERISH_SONG, GetSwitchChance(SHOULD_SWITCH_PERISH_SONG)))
         return SetSwitchinAndSwitch(battler, PARTY_SIZE);
 

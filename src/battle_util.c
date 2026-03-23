@@ -3442,6 +3442,7 @@ bool32 CanAbilityBlockMove(u32 battlerAtk, u32 battlerDef, enum Ability abilityA
 
     switch (abilityDef)
     {
+    case ABILITY_CACOPHONY:
     case ABILITY_SOUNDPROOF:
         if (IsSoundMove(move) && !(GetBattlerMoveTargetType(battlerAtk, move) & MOVE_TARGET_USER))
             battleScriptBlocksMove = BattleScript_SoundproofProtected;
