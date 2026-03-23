@@ -26772,6 +26772,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_LIBABEEL
 
+#if P_FAMILY_PHANCERO
+    const u32 gMonFrontPic_Phancero[] = INCBIN_U32("graphics/pokemon/phancero/anim_front.4bpp.smol");
+    const u16 gMonPalette_Phancero[] = INCBIN_U16("graphics/pokemon/phancero/normal.gbapal");
+    const u32 gMonBackPic_Phancero[] = INCBIN_U32("graphics/pokemon/phancero/back.4bpp.smol");
+    const u16 gMonShinyPalette_Phancero[] = INCBIN_U16("graphics/pokemon/phancero/shiny.gbapal");
+    const u8 gMonIcon_Phancero[] = INCBIN_U8("graphics/pokemon/phancero/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Phancero[] = INCBIN_U8("graphics/pokemon/phancero/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Phancero[] = INCBIN_COMP("graphics/pokemon/phancero/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Phancero[] = INCBIN_U16("graphics/pokemon/phancero/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Phancero[] = INCBIN_U16("graphics/pokemon/phancero/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_PHANCERO
+
 // Extra Pokémon - Vega
 
 #if P_FAMILY_PIKACHU

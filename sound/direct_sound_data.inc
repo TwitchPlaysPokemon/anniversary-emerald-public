@@ -6161,6 +6161,12 @@ Cry_Libabeel::
 	.incbin "sound/direct_sound_samples/cries/libabeel.bin"
 .endif @ P_FAMILY_LIBABEEL
 
+.if P_FAMILY_PHANCERO == TRUE
+	.align 2
+Cry_Phancero::
+	.incbin "sound/direct_sound_samples/cries/phancero.bin"
+.endif @ P_FAMILY_PHANCERO
+
 .if P_FAMILY_PIKACHU == TRUE
 	.align 2
 Cry_Machu::
