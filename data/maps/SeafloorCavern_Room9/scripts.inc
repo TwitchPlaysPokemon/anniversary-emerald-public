@@ -12,6 +12,7 @@ SeafloorCavern_Room9_EventScript_ArchieAwakenKyogre::
 	applymovement LOCALID_PLAYER, SeafloorCavern_Room9_Movement_Delay32
 	waitmovement 0
 	playbgm MUS_ENCOUNTER_AQUA, FALSE
+	chattyenable
 	msgbox SeafloorCavern_Room9_Text_ArchieHoldItRightThere, MSGBOX_DEFAULT
 	closemessage
 	addobject VAR_0x8004
@@ -32,6 +33,7 @@ SeafloorCavern_Room9_EventScript_ArchieAwakenKyogre::
 	doweather
 	special Script_FadeOutMapMusic
 	waitstate
+	chattydisable
 	msgbox SeafloorCavern_Room9_Text_RedOrbShinesByItself, MSGBOX_DEFAULT
 	special WaitWeather
 	waitstate
@@ -77,6 +79,7 @@ SeafloorCavern_Room9_EventScript_ArchieAwakenKyogre::
 	setvar VAR_0x8005, LOCALID_SEAFLOOR_CAVERN_MAXIE
 	setvar VAR_0x8006, LOCALID_SEAFLOOR_CAVERN_GRUNT_1
 	setvar VAR_0x8007, LOCALID_SEAFLOOR_CAVERN_GRUNT_2
+	chattyenable
 	msgbox SeafloorCavern_Room9_Text_ArchieWhereDidKyogreGo, MSGBOX_DEFAULT
 	playse SE_PC_LOGIN
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft

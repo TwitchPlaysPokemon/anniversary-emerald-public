@@ -616,6 +616,27 @@ gSongTable::
 	song ph_nurse_blend, MUSIC_PLAYER_SE2, 2
 	song ph_nurse_held, MUSIC_PLAYER_SE2, 2
 	song ph_nurse_solo, MUSIC_PLAYER_SE2, 2
+	song mus_nemona, MUSIC_PLAYER_BGM, 0
+	song mus_swshtower, MUSIC_PLAYER_BGM, 0
+	song mus_vs_sus, MUSIC_PLAYER_BGM, 0
+	song mus_susworld, MUSIC_PLAYER_BGM, 0
+	song mus_vs_kalos_dp, MUSIC_PLAYER_BGM, 0
+	song mus_vs_ube4, MUSIC_PLAYER_BGM, 0
+	song mus_vs_asv_gym_leader, MUSIC_PLAYER_BGM, 0
+	song mus_vs_orre_r3, MUSIC_PLAYER_BGM, 0
+	song mus_vs_champ_hgss, MUSIC_PLAYER_BGM, 0
+	song mus_vs_rocket_hgss, MUSIC_PLAYER_BGM, 0
+	song mus_vs_cynthia, MUSIC_PLAYER_BGM, 0
+	song mus_vs_iris, MUSIC_PLAYER_BGM, 0
+	song mus_vs_kahuna, MUSIC_PLAYER_BGM, 0
+	song mus_vs_alder, MUSIC_PLAYER_BGM, 0
+	song mus_vs_vsby, MUSIC_PLAYER_BGM, 0
+	song mus_vs_gym_unova, MUSIC_PLAYER_BGM, 0
+	song mus_vs_gym_sinnoh, MUSIC_PLAYER_BGM, 0
+	song mus_vs_gym_johto, MUSIC_PLAYER_BGM, 0
+	song mus_vs_cipher_admin, MUSIC_PLAYER_BGM, 0
+	song mus_vs_world, MUSIC_PLAYER_BGM, 0
+	song mus_vs_yumegatari, MUSIC_PLAYER_BGM, 0
 
 	.align 2
 dummy_song_header:

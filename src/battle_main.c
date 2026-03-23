@@ -77,6 +77,7 @@
 #include "constants/weather.h"
 #include "cable_club.h"
 #include "test/test_runner_battle.h"
+#include "chatty.h"
 
 extern const struct BgTemplate gBattleBgTemplates[];
 extern const struct WindowTemplate *const gBattleWindowTemplates[];
@@ -303,8 +304,8 @@ static const s8 sCenterToCornerVecXs[8] ={-32, -16, -16, -32, -32};
 // [TRAINER_CLASS_XYZ] = { _("name"), <money=5>, <ball=BALL_POKE> }
 const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
 {
-    [TRAINER_CLASS_PKMN_TRAINER_1] = { _("{PKMN} TRAINER") },
-    [TRAINER_CLASS_PKMN_TRAINER_2] = { _("{PKMN} TRAINER") },
+    [TRAINER_CLASS_PKMN_TRAINER_1] = { _("{PKMN} TRAINER"), 20 },
+    [TRAINER_CLASS_PKMN_TRAINER_2] = { _("{PKMN} TRAINER"), 20 },
     [TRAINER_CLASS_HIKER] = { _("HIKER"), 10 },
     [TRAINER_CLASS_TEAM_AQUA] = { _("TEAM AQUA") },
     [TRAINER_CLASS_PKMN_BREEDER] = { _("{PKMN} BREEDER"), 10, B_TRAINER_CLASS_POKE_BALLS >= GEN_8 ? BALL_HEAL : BALL_FRIEND },
@@ -314,7 +315,7 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_SWIMMER_M] = { _("SWIMMER♂"), 2, BALL_DIVE },
     [TRAINER_CLASS_TEAM_MAGMA] = { _("TEAM MAGMA") },
     [TRAINER_CLASS_EXPERT] = { _("EXPERT"), 10 },
-    [TRAINER_CLASS_AQUA_ADMIN] = { _("AQUA ADMIN"), 10 },
+    [TRAINER_CLASS_AQUA_ADMIN] = { _("AQUA ADMIN"), 20 },
     [TRAINER_CLASS_BLACK_BELT] = { _("BLACK BELT"), 8, BALL_ULTRA },
     [TRAINER_CLASS_AQUA_LEADER] = { _("AQUA LEADER"), 20, BALL_MASTER },
     [TRAINER_CLASS_HEX_MANIAC] = { _("HEX MANIAC"), 6 },
@@ -352,8 +353,8 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_TWINS] = { _("TWINS"), 3 },
     [TRAINER_CLASS_SAILOR] = { _("SAILOR"), 8 },
     [TRAINER_CLASS_COOLTRAINER_2] = { _("COOLTRAINER"), 5, BALL_ULTRA },
-    [TRAINER_CLASS_MAGMA_ADMIN] = { _("MAGMA ADMIN"), 10 },
-    [TRAINER_CLASS_RIVAL] = { _("{PKMN} TRAINER"), 15 },
+    [TRAINER_CLASS_MAGMA_ADMIN] = { _("MAGMA ADMIN"), 20 },
+    [TRAINER_CLASS_RIVAL] = { _("{PKMN} TRAINER"), 20 },
     [TRAINER_CLASS_BUG_CATCHER] = { _("BUG CATCHER"), 4 },
     [TRAINER_CLASS_PKMN_RANGER] = { _("{PKMN} RANGER"), 12 },
     [TRAINER_CLASS_MAGMA_LEADER] = { _("MAGMA LEADER"), 20, BALL_MASTER },
@@ -368,12 +369,34 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_FACTORY_HEAD] = { _("FACTORY HEAD") },
     [TRAINER_CLASS_PIKE_QUEEN] = { _("PIKE QUEEN") },
     [TRAINER_CLASS_PYRAMID_KING] = { _("PYRAMID KING") },
-    [TRAINER_CLASS_RS_PROTAG] = { _("{PKMN} TRAINER") },
-    [TRAINER_CLASS_SUS] = { _("SUS") },
-    [TRAINER_CLASS_ELF_COACH] = { _("ELF COACH") },
-    [TRAINER_CLASS_PKMN_TRAINER_JP] = { _("{PKMN}TORÊNÂ") },
-    [TRAINER_CLASS_DREAM_GIRL] = { _("DREAM GIRL") },
-    [TRAINER_CLASS_SURVEY_CORPS] = { _("SURVEY CORPS") },
+    [TRAINER_CLASS_RS_PROTAG] = { _("{PKMN} TRAINER"), 20 },
+    [TRAINER_CLASS_SUS] = { _("SUS"), 20 },
+    [TRAINER_CLASS_ELF_COACH] = { _("ELF COACH"), 20 },
+    [TRAINER_CLASS_PKMN_TRAINER_JP] = { _("{PKMN}TORÊNÂ"), 20 },
+    [TRAINER_CLASS_PKMN_TRAINER_DE] = { _("{PKMN}-TRAINER"), 20 },
+    [TRAINER_CLASS_DREAM_GIRL] = { _("DREAM GIRL"), 50 },
+    [TRAINER_CLASS_SURVEY_CORPS] = { _("SURVEY CORPS"), 25 },
+    [TRAINER_CLASS_TRICK_MASTER] = { _("TRICK"), 30 },
+    [TRAINER_CLASS_ORRE_TRAINER] = { _("{PKMN} TRAINER"), 20 },
+    [TRAINER_CLASS_KANTO_TRAINER] = { _("{PKMN} TRAINER"), 20 },
+    [TRAINER_CLASS_KANTO_INTERVIEWER] = { _("{PKMN} TRAINER"), 24 },
+    [TRAINER_CLASS_KANTO_WINSTRATE] = { _("BREW"), 20 },
+    [TRAINER_CLASS_UNOVA_WINSTRATE] = { _("BREW"), 20 },
+    [TRAINER_CLASS_ROCKET_AQUA] = { _("TEAM AQUA") },
+    [TRAINER_CLASS_ROCKET_ADMIN] = { _("AQUA ADMIN"), 20 },
+    [TRAINER_CLASS_CIPHER_ADMIN] = { _("MAGMA ADMIN"), 20 },
+    [TRAINER_CLASS_JOHTO_LEADER] = { _("LEADER"), 25 },
+    [TRAINER_CLASS_ORRE_LEADER] = { _("LEADER"), 25 },
+    [TRAINER_CLASS_SINNOH_LEADER] = { _("LEADER"), 25 },
+    [TRAINER_CLASS_SINNOH_LEADER_2] = { _("LEADER"), 25 },
+    [TRAINER_CLASS_UNOVA_LEADER] = { _("LEADER"), 25 },
+    [TRAINER_CLASS_ALOLA_LEADER] = { _("LEADER"), 25 },
+    [TRAINER_CLASS_TOHOAK_LEADER] = { _("LEADER"), 25 },
+    [TRAINER_CLASS_CYENN_ELITE] = { _("ELITE FOUR"), 25, BALL_ULTRA },
+    [TRAINER_CLASS_ORRE_ELITE] = { _("ELITE FOUR"), 25, BALL_ULTRA },
+    [TRAINER_CLASS_PALDEA_ELITE] = { _("ELITE FOUR"), 25, BALL_ULTRA },
+    [TRAINER_CLASS_WORLD_ELITE] = { _("ELITE FOUR"), 25, BALL_ULTRA },
+    [TRAINER_CLASS_UNOVA_CHAMPION] = { _("{PKMN} TRAINER"), 50 },
     [TRAINER_CLASS_PROF] = { _("PROF."), 15 },
 };
 
@@ -5463,6 +5486,10 @@ static void HandleEndTurn_BattleWon(void)
         switch (GetTrainerClassFromId(TRAINER_BATTLE_PARAM.opponentA))
         {
         case TRAINER_CLASS_ELITE_FOUR:
+        case TRAINER_CLASS_CYENN_ELITE:
+        case TRAINER_CLASS_ORRE_ELITE:
+        case TRAINER_CLASS_PALDEA_ELITE:
+        case TRAINER_CLASS_WORLD_ELITE:
         case TRAINER_CLASS_CHAMPION:
             PlayBGM(MUS_VICTORY_LEAGUE);
             break;
@@ -5473,9 +5500,19 @@ static void HandleEndTurn_BattleWon(void)
         case TRAINER_CLASS_MAGMA_ADMIN:
         case TRAINER_CLASS_MAGMA_LEADER:
         case TRAINER_CLASS_SUS:
+        case TRAINER_CLASS_ROCKET_AQUA:
+        case TRAINER_CLASS_ROCKET_ADMIN:
+        case TRAINER_CLASS_CIPHER_ADMIN:
             PlayBGM(MUS_VICTORY_AQUA_MAGMA);
             break;
         case TRAINER_CLASS_LEADER:
+        case TRAINER_CLASS_JOHTO_LEADER:
+        case TRAINER_CLASS_ORRE_LEADER:
+        case TRAINER_CLASS_SINNOH_LEADER:
+        case TRAINER_CLASS_SINNOH_LEADER_2:
+        case TRAINER_CLASS_UNOVA_LEADER:
+        case TRAINER_CLASS_ALOLA_LEADER:
+        case TRAINER_CLASS_TOHOAK_LEADER:
             PlayBGM(MUS_VICTORY_GYM_LEADER);
             break;
         default:
@@ -5847,6 +5884,7 @@ enum Type TrySetAteType(u32 move, u32 battlerAtk, enum Ability attackerAbility)
             return ateType;
         break;
     case EFFECT_HIDDEN_POWER:
+    case EFFECT_CHATTY_HIDDEN_POWER:
     case EFFECT_WEATHER_BALL:
     case EFFECT_NATURAL_GIFT:
     case EFFECT_CHANGE_TYPE_ON_ITEM:
@@ -5890,6 +5928,7 @@ enum Type GetDynamicMoveType(struct Pokemon *mon, u32 move, u32 battler, enum Mo
     enum Ability ability;
     enum HoldEffect holdEffect;
     enum Gimmick gimmick = GetActiveGimmick(battler);
+    bool8 monIsEnemy = !IsOnPlayerSide(battler);
 
     if (state == MON_IN_BATTLE)
     {
@@ -5956,6 +5995,14 @@ enum Type GetDynamicMoveType(struct Pokemon *mon, u32 move, u32 battler, enum Mo
             return moveType;
         }
         break;
+    case EFFECT_CHATTY_HIDDEN_POWER:
+        if (IsChattyReady()) {
+            if (monIsEnemy)
+                return sChattyEnemyHPType;
+            else
+                return sChattyHPType;
+        }
+        // Fallthrough
     case EFFECT_HIDDEN_POWER:
         {
             u32 typeBits = 0;
@@ -6107,6 +6154,7 @@ enum Type GetDynamicMoveType(struct Pokemon *mon, u32 move, u32 battler, enum Mo
           && moveEffect != EFFECT_TERRAIN_PULSE
           && moveEffect != EFFECT_NATURAL_GIFT
           && moveEffect != EFFECT_HIDDEN_POWER
+          && moveEffect != EFFECT_CHATTY_HIDDEN_POWER
           && moveEffect != EFFECT_WEATHER_BALL
           && ability == ABILITY_NORMALIZE
           && gimmick != GIMMICK_Z_MOVE)

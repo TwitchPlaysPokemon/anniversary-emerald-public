@@ -71,6 +71,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sChikoritaTeachableLearnset,
         .eggMoveLearnset = sChikoritaEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_BAYLEEF}),
+        .formSpeciesIdTable = sChikoritaFormSpeciesIdTable,
     },
 
     [SPECIES_BAYLEEF] =
@@ -1647,6 +1648,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         )
         .levelUpLearnset = sLanturnLevelUpLearnset,
         .teachableLearnset = sLanturnTeachableLearnset,
+		.formSpeciesIdTable = sLanturnFormSpeciesIdTable,
     },
 #endif //P_FAMILY_CHINCHOU
 
@@ -1790,6 +1792,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     #if P_GEN_4_CROSS_EVOS
         .evolutions = EVOLUTION({EVO_ITEM, ITEM_SHINY_STONE, SPECIES_TOGEKISS}),
     #endif
+		.formSpeciesIdTable = sTogeticFormSpeciesIdTable,
     },
 
 #if P_GEN_4_CROSS_EVOS
@@ -2029,6 +2032,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         )
         .levelUpLearnset = sXatuLevelUpLearnset,
         .teachableLearnset = sXatuTeachableLearnset,
+		.formSpeciesIdTable = sXatuFormSpeciesIdTable,
     },
 #endif //P_FAMILY_NATU
 
@@ -2478,6 +2482,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sMarillTeachableLearnset,
         .eggMoveLearnset = sMarillEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 18, SPECIES_AZUMARILL}),
+		.formSpeciesIdTable = sMarillFormSpeciesIdTable,
     },
 
     [SPECIES_AZUMARILL] =
@@ -2633,6 +2638,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sBonslyTeachableLearnset,
         .eggMoveLearnset = sBonslyEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_SUDOWOODO, CONDITIONS({IF_KNOWS_MOVE, MOVE_MIMIC})}),
+		.formSpeciesIdTable = sBonslyFormSpeciesIdTable,
     },
 #endif //P_GEN_4_CROSS_EVOS
 
@@ -2718,6 +2724,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .levelUpLearnset = sSudowoodoLevelUpLearnset,
         .teachableLearnset = sSudowoodoTeachableLearnset,
         .eggMoveLearnset = sSudowoodoEggMoveLearnset,
+		.formSpeciesIdTable = sSudowoodoFormSpeciesIdTable,
     },
 #endif //P_FAMILY_SUDOWOODO
 
@@ -3626,6 +3633,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .levelUpLearnset = sQuagsireLevelUpLearnset,
         .teachableLearnset = sQuagsireTeachableLearnset,
 		.isMegaEvolution = TRUE,
+        .formSpeciesIdTable = sQuagsireFormSpeciesIdTable,
     },
 
 #if P_PALDEAN_FORMS
@@ -3848,6 +3856,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     #if P_GEN_4_CROSS_EVOS
         .evolutions = EVOLUTION({EVO_ITEM, ITEM_DUSK_STONE, SPECIES_HONCHKROW}),
     #endif
+		.formSpeciesIdTable = sMurkrowFormSpeciesIdTable,
     },
 
 #if P_GEN_4_CROSS_EVOS
@@ -4713,6 +4722,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_DUDUNSPARCE_TWO_SEGMENT, CONDITIONS({IF_KNOWS_MOVE, MOVE_HYPER_DRILL}, {IF_PID_MODULO_100_GT, 0})},
                                 {EVO_LEVEL, 0, SPECIES_DUDUNSPARCE_THREE_SEGMENT, CONDITIONS({IF_KNOWS_MOVE, MOVE_HYPER_DRILL}, {IF_PID_MODULO_100_EQ, 0})}),
     #endif
+		.formSpeciesIdTable = sDunsparceFormSpeciesIdTable,
     },
 
 #if P_GEN_9_CROSS_EVOS
@@ -5000,6 +5010,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         )
         .levelUpLearnset = sGliscorLevelUpLearnset,
         .teachableLearnset = sGliscorTeachableLearnset,
+		.formSpeciesIdTable = sGliscorFormSpeciesIdTable
     },
 #endif //P_GEN_4_CROSS_EVOS
 #endif //P_FAMILY_GLIGAR
@@ -6358,6 +6369,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         )
         .levelUpLearnset = sMagcargoLevelUpLearnset,
         .teachableLearnset = sMagcargoTeachableLearnset,
+		.formSpeciesIdTable = sMagcargoFormSpeciesIdTable,
     },
 #endif //P_FAMILY_SLUGMA
 
@@ -7731,6 +7743,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         )
         .levelUpLearnset = sDonphanLevelUpLearnset,
         .teachableLearnset = sDonphanTeachableLearnset,
+        .formSpeciesIdTable = sDonphanFormSpeciesIdTable,
     },
 #endif //P_FAMILY_PHANPY
 
@@ -8023,6 +8036,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .levelUpLearnset = sMiltankLevelUpLearnset,
         .teachableLearnset = sMiltankTeachableLearnset,
         .eggMoveLearnset = sMiltankEggMoveLearnset,
+        .formSpeciesIdTable = sMiltankFormSpeciesIdTable,
     },
 #endif //P_FAMILY_MILTANK
 
@@ -8186,6 +8200,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .perfectIVCount = LEGENDARY_PERFECT_IV_COUNT,
         .levelUpLearnset = sEnteiLevelUpLearnset,
         .teachableLearnset = sEnteiTeachableLearnset,
+        .formSpeciesIdTable = sEnteiFormSpeciesIdTable,
     },
 #endif //P_FAMILY_ENTEI
 

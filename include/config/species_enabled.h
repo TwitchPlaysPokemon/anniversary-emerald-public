@@ -29,6 +29,7 @@
 #define P_ULTRA_BURST_FORMS              TRUE // Ultra Necrozma only.
 #define P_GIGANTAMAX_FORMS               TRUE
 #define P_TERA_FORMS                     TRUE
+#define P_ALLOW_MEGA_INTO_OTHER_SPECIES  TRUE // Lets Wooper mega-evolve into Quagsire for Wooper Christmas reference
 
 #define P_GEN_9_MEGA_EVOLUTIONS          P_MEGA_EVOLUTIONS // Mega Evolutions introduced in Z-A and its DLC
 

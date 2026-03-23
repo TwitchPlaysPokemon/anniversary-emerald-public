@@ -18,6 +18,7 @@
 #include "agb_flash.h"
 #include "event_data.h"
 #include "constants/event_objects.h"
+#include "chatty.h"
 
 static void ApplyNewEncryptionKeyToAllEncryptedData(u32 encryptionKey);
 
@@ -138,6 +139,9 @@ void MoveSaveBlocks_ResetHeap(void)
     encryptionKey = Random32();
     ApplyNewEncryptionKeyToAllEncryptedData(encryptionKey);
     gSaveBlock2Ptr->encryptionKey = encryptionKey;
+
+    //refresh Chatty
+    sChattyReady = FALSE;
 }
 
 u32 UseContinueGameWarp(void)

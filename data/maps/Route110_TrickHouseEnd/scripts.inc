@@ -129,6 +129,8 @@ Route110_TrickHouseEnd_EventScript_CompletedPuzzle6::
 
 Route110_TrickHouseEnd_EventScript_CompletedPuzzle7::
 	msgbox Route110_TrickHouseEnd_Text_AllNightSettingUpArrows, MSGBOX_DEFAULT
+	msgbox Route110_TrickHouseEnd_Text_OrAreYou, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_TRICK_MASTER_1, Route110_TrickHouseEnd_Text_TrickstersDefeated
 	msgbox Route110_TrickHouseEnd_Text_YouHaveEarnedThisReward, MSGBOX_DEFAULT
 	setvar VAR_TRICK_HOUSE_PRIZE_PICKUP, 0
 	giveitem ITEM_PP_MAX
@@ -141,7 +143,8 @@ Route110_TrickHouseEnd_EventScript_CompletedPuzzle7::
 
 Route110_TrickHouseEnd_EventScript_CompletedPuzzle8::
 	msgbox Route110_TrickHouseEnd_Text_AllNightPolishingFloors, MSGBOX_DEFAULT
-	closemessage
+	msgbox Route110_TrickHouseEnd_Text_YouMayHaveTriumphed, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_TRICK_MASTER_2, Route110_TrickHouseEnd_Text_MysterialsDefeated
 	call_if_eq VAR_FACING, DIR_SOUTH, Route110_TrickHouseEnd_EventScript_TrickMasterFaceAwaySouth
 	call_if_eq VAR_FACING, DIR_NORTH, Route110_TrickHouseEnd_EventScript_TrickMasterFaceAwayNorth
 	call_if_eq VAR_FACING, DIR_WEST, Route110_TrickHouseEnd_EventScript_TrickMasterFaceAwayWest
@@ -291,6 +294,29 @@ Route110_TrickHouseEnd_Text_AllNightToInstallDoors:
 Route110_TrickHouseEnd_Text_AllNightSettingUpArrows:
 	.string "It took me all night setting up arrows…\p"
 	.string "You're my equal in greatness!$"
+
+Route110_TrickHouseEnd_Text_OrAreYou:
+	.string "…or are you?\p"
+	.string "For you see, I still have one trick up\n"
+	.string "my sleeve…\p"
+	.string "I call it… THE TRICKSTERS TROUPE!\p"
+	.string "Surprise!$"
+
+Route110_TrickHouseEnd_Text_TrickstersDefeated:
+	.string "Our carefully crafted traps… How?!$"
+
+Route110_TrickHouseEnd_Text_YouMayHaveTriumphed:
+	.string "…or are you?\p"
+	.string "You may have triumphed over my dear\n"
+	.string "TRICKSTERS TROUPE…\p"
+	.string "So I took inspiration from a certain\n"
+	.string "enigmatic fellow from a faraway land\l"
+	.string "to conceive the ultimate obstacle!\p"
+	.string "Behold… THE MASTERS OF MYSTERY!\p"
+	.string "Whammy!$"
+
+Route110_TrickHouseEnd_Text_MysterialsDefeated:
+	.string "…What now?$"
 
 Route110_TrickHouseEnd_Text_AllNightPolishingFloors:
 	.string "It took me all night polishing floors…\p"

@@ -76,8 +76,11 @@ PetalburgCity_Gym_OnFrame:
 
 PetalburgCity_Gym_EventScript_ReturnFromWallyTutorial::
 	lockall
+	chattydisable
 	msgbox PetalburgCity_Gym_Text_DadSoDidItWorkOut, MSGBOX_DEFAULT
+	chattyenable
 	msgbox PetalburgCity_Gym_Text_WallyThankYouBye, MSGBOX_DEFAULT
+	chattydisable
 	closemessage
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterDown
 	applymovement LOCALID_PETALBURG_GYM_WALLY, PetalburgCity_Gym_Movement_WallyExitGym
@@ -147,9 +150,13 @@ PetalburgCity_Gym_EventScript_BeginWallyTutorial::
 	call_if_eq VAR_0x8008, 1, PetalburgCity_Gym_EventScript_WallyArriveNorth
 	call_if_eq VAR_0x8008, 2, PetalburgCity_Gym_EventScript_WallyArriveWestEast
 	call_if_eq VAR_0x8008, 3, PetalburgCity_Gym_EventScript_WallyArriveWestEast
+	chattyenable
 	msgbox PetalburgCity_Gym_Text_WallyIdLikeAPokemon, MSGBOX_DEFAULT
+	chattydisable
 	msgbox PetalburgCity_Gym_Text_DadOhYoureWallyRight, MSGBOX_DEFAULT
+	chattyenable
 	msgbox PetalburgCity_Gym_Text_WallyIveNeverCaughtAPokemon, MSGBOX_DEFAULT
+	chattydisable
 	msgbox PetalburgCity_Gym_Text_DadHmISee, MSGBOX_DEFAULT
 	call_if_eq VAR_0x8008, 0, PetalburgCity_Gym_EventScript_NormanAddressPlayerSouth
 	call_if_eq VAR_0x8008, 1, PetalburgCity_Gym_EventScript_NormanAddressPlayerNorth
@@ -161,8 +168,13 @@ PetalburgCity_Gym_EventScript_BeginWallyTutorial::
 	call_if_eq VAR_0x8008, 2, PetalburgCity_Gym_EventScript_NormanAddressWallyWest
 	call_if_eq VAR_0x8008, 3, PetalburgCity_Gym_EventScript_NormanAddressWallyEast
 	msgbox PetalburgCity_Gym_Text_IllLoanYouMyZigzagoon, MSGBOX_DEFAULT
-	msgbox PetalburgCity_Gym_Text_WallyThankYouAndDadGivesPokeBall, MSGBOX_DEFAULT
+	chattyenable
+	msgbox PetalburgCity_Gym_Text_WallyWowAPokemon, MSGBOX_DEFAULT
+	chattydisable
+	msgbox PetalburgCity_Gym_Text_DadGivesPokeBall, MSGBOX_DEFAULT
+	chattyenable
 	msgbox PetalburgCity_Gym_Text_WallyOhWowThankYou, MSGBOX_DEFAULT
+	chattydisable
 	call_if_eq VAR_0x8008, 0, PetalburgCity_Gym_EventScript_NormanFaceDoorSouth
 	call_if_eq VAR_0x8008, 1, PetalburgCity_Gym_EventScript_NormanFaceDoorNorth
 	call_if_eq VAR_0x8008, 2, PetalburgCity_Gym_EventScript_NormanFaceDoorWest
@@ -171,6 +183,7 @@ PetalburgCity_Gym_EventScript_BeginWallyTutorial::
 	call_if_eq VAR_0x8008, 1, PetalburgCity_Gym_EventScript_WallyFaceDown
 	call_if_eq VAR_0x8008, 2, PetalburgCity_Gym_EventScript_WallyFacePlayer
 	call_if_eq VAR_0x8008, 3, PetalburgCity_Gym_EventScript_WallyFacePlayer
+	chattyenable
 	msgbox PetalburgCity_Gym_Text_WouldYouReallyComeWithMe, MSGBOX_DEFAULT
 	closemessage
 	setflag FLAG_DONT_TRANSITION_MUSIC
@@ -342,7 +355,7 @@ PetalburgCity_Gym_EventScript_GiveFacade2::
 
 PetalburgCity_Gym_EventScript_NormanRematch::
 	call_if_unset FLAG_STARS_STEPPED_IN, PetalburgCity_Gym_EventScript_NormanRematchIntro
-	trainerbattle_rematch_double TRAINER_NORMAN_2, PetalburgCity_Gym_Text_StarsPreRematch, PetalburgCity_Gym_Text_NormanRematchDefeat, PetalburgCity_Gym_Text_NormanRematchNeedTwoMons
+	chattybattle_rematch_double TRAINER_NORMAN_2, PetalburgCity_Gym_Text_StarsPreRematch, PetalburgCity_Gym_Text_NormanRematchDefeat, PetalburgCity_Gym_Text_NormanRematchNeedTwoMons
 	call_if_defeated TRAINER_NORMAN_5, PetalburgCity_Gym_EventScript_ClearStarsStepFlag
 	msgbox PetalburgCity_Gym_Text_NormanPostRematch, MSGBOX_AUTOCLOSE
 	end
@@ -381,14 +394,17 @@ PetalburgCity_Gym_EventScript_NormanBattle::
 	waitmessage
 	call_if_unset FLAG_STARS_STEPPED_IN, PetalburgCity_Gym_EventScript_StarsStepsIn
 	setflag FLAG_STARS_STEPPED_IN
-	trainerbattle_double TRAINER_NORMAN_1, PetalburgCity_Gym_Text_StarsIntro, PetalburgCity_Gym_Text_NormanDefeat, PetalburgCity_Gym_Text_NormanNeedTwoMons, PetalburgCity_Gym_EventScript_NormanDefeated, NO_MUSIC
+	chattybattle_double TRAINER_NORMAN_1, PetalburgCity_Gym_Text_StarsIntro, PetalburgCity_Gym_Text_NormanDefeat, PetalburgCity_Gym_Text_NormanNeedTwoMons, PetalburgCity_Gym_EventScript_NormanDefeated, NO_MUSIC
 	end
 
 PetalburgCity_Gym_EventScript_NormanDefeated::
+	chattydisable
 	message PetalburgCity_Gym_Text_ReceivedBalanceBadge
 	waitmessage
 	call Common_EventScript_PlayGymBadgeFanfare
+	chattyenable
 	msgbox PetalburgCity_Gym_Text_ExplainBalanceBadgeTakeThis, MSGBOX_DEFAULT
+	chattydisable
 	setflag FLAG_DEFEATED_PETALBURG_GYM
 	settrainerflag TRAINER_NORMAN_2
 	setvar VAR_PETALBURG_GYM_STATE, 7
@@ -418,6 +434,7 @@ PetalburgCity_Gym_EventScript_NormanDefeated::
 	end
 	
 PetalburgCity_Gym_EventScript_StarsIdle::
+	chattyenable
 	msgbox PetalburgCity_Gym_Text_StarsIdle, MSGBOX_NPC
 	end
 	
@@ -1232,9 +1249,11 @@ PetalburgCity_Gym_Text_IllLoanYouMyZigzagoon:
 	.string "Teru, here, I'll loan you my POKéMON.\p"
 	.string "Teru received a ZIGZAGOON!$"
 
-PetalburgCity_Gym_Text_WallyThankYouAndDadGivesPokeBall:
+PetalburgCity_Gym_Text_WallyWowAPokemon:
 	.string "WALLY: Oh, wow!\n"
-	.string "A POKéMON!\p"
+	.string "A POKéMON!$"
+
+PetalburgCity_Gym_Text_DadGivesPokeBall:
 	.string "DAD: Hm. I'll give you a POKé BALL, too.\n"
 	.string "Go for it!\p"
 	.string "Teru received a POKé BALL!$"

@@ -4,6 +4,7 @@ CaveOfOrigin_B1F_MapScripts::
 CaveOfOrigin_B1F_EventScript_Wallace::
 	lock
 	faceplayer
+	chattyenable
 	msgbox CaveOfOrigin_B1F_Text_WallaceStory, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_CAVE_OF_ORIGIN_WALLACE, Common_Movement_WalkInPlaceFasterUp
@@ -18,6 +19,7 @@ CaveOfOrigin_B1F_EventScript_Wallace::
 	applymovement LOCALID_CAVE_OF_ORIGIN_WALLACE, Common_Movement_FacePlayer
 	waitmovement 0
 	message CaveOfOrigin_B1F_Text_WhereIsRayquaza
+	chattydisable
 	waitmessage
 	goto CaveOfOrigin_B1F_EventScript_WheresRayquaza
 
@@ -32,21 +34,28 @@ CaveOfOrigin_B1F_EventScript_WheresRayquaza::
 	end
 
 CaveOfOrigin_B1F_EventScript_AtCaveOfOrigin::
+	chattyenable
 	message CaveOfOrigin_B1F_Text_ButWereInCaveOfOrigin
 	waitmessage
+	chattydisable
 	goto CaveOfOrigin_B1F_EventScript_WheresRayquaza
 
 CaveOfOrigin_B1F_EventScript_AtMtPyre::
+	chattyenable
 	message CaveOfOrigin_B1F_Text_OldLadyDidntMentionThat
 	waitmessage
+	chattydisable
 	goto CaveOfOrigin_B1F_EventScript_WheresRayquaza
 
 CaveOfOrigin_B1F_EventScript_DontRemember::
+	chattyenable
 	message CaveOfOrigin_B1F_Text_CantYouRememberSomehow
 	waitmessage
+	chattydisable
 	goto CaveOfOrigin_B1F_EventScript_WheresRayquaza
 
 CaveOfOrigin_B1F_EventScript_AtSkyPillar::
+	chattyenable
 	msgbox CaveOfOrigin_B1F_Text_WellHeadToSkyPillar, MSGBOX_DEFAULT
 	closemessage
 	playse SE_EXIT

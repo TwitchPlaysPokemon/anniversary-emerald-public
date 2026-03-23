@@ -6,7 +6,7 @@ LilycoveCity_CoveLilyMotel_2F_EventScript_GameDesigner::
 	faceplayer
 	call_if_unset FLAG_TEMP_2, LilycoveCity_CoveLilyMotel_2F_EventScript_ShowMeCompletedDex
 	call_if_set FLAG_TEMP_2, LilycoveCity_CoveLilyMotel_2F_EventScript_ShowDiploma
-	specialvar VAR_RESULT, HasAllHoennMons
+	specialvar VAR_RESULT, HasAllGen3Mons
 	goto_if_eq VAR_RESULT, TRUE, LilycoveCity_CoveLilyMotel_2F_EventScript_AllHoennMonsFanfare
 	release
 	end
@@ -40,14 +40,20 @@ LilycoveCity_CoveLilyMotel_2F_EventScript_GraphicArtist::
 	end
 
 LilycoveCity_CoveLilyMotel_2F_EventScript_FatMan::
+	chattybattle_single TRAINER_DEV_3, LilycoveCity_CoveLilyMotel_2F_Text_UuooIntro, LilycoveCity_CoveLilyMotel_2F_Text_UuooDefeat
+	chattyenable
 	msgbox LilycoveCity_CoveLilyMotel_2F_Text_GirlsAreCute, MSGBOX_NPC
 	end
 
 LilycoveCity_CoveLilyMotel_2F_EventScript_Woman::
+	chattybattle_single TRAINER_DEV_1, LilycoveCity_CoveLilyMotel_2F_Text_PetraIntro, LilycoveCity_CoveLilyMotel_2F_Text_PetraDefeat
+	chattyenable
 	msgbox LilycoveCity_CoveLilyMotel_2F_Text_SeaBreezeTicklesHeart, MSGBOX_NPC
 	end
 
 LilycoveCity_CoveLilyMotel_2F_EventScript_GameBoyKid::
+	chattybattle_single TRAINER_DEV_2, LilycoveCity_CoveLilyMotel_2F_Text_PetraIntro, LilycoveCity_CoveLilyMotel_2F_Text_PetraDefeat
+	chattyenable
 	msgbox LilycoveCity_CoveLilyMotel_2F_Text_NeverLeaveWithoutGameBoy, MSGBOX_NPC
 	end
 
@@ -82,8 +88,12 @@ LilycoveCity_CoveLilyMotel_2F_Text_ShowMeCompletedDex:
 LilycoveCity_CoveLilyMotel_2F_Text_FilledPokedexGiveYouThis:
 	.string "Wow! That's awesome!\n"
 	.string "Yep, it's totally awesome!\p"
-	.string "This POKéDEX is completely filled!\n"
-	.string "You really must love POKéMON!\p"
+	.string "This POKéDEX is completely filled!\p"
+	.string "You got all 386! That's all there is!\n"
+	.string "There are no more POKéMON than that!\l"
+	.string "Probably…\p"
+	.string "You really must love POKéMON!\n"
+	.string "Even if this requirement was forced!\p"
 	.string "I'm so impressed!\p"
 	.string "Let me give you something in\n"
 	.string "recognition of your feat!$"
@@ -156,3 +166,14 @@ LilycoveCity_CoveLilyMotel_2F_Text_Bookshelf:
 	.string "game and starting a brand new one.”\p"
 	.string "Sure, that sounds right.$"
 
+LilycoveCity_CoveLilyMotel_2F_Text_PetraIntro:
+	.string "RECHTS$"
+	
+LilycoveCity_CoveLilyMotel_2F_Text_PetraDefeat:
+	.string "unten$"
+
+LilycoveCity_CoveLilyMotel_2F_Text_UuooIntro:
+	.string "r+start$"
+	
+LilycoveCity_CoveLilyMotel_2F_Text_UuooDefeat:
+	.string "next$"

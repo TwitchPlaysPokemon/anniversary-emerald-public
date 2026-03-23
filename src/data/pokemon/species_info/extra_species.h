@@ -924,6 +924,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .levelUpLearnset = sShelgonLevelUpLearnset,
         .teachableLearnset = sShelgonTeachableLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 50, SPECIES_SALAMENCE}),
+        .formSpeciesIdTable = sShelgonFormSpeciesIdTable,
     },
 #endif //P_FAMILY_BAGON
 
@@ -997,6 +998,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .levelUpLearnset = sMetangLevelUpLearnset,
         .teachableLearnset = sMetangTeachableLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 45, SPECIES_METAGROSS}),
+        .formSpeciesIdTable = sMetangFormSpeciesIdTable,
     },
 #endif //P_FAMILY_BELDUM
 
@@ -5463,9 +5465,9 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .weight = 1500,
         .description = COMPOUND_STRING(
 			"Crazymadio is always curled into a fist.\n" 
-            "If it uncurls, its organs fall out\n"
-            "of its palm and it will die.\n"
-            "Consequently, it spends its time punching things."),
+            "If it uncurls, its organs fall out of its\n"
+            "palm and it will die. Consequently, it\n"
+            "spends its time punching things."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5502,6 +5504,489 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         )*/
         .levelUpLearnset = sCrazymadioLevelUpLearnset,
         .teachableLearnset = sCrazymadioTeachableLearnset,
+    },
+    
+    [SPECIES_SEAMADIO] =
+    {
+        .baseHP        = 55,
+        .baseAttack    = 40,
+        .baseDefense   = 55,
+        .baseSpeed     = 85,
+        .baseSpAttack  = 70,
+        .baseSpDefense = 55,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_WATER),
+        .catchRate = 45,
+        .expYield = 94,
+        .evYield_Speed = 1,
+        .itemRare = ITEM_WATER_STONE,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 20,
+        .friendship = 70,
+        .growthRate = GROWTH_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2, EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_RUN_AWAY, ABILITY_ARENA_TRAP, ABILITY_WATER_BUBBLE },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Seamadio"),
+        .cryId = CRY_SEAMADIO,
+        .natDexNum = NATIONAL_DEX_SEAMADIO,
+        .categoryName = _("Water"),
+        .height = 12,
+        .weight = 1500,
+        .description = COMPOUND_STRING(
+			"Seamadio is part of the MADIO family.\n" 
+            "It is by no means the strongest,\n"
+            "or even the most lovable, but\n"
+            "it's much better than KINGMADIO."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Seamadio,
+        .frontPicSize = MON_COORDS_SIZE(38, 37),
+        .frontPicYOffset = 12,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 38),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .enemyMonElevation = 21,
+        .frontAnimId = ANIM_V_JUMPS_BIG,
+        .backPic = gMonBackPic_Seamadio,
+        .backPicSize = MON_COORDS_SIZE(39, 27),
+        .backPicYOffset = 3,
+        .backAnimId = BACK_ANIM_SHRINK_GROW_VIBRATE,
+        .palette = gMonPalette_Seamadio,
+        .shinyPalette = gMonShinyPalette_Seamadio,
+        .iconSprite = gMonIcon_Seamadio,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 17, SHADOW_SIZE_M)
+        FOOTPRINT(Seamadio)
+        /*OVERWORLD(
+            sPicTable_Voltorb,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_SPOT,
+            sAnimTable_Following,
+            gOverworldPalette_Voltorb,
+            gShinyOverworldPalette_Voltorb
+        )*/
+        .levelUpLearnset = sSeamadioLevelUpLearnset,
+        .teachableLearnset = sSeamadioTeachableLearnset,
+    },
+    
+    [SPECIES_BURSTMADIO] =
+    {
+        .baseHP        = 55,
+        .baseAttack    = 40,
+        .baseDefense   = 55,
+        .baseSpeed     = 85,
+        .baseSpAttack  = 70,
+        .baseSpDefense = 55,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_WATER),
+        .catchRate = 45,
+        .expYield = 94,
+        .evYield_Speed = 1,
+        .itemRare = ITEM_WATER_STONE,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 20,
+        .friendship = 70,
+        .growthRate = GROWTH_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2, EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_RUN_AWAY, ABILITY_ARENA_TRAP, ABILITY_WATER_BUBBLE },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Seamadio"),
+        .cryId = CRY_SEAMADIO,
+        .natDexNum = NATIONAL_DEX_SEAMADIO,
+        .categoryName = _("Water"),
+        .height = 12,
+        .weight = 1500,
+        .description = COMPOUND_STRING(
+			"Seamadio is part of the MADIO family.\n" 
+            "It is by no means the strongest,\n"
+            "or even the most lovable, but\n"
+            "it's much better than KINGMADIO."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Seamadio,
+        .frontPicSize = MON_COORDS_SIZE(38, 37),
+        .frontPicYOffset = 12,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 38),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .enemyMonElevation = 21,
+        .frontAnimId = ANIM_BACK_AND_LUNGE,
+        .backPic = gMonBackPic_Seamadio,
+        .backPicSize = MON_COORDS_SIZE(39, 27),
+        .backPicYOffset = 3,
+        .backAnimId = BACK_ANIM_JOLT_RIGHT,
+        .palette = gMonPalette_Seamadio,
+        .shinyPalette = gMonShinyPalette_Seamadio,
+        .iconSprite = gMonIcon_Seamadio,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 17, SHADOW_SIZE_M)
+        FOOTPRINT(Seamadio)
+        /*OVERWORLD(
+            sPicTable_Voltorb,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_SPOT,
+            sAnimTable_Following,
+            gOverworldPalette_Voltorb,
+            gShinyOverworldPalette_Voltorb
+        )*/
+        .levelUpLearnset = sSeamadioLevelUpLearnset,
+        .teachableLearnset = sSeamadioTeachableLearnset,
+    },
+    
+    [SPECIES_BLASTMADIO] =
+    {
+        .baseHP        = 55,
+        .baseAttack    = 40,
+        .baseDefense   = 55,
+        .baseSpeed     = 85,
+        .baseSpAttack  = 70,
+        .baseSpDefense = 55,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_WATER),
+        .catchRate = 45,
+        .expYield = 94,
+        .evYield_Speed = 1,
+        .itemRare = ITEM_WATER_STONE,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 20,
+        .friendship = 70,
+        .growthRate = GROWTH_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2, EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_RUN_AWAY, ABILITY_ARENA_TRAP, ABILITY_WATER_BUBBLE },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Seamadio"),
+        .cryId = CRY_SEAMADIO,
+        .natDexNum = NATIONAL_DEX_SEAMADIO,
+        .categoryName = _("Water"),
+        .height = 12,
+        .weight = 1500,
+        .description = COMPOUND_STRING(
+			"Seamadio is part of the MADIO family.\n" 
+            "It is by no means the strongest,\n"
+            "or even the most lovable, but\n"
+            "it's much better than KINGMADIO."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Seamadio,
+        .frontPicSize = MON_COORDS_SIZE(38, 37),
+        .frontPicYOffset = 12,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 38),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .enemyMonElevation = 21,
+        .frontAnimId = ANIM_BACK_AND_LUNGE,
+        .backPic = gMonBackPic_Seamadio,
+        .backPicSize = MON_COORDS_SIZE(39, 27),
+        .backPicYOffset = 3,
+        .backAnimId = BACK_ANIM_JOLT_RIGHT,
+        .palette = gMonPalette_Seamadio,
+        .shinyPalette = gMonShinyPalette_Seamadio,
+        .iconSprite = gMonIcon_Seamadio,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 17, SHADOW_SIZE_M)
+        FOOTPRINT(Seamadio)
+        /*OVERWORLD(
+            sPicTable_Voltorb,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_SPOT,
+            sAnimTable_Following,
+            gOverworldPalette_Voltorb,
+            gShinyOverworldPalette_Voltorb
+        )*/
+        .levelUpLearnset = sSeamadioLevelUpLearnset,
+        .teachableLearnset = sSeamadioTeachableLearnset,
+    },
+    
+    [SPECIES_TREEMADIO] =
+    {
+        .baseHP        = 55,
+        .baseAttack    = 40,
+        .baseDefense   = 55,
+        .baseSpeed     = 85,
+        .baseSpAttack  = 70,
+        .baseSpDefense = 55,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_WATER),
+        .catchRate = 45,
+        .expYield = 94,
+        .evYield_Speed = 1,
+        .itemRare = ITEM_WATER_STONE,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 20,
+        .friendship = 70,
+        .growthRate = GROWTH_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2, EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_RUN_AWAY, ABILITY_ARENA_TRAP, ABILITY_WATER_BUBBLE },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Seamadio"),
+        .cryId = CRY_SEAMADIO,
+        .natDexNum = NATIONAL_DEX_SEAMADIO,
+        .categoryName = _("Water"),
+        .height = 12,
+        .weight = 1500,
+        .description = COMPOUND_STRING(
+			"Seamadio is part of the MADIO family.\n" 
+            "It is by no means the strongest,\n"
+            "or even the most lovable, but\n"
+            "it's much better than KINGMADIO."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Seamadio,
+        .frontPicSize = MON_COORDS_SIZE(38, 37),
+        .frontPicYOffset = 12,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 38),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .enemyMonElevation = 21,
+        .frontAnimId = ANIM_BACK_AND_LUNGE,
+        .backPic = gMonBackPic_Seamadio,
+        .backPicSize = MON_COORDS_SIZE(39, 27),
+        .backPicYOffset = 3,
+        .backAnimId = BACK_ANIM_JOLT_RIGHT,
+        .palette = gMonPalette_Seamadio,
+        .shinyPalette = gMonShinyPalette_Seamadio,
+        .iconSprite = gMonIcon_Seamadio,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 17, SHADOW_SIZE_M)
+        FOOTPRINT(Seamadio)
+        /*OVERWORLD(
+            sPicTable_Voltorb,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_SPOT,
+            sAnimTable_Following,
+            gOverworldPalette_Voltorb,
+            gShinyOverworldPalette_Voltorb
+        )*/
+        .levelUpLearnset = sSeamadioLevelUpLearnset,
+        .teachableLearnset = sSeamadioTeachableLearnset,
+    },
+    
+    [SPECIES_AEROMADIO] =
+    {
+        .baseHP        = 55,
+        .baseAttack    = 40,
+        .baseDefense   = 55,
+        .baseSpeed     = 85,
+        .baseSpAttack  = 70,
+        .baseSpDefense = 55,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_WATER),
+        .catchRate = 45,
+        .expYield = 94,
+        .evYield_Speed = 1,
+        .itemRare = ITEM_WATER_STONE,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 20,
+        .friendship = 70,
+        .growthRate = GROWTH_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2, EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_RUN_AWAY, ABILITY_ARENA_TRAP, ABILITY_WATER_BUBBLE },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Seamadio"),
+        .cryId = CRY_SEAMADIO,
+        .natDexNum = NATIONAL_DEX_SEAMADIO,
+        .categoryName = _("Water"),
+        .height = 12,
+        .weight = 1500,
+        .description = COMPOUND_STRING(
+			"Seamadio is part of the MADIO family.\n" 
+            "It is by no means the strongest,\n"
+            "or even the most lovable, but\n"
+            "it's much better than KINGMADIO."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Seamadio,
+        .frontPicSize = MON_COORDS_SIZE(38, 37),
+        .frontPicYOffset = 12,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 38),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .enemyMonElevation = 21,
+        .frontAnimId = ANIM_BACK_AND_LUNGE,
+        .backPic = gMonBackPic_Seamadio,
+        .backPicSize = MON_COORDS_SIZE(39, 27),
+        .backPicYOffset = 3,
+        .backAnimId = BACK_ANIM_JOLT_RIGHT,
+        .palette = gMonPalette_Seamadio,
+        .shinyPalette = gMonShinyPalette_Seamadio,
+        .iconSprite = gMonIcon_Seamadio,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 17, SHADOW_SIZE_M)
+        FOOTPRINT(Seamadio)
+        /*OVERWORLD(
+            sPicTable_Voltorb,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_SPOT,
+            sAnimTable_Following,
+            gOverworldPalette_Voltorb,
+            gShinyOverworldPalette_Voltorb
+        )*/
+        .levelUpLearnset = sSeamadioLevelUpLearnset,
+        .teachableLearnset = sSeamadioTeachableLearnset,
+    },
+    
+    [SPECIES_NORMADIO] =
+    {
+        .baseHP        = 55,
+        .baseAttack    = 40,
+        .baseDefense   = 55,
+        .baseSpeed     = 85,
+        .baseSpAttack  = 70,
+        .baseSpDefense = 55,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_WATER),
+        .catchRate = 45,
+        .expYield = 94,
+        .evYield_Speed = 1,
+        .itemRare = ITEM_WATER_STONE,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 20,
+        .friendship = 70,
+        .growthRate = GROWTH_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2, EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_RUN_AWAY, ABILITY_ARENA_TRAP, ABILITY_WATER_BUBBLE },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Seamadio"),
+        .cryId = CRY_SEAMADIO,
+        .natDexNum = NATIONAL_DEX_SEAMADIO,
+        .categoryName = _("Water"),
+        .height = 12,
+        .weight = 1500,
+        .description = COMPOUND_STRING(
+			"Seamadio is part of the MADIO family.\n" 
+            "It is by no means the strongest,\n"
+            "or even the most lovable, but\n"
+            "it's much better than KINGMADIO."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Seamadio,
+        .frontPicSize = MON_COORDS_SIZE(38, 37),
+        .frontPicYOffset = 12,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 38),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .enemyMonElevation = 21,
+        .frontAnimId = ANIM_BACK_AND_LUNGE,
+        .backPic = gMonBackPic_Seamadio,
+        .backPicSize = MON_COORDS_SIZE(39, 27),
+        .backPicYOffset = 3,
+        .backAnimId = BACK_ANIM_JOLT_RIGHT,
+        .palette = gMonPalette_Seamadio,
+        .shinyPalette = gMonShinyPalette_Seamadio,
+        .iconSprite = gMonIcon_Seamadio,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 17, SHADOW_SIZE_M)
+        FOOTPRINT(Seamadio)
+        /*OVERWORLD(
+            sPicTable_Voltorb,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_SPOT,
+            sAnimTable_Following,
+            gOverworldPalette_Voltorb,
+            gShinyOverworldPalette_Voltorb
+        )*/
+        .levelUpLearnset = sSeamadioLevelUpLearnset,
+        .teachableLearnset = sSeamadioTeachableLearnset,
+    },
+    
+    [SPECIES_KINGMADIO] =
+    {
+        .baseHP        = 55,
+        .baseAttack    = 40,
+        .baseDefense   = 55,
+        .baseSpeed     = 85,
+        .baseSpAttack  = 70,
+        .baseSpDefense = 55,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_WATER),
+        .catchRate = 45,
+        .expYield = 94,
+        .evYield_Speed = 1,
+        .itemRare = ITEM_WATER_STONE,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 20,
+        .friendship = 70,
+        .growthRate = GROWTH_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2, EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_RUN_AWAY, ABILITY_ARENA_TRAP, ABILITY_WATER_BUBBLE },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Seamadio"),
+        .cryId = CRY_SEAMADIO,
+        .natDexNum = NATIONAL_DEX_SEAMADIO,
+        .categoryName = _("Water"),
+        .height = 12,
+        .weight = 1500,
+        .description = COMPOUND_STRING(
+			"Seamadio is part of the MADIO family.\n" 
+            "It is by no means the strongest,\n"
+            "or even the most lovable, but\n"
+            "it's much better than KINGMADIO."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Seamadio,
+        .frontPicSize = MON_COORDS_SIZE(38, 37),
+        .frontPicYOffset = 12,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 38),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .enemyMonElevation = 21,
+        .frontAnimId = ANIM_BACK_AND_LUNGE,
+        .backPic = gMonBackPic_Seamadio,
+        .backPicSize = MON_COORDS_SIZE(39, 27),
+        .backPicYOffset = 3,
+        .backAnimId = BACK_ANIM_JOLT_RIGHT,
+        .palette = gMonPalette_Seamadio,
+        .shinyPalette = gMonShinyPalette_Seamadio,
+        .iconSprite = gMonIcon_Seamadio,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 17, SHADOW_SIZE_M)
+        FOOTPRINT(Seamadio)
+        /*OVERWORLD(
+            sPicTable_Voltorb,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_SPOT,
+            sAnimTable_Following,
+            gOverworldPalette_Voltorb,
+            gShinyOverworldPalette_Voltorb
+        )*/
+        .levelUpLearnset = sSeamadioLevelUpLearnset,
+        .teachableLearnset = sSeamadioTeachableLearnset,
     },
 
 #endif //P_FAMILY_MADIO

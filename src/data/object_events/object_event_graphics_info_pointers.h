@@ -289,6 +289,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Gloria;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Honey;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Green;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Adam;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Azure;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RedRed;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RedYellow;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Serena;
@@ -302,17 +303,21 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Juliana;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_JulianaUva;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SerenaFair;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SerenaPale;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BronzeF;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanEm;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_MayEm;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Rei;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Paul;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lyra;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Hilda;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Harmony;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Alma;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Treekid;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Torchick;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Mudkid;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_EthanHGSS;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_GreenRed;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Robored;
 // Extra NPCs
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lisia;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jasmine;
@@ -608,6 +613,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_HONEY] =                    &gObjectEventGraphicsInfo_Honey,
     [OBJ_EVENT_GFX_GREEN] =                    &gObjectEventGraphicsInfo_Green,
     [OBJ_EVENT_GFX_ADAM] =                     &gObjectEventGraphicsInfo_Adam,
+    [OBJ_EVENT_GFX_AZURE] =                     &gObjectEventGraphicsInfo_Azure,
     [OBJ_EVENT_GFX_RED_RED] =                  &gObjectEventGraphicsInfo_RedRed,
     [OBJ_EVENT_GFX_RED_YELLOW] =               &gObjectEventGraphicsInfo_RedYellow,
     [OBJ_EVENT_GFX_SERENA] =                   &gObjectEventGraphicsInfo_Serena,
@@ -621,17 +627,21 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_JULIANA_UVA] =              &gObjectEventGraphicsInfo_JulianaUva,
     [OBJ_EVENT_GFX_SERENA_FAIR] =              &gObjectEventGraphicsInfo_SerenaFair,
     [OBJ_EVENT_GFX_SERENA_PALE] =              &gObjectEventGraphicsInfo_SerenaPale,
+    [OBJ_EVENT_GFX_BRONZE_F] =                 &gObjectEventGraphicsInfo_BronzeF,
     [OBJ_EVENT_GFX_BRENDAN_EM] =               &gObjectEventGraphicsInfo_BrendanEm,
     [OBJ_EVENT_GFX_MAY_EM] =                   &gObjectEventGraphicsInfo_MayEm,
     [OBJ_EVENT_GFX_REI] =                      &gObjectEventGraphicsInfo_Rei,
     [OBJ_EVENT_GFX_PAUL] =                     &gObjectEventGraphicsInfo_Paul,
     [OBJ_EVENT_GFX_LYRA] =                     &gObjectEventGraphicsInfo_Lyra,
     [OBJ_EVENT_GFX_HILDA] =                    &gObjectEventGraphicsInfo_Hilda,
+    [OBJ_EVENT_GFX_HARMONY] =                  &gObjectEventGraphicsInfo_Harmony,
     [OBJ_EVENT_GFX_ALMA] =                     &gObjectEventGraphicsInfo_Alma,
     [OBJ_EVENT_GFX_TREEKID] =                  &gObjectEventGraphicsInfo_Treekid,
     [OBJ_EVENT_GFX_TORCHICK] =                 &gObjectEventGraphicsInfo_Torchick,
     [OBJ_EVENT_GFX_MUDKID] =                   &gObjectEventGraphicsInfo_Mudkid,
     [OBJ_EVENT_GFX_ETHAN_HGSS] =               &gObjectEventGraphicsInfo_EthanHGSS,
+    [OBJ_EVENT_GFX_GREEN_RED] =                &gObjectEventGraphicsInfo_GreenRed,
+    [OBJ_EVENT_GFX_ROBORED] =                  &gObjectEventGraphicsInfo_Robored,
 	// Extra NPCs
     [OBJ_EVENT_GFX_LISIA] =                    &gObjectEventGraphicsInfo_Lisia,
     [OBJ_EVENT_GFX_JASMINE] =                  &gObjectEventGraphicsInfo_Jasmine,

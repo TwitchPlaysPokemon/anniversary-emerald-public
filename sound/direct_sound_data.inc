@@ -6199,12 +6199,12 @@ Cry_Nostratos::
 Cry_TentacruelHoenn::
 	.incbin "sound/direct_sound_samples/cries/tentacruel_hoenn.bin"
 .endif @ P_FAMILY_DUNSPARCE
-	
+
 .if P_FAMILY_DUNSPARCE == TRUE
 	.align 2
 Cry_DunsparceHoenn::
 	.incbin "sound/direct_sound_samples/cries/dunsparce_hoenn.bin"
-	
+
 	.align 2
 Cry_Drasparath::
 	.incbin "sound/direct_sound_samples/cries/drasparath.bin"
@@ -6221,41 +6221,41 @@ Cry_Mallarki::
 Cry_Zangaro::
 	.incbin "sound/direct_sound_samples/cries/zangaro.bin"
 .endif @ P_FAMILY_ZANGOOSE
-	
+
 .if P_FAMILY_SEVIPER == TRUE
 	.align 2
 Cry_Silviper::
 	.incbin "sound/direct_sound_samples/cries/silviper.bin"
 .endif @ P_FAMILY_SEVIPER
-	
+
 .if P_FAMILY_MISSINGNO == TRUE
 	.align 2
 Cry_MissingNo::
 	.incbin "sound/direct_sound_samples/cries/missingno.bin"
-	
+
 	.align 2
 Cry_MissingNoRocket::
 	.incbin "sound/direct_sound_samples/cries/missingno_rocket.bin"
 .endif @ P_FAMILY_MISSINGNO
-	
+
 .if P_EXTRA_FORMS == TRUE
 	.align 2
 Cry_Amogus::
 	.incbin "sound/direct_sound_samples/cries/amogus.bin"
-	
+
 	.align 2
 Cry_Amogos::
 	.incbin "sound/direct_sound_samples/cries/amogos.bin"
-	
+
 	.align 2
 Cry_Amogusmathias::
 	.incbin "sound/direct_sound_samples/cries/amogusmathias.bin"
-	
+
 	.align 2
 Cry_Amogusatma::
 	.incbin "sound/direct_sound_samples/cries/amogusatma.bin"
 .endif @ P_EXTRA_FORMS
-	
+
 .if P_FAMILY_MADIO == TRUE
 	.align 2
 Cry_Gluemadio::
@@ -6272,8 +6272,12 @@ Cry_Bonemadio::
 		.align 2
 Cry_Crazymadio::
 	.incbin "sound/direct_sound_samples/cries/crazymadio.bin"
+
+		.align 2
+Cry_Seamadio::
+	.incbin "sound/direct_sound_samples/cries/seamadio.bin"
 .endif @ P_FAMILY_MADIO
-	
+
 .endif @ P_CRIES_ENABLED
 
 	.align 2
@@ -6571,3 +6575,605 @@ DirectSoundWaveData_sd90_classical_whistle::
 	.align 2
 DirectSoundWaveData_sd90_enhanced_delay_shaku::
 	.incbin "sound/direct_sound_samples/sd90_enhanced_delay_shaku.bin"
+
+@ ANNIVERSARY
+
+	.align 2
+DirectSoundWaveData_sc88_26_steel_string_guitar::
+	.incbin "sound/direct_sound_samples/sc88_26_steel_string_guitar.bin"
+
+	.align 2
+DirectSoundWaveData_sc88_55_orchhit60::
+	.incbin "sound/direct_sound_samples/sc88_55_orchhit60.bin"
+
+	.align 2
+DirectSoundWaveData_sc88_55_orchhit72::
+	.incbin "sound/direct_sound_samples/sc88_55_orchhit72.bin"
+
+	.align 2
+DirectSoundWaveData_SMWbongo71::
+	.incbin "sound/direct_sound_samples/SMWbongo71.bin"
+
+	.align 2
+DirectSoundWaveData_SMWsteeldrum52::
+	.incbin "sound/direct_sound_samples/SMWsteeldrum52.bin"
+
+	.align 2
+DirectSoundWaveData_SMWukulele62::
+	.incbin "sound/direct_sound_samples/SMWukulele62.bin"
+
+	.align 2
+DirectSoundWaveData_sqdown60::
+	.incbin "sound/direct_sound_samples/sqdown60.bin"
+
+	.align 2
+DirectSoundWaveData_sinewavec247::
+	.incbin "sound/direct_sound_samples/sinewavec247.bin"
+
+	.align 2
+DirectSoundWaveData_triwavec241::
+	.incbin "sound/direct_sound_samples/triwavec241.bin"
+
+	.align 2
+DirectSoundWaveData_NESPulse1::
+	.incbin "sound/direct_sound_samples/NESPulse1.bin"
+
+	.align 2
+DirectSoundWaveData_NESPulse2::
+	.incbin "sound/direct_sound_samples/NESPulse2.bin"
+
+	.align 2
+DirectSoundWaveData_NESPulse3::
+	.incbin "sound/direct_sound_samples/NESPulse3.bin"
+
+	.align 2
+DirectSoundWaveData_dp_whistle_c5_16::
+	.incbin "sound/direct_sound_samples/dp_whistle_c5_16.bin"
+
+	.align 2
+DirectSoundWaveData_dp_orchhitmajor60::
+	.incbin "sound/direct_sound_samples/dp_orchhitmajor60.bin"
+
+	.align 2
+DirectSoundWaveData_dp_orchhitminor60::
+	.incbin "sound/direct_sound_samples/dp_orchhitminor60.bin"
+
+	.align 2
+DirectSoundWaveData_dp_sne1_roop::
+	.incbin "sound/direct_sound_samples/dp_sne1_roop.bin"
+
+	.align 2
+DirectSoundWaveData_dp_sne2_loop::
+	.incbin "sound/direct_sound_samples/dp_sne2_loop.bin"
+
+	.align 2
+DirectSoundWaveData_dp_handclup1::
+	.incbin "sound/direct_sound_samples/dp_handclup1.bin"
+
+	.align 2
+DirectSoundWaveData_dp_reverscyn_16::
+	.incbin "sound/direct_sound_samples/dp_reverscyn_16.bin"
+
+	.align 2
+DirectSoundWaveData_dp_bass2::
+	.incbin "sound/direct_sound_samples/dp_bass2.bin"
+
+	.align 2
+DirectSoundWaveData_dp_bassdr1::
+	.incbin "sound/direct_sound_samples/dp_bassdr1.bin"
+
+	.align 2
+DirectSoundWaveData_dp_808snare_16::
+	.incbin "sound/direct_sound_samples/dp_808snare_16.bin"
+
+	.align 2
+DirectSoundWaveData_dp_bassdr2_16::
+	.incbin "sound/direct_sound_samples/dp_bassdr2_16.bin"
+
+	.align 2
+DirectSoundWaveData_dp_bassdr1_16::
+	.incbin "sound/direct_sound_samples/dp_bassdr1_16.bin"
+
+	.align 2
+DirectSoundWaveData_dp_rim1_roop::
+	.incbin "sound/direct_sound_samples/dp_rim1_roop.bin"
+
+	.align 2
+DirectSoundWaveData_dp_oct_snare_16::
+	.incbin "sound/direct_sound_samples/dp_oct_snare_16.bin"
+
+	.align 2
+DirectSoundWaveData_dp_053clap::
+	.incbin "sound/direct_sound_samples/dp_053clap.bin"
+
+	.align 2
+DirectSoundWaveData_dp_093snare::
+	.incbin "sound/direct_sound_samples/dp_093snare.bin"
+
+	.align 2
+DirectSoundWaveData_dp_tom1_16::
+	.incbin "sound/direct_sound_samples/dp_tom1_16.bin"
+
+	.align 2
+DirectSoundWaveData_dp_closed_hihat_16::
+	.incbin "sound/direct_sound_samples/dp_closed_hihat_16.bin"
+
+	.align 2
+DirectSoundWaveData_dp_pedalhight::
+	.incbin "sound/direct_sound_samples/dp_pedalhight.bin"
+
+	.align 2
+DirectSoundWaveData_dp_open_hihat_16::
+	.incbin "sound/direct_sound_samples/dp_open_hihat_16.bin"
+
+	.align 2
+DirectSoundWaveData_dp_cymbal1_16::
+	.incbin "sound/direct_sound_samples/dp_cymbal1_16.bin"
+
+	.align 2
+DirectSoundWaveData_dp_ridecynbal::
+	.incbin "sound/direct_sound_samples/dp_ridecynbal.bin"
+
+	.align 2
+DirectSoundWaveData_dp_china_cynbal::
+	.incbin "sound/direct_sound_samples/dp_china_cynbal.bin"
+
+	.align 2
+DirectSoundWaveData_dp_ridecap::
+	.incbin "sound/direct_sound_samples/dp_ridecap.bin"
+
+	.align 2
+DirectSoundWaveData_dp_tambourine_16::
+	.incbin "sound/direct_sound_samples/dp_tambourine_16.bin"
+
+	.align 2
+DirectSoundWaveData_dp_cawbell_16::
+	.incbin "sound/direct_sound_samples/dp_cawbell_16.bin"
+
+	.align 2
+DirectSoundWaveData_dp_016bongo::
+	.incbin "sound/direct_sound_samples/dp_016bongo.bin"
+
+	.align 2
+DirectSoundWaveData_dp_sawtoothlead60::
+	.incbin "sound/direct_sound_samples/dp_sawtoothlead60.bin"
+
+	.align 2
+DirectSoundWaveData_dp_synbass1_c2_16::
+	.incbin "sound/direct_sound_samples/dp_synbass1_c2_16.bin"
+
+	.align 2
+DirectSoundWaveData_dp_synbass2_c1_16::
+	.incbin "sound/direct_sound_samples/dp_synbass2_c1_16.bin"
+
+	.align 2
+DirectSoundWaveData_dp_sy_clarinet_c3_16::
+	.incbin "sound/direct_sound_samples/dp_sy_clarinet_c3_16.bin"
+
+	.align 2
+DirectSoundWaveData_dp_synthsnare::
+	.incbin "sound/direct_sound_samples/dp_synthsnare.bin"
+
+	.align 2
+DirectSoundWaveData_b2_addictivekick::
+	.incbin "sound/direct_sound_samples/b2_addictivekick.bin"
+
+	.align 2
+DirectSoundWaveData_b2_addictivetom::
+	.incbin "sound/direct_sound_samples/b2_addictivetom.bin"
+
+	.align 2
+DirectSoundWaveData_b2_chh_colress::
+	.incbin "sound/direct_sound_samples/b2_chh_colress.bin"
+
+	.align 2
+DirectSoundWaveData_b2_drumloop_pwthoennleader1::
+	.incbin "sound/direct_sound_samples/b2_drumloop_pwthoennleader1.bin"
+
+	.align 2
+DirectSoundWaveData_b2_ohh_shadowtriad::
+	.incbin "sound/direct_sound_samples/b2_ohh_shadowtriad.bin"
+
+	.align 2
+DirectSoundWaveData_b2_synthkick::
+	.incbin "sound/direct_sound_samples/b2_synthkick.bin"
+
+	.align 2
+DirectSoundWaveData_b2_synthsnare_shadowtriad::
+	.incbin "sound/direct_sound_samples/b2_synthsnare_shadowtriad.bin"
+
+	.align 2
+DirectSoundWaveData_bw_010kick::
+	.incbin "sound/direct_sound_samples/bw_010kick.bin"
+
+	.align 2
+DirectSoundWaveData_bw_011kick::
+	.incbin "sound/direct_sound_samples/bw_011kick.bin"
+
+	.align 2
+DirectSoundWaveData_bw_074glocknc5::
+	.incbin "sound/direct_sound_samples/bw_074glocknc5.bin"
+
+	.align 2
+DirectSoundWaveData_bw_075pnoc2::
+	.incbin "sound/direct_sound_samples/bw_075pnoc2.bin"
+
+	.align 2
+DirectSoundWaveData_bw_076pnoc3::
+	.incbin "sound/direct_sound_samples/bw_076pnoc3.bin"
+
+	.align 2
+DirectSoundWaveData_bw_077pnoc4::
+	.incbin "sound/direct_sound_samples/bw_077pnoc4.bin"
+
+	.align 2
+DirectSoundWaveData_bw_078pnoc5::
+	.incbin "sound/direct_sound_samples/bw_078pnoc5.bin"
+
+	.align 2
+DirectSoundWaveData_bw_079pnog2::
+	.incbin "sound/direct_sound_samples/bw_079pnog2.bin"
+
+	.align 2
+DirectSoundWaveData_bw_080pnog3::
+	.incbin "sound/direct_sound_samples/bw_080pnog3.bin"
+
+	.align 2
+DirectSoundWaveData_bw_081pnog4::
+	.incbin "sound/direct_sound_samples/bw_081pnog4.bin"
+
+	.align 2
+DirectSoundWaveData_bw_082pnog5::
+	.incbin "sound/direct_sound_samples/bw_082pnog5.bin"
+
+	.align 2
+DirectSoundWaveData_hg_022china::
+	.incbin "sound/direct_sound_samples/hg_022china.bin"
+
+	.align 2
+DirectSoundWaveData_hg_032crash::
+	.incbin "sound/direct_sound_samples/hg_032crash.bin"
+
+	.align 2
+DirectSoundWaveData_hg_033orccym::
+	.incbin "sound/direct_sound_samples/hg_033orccym.bin"
+
+	.align 2
+DirectSoundWaveData_hg_063ohh::
+	.incbin "sound/direct_sound_samples/hg_063ohh.bin"
+
+	.align 2
+DirectSoundWaveData_hg_094flt1a4::
+	.incbin "sound/direct_sound_samples/hg_094flt1a4.bin"
+
+	.align 2
+DirectSoundWaveData_hg_095flt1c4::
+	.incbin "sound/direct_sound_samples/hg_095flt1c4.bin"
+
+	.align 2
+DirectSoundWaveData_hg_096flt1c6::
+	.incbin "sound/direct_sound_samples/hg_096flt1c6.bin"
+
+	.align 2
+DirectSoundWaveData_hg_097flt1f5::
+	.incbin "sound/direct_sound_samples/hg_097flt1f5.bin"
+
+	.align 2
+DirectSoundWaveData_hg_123elastkc2::
+	.incbin "sound/direct_sound_samples/hg_123elastkc2.bin"
+
+	.align 2
+DirectSoundWaveData_hg_124elastkc3::
+	.incbin "sound/direct_sound_samples/hg_124elastkc3.bin"
+
+	.align 2
+DirectSoundWaveData_hg_143tpta4::
+	.incbin "sound/direct_sound_samples/hg_143tpta4.bin"
+
+	.align 2
+DirectSoundWaveData_hg_144tptc4::
+	.incbin "sound/direct_sound_samples/hg_144tptc4.bin"
+
+	.align 2
+DirectSoundWaveData_hg_145tptg5::
+	.incbin "sound/direct_sound_samples/hg_145tptg5.bin"
+
+	.align 2
+DirectSoundWaveData_shamisen::
+	.incbin "sound/direct_sound_samples/shamisen.bin"
+
+	.align 2
+DirectSoundWaveData_synthbrass2::
+	.incbin "sound/direct_sound_samples/synthbrass2.bin"
+	
+	.align 2
+DirectSoundWaveData_chiff::
+	.incbin "sound/direct_sound_samples/chiff.bin"
+
+	.align 2
+DirectSoundWaveData_yume_0::
+.incbin "sound/direct_sound_samples/yumegatari/yume_0.bin"
+
+	.align 2
+DirectSoundWaveData_yume_1::
+.incbin "sound/direct_sound_samples/yumegatari/yume_1.bin"
+
+	.align 2
+DirectSoundWaveData_yume_2::
+.incbin "sound/direct_sound_samples/yumegatari/yume_2.bin"
+
+	.align 2
+DirectSoundWaveData_yume_3::
+.incbin "sound/direct_sound_samples/yumegatari/yume_3.bin"
+
+	.align 2
+DirectSoundWaveData_yume_4::
+.incbin "sound/direct_sound_samples/yumegatari/yume_4.bin"
+
+	.align 2
+DirectSoundWaveData_yume_5::
+.incbin "sound/direct_sound_samples/yumegatari/yume_5.bin"
+
+	.align 2
+DirectSoundWaveData_yume_6::
+.incbin "sound/direct_sound_samples/yumegatari/yume_6.bin"
+
+	.align 2
+DirectSoundWaveData_yume_7::
+.incbin "sound/direct_sound_samples/yumegatari/yume_7.bin"
+
+	.align 2
+DirectSoundWaveData_yume_8::
+.incbin "sound/direct_sound_samples/yumegatari/yume_8.bin"
+
+	.align 2
+DirectSoundWaveData_yume_9::
+.incbin "sound/direct_sound_samples/yumegatari/yume_9.bin"
+
+	.align 2
+DirectSoundWaveData_yume_10::
+.incbin "sound/direct_sound_samples/yumegatari/yume_10.bin"
+
+	.align 2
+DirectSoundWaveData_yume_11::
+.incbin "sound/direct_sound_samples/yumegatari/yume_11.bin"
+
+	.align 2
+DirectSoundWaveData_yume_12::
+.incbin "sound/direct_sound_samples/yumegatari/yume_12.bin"
+
+	.align 2
+DirectSoundWaveData_yume_13::
+.incbin "sound/direct_sound_samples/yumegatari/yume_13.bin"
+
+	.align 2
+DirectSoundWaveData_yume_14::
+.incbin "sound/direct_sound_samples/yumegatari/yume_14.bin"
+
+	.align 2
+DirectSoundWaveData_yume_15::
+.incbin "sound/direct_sound_samples/yumegatari/yume_15.bin"
+
+	.align 2
+DirectSoundWaveData_yume_16::
+.incbin "sound/direct_sound_samples/yumegatari/yume_16.bin"
+
+	.align 2
+DirectSoundWaveData_yume_17::
+.incbin "sound/direct_sound_samples/yumegatari/yume_17.bin"
+
+	.align 2
+DirectSoundWaveData_yume_18::
+.incbin "sound/direct_sound_samples/yumegatari/yume_18.bin"
+
+	.align 2
+DirectSoundWaveData_yume_19::
+.incbin "sound/direct_sound_samples/yumegatari/yume_19.bin"
+
+	.align 2
+DirectSoundWaveData_yume_20::
+.incbin "sound/direct_sound_samples/yumegatari/yume_20.bin"
+
+	.align 2
+DirectSoundWaveData_yume_21::
+.incbin "sound/direct_sound_samples/yumegatari/yume_21.bin"
+
+	.align 2
+DirectSoundWaveData_yume_22::
+.incbin "sound/direct_sound_samples/yumegatari/yume_22.bin"
+
+	.align 2
+DirectSoundWaveData_yume_23::
+.incbin "sound/direct_sound_samples/yumegatari/yume_23.bin"
+
+	.align 2
+DirectSoundWaveData_yume_24::
+.incbin "sound/direct_sound_samples/yumegatari/yume_24.bin"
+
+	.align 2
+DirectSoundWaveData_yume_25::
+.incbin "sound/direct_sound_samples/yumegatari/yume_25.bin"
+
+	.align 2
+DirectSoundWaveData_yume_26::
+.incbin "sound/direct_sound_samples/yumegatari/yume_26.bin"
+
+	.align 2
+DirectSoundWaveData_yume_27::
+.incbin "sound/direct_sound_samples/yumegatari/yume_27.bin"
+
+	.align 2
+DirectSoundWaveData_yume_28::
+.incbin "sound/direct_sound_samples/yumegatari/yume_28.bin"
+
+	.align 2
+DirectSoundWaveData_yume_29::
+.incbin "sound/direct_sound_samples/yumegatari/yume_29.bin"
+
+	.align 2
+DirectSoundWaveData_yume_30::
+.incbin "sound/direct_sound_samples/yumegatari/yume_30.bin"
+
+	.align 2
+DirectSoundWaveData_yume_31::
+.incbin "sound/direct_sound_samples/yumegatari/yume_31.bin"
+
+	.align 2
+DirectSoundWaveData_yume_32::
+.incbin "sound/direct_sound_samples/yumegatari/yume_32.bin"
+
+	.align 2
+DirectSoundWaveData_yume_33::
+.incbin "sound/direct_sound_samples/yumegatari/yume_33.bin"
+
+	.align 2
+DirectSoundWaveData_yume_34::
+.incbin "sound/direct_sound_samples/yumegatari/yume_34.bin"
+
+	.align 2
+DirectSoundWaveData_yume_35::
+.incbin "sound/direct_sound_samples/yumegatari/yume_35.bin"
+
+	.align 2
+DirectSoundWaveData_yume_36::
+.incbin "sound/direct_sound_samples/yumegatari/yume_36.bin"
+
+	.align 2
+DirectSoundWaveData_yume_37::
+.incbin "sound/direct_sound_samples/yumegatari/yume_37.bin"
+
+	.align 2
+DirectSoundWaveData_yume_38::
+.incbin "sound/direct_sound_samples/yumegatari/yume_38.bin"
+
+	.align 2
+DirectSoundWaveData_yume_39::
+.incbin "sound/direct_sound_samples/yumegatari/yume_39.bin"
+
+	.align 2
+DirectSoundWaveData_yume_40::
+.incbin "sound/direct_sound_samples/yumegatari/yume_40.bin"
+
+	.align 2
+DirectSoundWaveData_yume_41::
+.incbin "sound/direct_sound_samples/yumegatari/yume_41.bin"
+
+	.align 2
+DirectSoundWaveData_yume_42::
+.incbin "sound/direct_sound_samples/yumegatari/yume_42.bin"
+
+	.align 2
+DirectSoundWaveData_yume_43::
+.incbin "sound/direct_sound_samples/yumegatari/yume_43.bin"
+
+	.align 2
+DirectSoundWaveData_yume_44::
+.incbin "sound/direct_sound_samples/yumegatari/yume_44.bin"
+
+	.align 2
+DirectSoundWaveData_yume_45::
+.incbin "sound/direct_sound_samples/yumegatari/yume_45.bin"
+
+	.align 2
+DirectSoundWaveData_yume_46::
+.incbin "sound/direct_sound_samples/yumegatari/yume_46.bin"
+
+	.align 2
+DirectSoundWaveData_yume_47::
+.incbin "sound/direct_sound_samples/yumegatari/yume_47.bin"
+
+	.align 2
+DirectSoundWaveData_yume_48::
+.incbin "sound/direct_sound_samples/yumegatari/yume_48.bin"
+
+	.align 2
+DirectSoundWaveData_yume_49::
+.incbin "sound/direct_sound_samples/yumegatari/yume_49.bin"
+
+	.align 2
+DirectSoundWaveData_yume_50::
+.incbin "sound/direct_sound_samples/yumegatari/yume_50.bin"
+
+	.align 2
+DirectSoundWaveData_yume_51::
+.incbin "sound/direct_sound_samples/yumegatari/yume_51.bin"
+
+	.align 2
+DirectSoundWaveData_yume_52::
+.incbin "sound/direct_sound_samples/yumegatari/yume_52.bin"
+
+	.align 2
+DirectSoundWaveData_yume_53::
+.incbin "sound/direct_sound_samples/yumegatari/yume_53.bin"
+
+	.align 2
+DirectSoundWaveData_yume_54::
+.incbin "sound/direct_sound_samples/yumegatari/yume_54.bin"
+
+	.align 2
+DirectSoundWaveData_yume_55::
+.incbin "sound/direct_sound_samples/yumegatari/yume_55.bin"
+
+	.align 2
+DirectSoundWaveData_yume_56::
+.incbin "sound/direct_sound_samples/yumegatari/yume_56.bin"
+
+	.align 2
+DirectSoundWaveData_yume_57::
+.incbin "sound/direct_sound_samples/yumegatari/yume_57.bin"
+
+	.align 2
+DirectSoundWaveData_yume_58::
+.incbin "sound/direct_sound_samples/yumegatari/yume_58.bin"
+
+	.align 2
+DirectSoundWaveData_yume_59::
+.incbin "sound/direct_sound_samples/yumegatari/yume_59.bin"
+
+	.align 2
+DirectSoundWaveData_yume_60::
+.incbin "sound/direct_sound_samples/yumegatari/yume_60.bin"
+
+	.align 2
+DirectSoundWaveData_yume_61::
+.incbin "sound/direct_sound_samples/yumegatari/yume_61.bin"
+
+	.align 2
+DirectSoundWaveData_yume_62::
+.incbin "sound/direct_sound_samples/yumegatari/yume_62.bin"
+
+	.align 2
+DirectSoundWaveData_yume_63::
+.incbin "sound/direct_sound_samples/yumegatari/yume_63.bin"
+
+	.align 2
+DirectSoundWaveData_yume_64::
+.incbin "sound/direct_sound_samples/yumegatari/yume_64.bin"
+
+	.align 2
+DirectSoundWaveData_yume_65::
+.incbin "sound/direct_sound_samples/yumegatari/yume_65.bin"
+
+	.align 2
+DirectSoundWaveData_yume_66::
+.incbin "sound/direct_sound_samples/yumegatari/yume_66.bin"
+
+	.align 2
+DirectSoundWaveData_yume_67::
+.incbin "sound/direct_sound_samples/yumegatari/yume_67.bin"
+
+	.align 2
+DirectSoundWaveData_yume_68::
+.incbin "sound/direct_sound_samples/yumegatari/yume_68.bin"
+
+	.align 2
+DirectSoundWaveData_yume_69::
+.incbin "sound/direct_sound_samples/yumegatari/yume_69.bin"
+
+	.align 2
+DirectSoundWaveData_yume_70::
+.incbin "sound/direct_sound_samples/yumegatari/yume_70.bin"
+
+	.align 2
+DirectSoundWaveData_yume_71::
+.incbin "sound/direct_sound_samples/yumegatari/yume_71.bin"

@@ -9,6 +9,7 @@
 #include "constants/flags.h"
 #include "constants/map_scripts.h"
 #include "field_message_box.h"
+#include "chatty.h"
 
 #define RAM_SCRIPT_MAGIC 51
 
@@ -248,6 +249,7 @@ bool8 ScriptContext_RunScript(void)
     {
         sGlobalScriptContextStatus = CONTEXT_SHUTDOWN;
         UnlockPlayerFieldControls();
+        DisableChatty();
         return FALSE;
     }
 

@@ -94,7 +94,9 @@ Route104_EventScript_MayEncounter::
 	goto_if_set FLAG_DEFEATED_RIVAL_ROUTE_104, Route104_EventScript_MayDefeated
 	goto_if_set FLAG_REGISTER_RIVAL_POKENAV, Route104_EventScript_MayAskToBattle
 	setflag FLAG_REGISTER_RIVAL_POKENAV
+	chattyenable
 	msgbox Route104_Text_MayWeShouldRegister, MSGBOX_DEFAULT
+	chattydisable
 	closemessage
 	delay 30
 	playfanfare MUS_REGISTER_MATCH_CALL
@@ -105,6 +107,7 @@ Route104_EventScript_MayEncounter::
 	setflag FLAG_ENABLE_RIVAL_MATCH_CALL
 	applymovement LOCALID_PLAYER, Route104_Movement_PlayerFaceRival
 	applymovement LOCALID_ROUTE104_RIVAL, Route104_Movement_RivalWalkSlowLeft
+	chattyenable
 	msgbox Route104_Text_MayHowsYourPokedex, MSGBOX_DEFAULT
 	closemessage
 	waitmovement 0
@@ -133,6 +136,7 @@ Route104_Movement_PlayerFaceRival:
 	step_end
 
 Route104_EventScript_MayAskToBattle::
+	chattyenable
 	msgbox Route104_Text_MayLetsBattle, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, Route104_EventScript_BattleMay
 	msgbox Route104_Text_MayHaventRaisedPokemon, MSGBOX_DEFAULT
@@ -140,14 +144,17 @@ Route104_EventScript_MayAskToBattle::
 	end
 
 Route104_EventScript_BattleMay::
+	chattyenable
 	msgbox Route104_Text_MayIntro, MSGBOX_DEFAULT
 	switch VAR_STARTER_MON
-	case 0, Route104_EventScript_BattleMayTreecko
-	case 1, Route104_EventScript_BattleMayTorchic
-	case 2, Route104_EventScript_BattleMayMudkip
+	@case 0, Route104_EventScript_BattleMayTreecko
+	@case 1, Route104_EventScript_BattleMayTorchic
+	@case 2, Route104_EventScript_BattleMayMudkip
+	goto Route104_EventScript_BattleMayMudkip
 	end
 
 Route104_EventScript_MayDefeated::
+	chattyenable
 	msgbox Route104_Text_MayPostBattle, MSGBOX_DEFAULT
 	call_if_eq VAR_0x8008, 0, Route104_EventScript_RestoreMusic
 	releaseall
@@ -171,7 +178,7 @@ Route104_EventScript_BattleMayTorchic::
 	end
 
 Route104_EventScript_BattleMayMudkip::
-	trainerbattle_no_intro TRAINER_MAY_RUSTBORO_MUDKIP, Route104_Text_MayDefeat
+	chattybattle_no_intro TRAINER_MAY_RUSTBORO_MUDKIP, Route104_Text_MayDefeat
 	setflag FLAG_DEFEATED_RIVAL_ROUTE_104
 	goto Route104_EventScript_MayDefeated
 	end
@@ -180,7 +187,9 @@ Route104_EventScript_BrendanEncounter::
 	goto_if_set FLAG_DEFEATED_RIVAL_ROUTE_104, Route104_EventScript_BrendanDefeated
 	goto_if_set FLAG_REGISTER_RIVAL_POKENAV, Route104_EventScript_BrendanAskToBattle
 	setflag FLAG_REGISTER_RIVAL_POKENAV
+	chattyenable
 	msgbox Route104_Text_BrendanWeShouldRegister, MSGBOX_DEFAULT
+	chattydisable
 	closemessage
 	delay 30
 	playfanfare MUS_REGISTER_MATCH_CALL
@@ -191,6 +200,7 @@ Route104_EventScript_BrendanEncounter::
 	setflag FLAG_ENABLE_RIVAL_MATCH_CALL
 	applymovement LOCALID_PLAYER, Route104_Movement_PlayerFaceRival
 	applymovement LOCALID_ROUTE104_RIVAL, Route104_Movement_RivalWalkSlowLeft
+	chattyenable
 	msgbox Route104_Text_BrendanHowsYourPokedex, MSGBOX_DEFAULT
 	closemessage
 	waitmovement 0
@@ -205,6 +215,7 @@ Route104_EventScript_BrendanEncounter::
 	end
 
 Route104_EventScript_BrendanAskToBattle::
+	chattyenable
 	msgbox Route104_Text_BrendanLetsBattle, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, Route104_EventScript_BattleBrendan
 	msgbox Route104_Text_BrendanNoConfidence, MSGBOX_DEFAULT
@@ -214,12 +225,14 @@ Route104_EventScript_BrendanAskToBattle::
 Route104_EventScript_BattleBrendan::
 	msgbox Route104_Text_BrendanIntro, MSGBOX_DEFAULT
 	switch VAR_STARTER_MON
-	case 0, Route104_EventScript_BattleBrendanTreecko
-	case 1, Route104_EventScript_BattleBrendanTorchic
-	case 2, Route104_EventScript_BattleBrendanMudkip
+	@case 0, Route104_EventScript_BattleBrendanTreecko
+	@case 1, Route104_EventScript_BattleBrendanTorchic
+	@case 2, Route104_EventScript_BattleBrendanMudkip
+	goto Route104_EventScript_BattleBrendanMudkip
 	end
 
 Route104_EventScript_BrendanDefeated::
+	chattyenable
 	msgbox Route104_Text_BrendanPostBattle, MSGBOX_DEFAULT
 	call_if_eq VAR_0x8008, 0, Route104_EventScript_RestoreMusic
 	releaseall
@@ -238,7 +251,7 @@ Route104_EventScript_BattleBrendanTorchic::
 	end
 
 Route104_EventScript_BattleBrendanMudkip::
-	trainerbattle_no_intro TRAINER_BRENDAN_RUSTBORO_MUDKIP, Route104_Text_BrendanDefeat
+	chattybattle_no_intro TRAINER_MAY_RUSTBORO_MUDKIP, Route104_Text_BrendanDefeat
 	setflag FLAG_DEFEATED_RIVAL_ROUTE_104
 	goto Route104_EventScript_BrendanDefeated
 	end
@@ -853,12 +866,13 @@ Route104_EventScript_Billy::
 	end
 
 Route104_EventScript_Haley::
-	trainerbattle_single TRAINER_HALEY_1, Route104_Text_HaleyIntro, Route104_Text_HaleyDefeat, Route104_EventScript_TryRegisterHaleyAfterBattle
+	chattybattle_single TRAINER_HALEY_1, Route104_Text_HaleyIntro, Route104_Text_HaleyDefeat, Route104_EventScript_TryRegisterHaleyAfterBattle
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, Route104_EventScript_RematchHaley
 	setvar VAR_0x8004, TRAINER_HALEY_1
 	specialvar VAR_RESULT, IsTrainerRegistered
 	goto_if_eq VAR_RESULT, FALSE, Route104_EventScript_TryRegisterHaley
+	chattyenable
 	msgbox Route104_Text_HaleyPostBattle, MSGBOX_DEFAULT
 	release
 	end
@@ -871,35 +885,42 @@ Route104_EventScript_TryRegisterHaleyAfterBattle::
 	end
 
 Route104_EventScript_RegisterHaleyAfterBattle::
+	chattyenable
 	msgbox Route104_Text_HaleyRegister2, MSGBOX_DEFAULT
+	chattydisable
 	register_matchcall TRAINER_HALEY_1
 	release
 	end
 
 Route104_EventScript_TryRegisterHaley::
 	goto_if_set FLAG_HAS_MATCH_CALL, Route104_EventScript_RegisterHaley
+	chattyenable
 	msgbox Route104_Text_HaleyPostBattle, MSGBOX_DEFAULT
 	release
 	end
 
 Route104_EventScript_RegisterHaley::
+	chattyenable
 	msgbox Route104_Text_HaleyRegister1, MSGBOX_DEFAULT
+	chattydisable
 	register_matchcall TRAINER_HALEY_1
 	release
 	end
 
 Route104_EventScript_RematchHaley::
-	trainerbattle_rematch TRAINER_HALEY_1, Route104_Text_HaleyRematchIntro, Route104_Text_HaleyRematchDefeat
+	chattybattle_rematch TRAINER_HALEY_1, Route104_Text_HaleyRematchIntro, Route104_Text_HaleyRematchDefeat
+	chattyenable
 	msgbox Route104_Text_HaleyPostRematch, MSGBOX_AUTOCLOSE
 	end
 
 Route104_EventScript_Winston::
-	trainerbattle_single TRAINER_WINSTON_1, Route104_Text_WinstonIntro, Route104_Text_WinstonDefeat, Route104_EventScript_TryRegisterWinstonAfterBattle
+	chattybattle_single TRAINER_WINSTON_1, Route104_Text_WinstonIntro, Route104_Text_WinstonDefeat, Route104_EventScript_TryRegisterWinstonAfterBattle
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, Route104_EventScript_RematchWinston
 	setvar VAR_0x8004, TRAINER_WINSTON_1
 	specialvar VAR_RESULT, IsTrainerRegistered
 	goto_if_eq VAR_RESULT, FALSE, Route104_EventScript_TryRegisterWinston
+	chattyenable
 	msgbox Route104_Text_WinstonPostBattle, MSGBOX_DEFAULT
 	release
 	end
@@ -912,35 +933,42 @@ Route104_EventScript_TryRegisterWinstonAfterBattle::
 	end
 
 Route104_EventScript_RegisterWinstonAfterBattle::
+	chattyenable
 	msgbox Route104_Text_WinstonRegister2, MSGBOX_DEFAULT
+	chattydisable
 	register_matchcall TRAINER_WINSTON_1
 	release
 	end
 
 Route104_EventScript_TryRegisterWinston::
 	goto_if_set FLAG_HAS_MATCH_CALL, Route104_EventScript_RegisterWinston
+	chattyenable
 	msgbox Route104_Text_WinstonPostBattle, MSGBOX_DEFAULT
 	release
 	end
 
 Route104_EventScript_RegisterWinston::
+	chattyenable
 	msgbox Route104_Text_WinstonRegister1, MSGBOX_DEFAULT
+	chattydisable
 	register_matchcall TRAINER_WINSTON_1
 	release
 	end
 
 Route104_EventScript_RematchWinston::
-	trainerbattle_rematch TRAINER_WINSTON_1, Route104_Text_WinstonRematchIntro, Route104_Text_WinstonRematchDefeat
+	chattybattle_rematch TRAINER_WINSTON_1, Route104_Text_WinstonRematchIntro, Route104_Text_WinstonRematchDefeat
+	chattyenable
 	msgbox Route104_Text_WinstonPostRematch, MSGBOX_AUTOCLOSE
 	end
 
 Route104_EventScript_Cindy::
-	trainerbattle_single TRAINER_CINDY_1, Route104_Text_CindyIntro, Route104_Text_CindyDefeat, Route104_EventScript_TryRegisterCindyAfterBattle
+	chattybattle_single TRAINER_CINDY_1, Route104_Text_CindyIntro, Route104_Text_CindyDefeat, Route104_EventScript_TryRegisterCindyAfterBattle
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, Route104_EventScript_RematchCindy
 	setvar VAR_0x8004, TRAINER_CINDY_1
 	specialvar VAR_RESULT, IsTrainerRegistered
 	goto_if_eq VAR_RESULT, FALSE, Route104_EventScript_TryRegisterCindy
+	chattyenable
 	msgbox Route104_Text_CindyPostBattle, MSGBOX_DEFAULT
 	release
 	end
@@ -953,25 +981,31 @@ Route104_EventScript_TryRegisterCindyAfterBattle::
 	end
 
 Route104_EventScript_RegisterCindyAfterBattle::
+	chattyenable
 	msgbox Route104_Text_CindyRegister2, MSGBOX_DEFAULT
+	chattydisable
 	register_matchcall TRAINER_CINDY_1
 	release
 	end
 
 Route104_EventScript_TryRegisterCindy::
 	goto_if_set FLAG_HAS_MATCH_CALL, Route104_EventScript_RegisterCindy
+	chattyenable
 	msgbox Route104_Text_CindyPostBattle, MSGBOX_DEFAULT
 	release
 	end
 
 Route104_EventScript_RegisterCindy::
+	chattyenable
 	msgbox Route104_Text_CindyRegister1, MSGBOX_DEFAULT
+	chattydisable
 	register_matchcall TRAINER_CINDY_1
 	release
 	end
 
 Route104_EventScript_RematchCindy::
-	trainerbattle_rematch TRAINER_CINDY_1, Route104_Text_CindyRematchIntro, Route104_Text_CindyRematchDefeat
+	chattybattle_rematch TRAINER_CINDY_1, Route104_Text_CindyRematchIntro, Route104_Text_CindyRematchDefeat
+	chattyenable
 	msgbox Route104_Text_CindyPostRematch, MSGBOX_AUTOCLOSE
 	end
 

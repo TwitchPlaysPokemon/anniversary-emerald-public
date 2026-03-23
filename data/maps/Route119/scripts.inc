@@ -70,6 +70,7 @@ Route119_EventScript_PlayBrendanMusic::
 	return
 
 Route119_EventScript_BattleMay::
+	chattyenable
 	msgbox Route119_Text_MayIntro, MSGBOX_DEFAULT
 	@switch VAR_STARTER_MON
 	@case 0, Route119_EventScript_BattleMayTreecko
@@ -89,14 +90,18 @@ Route119_EventScript_BattleMayTorchic::
 	end
 
 Route119_EventScript_BattleMayMudkip::
-	trainerbattle_no_intro TRAINER_MAY_ROUTE_119_MUDKIP, Route119_Text_MayDefeat
+	chattybattle_no_intro TRAINER_MAY_ROUTE_119_MUDKIP, Route119_Text_MayDefeat
 	goto Route119_EventScript_DefeatedMay
 	end
 
 Route119_EventScript_DefeatedMay::
+	chattyenable
 	msgbox Route119_Text_MayPresentForYou, MSGBOX_DEFAULT
+	chattydisable
 	call Route119_EventScript_GiveFlyHM
+	chattyenable
 	msgbox Route119_Text_MayExplainFly, MSGBOX_DEFAULT
+	chattydisable
 	goto Route119_EventScript_RivalExitScottArrive
 	end
 
@@ -351,9 +356,10 @@ Route119_EventScript_Kent::
 	end
 
 Route119_EventScript_Jackson::
-	trainerbattle_single TRAINER_JACKSON_1, Route119_Text_JacksonIntro, Route119_Text_JacksonDefeat, Route119_EventScript_RegisterJackson
+	chattybattle_single TRAINER_JACKSON_1, Route119_Text_JacksonIntro, Route119_Text_JacksonDefeat, Route119_EventScript_RegisterJackson
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, Route119_EventScript_RematchJackson
+	chattyenable
 	msgbox Route119_Text_JacksonPostBattle, MSGBOX_DEFAULT
 	release
 	end
@@ -361,20 +367,24 @@ Route119_EventScript_Jackson::
 Route119_EventScript_RegisterJackson::
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
+	chattyenable
 	msgbox Route119_Text_JacksonRegister, MSGBOX_DEFAULT
+	chattydisable
 	register_matchcall TRAINER_JACKSON_1
 	release
 	end
 
 Route119_EventScript_RematchJackson::
-	trainerbattle_rematch TRAINER_JACKSON_1, Route119_Text_JacksonRematchIntro, Route119_Text_JacksonRematchDefeat
+	chattybattle_rematch TRAINER_JACKSON_1, Route119_Text_JacksonRematchIntro, Route119_Text_JacksonRematchDefeat
+	chattyenable
 	msgbox Route119_Text_JacksonPostRematch, MSGBOX_AUTOCLOSE
 	end
 
 Route119_EventScript_Catherine::
-	trainerbattle_single TRAINER_CATHERINE_1, Route119_Text_CatherineIntro, Route119_Text_CatherineDefeat, Route119_EventScript_RegisterCatherine
+	chattybattle_single TRAINER_CATHERINE_1, Route119_Text_CatherineIntro, Route119_Text_CatherineDefeat, Route119_EventScript_RegisterCatherine
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, Route119_EventScript_RematchCatherine
+	chattyenable
 	msgbox Route119_Text_CatherinePostBattle, MSGBOX_DEFAULT
 	release
 	end
@@ -382,13 +392,16 @@ Route119_EventScript_Catherine::
 Route119_EventScript_RegisterCatherine::
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
+	chattyenable
 	msgbox Route119_Text_CatherineRegister, MSGBOX_DEFAULT
+	chattydisable
 	register_matchcall TRAINER_CATHERINE_1
 	release
 	end
 
 Route119_EventScript_RematchCatherine::
-	trainerbattle_rematch TRAINER_CATHERINE_1, Route119_Text_CatherineRematchIntro, Route119_Text_CatherineRematchDefeat
+	chattybattle_rematch TRAINER_CATHERINE_1, Route119_Text_CatherineRematchIntro, Route119_Text_CatherineRematchDefeat
+	chattyenable
 	msgbox Route119_Text_CatherinePostRematch, MSGBOX_AUTOCLOSE
 	end
 
@@ -440,6 +453,7 @@ Route119_EventScript_Rachel::
 Route119_EventScript_BridgeAquaGrunt1::
 	lock
 	faceplayer
+	chattyenable
 	msgbox Route119_Text_StayAwayFromWeatherInstitute, MSGBOX_DEFAULT
 	closemessage
 	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
@@ -450,6 +464,7 @@ Route119_EventScript_BridgeAquaGrunt1::
 Route119_EventScript_BridgeAquaGrunt2::
 	lock
 	faceplayer
+	chattyenable
 	msgbox Route119_Text_DontGoNearWeatherInstitute, MSGBOX_DEFAULT
 	closemessage
 	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection

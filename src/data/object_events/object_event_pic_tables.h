@@ -1511,6 +1511,10 @@ static const struct SpriteFrameImage sPicTable_Adam[] = {
     overworld_ascending_frames(gObjectEventPic_Adam, 2, 4),
 };
 
+static const struct SpriteFrameImage sPicTable_Azure[] = {
+    overworld_ascending_frames(gObjectEventPic_Azure, 2, 4),
+};
+
 static const struct SpriteFrameImage sPicTable_RedRed[] = {
     overworld_ascending_frames(gObjectEventPic_RedRed, 2, 4),
 };
@@ -1563,6 +1567,10 @@ static const struct SpriteFrameImage sPicTable_SerenaPale[] = {
     overworld_ascending_frames(gObjectEventPic_SerenaPale, 2, 4),
 };
 
+static const struct SpriteFrameImage sPicTable_BronzeF[] = {
+    overworld_ascending_frames(gObjectEventPic_BronzeF, 2, 4),
+};
+
 static const struct SpriteFrameImage sPicTable_BrendanEm[] = {
     overworld_ascending_frames(gObjectEventPic_BrendanEm, 2, 4),
 };
@@ -1587,6 +1595,10 @@ static const struct SpriteFrameImage sPicTable_Hilda[] = {
     overworld_ascending_frames(gObjectEventPic_Hilda, 2, 4),
 };
 
+static const struct SpriteFrameImage sPicTable_Harmony[] = {
+    overworld_ascending_frames(gObjectEventPic_Harmony, 2, 4),
+};
+
 static const struct SpriteFrameImage sPicTable_Alma[] = {
     overworld_ascending_frames(gObjectEventPic_Alma, 2, 4),
 };
@@ -1605,6 +1617,14 @@ static const struct SpriteFrameImage sPicTable_Mudkid[] = {
 
 static const struct SpriteFrameImage sPicTable_EthanHGSS[] = {
     overworld_ascending_frames(gObjectEventPic_EthanHGSS, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_GreenRed[] = {
+    overworld_ascending_frames(gObjectEventPic_GreenRed, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Robored[] = {
+    overworld_ascending_frames(gObjectEventPic_Robored, 2, 4),
 };
 
 // Extra NPCs

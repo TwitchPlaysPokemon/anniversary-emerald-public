@@ -1069,6 +1069,8 @@ static enum ItemEffect TryHeldIntimidate(u32 battler)
 {
     enum ItemEffect effect = ITEM_NO_EFFECT;
 	
+    gBattlerAttacker = battler;
+    gBattleScripting.battler = battler;
 	BattleScriptExecute(BattleScript_HeldIntimidateActivates);
 	SET_STATCHANGER(STAT_ATK, 1, FALSE);
 	effect = ITEM_STATS_CHANGE;

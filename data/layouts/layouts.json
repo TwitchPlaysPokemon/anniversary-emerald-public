@@ -4015,7 +4015,7 @@
       "id": "LAYOUT_FARAWAY_ISLAND_ENTRANCE",
       "name": "FarawayIsland_Entrance_Layout",
       "width": 34,
-      "height": 46,
+      "height": 50,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Rustboro",
       "border_filepath": "data/layouts/FarawayIsland_Entrance/border.bin",
@@ -4420,6 +4420,16 @@
       "secondary_tileset": "gTileset_TrickHousePuzzle",
       "border_filepath": "data/layouts/Route110_TrickHousePuzzle5_Basement/border.bin",
       "blockdata_filepath": "data/layouts/Route110_TrickHousePuzzle5_Basement/map.bin"
+    },
+    {
+      "id": "LAYOUT_PETALBURG_SANCTUARY_LAYOUT",
+      "name": "PetalburgSanctuary_Layout",
+      "width": 20,
+      "height": 23,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_BattleFrontierOutsideEast",
+      "border_filepath": "data/layouts/PetalburgSanctuary_Layout/border.bin",
+      "blockdata_filepath": "data/layouts/PetalburgSanctuary_Layout/map.bin"
     }
   ]
 }

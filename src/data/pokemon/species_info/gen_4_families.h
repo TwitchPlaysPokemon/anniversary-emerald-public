@@ -1594,6 +1594,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .teachableLearnset = sCranidosTeachableLearnset,
         .eggMoveLearnset = sCranidosEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_RAMPARDOS}),
+		.formSpeciesIdTable = sCranidosFormSpeciesIdTable,
     },
 
     [SPECIES_RAMPARDOS] =

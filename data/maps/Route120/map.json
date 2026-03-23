@@ -235,7 +235,7 @@
     },
     {
       "local_id": "LOCALID_ROUTE120_TY_1",
-      "graphics_id": "OBJ_EVENT_GFX_RED_RED",
+      "graphics_id": "OBJ_EVENT_GFX_RED_BLUE",
       "x": 37,
       "y": 5,
       "elevation": 3,
@@ -249,7 +249,7 @@
     },
     {
       "local_id": "LOCALID_ROUTE120_GABBY_1",
-      "graphics_id": "OBJ_EVENT_GFX_GREEN",
+      "graphics_id": "OBJ_EVENT_GFX_GREEN_RED",
       "x": 36,
       "y": 5,
       "elevation": 3,
@@ -263,7 +263,7 @@
     },
     {
       "local_id": "LOCALID_ROUTE120_GABBY_2",
-      "graphics_id": "OBJ_EVENT_GFX_GREEN",
+      "graphics_id": "OBJ_EVENT_GFX_GREEN_RED",
       "x": 36,
       "y": 5,
       "elevation": 3,
@@ -277,7 +277,7 @@
     },
     {
       "local_id": "LOCALID_ROUTE120_TY_2",
-      "graphics_id": "OBJ_EVENT_GFX_RED_RED",
+      "graphics_id": "OBJ_EVENT_GFX_RED_BLUE",
       "x": 37,
       "y": 5,
       "elevation": 3,

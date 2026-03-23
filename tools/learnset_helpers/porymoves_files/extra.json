@@ -2066,5 +2066,168 @@
 	],
     "EggMoves": [
 	]
+  },
+  "SEAMADIO": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_TELEPORT"
+      },
+      {
+        "Level": "7",
+        "Move": "MOVE_LEER"
+      },
+      {
+        "Level": "14",
+        "Move": "MOVE_ASTONISH"
+      },
+      {
+        "Level": "17",
+        "Move": "MOVE_GLARE"
+      },
+      {
+        "Level": "24",
+        "Move": "MOVE_WATER_PULSE"
+      },
+      {
+        "Level": "32",
+        "Move": "MOVE_SWIFT"
+      },
+      {
+        "Level": "44",
+        "Move": "MOVE_SURF"
+      },
+      {
+        "Level": "50",
+        "Move": "MOVE_MEAN_LOOK"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+      "MOVE_WATER_PULSE",
+      "MOVE_CALM_MIND",
+      "MOVE_ROAR",
+      "MOVE_TOXIC",
+      "MOVE_HAIL",
+      "MOVE_HIDDEN_POWER",
+      "MOVE_SUNNY_DAY",
+      "MOVE_TAUNT",
+      "MOVE_ICE_BEAM",
+      "MOVE_HYPER_BEAM",
+      "MOVE_LIGHT_SCREEN",
+      "MOVE_PROTECT",
+      "MOVE_RAIN_DANCE",
+      "MOVE_FRUSTRATION",
+      "MOVE_RETURN",
+      "MOVE_SHADOW_BALL",
+      "MOVE_SECRET_POWER",
+      "MOVE_REST",
+      "MOVE_SNATCH",
+      "MOVE_SURF",
+      "MOVE_FLASH",
+      "MOVE_WATERFALL",
+      "MOVE_DIVE"
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
+  "BURSTMADIO": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_TELEPORT"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
+  "BLASTMADIO": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_TELEPORT"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
+  "TREEMADIO": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_TELEPORT"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
+  "AEROMADIO": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_TELEPORT"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
+  "NORMADIO": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_TELEPORT"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
+  "KINGMADIO": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_TELEPORT"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
   }
 }

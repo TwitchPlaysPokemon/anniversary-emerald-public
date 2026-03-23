@@ -201,3 +201,24 @@
 .include "sound/voicegroups/rg_sevii_45.inc"
 .include "sound/voicegroups/rg_sevii_67.inc"
 .include "sound/voicegroups/drumsets/rg_credits.inc"
+
+@ ANNIVERSARY DRUMSETS
+.include "sound/voicegroups/drumsets/dpdrums.inc"
+.include "sound/voicegroups/drumsets/drum1_bw2.inc"
+.include "sound/voicegroups/drumsets/drum2_bw2.inc"
+.include "sound/voicegroups/drumsets/drum3_bw2.inc"
+
+@ ANNIVERSARY KEYSPLITS
+.include "sound/voicegroups/keysplits/flute_hg.inc"
+.include "sound/voicegroups/keysplits/synth_bass_hg.inc"
+.include "sound/voicegroups/keysplits/trumpet_hg.inc"
+.include "sound/voicegroups/keysplits/piano_bw.inc"
+
+@ ANNIVERSARY SONGS
+.include "sound/voicegroups/nemona.inc"
+.include "sound/voicegroups/swshtower.inc"
+.include "sound/voicegroups/susworld.inc"
+.include "sound/voicegroups/vs_kalos_dp.inc"
+.include "sound/voicegroups/vs_ube4.inc"
+.include "sound/voicegroups/mezmerkaiser.inc"
+.include "sound/voicegroups/vs_yumegatari.inc"
