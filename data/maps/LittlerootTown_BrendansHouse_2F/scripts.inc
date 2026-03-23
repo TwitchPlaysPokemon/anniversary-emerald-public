@@ -277,7 +277,7 @@ PlayersHouse_2F_EventScript_GameCube::
 PlayersHouse_2F_EventScript_GameCube_Game1::
 	msgbox PlayersHouse_2F_Text_GameCube_Game1, MSGBOX_SIGN
 	end
-	
+
 PlayersHouse_2F_EventScript_GameCube_Game2::
 	msgbox PlayersHouse_2F_Text_GameCube_Game2, MSGBOX_SIGN
 	end
@@ -316,7 +316,7 @@ PlayersHouse_2F_Text_ItsAGameCube:
 PlayersHouse_2F_Text_GameCube_Game1:
 	.string "{PLAYER} played a game in which\n"
 	.string "someone moves to a village\l"
-	.string "popualted by animals…\p"
+	.string "populated by animals…\p"
 	.string "Alright, time to go!$"
 
 PlayersHouse_2F_Text_GameCube_Game2:
