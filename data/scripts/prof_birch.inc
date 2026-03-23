@@ -42,8 +42,31 @@ ProfBirch_EventScript_AskRatePokedex::
 	msgbox gBirchDexRatingText_AreYouCurious, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, ProfBirch_EventScript_DeclineRating
 	call ProfBirch_EventScript_RatePokedex
+	goto_if_unset FLAG_BATTLED_BIRCH, ProfBirch_EventScript_TryBirchBattle
 	release
 	end
+
+ProfBirch_EventScript_TryBirchBattle::
+	goto_if_set FLAG_RECEIVED_DIPLOMA, ProfBirch_EventScript_BirchBattle
+	release
+	end
+
+ProfBirch_EventScript_BirchBattle::
+	msgbox ProfBirch_Text_ImImpressed, MSGBOX_DEFAULT
+	msgbox ProfBirch_Text_WhatDoYouSay, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, ProfBirch_EventScript_DeclineBattle
+	msgbox ProfBirch_Text_EnGarde, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_PROF_BIRCH, ProfBirch_Text_BirchDefeat
+	setflag FLAG_BATTLED_BIRCH
+	msgbox ProfBirch_Text_ComeBackSoon, MSGBOX_DEFAULT
+	release
+	end
+	
+ProfBirch_EventScript_DeclineBattle::
+	msgbox ProfBirch_Text_MaybeAnotherTime, MSGBOX_DEFAULT
+	release
+	end
+
 
 ProfBirch_EventScript_DeclineRating::
 	msgbox gBirchDexRatingText_Cancel, MSGBOX_DEFAULT
@@ -76,3 +99,33 @@ ProfBirch_EventScript_RatePokedex::
 	buffernumberstring STR_VAR_2, VAR_0x8009  @ Num National caught
 	msgbox gBirchDexRatingText_OnANationwideBasis, MSGBOX_DEFAULT
 	return
+
+ProfBirch_Text_ImImpressed:
+	.string "I'm truly impressed, {PLAYER}{KUN}…\p"
+	.string "You have helped me in my research to\n"
+	.string "a point that goes beyond what I ever\l"
+	.string "could've expected!\p"
+	.string "This diploma you got is certainly\n"
+	.string "a testament to it.$"
+
+ProfBirch_Text_WhatDoYouSay:
+	.string "In fact, I'd like to see your progress\n"
+	.string "in action by myself, just once.\p"
+	.string "What do you say?$"
+
+ProfBirch_Text_MaybeAnotherTime:
+	.string "Ah, perhaps another time.$"
+
+ProfBirch_Text_EnGarde:
+	.string "En garde!$"
+
+ProfBirch_Text_BirchDefeat:
+	.string "Tremendous!$"
+
+ProfBirch_Text_ComeBackSoon:
+	.string "Ha ha ha!\p"
+	.string "It's been a while since the last time\n"
+	.string "I did this, but it is still as fun as\l"
+	.string "I remember.\p"
+	.string "Come back soon to show me your\n"
+	.string "progress, alright?$"

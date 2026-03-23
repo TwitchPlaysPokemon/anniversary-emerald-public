@@ -2199,22 +2199,74 @@ IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 - Earth Power
 - Aura Sphere
 
-=== TRAINER_LOLA_4 ===
-Name: LOLA
-Class: Tuber F
-Pic: Tuber F
-Gender: Female
-Music: Girl
+=== TRAINER_PROF_BIRCH ===
+Name: BIRCH
+Class: Prof
+Pic: Birch
+Gender: Male
+Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Marill
-Level: 32
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Mightyena (M) @ Salac Berry  
+Level: 100
+Ability: Intimidate  
+Ball: Nest Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Body Slam  
+- Trailblaze  
+- Play Rough  
+- Roar  
 
-Marill
-Level: 32
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Breloom (F) @ Toxic Orb  
+Level: 100
+Ability: Poison Heal  
+Ball: Potion
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Brick Break  
+- Bullet Seed  
+- Fling  
+- Leech Seed  
+
+Torkoal (F) @ Leftovers  
+Level: 100
+Ability: White Smoke  
+Ball: Heavy Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Ancient Power  
+- Flare Blitz  
+- Body Press  
+- Iron Defense  
+
+Relicanth (M) @ Rindo Berry  
+Level: 100
+Ability: Rock Head  
+Ball: Net Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Ancient Power  
+- Head Smash  
+- Waterfall  
+- Rock Polish  
+
+Claydol @ Sitrus Berry  
+Level: 100
+Ability: Levitate  
+Ball: Dusk Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Ancient Power  
+- Stored Power  
+- Calm Mind  
+- Substitute  
+
+Altaria (M) @ Lum Berry  
+Level: 100
+Ability: Natural Cure  
+Ball: Fast Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Acrobatics  
+- Earthquake  
+- Rest  
+- Sleep Talk  
 
 === TRAINER_LOLA_5 ===
 Name: A
@@ -2977,71 +3029,182 @@ Wailord
 Level: 42
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-=== TRAINER_WILTON_2 ===
-Name: WILTON
-Class: Cooltrainer
-Pic: Cooltrainer M
-Gender: Male
-Music: Cool
-Items: Hyper Potion
+=== TRAINER_DEV_1 ===
+Name: PETRA
+Class: PkMn Trainer DE
+Pic: RS May
+Gender: Female
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
-Electrike
-Level: 26
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+Despotar (Tyranitar) (F)
+Level: 91
+Ability: Sand Stream
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Bite
+- Leer
+- Sandstorm
+- Screech
 
-Wailmer
-Level: 26
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+Zigzachs (Zigzagoon) (M)
+Level: 95
+Ability: Pickup
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Covet
+- Flail
+- Rest
+- Belly Drum
 
-Makuhita
-Level: 26
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+Hornliu (Weedle) (M)
+Level: 82
+Ability: Shield Dust
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Poison Sting
+- String Shot
 
-=== TRAINER_WILTON_3 ===
-Name: WILTON
-Class: Cooltrainer
-Pic: Cooltrainer M
-Gender: Male
-Music: Cool
-Items: Hyper Potion
+Nidoran♂ (Nidoran M) (M)
+Level: 83
+Ability: Poison Point
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Leer
+- Peck
+
+Jirachi (Jirachi)
+Level: 81
+Ability: Serene Grace
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Wish
+- Confusion
+
+Latios (Latios) (M)
+Level: 81
+Ability: Levitate
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psywave
+
+=== TRAINER_DEV_2 ===
+Name: IYYI
+Class: PkMn Trainer DE
+Pic: RS May
+Gender: Female
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
-Manectric
-Level: 29
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+Geradaks (Linoone) (M)
+Level: 99
+Ability: Pickup
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Tackle
+- Growl
+- Tail Whip
+- Headbutt
 
-Wailmer
-Level: 29
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+Jungglut (Combusken) (M)
+Level: 99
+Ability: Blaze
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Scratch
+- Growl
+- Focus Energy
+- Ember
 
-Makuhita
-Level: 29
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+Schwalboss (Swellow) (F)
+Level: 95
+Ability: Guts
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Peck
+- Growl
+- Focus Energy
+- Quick Attack
 
-=== TRAINER_WILTON_4 ===
-Name: WILTON
-Class: Cooltrainer
-Pic: Cooltrainer M
-Gender: Male
-Music: Cool
-Items: Full Restore
+Roselia (Roselia) (F)
+Level: 83
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Absorb
+
+BE (Shroomish) (F)
+Level: 85
+Ability: Effect Spore
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Absorb
+
+Geckarbor (Treecko) (M)
+Level: 81
+Ability: Overgrow
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Pound
+- Leer
+
+=== TRAINER_DEV_3 ===
+Name: UUOO
+Class: Kanto Trainer
+Pic: Leaf
+Gender: Female
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
-Manectric
-Level: 32
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ivysaur (F)
+Level: 100
+Ability: Overgrow
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Tackle
+- Growl
+- Leech Seed
 
-Wailmer
-Level: 32
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Deoxys
+Level: 100
+Ability: Pressure
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Leer
+- Wrap
 
-Makuhita
-Level: 32
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Latios
+Level: 100
+Ability: Levitate
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psywave
+
+Kyogre
+Level: 100
+Ability: Drizzle
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Water Pulse
+
+Rayquaza
+Level: 100
+Ability: Air Lock
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Twister
+
+Kirlia (M)
+Level: 100
+Ability: Synchronize
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Growl
+- Confusion
+- Double Team
+- Teleport
 
 === TRAINER_WILTON_5 ===
 Name: RED
@@ -3796,7 +3959,7 @@ Double Battle: No
 AI: Check Bad Move
 
 BEST (Cyndaquil) (M)
-Level: 7
+Level: 9
 Ability: Flash Fire
 Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -3805,14 +3968,14 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Smokescreen
 
 ORGY (Poliwag) (F)
-Level: 6
+Level: 8
 Ability: Swift Swim
 Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Bubble
 
 EVER (Pidgey) (F)
-Level: 5
+Level: 7
 Ability: Big Pecks
 Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -10313,7 +10476,7 @@ Level: 7
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Seedot
-Level: 9
+Level: 8
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JOSH ===
@@ -20726,11 +20889,11 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Corphish
+Magikarp
 Level: 9
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Goldeen
+Corphish
 Level: 8
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 

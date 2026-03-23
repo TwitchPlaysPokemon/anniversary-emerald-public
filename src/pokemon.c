@@ -6122,6 +6122,8 @@ u16 GetBattleBGM(void)
             return MUS_VS_ALDER;
         case TRAINER_CLASS_ORRE_TRAINER:
             return MUS_VS_ORRE_R3;
+        case TRAINER_CLASS_KANTO_TRAINER:
+            return MUS_RG_VS_TRAINER;
         case TRAINER_CLASS_KANTO_INTERVIEWER:
             return MUS_RG_VS_GYM_LEADER;
         case TRAINER_CLASS_RIVAL:
@@ -6140,6 +6142,7 @@ u16 GetBattleBGM(void)
             return MUS_VS_ORRE_R3;
         case TRAINER_CLASS_PALDEA_ELITE:
             return MUS_NEMONA;
+        case TRAINER_CLASS_PROF:
         case TRAINER_CLASS_WORLD_ELITE:
             return MUS_VS_WORLD;
         case TRAINER_CLASS_SALON_MAIDEN:

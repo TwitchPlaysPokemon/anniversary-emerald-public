@@ -25,6 +25,7 @@ LilycoveCity_CoveLilyMotel_2F_EventScript_AllHoennMonsFanfare::
 LilycoveCity_CoveLilyMotel_2F_EventScript_ShowDiploma::
 	message LilycoveCity_CoveLilyMotel_2F_Text_FilledPokedexGiveYouThis
 	waitmessage
+	setflag FLAG_RECEIVED_DIPLOMA
 	call Common_EventScript_PlayGymBadgeFanfare
 	special Special_ShowDiploma
 	waitstate
@@ -40,14 +41,20 @@ LilycoveCity_CoveLilyMotel_2F_EventScript_GraphicArtist::
 	end
 
 LilycoveCity_CoveLilyMotel_2F_EventScript_FatMan::
+	chattybattle_single TRAINER_DEV_3, LilycoveCity_CoveLilyMotel_2F_Text_UuooIntro, LilycoveCity_CoveLilyMotel_2F_Text_UuooDefeat
+	chattyenable
 	msgbox LilycoveCity_CoveLilyMotel_2F_Text_GirlsAreCute, MSGBOX_NPC
 	end
 
 LilycoveCity_CoveLilyMotel_2F_EventScript_Woman::
+	chattybattle_single TRAINER_DEV_1, LilycoveCity_CoveLilyMotel_2F_Text_PetraIntro, LilycoveCity_CoveLilyMotel_2F_Text_PetraDefeat
+	chattyenable
 	msgbox LilycoveCity_CoveLilyMotel_2F_Text_SeaBreezeTicklesHeart, MSGBOX_NPC
 	end
 
 LilycoveCity_CoveLilyMotel_2F_EventScript_GameBoyKid::
+	chattybattle_single TRAINER_DEV_2, LilycoveCity_CoveLilyMotel_2F_Text_PetraIntro, LilycoveCity_CoveLilyMotel_2F_Text_PetraDefeat
+	chattyenable
 	msgbox LilycoveCity_CoveLilyMotel_2F_Text_NeverLeaveWithoutGameBoy, MSGBOX_NPC
 	end
 
@@ -68,6 +75,10 @@ LilycoveCity_CoveLilyMotel_2F_EventScript_MetScott::
 	
 LilycoveCity_CoveLilyMotel_2F_EventScript_Bookshelf::
 	msgbox LilycoveCity_CoveLilyMotel_2F_Text_Bookshelf, MSGBOX_SIGN
+	end
+	
+LilycoveCity_CoveLilyMotel_2F_EventScript_AngryDev::
+	msgbox LilycoveCity_CoveLilyMotel_2F_Text_ThisIsEndOfBeta, MSGBOX_NPC
 	end
 
 LilycoveCity_CoveLilyMotel_2F_Text_ShowMeCompletedDex:
@@ -160,3 +171,30 @@ LilycoveCity_CoveLilyMotel_2F_Text_Bookshelf:
 	.string "game and starting a brand new one.”\p"
 	.string "Sure, that sounds right.$"
 
+LilycoveCity_CoveLilyMotel_2F_Text_ThisIsEndOfBeta:
+	.string "This is end of beta…\p"
+	.string "I not move until next version.\p"
+	.string "PLEASE DON'T NOT ASK FOR NEXT BETA\n"
+	.string "RELEASE\p"
+	.string "I GET TIRE OF\p"
+	.string "WORKING ON IT ALL TIME.\n"
+	.string "NOBODY LETS PLAY LAST VERSION!!!.\p"
+	.string "SO FORK THIS.\n"
+	.string "I'MM NOT FNINNISH IT BECAUSE\l"
+	.string "NOBODY CARE!!!!\p"
+	.string "YOU ALL ARE MOTHERFORK AND I TAKE\n"
+	.string "SHIP ON YOURE HACKING FORUM\p"
+	.string "FORK.\n"
+	.string "YOU.$"
+
+LilycoveCity_CoveLilyMotel_2F_Text_PetraIntro:
+	.string "RECHTS$"
+	
+LilycoveCity_CoveLilyMotel_2F_Text_PetraDefeat:
+	.string "unten$"
+
+LilycoveCity_CoveLilyMotel_2F_Text_UuooIntro:
+	.string "r+start$"
+	
+LilycoveCity_CoveLilyMotel_2F_Text_UuooDefeat:
+	.string "next$"
