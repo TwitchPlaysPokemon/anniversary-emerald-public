@@ -1181,7 +1181,6 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
         &sCreditsEntry_Kurausukun, 
         &sCreditsEntry_ipatix, 
         &sCreditsEntry_ShinkoNetCavy
-        _
     },
     [PAGE_THISSONG] = {
         &sCreditsEntry_CreditsMusic,
