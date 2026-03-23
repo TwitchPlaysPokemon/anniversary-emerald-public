@@ -65,7 +65,7 @@
 #define TRAINER_GWEN                         59
 #define TRAINER_TRICK_MASTER_1               60
 #define TRAINER_TRICK_MASTER_2               61
-#define TRAINER_LOLA_4                       62
+#define TRAINER_PROF_BIRCH                   62
 #define TRAINER_LOLA_5                       63
 #define TRAINER_RICKY_1                      64
 #define TRAINER_SIMON                        65
