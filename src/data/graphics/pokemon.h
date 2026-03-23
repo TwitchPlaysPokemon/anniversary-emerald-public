@@ -27024,6 +27024,26 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_SEVIPER
 
+// Extra Pokémon - KEP Anniversary
+
+#if P_FAMILY_BLOTTLE
+    const u32 gMonFrontPic_Pendraken[] = INCBIN_U32("graphics/pokemon/pendraken/anim_front.4bpp.smol");
+    const u16 gMonPalette_Pendraken[] = INCBIN_U16("graphics/pokemon/pendraken/normal.gbapal");
+    const u32 gMonBackPic_Pendraken[] = INCBIN_U32("graphics/pokemon/pendraken/back.4bpp.smol");
+    const u16 gMonShinyPalette_Pendraken[] = INCBIN_U16("graphics/pokemon/pendraken/shiny.gbapal");
+    const u8 gMonIcon_Pendraken[] = INCBIN_U8("graphics/pokemon/pendraken/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Pendraken[] = INCBIN_U8("graphics/pokemon/pendraken/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Pendraken[] = INCBIN_COMP("graphics/pokemon/pendraken/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Pendraken[] = INCBIN_U16("graphics/pokemon/pendraken/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Pendraken[] = INCBIN_U16("graphics/pokemon/pendraken/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_BLOTTLE
+
 // Extra Pokémon - PokéSus
 
 #if P_FAMILY_MAGMAR

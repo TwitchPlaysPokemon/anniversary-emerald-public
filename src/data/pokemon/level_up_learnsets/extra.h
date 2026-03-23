@@ -22686,6 +22686,24 @@ static const struct LevelUpMove sMawileMinusLevelUpLearnset[] = {
 };
 #endif //P_FAMILY_MAWILE
 
+#if P_FAMILY_BLOTTLE
+static const struct LevelUpMove sPendrakenLevelUpLearnset[] = {
+    LEVEL_UP_MOVE(  1, MOVE_CONSTRICT),
+    LEVEL_UP_MOVE(  1, MOVE_SMOKESCREEN),
+    LEVEL_UP_MOVE(  1, MOVE_BUBBLE),
+    LEVEL_UP_MOVE(  1, MOVE_WRAP),
+    LEVEL_UP_MOVE(  8, MOVE_BUBBLE),
+    LEVEL_UP_MOVE( 13, MOVE_WRAP),
+    LEVEL_UP_MOVE( 19, MOVE_FAIRY_WIND),
+    LEVEL_UP_MOVE( 23, MOVE_HYPNOSIS),
+    LEVEL_UP_MOVE( 27, MOVE_SUPERSONIC),
+    LEVEL_UP_MOVE( 35, MOVE_DAZZLING_GLEAM),
+    LEVEL_UP_MOVE( 42, MOVE_HAZE),
+    LEVEL_UP_MOVE( 47, MOVE_HYDRO_PUMP),
+    LEVEL_UP_END
+};
+#endif //P_FAMILY_BLOTTLE
+
 #if P_FAMILY_MADIO
 static const struct LevelUpMove sGluemadioLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_TELEPORT),

@@ -2470,6 +2470,11 @@ gCryTable::
 	cry Cry_MissingNo
 	cry Cry_MissingNoRocket
 .endif @ P_FAMILY_MISSINGNO
+
+.if P_FAMILY_BLOTTLE == TRUE
+	cry Cry_Pendraken
+.endif @ P_FAMILY_BLOTTLE
+
 .if P_EXTRA_FORMS == TRUE
 	cry Cry_Amogus
 	cry Cry_Amogos
@@ -4958,6 +4963,11 @@ gCryTable_Reverse::
 	cry_reverse Cry_MissingNo
 	cry_reverse Cry_MissingNoRocket
 .endif @ P_FAMILY_MISSINGNO
+
+.if P_FAMILY_BLOTTLE == TRUE
+	cry_reverse Cry_Pendraken
+.endif @ P_FAMILY_BLOTTLE
+
 .if P_EXTRA_FORMS == TRUE
 	cry_reverse Cry_Amogus
 	cry_reverse Cry_Amogos

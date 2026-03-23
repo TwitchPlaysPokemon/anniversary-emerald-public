@@ -6244,6 +6244,12 @@ Cry_MissingNoRocket::
 	.incbin "sound/direct_sound_samples/cries/missingno_rocket.bin"
 .endif @ P_FAMILY_MISSINGNO
 
+.if P_FAMILY_BLOTTLE == TRUE
+	.align 2
+Cry_Pendraken::
+	.incbin "sound/direct_sound_samples/cries/pendraken.bin"
+.endif @ P_FAMILY_BLOTTLE
+
 .if P_EXTRA_FORMS == TRUE
 	.align 2
 Cry_Amogus::

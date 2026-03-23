@@ -5262,6 +5262,79 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_MISSINGNO
 
+// Rocket Edition
+
+#if P_FAMILY_BLOTTLE
+    [SPECIES_PENDRAKEN] =
+    {
+        .baseHP        = 80,
+        .baseAttack    = 60,
+        .baseDefense   = 85,
+        .baseSpeed     = 90,
+        .baseSpAttack  = 95,
+        .baseSpDefense = 95,
+        .types = MON_TYPES(TYPE_WATER, TYPE_FAIRY),
+        .catchRate = 45,
+        .expYield = 180,
+        .evYield_SpDefense = 2,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 120,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_SWIFT_SWIM, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_WHITE,
+        .speciesName = _("Pendraken"),
+        .cryId = CRY_BLASTOISE,
+        .natDexNum = NATIONAL_DEX_PENDRAKEN,
+        .categoryName = _("Ink"),
+        .height = 23,
+        .weight = 1170,
+        .description = COMPOUND_STRING(
+			"It often clashes with Tentacruel. It\n"
+			"sprays ink in its foe's face, disorienting\n"
+			"it before attacking."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Pendraken,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 19),
+            ANIMCMD_FRAME(1, 35),
+            ANIMCMD_FRAME(0, 19),
+            ANIMCMD_FRAME(1, 19),
+            ANIMCMD_FRAME(0, 8),
+        ),
+        //.enemyMonElevation = 6,
+        .frontAnimId = ANIM_V_STRETCH,
+        .backPic = gMonBackPic_Pendraken,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_V_STRETCH,
+        .palette = gMonPalette_Pendraken,
+        .shinyPalette = gMonShinyPalette_Pendraken,
+        .iconSprite = gMonIcon_Pendraken,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(5, 9, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Pendraken)
+        /*OVERWORLD(
+            sPicTable_Kabutops,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Kabutops,
+            gShinyOverworldPalette_Kabutops
+        )*/
+        .levelUpLearnset = sPendrakenLevelUpLearnset,
+        .teachableLearnset = sPendrakenTeachableLearnset,
+    },
+#endif //P_FAMILY_BLOTTLE
+
 // Snakewood (DX)
 
 #if P_FAMILY_MADIO
