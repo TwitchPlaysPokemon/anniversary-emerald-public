@@ -1032,11 +1032,12 @@ Route104_Text_LikeFillingMouthWithSeedsTakeThis:
 	.string "a move for firing seeds rapidly.$"
 
 Route104_Text_TMsAreOneTimeUse:
-	.string "A word of advice!\p"
-	.string "A TM, TECHNICAL MACHINE, is good only\n"
-	.string "for one-time use.\p"
-	.string "Once you use it, it's gone.\n"
-	.string "Think twice before using it!$"
+	.string "Did you know?\p"
+	.string "A TM, TECHNICAL MACHINE, used to be\n"
+	.string "good only for one-time use.\p"
+	.string "Thankfully, these newer TMs can be\n"
+	.string "used an unlimited amount of times.\p"
+	.string "Use it as much as you want!$"
 
 Route104_Text_DontNeedThisTakeIt:
 	.string "This FLOWER SHOP started selling\n"
