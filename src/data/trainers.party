@@ -3796,7 +3796,7 @@ Double Battle: No
 AI: Check Bad Move
 
 BEST (Cyndaquil) (M)
-Level: 7
+Level: 9
 Ability: Flash Fire
 Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -3805,14 +3805,14 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Smokescreen
 
 ORGY (Poliwag) (F)
-Level: 6
+Level: 8
 Ability: Swift Swim
 Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Bubble
 
 EVER (Pidgey) (F)
-Level: 5
+Level: 7
 Ability: Big Pecks
 Ball: Poke Ball
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -10313,7 +10313,7 @@ Level: 7
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Seedot
-Level: 9
+Level: 8
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JOSH ===
@@ -20726,11 +20726,11 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Corphish
+Magikarp
 Level: 9
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Goldeen
+Corphish
 Level: 8
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
