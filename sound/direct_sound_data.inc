@@ -6889,6 +6889,10 @@ DirectSoundWaveData_synthbrass2::
 	.align 2
 DirectSoundWaveData_chiff::
 	.incbin "sound/direct_sound_samples/chiff.bin"
+	
+	.align 2
+DirectSoundWaveData_sc88pro_piano1_36::
+	.incbin "sound/direct_sound_samples/sc88pro_piano1_36.bin"
 
 	.align 2
 DirectSoundWaveData_yume_0::
