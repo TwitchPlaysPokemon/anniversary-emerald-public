@@ -1026,7 +1026,7 @@ SlateportCity_Text_AquaHasPolicy:
 
 SlateportCity_Text_BossIsBrilliant:
 	.string "Our BOSS is brilliant.\p"
-	.string "What would he want to do with\n"
+	.string "What would she want to do with\n"
 	.string "a MUSEUM now?$"
 
 SlateportCity_Text_WhatsNewSchemeIWonder:
