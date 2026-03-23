@@ -408,7 +408,7 @@ struct Evolution
     const struct EvolutionParam *params;
 };
 
-struct SpeciesInfo /*0xC4*/
+struct SpeciesInfo /*0xC4 - 0x104*/
 {
     u8 baseHP;
     u8 baseAttack;

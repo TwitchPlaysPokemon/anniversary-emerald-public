@@ -44,8 +44,8 @@ struct GFRomHeader
     u8 trainerNameLength;
     u8 pokemonNameLength1;
     u8 pokemonNameLength2;
-    u8 unk5;
-    u8 unk6;
+    u8 abilityNameLength;
+    u8 moveNameLength;
     u8 unk7;
     u8 unk8;
     u8 unk9;
@@ -126,8 +126,8 @@ __attribute__((section(".text.header_gf"))) USED static const struct GFRomHeader
     .pokemonNameLength1 = POKEMON_NAME_LENGTH,
     .pokemonNameLength2 = POKEMON_NAME_LENGTH,
     // Two of the below 12s are likely move/ability name length, given their presence in this header
-    .unk5 = 12,
-    .unk6 = 12,
+    .abilityNameLength = ABILITY_NAME_LENGTH,
+    .moveNameLength = MOVE_NAME_LENGTH,
     .unk7 = 6,
     .unk8 = 12,
     .unk9 = 6,

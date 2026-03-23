@@ -1036,6 +1036,7 @@ const u8 *BattleSetup_ConfigureTrainerBattle(const u8 *data)
     if (TRAINER_BATTLE_PARAM.isChatty)
     {
         EnableChatty();
+        IncrementGameStat(GAME_STAT_HOSTS_BATTLED);
     }
     switch (TRAINER_BATTLE_PARAM.mode)
     {
