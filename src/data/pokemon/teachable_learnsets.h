@@ -42573,4 +42573,8 @@ static const u16 sBlastmadioTeachableLearnset[] = {
     MOVE_TOXIC,
     MOVE_UNAVAILABLE,
 };
+static const u16 sTreemadioTeachableLearnset[] = {
+    MOVE_TOXIC,
+    MOVE_UNAVAILABLE,
+};
 #endif //P_FAMILY_MADIO

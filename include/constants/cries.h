@@ -2498,6 +2498,7 @@ enum PokemonCry
     CRY_SEAMADIO,
     CRY_BURSTMADIO,
     CRY_BLASTMADIO,
+    CRY_TREEMADIO,
 #endif //P_FAMILY_MADIO
 
     CRY_COUNT,
