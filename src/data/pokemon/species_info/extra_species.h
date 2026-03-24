@@ -5262,6 +5262,150 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_MISSINGNO
 
+// KEP Anniversary
+
+#if P_FAMILY_BLOTTLE
+    [SPECIES_PENDRAKEN] =
+    {
+        .baseHP        = 80,
+        .baseAttack    = 60,
+        .baseDefense   = 85,
+        .baseSpeed     = 90,
+        .baseSpAttack  = 95,
+        .baseSpDefense = 95,
+        .types = MON_TYPES(TYPE_WATER, TYPE_FAIRY),
+        .catchRate = 45,
+        .expYield = 180,
+        .evYield_SpDefense = 2,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 120,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1, EGG_GROUP_WATER_3),
+        .abilities = { ABILITY_SWIFT_SWIM, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_WHITE,
+        .speciesName = _("Pendraken"),
+        .cryId = CRY_BLASTOISE,
+        .natDexNum = NATIONAL_DEX_PENDRAKEN,
+        .categoryName = _("Ink"),
+        .height = 23,
+        .weight = 1170,
+        .description = COMPOUND_STRING(
+			"It often clashes with Tentacruel. It\n"
+			"sprays ink in its foe's face, disorienting\n"
+			"it before attacking."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Pendraken,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 19),
+            ANIMCMD_FRAME(1, 35),
+            ANIMCMD_FRAME(0, 19),
+            ANIMCMD_FRAME(1, 19),
+            ANIMCMD_FRAME(0, 8),
+        ),
+        //.enemyMonElevation = 6,
+        .frontAnimId = ANIM_V_STRETCH,
+        .backPic = gMonBackPic_Pendraken, // Placeholder
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_V_STRETCH,
+        .palette = gMonPalette_Pendraken,
+        .shinyPalette = gMonShinyPalette_Pendraken, // Placeholder
+        .iconSprite = gMonIcon_Pendraken, // Placeholder
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(5, 9, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Pendraken)
+        /*OVERWORLD(
+            sPicTable_Kabutops,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Kabutops,
+            gShinyOverworldPalette_Kabutops
+        )*/
+        .levelUpLearnset = sPendrakenLevelUpLearnset,
+        .teachableLearnset = sPendrakenTeachableLearnset,
+    },
+#endif //P_FAMILY_BLOTTLE
+
+#if P_FAMILY_DECILLA
+    [SPECIES_GAWARHED] =
+    {
+        .baseHP        = 101,
+        .baseAttack    = 124,
+        .baseDefense   = 100,
+        .baseSpeed     = 30,
+        .baseSpAttack  = 95,
+        .baseSpDefense = 95,
+        .types = MON_TYPES(TYPE_ROCK),
+        .catchRate = 45,
+        .expYield = 204,
+        .evYield_Attack = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 40,
+        .friendship = 35,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER),
+        .abilities = { ABILITY_UNNERVE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("Gawarhed"),
+        .cryId = CRY_GAWARHED,
+        .natDexNum = NATIONAL_DEX_GAWARHED,
+        .categoryName = _("Calamity"),
+        .height = 25,
+        .weight = 3129,
+        .description = COMPOUND_STRING(
+			"This extinct Pokémon was very\n"
+			"dangerous and frequently rampaged\n"
+			"wildly. Its jaws could even\n"
+			"demolish huge boulders."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 345,
+        .trainerOffset = 7,
+        .frontPic = gMonFrontPic_Gawarhed,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 40),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_V_SHAKE,
+        .frontAnimDelay = 10,
+        .backPic = gMonBackPic_Gawarhed, // Placeholder
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 0 : 1,
+        .backAnimId = BACK_ANIM_V_SHAKE_LOW,
+        .palette = gMonPalette_Gawarhed,
+        .shinyPalette = gMonShinyPalette_Gawarhed, // Placeholder
+        .iconSprite = gMonIcon_Gawarhed, // Placeholder
+        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 1 : 4,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(2, 13, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Gawarhed)
+        /*OVERWORLD(
+            sPicTable_Gawarhed,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Gawarhed,
+            gShinyOverworldPalette_Gawarhed
+        )*/
+        .levelUpLearnset = sGawarhedLevelUpLearnset,
+        .teachableLearnset = sGawarhedTeachableLearnset,
+    },
+#endif //P_FAMILY_DECILLA
+
+
 // Snakewood (DX)
 
 #if P_FAMILY_MADIO
