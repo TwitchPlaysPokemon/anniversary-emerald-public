@@ -5264,6 +5264,76 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 
 // KEP Anniversary
 
+#if P_FAMILY_KOTORA
+    [SPECIES_GOROTORA] =
+    {
+        .baseHP        = 90,
+        .baseAttack    = 105,
+        .baseDefense   = 85,
+        .baseSpeed     = 80,
+        .baseSpAttack  = 95,
+        .baseSpDefense = 95,
+        .types = MON_TYPES(TYPE_ELECTRIC),
+        .catchRate = 60,
+        .expYield = 197,
+        .evYield_Speed = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 10,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_FAIRY),
+        .abilities = { ABILITY_LIGHTNING_ROD, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_YELLOW,
+        .speciesName = _("Gorotora"),
+        .cryId = CRY_GOROTORA, // Placeholder
+        .natDexNum = NATIONAL_DEX_GOROTORA,
+        .categoryName = _("Shock Cat"),
+        .height = 18,
+        .weight = 1755,
+        .description = COMPOUND_STRING(
+			"It is said that only the bravest\n"
+			"Pokemon Trainers can tame it. Its\n"
+			"growls sound like rolling thunder."),
+        .pokemonScale = 426,
+        .pokemonOffset = 13,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Gorotora,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_H_SHAKE,
+        .backPic = gMonBackPic_Gorotora, // Placeholder
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_SHAKE_FLASH_YELLOW,
+        .palette = gMonPalette_Gorotora,
+        .shinyPalette = gMonShinyPalette_Gorotora, // Placeholder
+        .iconSprite = gMonIcon_Gorotora, // Placeholder
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(6, 13, SHADOW_SIZE_L)
+        FOOTPRINT(Gorotora)
+        /*OVERWORLD(
+            sPicTable_Gorotora,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Gorotora,
+            gShinyOverworldPalette_Gorotora
+        )*/
+        .levelUpLearnset = sGorotoraLevelUpLearnset,
+        .teachableLearnset = sGorotoraTeachableLearnset,
+    },
+#endif //P_FAMILY_KOTORA
+
 #if P_FAMILY_BLOTTLE
     [SPECIES_PENDRAKEN] =
     {
@@ -5285,7 +5355,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .abilities = { ABILITY_SWIFT_SWIM, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_WHITE,
         .speciesName = _("Pendraken"),
-        .cryId = CRY_BLASTOISE,
+        .cryId = CRY_PENDRAKEN, // Placeholder
         .natDexNum = NATIONAL_DEX_PENDRAKEN,
         .categoryName = _("Ink"),
         .height = 23,
@@ -5356,7 +5426,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .abilities = { ABILITY_UNNERVE, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_GREEN,
         .speciesName = _("Gawarhed"),
-        .cryId = CRY_GAWARHED,
+        .cryId = CRY_GAWARHED, // Placeholder
         .natDexNum = NATIONAL_DEX_GAWARHED,
         .categoryName = _("Calamity"),
         .height = 25,

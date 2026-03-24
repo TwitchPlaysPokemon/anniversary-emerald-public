@@ -42227,6 +42227,26 @@ static const u16 sLibabeelTeachableLearnset[] = {
 };
 #endif //P_FAMILY_LIBABEEL
 
+#if P_FAMILY_KOTORA
+static const u16 sGorotoraTeachableLearnset[] = {
+    MOVE_BODY_SLAM,
+    MOVE_DEFENSE_CURL,
+    MOVE_DOUBLE_EDGE,
+    MOVE_DOUBLE_TEAM,
+    MOVE_EARTHQUAKE,
+    MOVE_FLASH,
+    MOVE_HYPER_BEAM,
+    MOVE_REST,
+    MOVE_ROAR,
+    MOVE_SWIFT,
+    MOVE_THUNDER,
+    MOVE_THUNDERBOLT,
+    MOVE_THUNDER_WAVE,
+    MOVE_TOXIC,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_KOTORA
+
 #if P_FAMILY_BLOTTLE
 static const u16 sPendrakenTeachableLearnset[] = {
     MOVE_BLIZZARD,

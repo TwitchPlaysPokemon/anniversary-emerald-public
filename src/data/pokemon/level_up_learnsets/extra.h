@@ -22686,6 +22686,21 @@ static const struct LevelUpMove sMawileMinusLevelUpLearnset[] = {
 };
 #endif //P_FAMILY_MAWILE
 
+#if P_FAMILY_KOTORA
+static const struct LevelUpMove sGorotoraLevelUpLearnset[] = {
+    LEVEL_UP_MOVE(  1, MOVE_THUNDER_SHOCK),
+    LEVEL_UP_MOVE(  1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(  1, MOVE_LEER),
+    LEVEL_UP_MOVE(  6, MOVE_LEER),
+    LEVEL_UP_MOVE( 11, MOVE_ROAR),
+    LEVEL_UP_MOVE( 23, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE( 30, MOVE_BITE),
+    LEVEL_UP_MOVE( 40, MOVE_THUNDER),
+    LEVEL_UP_MOVE( 48, MOVE_AGILITY),
+    LEVEL_UP_END
+};
+#endif //P_FAMILY_KOTORA
+
 #if P_FAMILY_BLOTTLE
 static const struct LevelUpMove sPendrakenLevelUpLearnset[] = {
     LEVEL_UP_MOVE(  1, MOVE_CONSTRICT),
