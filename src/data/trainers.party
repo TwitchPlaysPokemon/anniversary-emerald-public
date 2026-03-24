@@ -883,6 +883,7 @@ Ball: Super Potion
 tppHP (Shedinja Amogus) @ Focus Band
 Ability: Wonder Guard
 Level: 50
+Happiness: 255
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Ball: Hyper Potion
 - Shadow Ball
@@ -1176,6 +1177,7 @@ AI: Check Bad Move
 Level: 23
 Ability: Torrent
 Ball: Poke Ball
+Happiness: 255
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Thief
 - Return
@@ -1186,6 +1188,7 @@ Dodues (Doduo) (M) @ Leftovers
 Level: 21
 Ability: Tangled Feet
 Ball: Poke Ball
+Happiness: 255
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Thief
 - Return
@@ -1206,6 +1209,7 @@ EleSHha!A♂♂ (Elekid) (M) @ Electirizer
 Level: 22
 Ability: Vital Spirit
 Ball: Poke Ball
+Happiness: 255
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Return
 - Low Kick
@@ -1226,6 +1230,7 @@ Magboo (Magby) (M) @ Leftovers
 Level: 22
 Ability: Vital Spirit
 Ball: Poke Ball
+Happiness: 255
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Thief
 - Return
@@ -1332,6 +1337,7 @@ AABWVN (Shuckle) (F) @ Chocolate Slab
 Level: 41
 Ability: Sturdy
 Ball: Safari Ball
+Happiness: 255
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Encore
 - Bide
@@ -1371,6 +1377,7 @@ anqq (Quilava) (M) @ Gobstopper
 Level: 40
 Ability: Blaze
 Ball: Poke Ball
+Happiness: 255
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Return
 - Smokescreen
@@ -1400,6 +1407,7 @@ Magboo (Magmortar Alt) (M) @ Leftovers
 Level: 44
 Ability: Mega Launcher
 Ball: Poke Ball
+Happiness: 255
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Bulldoze
 - Flamethrower
@@ -1410,6 +1418,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Level: 43
 Ability: Protean
 Ball: Poke Ball
+Happiness: 255
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Dig
 - Return
@@ -1420,6 +1429,7 @@ PiBOAmvox (Pinsir) (F)
 Level: 41
 Ability: Moxie
 Ball: Ultra Ball
+Happiness: 255
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Swords Dance
 - Dig
@@ -1747,6 +1757,7 @@ ADeqkjjj (Banette Mega Alt) (M) @ Spell Tag
 Level: 48
 Ability: Insomnia
 Ball: Poke Ball
+Happiness: 255
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Shadow Claw
 - Return
@@ -4628,6 +4639,7 @@ Meth (Watchog) (M) @ Bright Powder
 Level: 40
 Ability: Keen Eye
 Ball: Great Ball
+Happiness: 255
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Return
 - Fire Punch
@@ -5031,6 +5043,7 @@ CCCDJCCCC5 (Vigoroth Alt) (M) @ Super Potion
 Level: 38
 Ability: Insomnia
 Ball: Great Ball
+Happiness: 255
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Growth
 - Strength
@@ -5071,6 +5084,7 @@ Swablu Alt (F) @ Star Piece
 Level: 35
 Ability: Overgrow
 Ball: Poke Ball
+Happiness: 255
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Return
 - Quick Attack
@@ -5416,6 +5430,7 @@ Altaria Alt (F) @ Metal Coat
 Level: 49
 Ability: Trace
 Ball: Poke Ball
+Happiness: 255
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Cut
 - Return
@@ -5466,6 +5481,7 @@ CCCDJCCCC5 (Slaking Alt) (M) @ Hard Stone
 Level: 51
 Ability: Minus
 Ball: Great Ball
+Happiness: 255
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Return
 - Tri Attack
@@ -5558,6 +5574,7 @@ Wondy (Slurpuff) (F) @ Amulet Coin
 Level: 29
 Ability: Sweet Veil
 Ball: Poke Ball
+Happiness: 255
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Sweet Scent
 - Return
@@ -5568,6 +5585,7 @@ AA77N25?? {EQUAL_SIGN}o (Granbull) (M) @ Black Belt
 Level: 28
 Ability: Quick Feet
 Ball: Poke Ball
+Happiness: 255
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Bulldoze
 - Bite
@@ -5728,6 +5746,7 @@ Wondy (Slurpuff) (F) @ Shell Bell
 Level: 45
 Ability: Sweet Veil
 Ball: Poke Ball
+Happiness: 255
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 - Play Rough
 - Return
@@ -5993,6 +6012,7 @@ TRSNNEAESK (Milotic) (M) @ Like Mail
 Level: 23
 Ability: Marvel Scale
 Ball: Poke Ball
+Happiness: 255
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Twister
 - Return
@@ -6023,6 +6043,7 @@ AATT6PGPSI (Lombre) (F) @ Paralyze Heal
 Level: 23
 Ability: Swift Swim
 Ball: Poke Ball
+Happiness: 255
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Return
 - Bubble Beam
@@ -6126,6 +6147,7 @@ Level: 42
 Ability: Analytic
 Ball: Poke Ball
 Shiny: Yes
+Happiness: 255
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Return
 - Recover
@@ -6146,6 +6168,7 @@ TRSNNEAESK (Milotic) (M) @ Greet Mail
 Level: 45
 Ability: Marvel Scale
 Ball: Poke Ball
+Happiness: 255
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Return
 - Aqua Ring
@@ -7595,6 +7618,7 @@ AI: Check Bad Move
 Level: 41
 Ability: Rivalry
 Ball: Heal Ball
+Happiness: 255
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Thunderbolt
 - Return
@@ -7756,6 +7780,7 @@ AI: Check Bad Move
 Level: 63
 Ability: Rivalry
 Ball: Heal Ball
+Happiness: 255
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Return
 - Discharge
@@ -7887,6 +7912,7 @@ AAGG3“  ”‘ (Lopunny Mega Alt) @ Extreminite
 Level: 64
 Ability: Limber
 Ball: Poke Ball
+Happiness: 255
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 54 HP / 161 Atk / 55 Def / 73 SpA / 53 SpD / 114 Spe
 - Return
@@ -8084,6 +8110,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 Level: 65
 Ability: Sap Sipper
 Ball: Great Ball
+Happiness: 255
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Milk Drink
 - Return
@@ -8318,6 +8345,7 @@ ufzbhh♀ddc (Stoutland) (M) @ Scope Lens
 Level: 28
 Ability: Intimidate
 Ball: Poke Ball
+Happiness: 255
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Return
 - Retaliate
@@ -9546,6 +9574,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Level: 21
 Ability: Blaze
 Ball: Poke Ball
+Happiness: 255
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Smokescreen
 - Return
@@ -9711,6 +9740,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Level: 43
 Ability: Blaze
 Ball: Poke Ball
+Happiness: 255
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Flamethrower
 - Return
@@ -10024,6 +10054,7 @@ AYA (Swellow) (F) @ Silk Scarf
 Level: 38
 Ability: Guts
 Ball: Poke Ball
+Happiness: 255
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Aerial Ace
 - Fly
@@ -10124,6 +10155,7 @@ AYA (Swellow) (F) @ Silk Scarf
 Level: 49
 Ability: Guts
 Ball: Poke Ball
+Happiness: 255
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 - Return
 - Fly
@@ -10302,6 +10334,7 @@ LGCHODQII (Lopunny) (F)
 Level: 30
 Ability: Cute Charm
 Ball: Poke Ball
+Happiness: 255
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Rock Smash
 - Jump Kick
@@ -13119,6 +13152,7 @@ Espeon (M) @ Poke Ball
 Level: 30
 Ability: Synchronize
 Ball: Poke Ball
+Happiness: 255
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Confusion
 - Helping Hand
@@ -13404,6 +13438,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Level: 31
 Ability: Fur Coat
 Ball: Poke Ball
+Happiness: 255
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Bite
 - Return
@@ -13576,6 +13611,7 @@ IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 Level: 45
 Ability: Fur Coat
 Ball: Poke Ball
+Happiness: 255
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 - Surf
 - Return
@@ -15670,6 +15706,7 @@ KUKEKEVt (Blaziken) (M) @ Charcoal
 Level: 41
 Ability: Blaze
 Ball: Poke Ball
+Happiness: 255
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Double Kick
 - Blaze Kick
@@ -15746,6 +15783,7 @@ AGG (Zangaro) (F) @ Black Glasses
 Level: 61
 Ability: Lithe
 Ball: Quick Ball
+Happiness: 255
 IVs: 4 HP / 12 Atk / 11 Def / 15 SpA / 29 SpD / 9 Spe
 EVs: 6 HP / 252 Atk / 252 Spe
 Nature: Sassy
@@ -18311,6 +18349,7 @@ QQOO (Spinda) (F) @ Quick Claw
 Level: 47
 Ability: Own Tempo
 Ball: Poke Ball
+Happiness: 255
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 4 Spe
 - Return
 - Dizzy Punch
@@ -19270,6 +19309,7 @@ Piiiv (Flygon) (M) @ Exp Share
 Level: 51
 Ability: Levitate
 Ball: Great Ball
+Happiness: 255
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Dragon Claw
 - Return
@@ -19290,6 +19330,7 @@ b  syro .g (Manectric) (F) @ Magnet
 Level: 52
 Ability: Static
 Ball: Poke Ball
+Happiness: 255
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Thunderbolt
 - Return
@@ -19319,6 +19360,7 @@ Zzzzzz mmg (Blaziken) (M) @ Bright Powder
 Level: 51
 Ability: Blaze
 Ball: Poke Ball
+Happiness: 255
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Brick Break
 - Flamethrower
@@ -19603,6 +19645,7 @@ AGG (Zangaro) (F) @ Black Glasses
 Level: 61
 Ability: Lithe
 Ball: Quick Ball
+Happiness: 255
 IVs: 4 HP / 12 Atk / 11 Def / 15 SpA / 29 SpD / 9 Spe
 EVs: 6 HP / 252 Atk / 252 Spe
 Nature: Sassy
@@ -19779,6 +19822,7 @@ AGG (Zangaro) (F) @ Black Glasses
 Level: 61
 Ability: Lithe
 Ball: Quick Ball
+Happiness: 255
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Return
 - Earthquake
@@ -20461,6 +20505,7 @@ MONKE (Infernape) (M) @ Tunnel Mail
 Level: 62
 Ability: Blaze
 Ball: Poke Ball
+Happiness: 255
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Close Combat
 - Thunder Punch
@@ -21483,6 +21528,7 @@ WQSShfffzz (Stantler) (M) @ Silk Scarf
 Level: 45
 Ability: Intimidate
 Ball: Great Ball
+Happiness: 255
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Return
 - Thunder
@@ -22806,6 +22852,7 @@ EEEE (Lopunny) (M) @ Polkadot Bow
 Level: 83
 Ability: Klutz
 Ball: Poke Ball
+Happiness: 255
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Return
 - Play Rough
@@ -22978,6 +23025,7 @@ ufzbhh♀ddc (Stoutland) (M) @ Choice Band
 Level: 85
 Ability: Intimidate
 Ball: Poke Ball
+Happiness: 255
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Giga Impact
 - Retaliate
@@ -24236,6 +24284,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Level: 93
 Ability: Justified
 Ball: Ultra Ball
+Happiness: 255
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Close Combat
 - Leaf Blade
@@ -25420,6 +25469,7 @@ HHHIIIIHGH (Furret) (F) @ Pink Bow
 Level: 54
 Ability: Frisk
 Ball: Poke Ball
+Happiness: 255
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Return
 - Headbutt
