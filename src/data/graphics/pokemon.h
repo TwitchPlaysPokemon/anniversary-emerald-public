@@ -27044,6 +27044,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_BLOTTLE
 
+#if P_FAMILY_DECILLA
+    const u32 gMonFrontPic_Gawarhed[] = INCBIN_U32("graphics/pokemon/gawarhed/anim_front.4bpp.smol");
+    const u16 gMonPalette_Gawarhed[] = INCBIN_U16("graphics/pokemon/gawarhed/normal.gbapal");
+    const u32 gMonBackPic_Gawarhed[] = INCBIN_U32("graphics/pokemon/gawarhed/back.4bpp.smol");
+    const u16 gMonShinyPalette_Gawarhed[] = INCBIN_U16("graphics/pokemon/gawarhed/shiny.gbapal");
+    const u8 gMonIcon_Gawarhed[] = INCBIN_U8("graphics/pokemon/gawarhed/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Gawarhed[] = INCBIN_U8("graphics/pokemon/gawarhed/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Gawarhed[] = INCBIN_COMP("graphics/pokemon/gawarhed/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Gawarhed[] = INCBIN_U16("graphics/pokemon/gawarhed/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Gawarhed[] = INCBIN_U16("graphics/pokemon/gawarhed/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_DECILLA
+
 // Extra Pokémon - PokéSus
 
 #if P_FAMILY_MAGMAR

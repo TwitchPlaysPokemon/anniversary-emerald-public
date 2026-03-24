@@ -1942,6 +1942,83 @@
     "EggMoves": [
 	]
   },
+  "GAWARHED": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_SUBSTITUTE"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_GROWL"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_TACKLE"
+      },
+      {
+        "Level": "35",
+        "Move": "MOVE_SCREECH"
+      },
+      {
+        "Level": "38",
+        "Move": "MOVE_ROCK_THROW"
+      },
+      {
+        "Level": "40",
+        "Move": "MOVE_ROAR"
+      },
+      {
+        "Level": "47",
+        "Move": "MOVE_ROCK_SLIDE"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+      "MOVE_MEGA_PUNCH",
+      "MOVE_MEGA_KICK",
+      "MOVE_TOXIC",
+      "MOVE_BODY_SLAM",
+      "MOVE_TAKE_DOWN",
+      "MOVE_DOUBLE_EDGE",
+      "MOVE_ICE_BEAM",
+      "MOVE_BLIZZARD",
+      "MOVE_HYPER_BEAM",
+      "MOVE_SUBMISSION",
+      "MOVE_COUNTER",
+      "MOVE_SEISMIC_TOSS",
+      "MOVE_RAGE",
+      "MOVE_DRAGON_RAGE",
+      "MOVE_THUNDERBOLT",
+      "MOVE_THUNDER",
+      "MOVE_EARTHQUAKE",
+      "MOVE_FISSURE",
+      "MOVE_DIG",
+      "MOVE_MIMIC",
+      "MOVE_DOUBLE_TEAM",
+      "MOVE_BIDE",
+      "MOVE_FIRE_BLAST",
+      "MOVE_SKULL_BASH",
+      "MOVE_REST",
+      "MOVE_ROCK_SLIDE",
+      "MOVE_SUBSTITUTE",
+      "MOVE_SURF",
+      "MOVE_STRENGTH"
+    ],
+    "TutorMoves": [
+      "MOVE_HEADBUTT",
+      "MOVE_DEFENSE_CURL",
+      "MOVE_ICE_PUNCH",
+      "MOVE_THUNDER_PUNCH",
+      "MOVE_FIRE_PUNCH",
+      "MOVE_FLAMETHROWER",
+      "MOVE_THRASH",
+      "MOVE_LICK"
+	],
+    "EggMoves": [
+	]
+  },
   "GLUEMADIO": {
     "LevelMoves": [
       {

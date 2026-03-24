@@ -22704,6 +22704,19 @@ static const struct LevelUpMove sPendrakenLevelUpLearnset[] = {
 };
 #endif //P_FAMILY_BLOTTLE
 
+#if P_FAMILY_DECILLA
+static const struct LevelUpMove sGawarhedLevelUpLearnset[] = {
+    LEVEL_UP_MOVE(  1, MOVE_SUBSTITUTE),
+    LEVEL_UP_MOVE(  1, MOVE_GROWL),
+    LEVEL_UP_MOVE(  1, MOVE_TACKLE),
+    LEVEL_UP_MOVE( 35, MOVE_SCREECH),
+    LEVEL_UP_MOVE( 38, MOVE_ROCK_THROW),
+    LEVEL_UP_MOVE( 40, MOVE_ROAR),
+    LEVEL_UP_MOVE( 47, MOVE_ROCK_SLIDE),
+    LEVEL_UP_END
+};
+#endif //P_FAMILY_DECILLA
+
 #if P_FAMILY_MADIO
 static const struct LevelUpMove sGluemadioLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_TELEPORT),

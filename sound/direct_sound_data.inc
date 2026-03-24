@@ -6250,6 +6250,12 @@ Cry_Pendraken::
 	.incbin "sound/direct_sound_samples/cries/pendraken.bin"
 .endif @ P_FAMILY_BLOTTLE
 
+.if P_FAMILY_DECILLA == TRUE
+	.align 2
+Cry_Gawarhed::
+	.incbin "sound/direct_sound_samples/cries/gawarhed.bin"
+.endif @ P_FAMILY_DECILLA
+
 .if P_EXTRA_FORMS == TRUE
 	.align 2
 Cry_Amogus::
