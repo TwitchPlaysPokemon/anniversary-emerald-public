@@ -2483,6 +2483,7 @@ gCryTable::
 	cry Cry_Crazymadio
 	cry Cry_Seamadio
 	cry Cry_Burstmadio
+	cry Cry_Blastmadio
 .endif @ P_FAMILY_MADIO
 
 .endif @ P_CRIES_ENABLED
@@ -4972,6 +4973,7 @@ gCryTable_Reverse::
 	cry_reverse Cry_Crazymadio
 	cry_reverse Cry_Seamadio
 	cry_reverse Cry_Burstmadio
+	cry_reverse Cry_Blastmadio
 .endif @ P_FAMILY_MADIO
 
 .endif @ P_CRIES_ENABLED

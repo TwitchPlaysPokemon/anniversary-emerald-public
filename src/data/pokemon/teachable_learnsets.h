@@ -42496,4 +42496,31 @@ static const u16 sBurstmadioTeachableLearnset[] = {
     MOVE_TOXIC,
     MOVE_UNAVAILABLE,
 };
+
+static const u16 sBlastmadioTeachableLearnset[] = {
+    MOVE_BULK_UP,
+    MOVE_DOUBLE_TEAM,
+    MOVE_ENDURE,
+    MOVE_EXPLOSION,
+    MOVE_FACADE,
+    MOVE_FIRE_BLAST,
+    MOVE_FLASH,
+    MOVE_HYPER_BEAM,
+    MOVE_OVERHEAT,
+    MOVE_PROTECT,
+    MOVE_PSYCHIC,
+    MOVE_REFLECT,
+    MOVE_REST,
+    MOVE_ROAR,
+    MOVE_SAFEGUARD,
+    MOVE_SHADOW_BALL,
+    MOVE_SKILL_SWAP,
+    MOVE_SNATCH,
+    MOVE_SOLAR_BEAM,
+    MOVE_STRENGTH,
+    MOVE_SUNNY_DAY,
+    MOVE_THUNDERBOLT,
+    MOVE_TOXIC,
+    MOVE_UNAVAILABLE,
+};
 #endif //P_FAMILY_MADIO

@@ -5612,7 +5612,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 			"Seamadio is part of the MADIO family.\n" 
             "It is by no means the strongest,\n"
             "or even the most lovable, but\n"
-            "it's much better than KINGMADIO."),
+            "it's much better than Kingmadio."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5678,7 +5678,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .height = 11,
         .weight = 18,
         .description = COMPOUND_STRING(
-			"One of the MADIO family, BURSTMADIO\n" 
+			"One of the MADIO family, Burstmadio\n" 
             "can explode with lethal force.\n"
             "It can then reform, as each of its\n"
             "fragments possesses it's own limbs."),
@@ -5734,60 +5734,64 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     
     [SPECIES_BLASTMADIO] =
     {
-        .baseHP        = 55,
-        .baseAttack    = 40,
+        .baseHP        = 50,
+        .baseAttack    = 75,
         .baseDefense   = 55,
-        .baseSpeed     = 85,
-        .baseSpAttack  = 70,
-        .baseSpDefense = 55,
-        .types = MON_TYPES(TYPE_GHOST, TYPE_WATER),
-        .catchRate = 45,
-        .expYield = 94,
-        .evYield_Speed = 1,
-        .itemRare = ITEM_WATER_STONE,
+        .baseSpeed     = 90,
+        .baseSpAttack  = 105,
+        .baseSpDefense = 85,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_FIRE),
+        .catchRate = 2,
+        .expYield = 156,
+        .evYield_SpAttack = 2,
         .genderRatio = MON_GENDERLESS,
         .eggCycles = 20,
         .friendship = 70,
         .growthRate = GROWTH_FAST,
-        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2, EGG_GROUP_AMORPHOUS),
-        .abilities = { ABILITY_RUN_AWAY, ABILITY_ARENA_TRAP, ABILITY_WATER_BUBBLE },
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FAIRY, EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_MAGMA_ARMOR, ABILITY_DROUGHT, ABILITY_ORICHALCUM_PULSE },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("Seamadio"),
-        .cryId = CRY_SEAMADIO,
-        .natDexNum = NATIONAL_DEX_SEAMADIO,
-        .categoryName = _("Water"),
-        .height = 12,
-        .weight = 1500,
+        .speciesName = _("Blastmadio"),
+        .cryId = CRY_BLASTMADIO,
+        .natDexNum = NATIONAL_DEX_BLASTMADIO,
+        .categoryName = _("Giga Explode"),
+        .height = 20,
+        .weight = 85,
         .description = COMPOUND_STRING(
-			"Seamadio is part of the MADIO family.\n" 
-            "It is by no means the strongest,\n"
-            "or even the most lovable, but\n"
-            "it's much better than KINGMADIO."),
+			"Blastmadio is one of the secret MADIOs.\n" 
+            "It is rarely seen and usually\n"
+            "hides from humans, preferring\n"
+            "to explode alone."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
-        .frontPic = gMonFrontPic_Seamadio,
+        .frontPic = gMonFrontPic_Blastmadio,
         .frontPicSize = MON_COORDS_SIZE(38, 37),
         .frontPicYOffset = 12,
         .frontAnimFrames = ANIM_FRAMES(
-            ANIMCMD_FRAME(0, 2),
-            ANIMCMD_FRAME(1, 38),
-            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 8),
+            ANIMCMD_FRAME(0, 8),
+            ANIMCMD_FRAME(1, 8),
+            ANIMCMD_FRAME(0, 8),
+            ANIMCMD_FRAME(1, 8),
+            ANIMCMD_FRAME(0, 8),
+            ANIMCMD_FRAME(1, 8),
+            ANIMCMD_FRAME(0, 8),
         ),
         .enemyMonElevation = 21,
-        .frontAnimId = ANIM_BACK_AND_LUNGE,
-        .backPic = gMonBackPic_Seamadio,
+        .frontAnimId = ANIM_GROW_TWICE,
+        .backPic = gMonBackPic_Blastmadio,
         .backPicSize = MON_COORDS_SIZE(39, 27),
-        .backPicYOffset = 3,
-        .backAnimId = BACK_ANIM_JOLT_RIGHT,
-        .palette = gMonPalette_Seamadio,
-        .shinyPalette = gMonShinyPalette_Seamadio,
-        .iconSprite = gMonIcon_Seamadio,
+        .backPicYOffset = 17,
+        .backAnimId = BACK_ANIM_SHAKE_GLOW_RED,
+        .palette = gMonPalette_Blastmadio,
+        .shinyPalette = gMonShinyPalette_Blastmadio,
+        .iconSprite = gMonIcon_Blastmadio,
         .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 17, SHADOW_SIZE_M)
-        FOOTPRINT(Seamadio)
+        FOOTPRINT(Blastmadio)
         /*OVERWORLD(
             sPicTable_Voltorb,
             SIZE_32x32,
@@ -5797,8 +5801,8 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
             gOverworldPalette_Voltorb,
             gShinyOverworldPalette_Voltorb
         )*/
-        .levelUpLearnset = sSeamadioLevelUpLearnset,
-        .teachableLearnset = sSeamadioTeachableLearnset,
+        .levelUpLearnset = sBlastmadioLevelUpLearnset,
+        .teachableLearnset = sBlastmadioTeachableLearnset,
     },
     
     [SPECIES_TREEMADIO] =
