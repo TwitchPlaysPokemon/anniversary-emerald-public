@@ -842,7 +842,7 @@ AI: Basic Trainer
 
 ef (Sceptile Amogus) (M) @ Miracle Seed
 Ability: Overgrow
-Level: 48
+Level: 53
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Ball: Super Potion
 - Leaf Blade
@@ -852,7 +852,7 @@ Ball: Super Potion
 
 SORD (Sharpedo Amogus) (F) @ Black Glasses
 Ability: Rough Skin
-Level: 46
+Level: 51
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Ball: Max Potion
 - Crunch
@@ -862,7 +862,7 @@ Ball: Max Potion
 
 SUSHI (Relicanth Amogus) (M) @ Exp Share
 Ability: Rock Head
-Level: 47
+Level: 52
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Ball: Super Potion
 - Waterfall
@@ -872,7 +872,7 @@ Ball: Super Potion
 
 JERMA (Camerupt Amogus) (M) @ Soft Sand
 Ability: Magma Armor
-Level: 46
+Level: 51
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Ball: Super Potion
 - Earthquake
@@ -882,7 +882,7 @@ Ball: Super Potion
 
 tppHP (Shedinja Amogus) @ Focus Band
 Ability: Wonder Guard
-Level: 50
+Level: 60
 Happiness: 255
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Ball: Hyper Potion
@@ -893,7 +893,7 @@ Ball: Hyper Potion
 
 SK (Skarmory Amogus) (M) @ Lax Incense
 Ability: Keen Eye
-Level: 47
+Level: 52
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Ball: Super Potion
 - Fly
@@ -933,7 +933,7 @@ AI: Basic Trainer
 
 Guhn?? (Magneton) @ Eviolite
 Ability: Analytic
-Level: 40
+Level: 45
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Ball: Poke Ball
 - Shock Wave
@@ -943,7 +943,7 @@ Ball: Poke Ball
 
 JOE (Gyarados) (M) @ Mystic Water
 Ability: Intimidate
-Level: 41
+Level: 46
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Ball: Poke Ball
 - Surf
@@ -953,7 +953,7 @@ Ball: Poke Ball
 
 S IIvoocb (Flareon) (M) @ Charcoal
 Ability: Guts
-Level: 39
+Level: 44
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Ball: Poke Ball
 - Dig
@@ -963,7 +963,7 @@ Ball: Poke Ball
 
 BAKE (Crobat) (M)
 Ability: Infiltrator
-Level: 40
+Level: 45
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Ball: Poke Ball
 - Fly
@@ -973,7 +973,7 @@ Ball: Poke Ball
 
  ppppohbb, (Raticate) (M) @ Kings Rock
 Ability: Guts
-Level: 39
+Level: 44
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Ball: Poke Ball
 - Strength
@@ -983,7 +983,7 @@ Ball: Poke Ball
 
 MMMMMC, fA (Missingno Rocket) @ Quick Claw
 Ability: Trace
-Level: 41
+Level: 46
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Ball: Master Ball
 - Sky Attack
@@ -1066,7 +1066,6 @@ Class: Aqua Leader
 Pic: TriHard F3
 Gender: Male
 Music: Aqua
-Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer
 
@@ -7843,7 +7842,6 @@ Class: Cyenn Elite
 Pic: Chronya
 Gender: Female
 Music: Elite Four
-Items: Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer / Force Setup First Turn
 Mugshot: Yellow
@@ -7926,7 +7924,6 @@ Class: Orre Elite
 Pic: Wes
 Gender: Male
 Music: Elite Four
-Items: Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer
 Mugshot: Purple
@@ -8009,7 +8006,6 @@ Class: Paldea Elite
 Pic: Florian
 Gender: Male
 Music: Elite Four
-Items: Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer
 Mugshot: Pink
@@ -8081,7 +8077,6 @@ Class: World Elite
 Pic: Evan
 Gender: Male
 Music: Elite Four
-Items: Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer
 Mugshot: Blue
@@ -8498,69 +8493,68 @@ Class: Alola Leader
 Pic: Elio Blonde
 Gender: Male
 Music: Female
-Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Risky
 
-Qs3333eess3 (Incineroar) (M) @ Waterium Z
-Level: 37
+99 ?lsbb?l   (Toucannon) (F)
+Level: 48
+Ability: Sheer Force
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Bullet Seed
+- Drill Peck
+- Hyper Voice
+- Beak Blast
+
+Qs3333eess3 (Incineroar) (M) @ Fightinium Z
+Level: 49
 Ability: Blaze
 Ball: Poke Ball
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thrash
-- Leer
-- Fury Swipes
-- Lick
+- Leech Life
+- Outrage
+- Flare Blitz
+- Cross Chop
 
-99 ?lsbb?l   (Toucannon) (F)
-Level: 37
-Ability: Sheer Force
-Ball: Poke Ball
-IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
-- Bullet Seed
-- Drill Peck
-- Pluck
-- Beak Blast
-
-♂♂♂33Duckl (Swanna) (M) @ Waterium Z
-Level: 37
+♂♂♂33Duckl (Swanna) (M) @ Fightinium Z
+Level: 49
 Ability: Hydration
 Ball: Poke Ball
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Rain Dance
-- Air Slash
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hurricane
+- Brave Bird
 - Bubble Beam
-- Feather Dance
+- Tailwind
 
 Staravia ♀lb (Staraptor) (M) @ Waterium Z
-Level: 37
+Level: 50
 Ability: Intimidate
 Ball: Poke Ball
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Close Combat
 - Growl
-- Quick Attack
+- Brave Bird
 - Endeavor
 
    ’9     r $ (Gumshoos) (F) @ Normalium Z
-Level: 37
+Level: 49
 Ability: Adaptability
 Ball: Poke Ball
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Super Fang
 - Hyper Fang
-- Take Down
+- Yawn
 - Crunch
 
 a{CIRCLE_HOLLOW}’{EMOJI_LEAF}lpitoa (Seismitoad) (F) @ Waterium Z
-Level: 37
+Level: 49
 Ability: Water Absorb
 Ball: Poke Ball
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Acid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Scald
+- Hyper Voice
 - Rain Dance
-- Aqua Ring
-- Muddy Water
+- Sleep Talk
 
 === TRAINER_TATE_AND_LIZA_1 ===
 Name: AMANDA
@@ -8610,12 +8604,11 @@ Class: Johto Leader
 Pic: Ethan
 Gender: Male
 Music: Male
-Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
 GASTER (Marowak) (M) @ Thick Club
-Level: 52
+Level: 60
 Ability: Battle Armor
 Ball: Ultra Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -8625,7 +8618,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Curse
 
 IIIAAAAA (Feraligatr) (M) @ Mystic Water
-Level: 50
+Level: 58
 Ability: Sheer Force
 Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -8635,7 +8628,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Ice Punch
 
 hmluuu (Meganium) (F) @ Leftovers
-Level: 51
+Level: 59
 Ability: Leaf Guard
 Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -8650,12 +8643,11 @@ Class: Johto Leader
 Pic: Kris
 Gender: Female
 Music: Female
-Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
 BUS (Electabuzz) (M) @ Magnet
-Level: 52
+Level: 60
 Ability: Vital Spirit
 Ball: Ultra Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -8665,7 +8657,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Light Screen
 
 DD (Clefable) (F) @ Leftovers
-Level: 50
+Level: 58
 Ability: Unaware
 Ball: Poke Ball
 Shiny: Yes
@@ -8676,7 +8668,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Ice Punch
 
 LWW.YYYOO $ (Poliwrath) (M) @ Mystic Water
-Level: 51
+Level: 59
 Ability: Swift Swim
 Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -8691,12 +8683,11 @@ Class: Sinnoh Leader
 Pic: Akari
 Gender: Female
 Music: Male
-Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
 'liLla (Lilligant Hisui) (F)
-Level: 58
+Level: 67
 Ability: Hustle
 Ball: Full Restore
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -8706,7 +8697,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Victory Dance
 
 P;AEDtgD (Braviary Hisui) (M)
-Level: 58
+Level: 67
 Ability: Sheer Force
 Ball: Full Restore
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -8716,7 +8707,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Roost
 
 oiooooQQQSS (Goodra Hisui) (F)
-Level: 58
+Level: 67
 Ability: Sap Sipper
 Ball: Full Restore
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -8726,7 +8717,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Shelter
 
 Linda (Basculegion) (F)
-Level: 58
+Level: 67
 Ability: Rattled
 Ball: Full Restore
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -8736,7 +8727,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Psychic
 
 Midnight (Zoroark Hisui) (M)
-Level: 58
+Level: 67
 Ability: Illusion
 Ball: Full Restore
 Shiny: Yes
@@ -8747,7 +8738,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Nasty Plot
 
 q/ (Decidueye Hisui) (M)
-Level: 58
+Level: 67
 Ability: Overgrow
 Ball: Full Restore
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -8767,7 +8758,7 @@ Double Battle: No
 AI: Basic Trainer
 
 O {EMOJI_HAPPY}R0BAA4B (Roserade) (M) @ Rose Incense
-Level: 58
+Level: 67
 Ability: Natural Cure
 Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -8777,7 +8768,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Growth
 
 VOLTJA (Zapdos) @ Wise Glasses
-Level: 58
+Level: 67
 Ability: Pressure
 Ball: Master Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -8787,7 +8778,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Protect
 
 SPOON (Azelf) @ Luck Incense
-Level: 58
+Level: 67
 Ability: Levitate
 Ball: Dusk Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -8797,7 +8788,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Nasty Plot
 
 PEOK (Porygon-Z) @ Choice Specs
-Level: 59
+Level: 68
 Ability: Adaptability
 Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -8807,7 +8798,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Shadow Ball
 
 ;aozbbpp  $ (Rhyperior) (M) @ Leftovers
-Level: 57
+Level: 66
 Ability: Solid Rock
 Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -8817,7 +8808,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Attract
 
 {EMOJI_ANGRY}Zz{UP_ARROW}{UP_ARROW}Zz (Floatzel) (M) @ Mystic Water
-Level: 57
+Level: 66
 Ability: Swift Swim
 Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -10846,7 +10837,6 @@ Class: Champion
 Pic: Adam
 Gender: Male
 Music: Male
-Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer / Force Setup First Turn
 Mugshot: Green
@@ -15739,7 +15729,6 @@ Class: Rival
 Pic: Wally
 Gender: Male
 Music: Male
-Items: Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer
 
@@ -16071,7 +16060,7 @@ Double Battle: No
 AI: Basic Trainer
 
 Avvvv33333 (Shedinja) @ Spell Tag
-Level: 45
+Level: 50
 Ability: Wonder Guard
 Ball: Great Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -16081,7 +16070,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Air Cutter
 
 Acccddd (Shaymin Flora) (F) @ Orange Mail
-Level: 41
+Level: 45
 Ability: Natural Cure
 Ball: Master Ball
 Shiny: Yes
@@ -16092,7 +16081,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Shock Wave
 
    T (Linoone) (F) @ Repel
-Level: 40
+Level: 44
 Ability: Pickup
 Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -16102,7 +16091,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Surf
 
 NODEEWe9 $ (Gabite) (M) @ Orange Mail
-Level: 39
+Level: 43
 Ability: Rough Skin
 Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -16112,7 +16101,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Slash
 
 xq” (Empoleon) (M) @ Orange Mail
-Level: 42
+Level: 46
 Ability: Torrent
 Ball: Poke Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
@@ -16122,7 +16111,7 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Drill Peck
 
 AAAGGGAAAA (Gallade Alt) (M) @ Exp Share
-Level: 40
+Level: 44
 Ability: Trace
 Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -17351,7 +17340,7 @@ Double Battle: No
 AI: Check Bad Move
 
 KOOL (Nidoking) (M) @ Scope Lens
-Level: 44
+Level: 49
 Ability: Sheer Force
 Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -17361,7 +17350,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Cut
 
 JEFF (Umbreon) (M) @ Sitrus Berry
-Level: 43
+Level: 48
 Ability: Inner Focus
 Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -17371,7 +17360,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Moonlight
 
 CAT (Venomoth) (F) @ Sitrus Berry
-Level: 43
+Level: 48
 Ability: Wonder Skin
 Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -17381,7 +17370,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Sleep Powder
 
 Crobat (M) @ Sitrus Berry
-Level: 45
+Level: 50
 Ability: Infiltrator
 Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -17391,7 +17380,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Confuse Ray
 
 Hypno (M) @ Sitrus Berry
-Level: 43
+Level: 48
 Ability: Inner Focus
 Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -17401,7 +17390,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Meditate
 
 CLEFABLE (Gengar) (M) @ Sitrus Berry
-Level: 45
+Level: 50
 Ability: Cursed Body
 Ball: Poke Ball
 Shiny: Yes
@@ -17970,12 +17959,11 @@ Class: Magma Leader
 Pic: Neil
 Gender: Male
 Music: Magma
-Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer
 
 UUps vv (Groudon Primal Alt)
-Level: 44
+Level: 52
 Ability: Water Absorb
 Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -17985,7 +17973,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Bulk Up
 
 ZT  $ (Celesteela Alt) @ Lucky Egg
-Level: 44
+Level: 52
 Ability: Intimidate
 Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -17995,7 +17983,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Leech Seed
 
 Joe (Abomasnow Mega Alt) (F) @ Never Melt Ice
-Level: 44
+Level: 52
 Ability: Thick Fat
 Ball: Ultra Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -18005,7 +17993,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Hidden Power
 
 Fyxekqqut (Tapu Lele Alt) @ Lucky Egg
-Level: 44
+Level: 52
 Ability: Levitate
 Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -18015,7 +18003,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Calm Mind
 
 AA,SYwwjx (Pyroar Alt) (M) @ Silk Scarf
-Level: 44
+Level: 52
 Ability: Flash Fire
 Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -18025,7 +18013,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Crunch
 
 Spout (Simipour) (F)
-Level: 44
+Level: 52
 Ability: Torrent
 Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -18040,7 +18028,6 @@ Class: Magma Leader
 Pic: Neil
 Gender: Male
 Music: Magma
-Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer
 
@@ -19601,7 +19588,6 @@ Class: Rival
 Pic: Wally
 Gender: Male
 Music: Male
-Items: Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer
 
@@ -19784,7 +19770,6 @@ Class: Rival
 Pic: Wally
 Gender: Male
 Music: Male
-Items: Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer
 
@@ -21514,39 +21499,18 @@ Music: Magma
 Double Battle: Yes
 AI: Check Bad Move
 
-Uppy (Hitmontop) (M) @ Black Belt
-Level: 44
-Ability: Intimidate
-Ball: Ultra Ball
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Brick Break
-- Endeavor
-- Agility
-- Attract
-
-WQSShfffzz (Stantler) (M) @ Silk Scarf
-Level: 45
-Ability: Intimidate
-Ball: Great Ball
-Happiness: 255
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Return
-- Thunder
-- Psychic
-- Calm Mind
-
 LMCXXX  $ (Suicune) @ Mystic Water
-Level: 44
+Level: 50
 Ability: Pressure
 Ball: Ultra Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Surf
 - Aurora Beam
-- Gust
+- Reflect
 - Rain Dance
 
-UK♂♂♂ (Altaria) (F) @ Quick Claw
-Level: 45
+UK♂♂♂ (Altaria) (F) @ Dragon Fang
+Level: 51
 Ability: Natural Cure
 Ball: Great Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -21555,25 +21519,46 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Sing
 - Dragon Dance
 
-C…rrpfffh. (Gligar) (M)
-Level: 46
+C…rrpfffh. (Gligar) (M) @ Poison Barb
+Level: 49
 Ability: Sand Veil
 Ball: Great Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Sand-Attack
-- Poison Sting
+- Earthquake
+- Sludge Bomb
 - Slash
 - Guillotine
 
-opr ii (Mantine) (M)
-Level: 44
+opr ii (Mantine) (M) @ Never Melt Ice
+Level: 49
 Ability: Swift Swim
 Ball: Great Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Take Down
-- Wing Attack
+- Blizzard
+- Protect
 - Water Pulse
 - Rain Dance
+
+Uppy (Hitmontop) (M) @ Black Belt
+Level: 49
+Ability: Intimidate
+Ball: Ultra Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Brick Break
+- Toxic
+- Protect
+- Attract
+
+WQSShfffzz (Stantler) (M) @ Silk Scarf
+Level: 50
+Ability: Intimidate
+Ball: Great Ball
+Happiness: 255
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Return
+- Thunder
+- Psychic
+- Calm Mind
 
 === TRAINER_DARCY ===
 Name: DARCY
