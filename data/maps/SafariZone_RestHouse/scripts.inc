@@ -13,3 +13,32 @@ SafariZone_RestHouse_EventScript_FatMan::
 	msgbox SafariZone_RestHouse_Text_FatMan, MSGBOX_NPC
 	end
 
+SafariZone_RestHouse_EventScript_Cottonbun::
+	lock
+	faceplayer
+	dotimebasedevents
+	goto_if_set FLAG_DAILY_COTTONBUN_ITEM, SafariZone_RestHouse_EventScript_CottonbunBite
+	msgbox SafariZone_RestHouse_Text_HandedSomethingToYou, MSGBOX_DEFAULT
+	setvar VAR_0x8007, 0
+	specialvar VAR_0x8007, CottonbunGetItem
+	giveitem VAR_0x8007
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_DAILY_COTTONBUN_ITEM
+	release
+	end
+	
+SafariZone_RestHouse_EventScript_CottonbunBite::
+	playse SE_PIN
+	applymovement LOCALID_PLAYER, Common_Movement_ExclamationMark
+	msgbox SafariZone_RestHouse_Text_CottonbunBite, MSGBOX_DEFAULT
+	release
+	end
+
+SafariZone_RestHouse_Text_HandedSomethingToYou:
+	.string "COTTONBUN: …?\p"
+	.string "COTTONBUN handed something to you!$"
+
+SafariZone_RestHouse_Text_CottonbunBite:
+	.string "What!?\n"
+	.string "It tried to take a bite out of you!\p"
+	.string "Better come back later.$"
