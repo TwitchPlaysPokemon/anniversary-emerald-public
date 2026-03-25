@@ -6268,6 +6268,12 @@ Cry_Gawarhed::
 	.incbin "sound/direct_sound_samples/cries/gawarhed.bin"
 .endif @ P_FAMILY_DECILLA
 
+.if P_FAMILY_OMEGADGE == TRUE
+	.align 2
+Cry_Omegadge::
+	.incbin "sound/direct_sound_samples/cries/omegadge.bin"
+.endif @ P_FAMILY_OMEGADGE
+
 .if P_EXTRA_FORMS == TRUE
 	.align 2
 Cry_Amogus::

@@ -5515,7 +5515,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
             ANIMCMD_FRAME(1, 20),
             ANIMCMD_FRAME(0, 10),
         ),
-        .frontAnimId = ANIM_V_SHAKE,
+        .frontAnimId = ANIM_H_SHAKE,
         .frontAnimDelay = 10,
         .backPic = gMonBackPic_Gawarhed, // Placeholder
         .backPicSize = MON_COORDS_SIZE(64, 64),
@@ -5542,6 +5542,73 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_DECILLA
 
+#if P_FAMILY_OMEGADGE
+    [SPECIES_OMEGADGE] =
+    {
+        .baseHP        = 101,
+        .baseAttack    = 106,
+        .baseDefense   = 120,
+        .baseSpeed     = 25,
+        .baseSpAttack  = 95,
+        .baseSpDefense = 95,
+        .types = MON_TYPES(TYPE_STEEL),
+        .catchRate = 25,
+        .expYield = 204,
+        .evYield_Attack = 3,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 50,
+        .friendship = 0,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_CLEAR_BODY, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GRAY,
+        .speciesName = _("Omegadge"),
+        .cryId = CRY_OMEGADGE,
+        .natDexNum = NATIONAL_DEX_OMEGADGE,
+        .categoryName = _("Artificial"),
+        .height = 26,
+        .weight = 3746,
+        .description = COMPOUND_STRING(
+			"Modeled after the extinct Gawarhed,\n"
+			"this recent Silph invention is said\n"
+			"to pack truly devastating power."),
+        .pokemonScale = 356,
+        .pokemonOffset = 17,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Omegadge,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 40),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 10),
+		),
+        .frontAnimId = ANIM_GROW_STUTTER_SLOW,
+        .backPic = gMonBackPic_Omegadge,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 1,
+        .backAnimId = BACK_ANIM_V_SHAKE,
+        .palette = gMonPalette_Omegadge,
+        .shinyPalette = gMonShinyPalette_Omegadge,
+        .iconSprite = gMonIcon_Omegadge,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 12, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Omegadge)
+        /*OVERWORLD(
+            sPicTable_IronThorns,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_IronThorns,
+            gShinyOverworldPalette_IronThorns
+        )*/
+        .levelUpLearnset = sOmegadgeLevelUpLearnset,
+        .teachableLearnset = sOmegadgeTeachableLearnset,
+    },
+#endif //P_FAMILY_OMEGADGE
 
 // Snakewood (DX)
 

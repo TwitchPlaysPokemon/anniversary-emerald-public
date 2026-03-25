@@ -2483,6 +2483,9 @@ gCryTable::
 .if P_FAMILY_DECILLA == TRUE
 	cry Cry_Gawarhed
 .endif @ P_FAMILY_DECILLA
+.if P_FAMILY_OMEGADGE == TRUE
+	cry Cry_Omegadge
+.endif @ P_FAMILY_OMEGADGE
 
 .if P_EXTRA_FORMS == TRUE
 	cry Cry_Amogus
@@ -4988,6 +4991,9 @@ gCryTable_Reverse::
 .if P_FAMILY_DECILLA == TRUE
 	cry_reverse Cry_Gawarhed
 .endif @ P_FAMILY_DECILLA
+.if P_FAMILY_OMEGADGE == TRUE
+	cry_reverse Cry_Omegadge
+.endif @ P_FAMILY_OMEGADGE
 
 .if P_EXTRA_FORMS == TRUE
 	cry_reverse Cry_Amogus

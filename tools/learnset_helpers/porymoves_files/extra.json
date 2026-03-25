@@ -2171,6 +2171,81 @@
     "EggMoves": [
 	]
   },
+  "OMEGADGE": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_SUPERSONIC"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_METAL_SOUND"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_TACKLE"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_MAGNET_BOMB"
+      },
+      {
+        "Level": "48",
+        "Move": "MOVE_SLAM"
+      },
+      {
+        "Level": "50",
+        "Move": "MOVE_IRON_HEAD"
+      },
+      {
+        "Level": "55",
+        "Move": "MOVE_IRON_DEFENSE"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+      "MOVE_MEGA_PUNCH",
+      "MOVE_MEGA_KICK",
+      "MOVE_TOXIC",
+      "MOVE_BODY_SLAM",
+      "MOVE_TAKE_DOWN",
+      "MOVE_DOUBLE_EDGE",
+      "MOVE_ICE_BEAM",
+      "MOVE_BLIZZARD",
+      "MOVE_HYPER_BEAM",
+      "MOVE_SUBMISSION",
+      "MOVE_COUNTER",
+      "MOVE_SEISMIC_TOSS",
+      "MOVE_RAGE",
+      "MOVE_THUNDERBOLT",
+      "MOVE_THUNDER",
+      "MOVE_MIMIC",
+      "MOVE_DOUBLE_TEAM",
+      "MOVE_REFLECT",
+      "MOVE_BIDE",
+      "MOVE_SELF_DESTRUCT",
+      "MOVE_FIRE_BLAST",
+      "MOVE_SWIFT",
+      "MOVE_REST",
+      "MOVE_THUNDER_WAVE",
+      "MOVE_EXPLOSION",
+      "MOVE_TRI_ATTACK",
+      "MOVE_SUBSTITUTE",
+      "MOVE_STRENGTH",
+      "MOVE_FLASH"
+    ],
+    "TutorMoves": [
+      "MOVE_HEADBUTT",
+      "MOVE_ROAR",
+      "MOVE_THUNDER_PUNCH",
+      "MOVE_DEFENSE_CURL",
+      "MOVE_FIRE_PUNCH",
+      "MOVE_FLAMETHROWER"
+	],
+    "EggMoves": [
+	]
+  },
   "GLUEMADIO": {
     "LevelMoves": [
       {
