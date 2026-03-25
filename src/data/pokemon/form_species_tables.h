@@ -50,6 +50,9 @@ static const u16 sButterfreeFormSpeciesIdTable[] = {
 #if P_GIGANTAMAX_FORMS
     SPECIES_BUTTERFREE_GMAX,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_BUTTERFREE_MOE,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_CATERPIE
