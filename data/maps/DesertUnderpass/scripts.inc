@@ -27,7 +27,16 @@ DesertUnderpass_EventScript_GiveRootFossil::
 	removeobject LOCALID_UNDERPASS_FOSSIL
 	release
 	end
+	
+DesertUnderpass_EventScript_PMDPokemon::
+	lockall
+	msgbox DesertUnderpass_Text_PMDPokemon, MSGBOX_DEFAULT
+	release
+	end
 
+DesertUnderpass_Text_PMDPokemon::
+	.string "The POKéMON are exploring the cave!$"
+	
 @ Unused
 DesertUnderpass_Text_FoundRootFossil::
 	.string "{PLAYER} found the ROOT FOSSIL.$"
@@ -35,4 +44,3 @@ DesertUnderpass_Text_FoundRootFossil::
 @ Unused
 DesertUnderpass_Text_FoundClawFossil::
 	.string "{PLAYER} found the CLAW FOSSIL.$"
-
