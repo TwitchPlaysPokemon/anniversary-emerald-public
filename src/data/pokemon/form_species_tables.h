@@ -21,6 +21,9 @@ static const u16 sCharizardFormSpeciesIdTable[] = {
 #if P_GIGANTAMAX_FORMS
     SPECIES_CHARIZARD_GMAX,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_CHARIZARD_MOE,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_CHARMANDER
