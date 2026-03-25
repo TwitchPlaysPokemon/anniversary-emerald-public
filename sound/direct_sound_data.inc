@@ -6314,6 +6314,10 @@ Cry_Burstmadio::
 		.align 2
 Cry_Blastmadio::
 	.incbin "sound/direct_sound_samples/cries/blastmadio.bin"
+
+		.align 2
+Cry_Treemadio::
+	.incbin "sound/direct_sound_samples/cries/treemadio.bin"
 .endif @ P_FAMILY_MADIO
 
 .endif @ P_CRIES_ENABLED

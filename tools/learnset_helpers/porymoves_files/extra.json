@@ -2714,11 +2714,72 @@
       {
         "Level": "1",
         "Move": "MOVE_TELEPORT"
+      },
+      {
+        "Level": "5",
+        "Move": "MOVE_FRENZY_PLANT"
+      },
+      {
+        "Level": "11",
+        "Move": "MOVE_FLASH"
+      },
+      {
+        "Level": "17",
+        "Move": "FACADE"
+      },
+      {
+        "Level": "24",
+        "Move": "MOVE_INGRAIN"
+      },
+      {
+        "Level": "30",
+        "Move": "MOVE_LEECH_SEED"
+      },
+      {
+        "Level": "33",
+        "Move": "MOVE_LEECH_LIFE"
+      },
+      {
+        "Level": "41",
+        "Move": "MOVE_SYNTHESIS"
+      },
+      {
+        "Level": "52",
+        "Move": "MOVE_BATON_PASS"
+      },
+      {
+        "Level": "60",
+        "Move": "MOVE_AMNESIA"
+      },
+      {
+        "Level": "66",
+        "Move": "MOVE_SPORE"
       }
     ],
     "PreEvoMoves": [
 	],
     "TMMoves": [
+      "MOVE_TOXIC",
+      "MOVE_HIDDEN_POWER",
+      "MOVE_SUNNY_DAY",
+      "MOVE_PROTECT",
+      "MOVE_GIGA_DRAIN",
+      "MOVE_FRUSTRATION",
+      "MOVE_SOLAR_BEAM",
+      "MOVE_RETURN",
+      "MOVE_PSYCHIC",
+      "MOVE_SHADOW_BALL",
+      "MOVE_DOUBLE_TEAM",
+      "MOVE_BEAT_UP",
+      "MOVE_FACADE",
+      "MOVE_SECRET_POWER",
+      "MOVE_REST",
+      "MOVE_ATTRACT",
+      "MOVE_THIEF",
+      "MOVE_STEEL_WING",
+      "MOVE_CUT",
+      "MOVE_FLASH",
+      "MOVE_ROCK_SMASH"
     ],
     "TutorMoves": [
 	],
