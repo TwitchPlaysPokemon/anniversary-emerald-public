@@ -22910,4 +22910,10 @@ static const struct LevelUpMove sNormadioLevelUpLearnset[] = {
 
     LEVEL_UP_END
 };
+static const struct LevelUpMove sKingmadioLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 1, MOVE_TELEPORT),
+    LEVEL_UP_MOVE( 100, MOVE_NIGHT_SHADE),
+
+    LEVEL_UP_END
+};
 #endif //P_FAMILY_MADIO

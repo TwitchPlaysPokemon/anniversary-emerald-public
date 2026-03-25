@@ -6338,6 +6338,10 @@ Cry_Aeromadio::
 		.align 2
 Cry_Normadio::
 	.incbin "sound/direct_sound_samples/cries/normadio.bin"
+
+		.align 2
+Cry_Kingmadio::
+	.incbin "sound/direct_sound_samples/cries/kingmadio.bin"
 .endif @ P_FAMILY_MADIO
 
 .endif @ P_CRIES_ENABLED

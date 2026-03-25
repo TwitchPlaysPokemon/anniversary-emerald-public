@@ -42736,4 +42736,8 @@ static const u16 sNormadioTeachableLearnset[] = {
     MOVE_WATER_PULSE,
     MOVE_UNAVAILABLE,
 };
+static const u16 sKingmadioTeachableLearnset[] = {
+    MOVE_TOXIC,
+    MOVE_UNAVAILABLE,
+};
 #endif //P_FAMILY_MADIO
