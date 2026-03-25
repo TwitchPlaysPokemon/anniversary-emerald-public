@@ -6275,7 +6275,7 @@ u16 SuperRankGetPrize(void)
 {
     u16 prize;
 
-    prize = sNormalRankPrizes[Random() % ARRAY_COUNT(sSuperRankPrizes)];
+    prize = sSuperRankPrizes[Random() % ARRAY_COUNT(sSuperRankPrizes)];
     return prize;
 }
 
@@ -6283,7 +6283,7 @@ u16 HyperRankGetPrize(void)
 {
     u16 prize;
 
-    prize = sNormalRankPrizes[Random() % ARRAY_COUNT(sHyperRankPrizes)];
+    prize = sHyperRankPrizes[Random() % ARRAY_COUNT(sHyperRankPrizes)];
     return prize;
 }
 
@@ -6291,6 +6291,6 @@ u16 MasterRankGetPrize(void)
 {
     u16 prize;
 
-    prize = sNormalRankPrizes[Random() % ARRAY_COUNT(sMasterRankPrizes)];
+    prize = sMasterRankPrizes[Random() % ARRAY_COUNT(sMasterRankPrizes)];
     return prize;
 }
