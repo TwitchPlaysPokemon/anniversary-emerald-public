@@ -22842,4 +22842,15 @@ static const struct LevelUpMove sTreemadioLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 66, MOVE_SPORE),
     LEVEL_UP_END
 };
+static const struct LevelUpMove sAeromadioLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 1, MOVE_WING_ATTACK),
+    LEVEL_UP_MOVE( 8, MOVE_AGILITY),
+    LEVEL_UP_MOVE( 22, MOVE_SUPERSONIC),
+    LEVEL_UP_MOVE( 29, MOVE_ANCIENT_POWER),
+    LEVEL_UP_MOVE( 36, MOVE_SCARY_FACE),
+    LEVEL_UP_MOVE( 43, MOVE_TAKE_DOWN),
+    LEVEL_UP_MOVE( 50, MOVE_HYPER_BEAM),
+
+    LEVEL_UP_END
+};
 #endif //P_FAMILY_MADIO
