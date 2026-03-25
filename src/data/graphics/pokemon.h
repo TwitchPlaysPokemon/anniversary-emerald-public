@@ -27640,6 +27640,22 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u16 gShinyOverworldPalette_Normadio[] = INCBIN_U16("graphics/pokemon/normadio/overworld_shiny.gbapal");
 #endif //OW_PKMN_OBJECTS_SHARE_PALETTES
 #endif //OW_POKEMON_OBJECT_EVENTS
+
+    const u32 gMonFrontPic_Kingmadio[] = INCBIN_U32("graphics/pokemon/kingmadio/anim_front.4bpp.smol");
+    const u16 gMonPalette_Kingmadio[] = INCBIN_U16("graphics/pokemon/kingmadio/normal.gbapal");
+    const u32 gMonBackPic_Kingmadio[] = INCBIN_U32("graphics/pokemon/kingmadio/back.4bpp.smol");
+    const u16 gMonShinyPalette_Kingmadio[] = INCBIN_U16("graphics/pokemon/kingmadio/shiny.gbapal");
+    const u8 gMonIcon_Kingmadio[] = INCBIN_U8("graphics/pokemon/kingmadio/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Kingmadio[] = INCBIN_U8("graphics/pokemon/kingmadio/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Kingmadio[] = INCBIN_COMP("graphics/pokemon/kingmadio/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Kingmadio[] = INCBIN_U16("graphics/pokemon/kingmadio/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Kingmadio[] = INCBIN_U16("graphics/pokemon/kingmadio/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_MADIO
 // Extra Pokémon - End
 
