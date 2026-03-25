@@ -6224,60 +6224,61 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     
     [SPECIES_NORMADIO] =
     {
-        .baseHP        = 55,
-        .baseAttack    = 40,
-        .baseDefense   = 55,
-        .baseSpeed     = 85,
-        .baseSpAttack  = 70,
-        .baseSpDefense = 55,
-        .types = MON_TYPES(TYPE_GHOST, TYPE_WATER),
-        .catchRate = 45,
-        .expYield = 94,
+        .baseHP        = 200,
+        .baseAttack    = 60,
+        .baseDefense   = 65,
+        .baseSpeed     = 100,
+        .baseSpAttack  = 40,
+        .baseSpDefense = 65,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_NORMAL),
+        .catchRate = 200,
+        .expYield = 108,
         .evYield_Speed = 1,
-        .itemRare = ITEM_WATER_STONE,
         .genderRatio = MON_GENDERLESS,
         .eggCycles = 20,
         .friendship = 70,
-        .growthRate = GROWTH_FAST,
-        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2, EGG_GROUP_AMORPHOUS),
-        .abilities = { ABILITY_RUN_AWAY, ABILITY_ARENA_TRAP, ABILITY_WATER_BUBBLE },
-        .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("Seamadio"),
-        .cryId = CRY_SEAMADIO,
-        .natDexNum = NATIONAL_DEX_SEAMADIO,
-        .categoryName = _("Water"),
-        .height = 12,
-        .weight = 1500,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG, EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_HUSTLE, ABILITY_CLEAR_BODY, ABILITY_BALL_FETCH },
+        .bodyColor = BODY_COLOR_PINK,
+        .speciesName = _("Normadio"),
+        .cryId = CRY_NORMADIO,
+        .natDexNum = NATIONAL_DEX_NORMADIO,
+        .categoryName = _("Normal Ball"),
+        .height = 11,
+        .weight = 648,
         .description = COMPOUND_STRING(
-			"Seamadio is part of the MADIO family.\n" 
-            "It is by no means the strongest,\n"
-            "or even the most lovable, but\n"
-            "it's much better than KINGMADIO."),
+			"It looks a lot like a ping pong ball.\n" 
+            "\n"
+            "\n"
+            "With a nose."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
-        .frontPic = gMonFrontPic_Seamadio,
+        .frontPic = gMonFrontPic_Normadio,
         .frontPicSize = MON_COORDS_SIZE(38, 37),
         .frontPicYOffset = 12,
         .frontAnimFrames = ANIM_FRAMES(
             ANIMCMD_FRAME(0, 2),
-            ANIMCMD_FRAME(1, 38),
-            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 60),
+            ANIMCMD_FRAME(1, 60),
+            ANIMCMD_FRAME(1, 60),
+            ANIMCMD_FRAME(0, 1),
         ),
         .enemyMonElevation = 21,
-        .frontAnimId = ANIM_BACK_AND_LUNGE,
-        .backPic = gMonBackPic_Seamadio,
+        .frontAnimId = ANIM_CONVEX_DOUBLE_ARC_SLOW,
+        .backPic = gMonBackPic_Normadio,
         .backPicSize = MON_COORDS_SIZE(39, 27),
         .backPicYOffset = 3,
-        .backAnimId = BACK_ANIM_JOLT_RIGHT,
-        .palette = gMonPalette_Seamadio,
-        .shinyPalette = gMonShinyPalette_Seamadio,
-        .iconSprite = gMonIcon_Seamadio,
-        .iconPalIndex = 2,
+        .backAnimId = BACK_ANIM_CONVEX_DOUBLE_ARC,
+        .palette = gMonPalette_Normadio,
+        .shinyPalette = gMonShinyPalette_Normadio,
+        .iconSprite = gMonIcon_Normadio,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 17, SHADOW_SIZE_M)
-        FOOTPRINT(Seamadio)
+        FOOTPRINT(Normadio)
         /*OVERWORLD(
             sPicTable_Voltorb,
             SIZE_32x32,
@@ -6287,8 +6288,8 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
             gOverworldPalette_Voltorb,
             gShinyOverworldPalette_Voltorb
         )*/
-        .levelUpLearnset = sSeamadioLevelUpLearnset,
-        .teachableLearnset = sSeamadioTeachableLearnset,
+        .levelUpLearnset = sNormadioLevelUpLearnset,
+        .teachableLearnset = sNormadioTeachableLearnset,
     },
     
     [SPECIES_KINGMADIO] =

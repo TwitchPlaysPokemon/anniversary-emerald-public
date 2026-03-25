@@ -27568,6 +27568,22 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u16 gShinyOverworldPalette_Aeromadio[] = INCBIN_U16("graphics/pokemon/aeromadio/overworld_shiny.gbapal");
 #endif //OW_PKMN_OBJECTS_SHARE_PALETTES
 #endif //OW_POKEMON_OBJECT_EVENTS
+
+    const u32 gMonFrontPic_Normadio[] = INCBIN_U32("graphics/pokemon/normadio/anim_front.4bpp.smol");
+    const u16 gMonPalette_Normadio[] = INCBIN_U16("graphics/pokemon/normadio/normal.gbapal");
+    const u32 gMonBackPic_Normadio[] = INCBIN_U32("graphics/pokemon/normadio/back.4bpp.smol");
+    const u16 gMonShinyPalette_Normadio[] = INCBIN_U16("graphics/pokemon/normadio/shiny.gbapal");
+    const u8 gMonIcon_Normadio[] = INCBIN_U8("graphics/pokemon/normadio/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Normadio[] = INCBIN_U8("graphics/pokemon/normadio/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Normadio[] = INCBIN_COMP("graphics/pokemon/normadio/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Normadio[] = INCBIN_U16("graphics/pokemon/normadio/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Normadio[] = INCBIN_U16("graphics/pokemon/normadio/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_MADIO
 // Extra Pokémon - End
 

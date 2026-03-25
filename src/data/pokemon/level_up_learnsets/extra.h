@@ -22870,4 +22870,16 @@ static const struct LevelUpMove sAeromadioLevelUpLearnset[] = {
 
     LEVEL_UP_END
 };
+static const struct LevelUpMove sNormadioLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 1, MOVE_TELEPORT),
+    LEVEL_UP_MOVE( 5, MOVE_TACKLE),
+    LEVEL_UP_MOVE( 11, MOVE_SCARY_FACE),
+    LEVEL_UP_MOVE( 17, MOVE_ODOR_SLEUTH),
+    LEVEL_UP_MOVE( 23, MOVE_ASTONISH),
+    LEVEL_UP_MOVE( 31, MOVE_SMELLINGSALT),
+    LEVEL_UP_MOVE( 38, MOVE_COVET),
+    LEVEL_UP_MOVE( 42, MOVE_SLACK_OFF),
+
+    LEVEL_UP_END
+};
 #endif //P_FAMILY_MADIO

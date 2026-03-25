@@ -2506,6 +2506,7 @@ enum PokemonCry
     CRY_BLASTMADIO,
     CRY_TREEMADIO,
     CRY_AEROMADIO,
+    CRY_NORMADIO,
 #endif //P_FAMILY_MADIO
 
     CRY_COUNT,
