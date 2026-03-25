@@ -6224,60 +6224,58 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     
     [SPECIES_AEROMADIO] =
     {
-        .baseHP        = 55,
-        .baseAttack    = 40,
-        .baseDefense   = 55,
-        .baseSpeed     = 85,
-        .baseSpAttack  = 70,
-        .baseSpDefense = 55,
-        .types = MON_TYPES(TYPE_GHOST, TYPE_WATER),
+        .baseHP        = 40,
+        .baseAttack    = 95,
+        .baseDefense   = 25,
+        .baseSpeed     = 220,
+        .baseSpAttack  = 4,
+        .baseSpDefense = 60,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_FLYING),
         .catchRate = 45,
-        .expYield = 94,
+        .expYield = 149,
         .evYield_Speed = 1,
-        .itemRare = ITEM_WATER_STONE,
         .genderRatio = MON_GENDERLESS,
         .eggCycles = 20,
         .friendship = 70,
         .growthRate = GROWTH_FAST,
-        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2, EGG_GROUP_AMORPHOUS),
-        .abilities = { ABILITY_RUN_AWAY, ABILITY_ARENA_TRAP, ABILITY_WATER_BUBBLE },
-        .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("Seamadio"),
-        .cryId = CRY_SEAMADIO,
-        .natDexNum = NATIONAL_DEX_SEAMADIO,
-        .categoryName = _("Water"),
-        .height = 12,
-        .weight = 1500,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING, EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_EARLY_BIRD, ABILITY_KEEN_EYE, ABILITY_GALE_WINGS },
+        .bodyColor = BODY_COLOR_GRAY,
+        .speciesName = _("Aeromadio"),
+        .cryId = CRY_AEROMADIO,
+        .natDexNum = NATIONAL_DEX_AEROMADIO,
+        .categoryName = _("Blitz"),
+        .height = 15,
+        .weight = 415,
         .description = COMPOUND_STRING(
-			"Seamadio is part of the MADIO family.\n" 
-            "It is by no means the strongest,\n"
-            "or even the most lovable, but\n"
-            "it's much better than KINGMADIO."),
+			"Aeromadio is the fastest MADIO before\n" 
+            "Kingmadio. It can outfly a fighter\n"
+            "jet pilot."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
-        .frontPic = gMonFrontPic_Seamadio,
+        .frontPic = gMonFrontPic_Aeromadio,
         .frontPicSize = MON_COORDS_SIZE(38, 37),
         .frontPicYOffset = 12,
         .frontAnimFrames = ANIM_FRAMES(
             ANIMCMD_FRAME(0, 2),
-            ANIMCMD_FRAME(1, 38),
+            ANIMCMD_FRAME(1, 48),
             ANIMCMD_FRAME(0, 10),
         ),
         .enemyMonElevation = 21,
-        .frontAnimId = ANIM_BACK_AND_LUNGE,
-        .backPic = gMonBackPic_Seamadio,
+        .frontAnimId = ANIM_SWING_CONVEX_FAST_SHORT,
+        .backPic = gMonBackPic_Aeromadio,
         .backPicSize = MON_COORDS_SIZE(39, 27),
-        .backPicYOffset = 3,
-        .backAnimId = BACK_ANIM_JOLT_RIGHT,
-        .palette = gMonPalette_Seamadio,
-        .shinyPalette = gMonShinyPalette_Seamadio,
-        .iconSprite = gMonIcon_Seamadio,
-        .iconPalIndex = 2,
+        .backPicYOffset = 19,
+        .backAnimId = BACK_ANIM_CIRCLE_COUNTERCLOCKWISE,
+        .palette = gMonPalette_Aeromadio,
+        .shinyPalette = gMonShinyPalette_Aeromadio,
+        .iconSprite = gMonIcon_Aeromadio,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 17, SHADOW_SIZE_M)
-        FOOTPRINT(Seamadio)
+        FOOTPRINT(Aeromadio)
         /*OVERWORLD(
             sPicTable_Voltorb,
             SIZE_32x32,
@@ -6287,8 +6285,8 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
             gOverworldPalette_Voltorb,
             gShinyOverworldPalette_Voltorb
         )*/
-        .levelUpLearnset = sSeamadioLevelUpLearnset,
-        .teachableLearnset = sSeamadioTeachableLearnset,
+        .levelUpLearnset = sAeromadioLevelUpLearnset,
+        .teachableLearnset = sAeromadioTeachableLearnset,
     },
     
     [SPECIES_NORMADIO] =
