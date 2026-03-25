@@ -2014,6 +2014,86 @@
     "EggMoves": [
 	]
   },
+  "RAMOOSE": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_TACKLE"
+      },
+      {
+        "Level": "14",
+        "Move": "MOVE_SAND_ATTACK"
+      },
+      {
+        "Level": "16",
+        "Move": "MOVE_JUMP_KICK"
+      },
+      {
+        "Level": "18",
+        "Move": "MOVE_CONFUSION"
+      },
+      {
+        "Level": "22",
+        "Move": "MOVE_RAZOR_LEAF"
+      },
+      {
+        "Level": "26",
+        "Move": "MOVE_SUPERSONIC"
+      },
+      {
+        "Level": "33",
+        "Move": "MOVE_QUICK_ATTACK"
+      },
+      {
+        "Level": "37",
+        "Move": "MOVE_LEER"
+      },
+      {
+        "Level": "41",
+        "Move": "MOVE_AGILITY"
+      },
+      {
+        "Level": "45",
+        "Move": "MOVE_THRASH"
+      },
+      {
+        "Level": "50",
+        "Move": "MOVE_GROWTH"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+      "MOVE_TOXIC",
+      "MOVE_BODY_SLAM",
+      "MOVE_TAKE_DOWN",
+      "MOVE_DOUBLE_EDGE",
+      "MOVE_HYPER_BEAM",
+      "MOVE_RAGE",
+      "MOVE_MEGA_DRAIN",
+      "MOVE_SOLAR_BEAM",
+      "MOVE_THUNDERBOLT",
+      "MOVE_THUNDER",
+      "MOVE_PSYCHIC",
+      "MOVE_TELEPORT",
+      "MOVE_MIMIC",
+      "MOVE_DOUBLE_TEAM",
+      "MOVE_BIDE",
+      "MOVE_REST",
+      "MOVE_THUNDER_WAVE",
+      "MOVE_PSYWAVE",
+      "MOVE_SUBSTITUTE",
+      "MOVE_STRENGTH",
+      "MOVE_FLASH"
+    ],
+    "TutorMoves": [
+      "MOVE_HEADBUTT",
+      "MOVE_ROAR",
+      "MOVE_QUICK_ATTACK"
+	],
+    "EggMoves": [
+	]
+  },
   "GAWARHED": {
     "LevelMoves": [
       {

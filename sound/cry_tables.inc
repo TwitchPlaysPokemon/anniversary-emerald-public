@@ -2477,6 +2477,9 @@ gCryTable::
 .if P_FAMILY_BLOTTLE == TRUE
 	cry Cry_Pendraken
 .endif @ P_FAMILY_BLOTTLE
+.if P_FAMILY_RAMOOSE == TRUE
+	cry Cry_Ramoose
+.endif @ P_FAMILY_RAMOOSE
 .if P_FAMILY_DECILLA == TRUE
 	cry Cry_Gawarhed
 .endif @ P_FAMILY_DECILLA
@@ -4980,6 +4983,9 @@ gCryTable_Reverse::
 .if P_FAMILY_BLOTTLE == TRUE
 	cry_reverse Cry_Pendraken
 .endif @ P_FAMILY_BLOTTLE
+.if P_FAMILY_RAMOOSE == TRUE
+	cry_reverse Cry_Ramoose
+.endif @ P_FAMILY_RAMOOSE
 .if P_FAMILY_DECILLA == TRUE
 	cry_reverse Cry_Gawarhed
 .endif @ P_FAMILY_DECILLA

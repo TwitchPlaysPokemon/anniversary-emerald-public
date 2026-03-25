@@ -42265,6 +42265,26 @@ static const u16 sPendrakenTeachableLearnset[] = {
 };
 #endif //P_FAMILY_BLOTTLE
 
+#if P_FAMILY_RAMOOSE
+static const u16 sRamooseTeachableLearnset[] = {
+    MOVE_BODY_SLAM,
+    MOVE_DOUBLE_EDGE,
+    MOVE_DOUBLE_TEAM,
+    MOVE_FLASH,
+    MOVE_HYPER_BEAM,
+    MOVE_PSYCHIC,
+    MOVE_REST,
+    MOVE_ROAR,
+    MOVE_SOLAR_BEAM,
+    MOVE_STRENGTH,
+    MOVE_THUNDER,
+    MOVE_THUNDERBOLT,
+    MOVE_THUNDER_WAVE,
+    MOVE_TOXIC,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_RAMOOSE
+
 #if P_FAMILY_DECILLA
 static const u16 sGawarhedTeachableLearnset[] = {
     MOVE_BLIZZARD,

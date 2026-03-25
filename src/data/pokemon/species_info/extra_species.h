@@ -5405,6 +5405,73 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_BLOTTLE
 
+#if P_FAMILY_RAMOOSE
+    [SPECIES_RAMOOSE] =
+    {
+        .baseHP        = 85,
+        .baseAttack    = 110,
+        .baseDefense   = 85,
+        .baseSpeed     = 60,
+        .baseSpAttack  = 90,
+        .baseSpDefense = 90,
+        .types = MON_TYPES(TYPE_NORMAL, TYPE_GRASS),
+        .catchRate = 45,
+        .expYield = 165,
+        .evYield_Attack = 2,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_SAP_SIPPER, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Ramoose"),
+        .cryId = CRY_RAMOOSE,
+        .natDexNum = NATIONAL_DEX_RAMOOSE,
+        .categoryName = _("Big Horn"),
+        .height = 15,
+        .weight = 558,
+        .description = COMPOUND_STRING(
+			"It wildly swings its huge antlers to\n"
+			"deter threats. However, these antlers\n"
+			"are highly prized by hunters."),
+        .pokemonScale = 256,
+        .pokemonOffset = 1,
+        .trainerScale = 326,
+        .trainerOffset = 4,
+        .frontPic = gMonFrontPic_Ramoose,
+        .frontPicSize = MON_COORDS_SIZE(56, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_BACK_AND_LUNGE,
+        .backPic = gMonBackPic_Ramoose,
+        .backPicSize = MON_COORDS_SIZE(48, 64),
+        .backPicYOffset = 5,
+        .backAnimId = BACK_ANIM_JOLT_RIGHT,
+        .palette = gMonPalette_Ramoose,
+        .shinyPalette = gMonShinyPalette_Ramoose,
+        .iconSprite = gMonIcon_Ramoose,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(7, 12, SHADOW_SIZE_L)
+        FOOTPRINT(Ramoose)
+        /*OVERWORLD(
+            sPicTable_RamooseSpring,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_RamooseSpring,
+            gShinyOverworldPalette_RamooseSpring
+        )*/
+        .levelUpLearnset = sRamooseLevelUpLearnset,
+        .teachableLearnset = sRamooseTeachableLearnset,
+    },
+#endif //P_FAMILY_RAMOOSE
+
 #if P_FAMILY_DECILLA
     [SPECIES_GAWARHED] =
     {
