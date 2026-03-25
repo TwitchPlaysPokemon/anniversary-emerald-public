@@ -2486,6 +2486,9 @@ gCryTable::
 .if P_FAMILY_OMEGADGE == TRUE
 	cry Cry_Omegadge
 .endif @ P_FAMILY_OMEGADGE
+.if P_FAMILY_SQUEAMATA == TRUE
+	cry Cry_Iguanarch
+.endif @ P_FAMILY_SQUEAMATA
 
 .if P_EXTRA_FORMS == TRUE
 	cry Cry_Amogus
@@ -4995,6 +4998,9 @@ gCryTable_Reverse::
 .if P_FAMILY_OMEGADGE == TRUE
 	cry_reverse Cry_Omegadge
 .endif @ P_FAMILY_OMEGADGE
+.if P_FAMILY_SQUEAMATA == TRUE
+	cry_reverse Cry_Iguanarch
+.endif @ P_FAMILY_SQUEAMATA
 
 .if P_EXTRA_FORMS == TRUE
 	cry_reverse Cry_Amogus

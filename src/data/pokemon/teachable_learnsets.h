@@ -42349,6 +42349,27 @@ static const u16 sOmegadgeTeachableLearnset[] = {
 };
 #endif //P_FAMILY_OMEGADGE
 
+#if P_FAMILY_SQUEAMATA
+static const u16 sIguanarchTeachableLearnset[] = {
+    MOVE_BODY_SLAM,
+    MOVE_CUT,
+    MOVE_DIG,
+    MOVE_DOUBLE_EDGE,
+    MOVE_DOUBLE_TEAM,
+    MOVE_HYPER_BEAM,
+    MOVE_REST,
+    MOVE_ROAR,
+    MOVE_ROCK_SLIDE,
+    MOVE_STRENGTH,
+    MOVE_SURF,
+    MOVE_SWIFT,
+    MOVE_THUNDER,
+    MOVE_THUNDERBOLT,
+    MOVE_TOXIC,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_SQUEAMATA
+
 #if P_FAMILY_PHANCERO
 static const u16 sPhanceroTeachableLearnset[] = {
     MOVE_ATTRACT,

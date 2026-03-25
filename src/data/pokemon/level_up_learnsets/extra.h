@@ -22762,6 +22762,21 @@ static const struct LevelUpMove sOmegadgeLevelUpLearnset[] = {
 };
 #endif //P_FAMILY_OMEGADGE
 
+#if P_FAMILY_SQUEAMATA
+static const struct LevelUpMove sIguanarchLevelUpLearnset[] = {
+    LEVEL_UP_MOVE(  1, MOVE_SCRATCH),
+    LEVEL_UP_MOVE(  1, MOVE_TAIL_WHIP),
+    LEVEL_UP_MOVE(  1, MOVE_LEER),
+    LEVEL_UP_MOVE(  1, MOVE_BITE),
+    LEVEL_UP_MOVE( 10, MOVE_LEER),
+    LEVEL_UP_MOVE( 20, MOVE_BITE),
+    LEVEL_UP_MOVE( 35, MOVE_GLARE),
+    LEVEL_UP_MOVE( 45, MOVE_DRAGON_RAGE),
+    LEVEL_UP_MOVE( 60, MOVE_SLASH),
+    LEVEL_UP_END
+};
+#endif //P_FAMILY_SQUEAMATA
+
 #if P_FAMILY_MADIO
 static const struct LevelUpMove sGluemadioLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_TELEPORT),
