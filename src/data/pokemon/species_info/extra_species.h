@@ -5319,7 +5319,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(6, 13, SHADOW_SIZE_L)
-        FOOTPRINT(Gorotora)
+        FOOTPRINT(Gorotora) // Placeholder
         /*OVERWORLD(
             sPicTable_Gorotora,
             SIZE_32x32,
@@ -5390,7 +5390,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(5, 9, SHADOW_SIZE_XL_BATTLE_ONLY)
-        FOOTPRINT(Pendraken)
+        FOOTPRINT(Pendraken) // Placeholder
         /*OVERWORLD(
             sPicTable_Kabutops,
             SIZE_32x32,
@@ -5426,7 +5426,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .abilities = { ABILITY_SAP_SIPPER, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_BROWN,
         .speciesName = _("Ramoose"),
-        .cryId = CRY_RAMOOSE,
+        .cryId = CRY_RAMOOSE, // Placeholder
         .natDexNum = NATIONAL_DEX_RAMOOSE,
         .categoryName = _("Big Horn"),
         .height = 15,
@@ -5447,17 +5447,17 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
             ANIMCMD_FRAME(0, 15),
         ),
         .frontAnimId = ANIM_BACK_AND_LUNGE,
-        .backPic = gMonBackPic_Ramoose,
+        .backPic = gMonBackPic_Ramoose, // Placeholder
         .backPicSize = MON_COORDS_SIZE(48, 64),
         .backPicYOffset = 5,
         .backAnimId = BACK_ANIM_JOLT_RIGHT,
         .palette = gMonPalette_Ramoose,
-        .shinyPalette = gMonShinyPalette_Ramoose,
-        .iconSprite = gMonIcon_Ramoose,
+        .shinyPalette = gMonShinyPalette_Ramoose, // Placeholder
+        .iconSprite = gMonIcon_Ramoose, // Placeholder
         .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(7, 12, SHADOW_SIZE_L)
-        FOOTPRINT(Ramoose)
+        FOOTPRINT(Ramoose) // Placeholder
         /*OVERWORLD(
             sPicTable_RamooseSpring,
             SIZE_32x32,
@@ -5515,7 +5515,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
             ANIMCMD_FRAME(1, 20),
             ANIMCMD_FRAME(0, 10),
         ),
-        .frontAnimId = ANIM_V_SHAKE,
+        .frontAnimId = ANIM_H_SHAKE,
         .frontAnimDelay = 10,
         .backPic = gMonBackPic_Gawarhed, // Placeholder
         .backPicSize = MON_COORDS_SIZE(64, 64),
@@ -5527,7 +5527,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 1 : 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(2, 13, SHADOW_SIZE_XL_BATTLE_ONLY)
-        FOOTPRINT(Gawarhed)
+        FOOTPRINT(Gawarhed) // Placeholder
         /*OVERWORLD(
             sPicTable_Gawarhed,
             SIZE_32x32,
@@ -5542,6 +5542,142 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_DECILLA
 
+#if P_FAMILY_OMEGADGE
+    [SPECIES_OMEGADGE] =
+    {
+        .baseHP        = 101,
+        .baseAttack    = 106,
+        .baseDefense   = 120,
+        .baseSpeed     = 25,
+        .baseSpAttack  = 95,
+        .baseSpDefense = 95,
+        .types = MON_TYPES(TYPE_STEEL),
+        .catchRate = 25,
+        .expYield = 204,
+        .evYield_Attack = 3,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 50,
+        .friendship = 0,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_CLEAR_BODY, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GRAY,
+        .speciesName = _("Omegadge"),
+        .cryId = CRY_OMEGADGE, // Placeholder
+        .natDexNum = NATIONAL_DEX_OMEGADGE,
+        .categoryName = _("Artificial"),
+        .height = 26,
+        .weight = 3746,
+        .description = COMPOUND_STRING(
+			"Modeled after the extinct Gawarhed,\n"
+			"this recent Silph invention is said\n"
+			"to pack truly devastating power."),
+        .pokemonScale = 356,
+        .pokemonOffset = 17,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Omegadge,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 40),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 10),
+		),
+        .frontAnimId = ANIM_GROW_STUTTER_SLOW,
+        .backPic = gMonBackPic_Omegadge, // Placeholder
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 1,
+        .backAnimId = BACK_ANIM_V_SHAKE,
+        .palette = gMonPalette_Omegadge,
+        .shinyPalette = gMonShinyPalette_Omegadge, // Placeholder
+        .iconSprite = gMonIcon_Omegadge, // Placeholder
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 12, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Omegadge) // Placeholder
+        /*OVERWORLD(
+            sPicTable_IronThorns,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_IronThorns,
+            gShinyOverworldPalette_IronThorns
+        )*/
+        .levelUpLearnset = sOmegadgeLevelUpLearnset,
+        .teachableLearnset = sOmegadgeTeachableLearnset,
+    },
+#endif //P_FAMILY_OMEGADGE
+
+#if P_FAMILY_SQUEAMATA
+    [SPECIES_IGUANARCH] =
+    {
+        .baseHP        = 102,
+        .baseAttack    = 93,
+        .baseDefense   = 76,
+        .baseSpeed     = 108,
+        .baseSpAttack  = 121,
+        .baseSpDefense = 121,
+        .types = MON_TYPES(TYPE_DRAGON),
+        .catchRate = 9,
+        .expYield = 210,
+        .evYield_Attack = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 40,
+        .friendship = 35,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_DRAGON),
+        .abilities = { ABILITY_MOXIE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("Iguanarch"),
+        .cryId = CRY_IGUANARCH, // Placeholder
+        .natDexNum = NATIONAL_DEX_IGUANARCH,
+        .categoryName = _("Hostile"),
+        .height = 26,
+        .weight = 1419,
+        .description = COMPOUND_STRING(
+			"This highly aggressive species drives\n"
+			"other Pokémon away with its strong tail\n"
+			"before finishing them with a slash."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 345,
+        .trainerOffset = 7,
+        .frontPic = gMonFrontPic_Iguanarch,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 50),
+            ANIMCMD_FRAME(1, 30),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId =  ANIM_GROW_STUTTER,
+        .frontAnimDelay = 10,
+        .backPic = gMonBackPic_Iguanarch, // Placeholder
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 0 : 1,
+        .backAnimId = BACK_ANIM_JOLT_RIGHT,
+        .palette = gMonPalette_Iguanarch,
+        .shinyPalette = gMonShinyPalette_Iguanarch, // Placeholder
+        .iconSprite = gMonIcon_Iguanarch, // Placeholder
+        .iconPalIndex = 4,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(1, 11, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Iguanarch) // Placeholder
+        /*OVERWORLD(
+            sPicTable_Iguanarch,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Iguanarch,
+            gShinyOverworldPalette_Iguanarch
+        )*/
+        .levelUpLearnset = sIguanarchLevelUpLearnset,
+        .teachableLearnset = sIguanarchTeachableLearnset,
+    },
+#endif //P_FAMILY_SQUEAMATA
 
 // Snakewood (DX)
 

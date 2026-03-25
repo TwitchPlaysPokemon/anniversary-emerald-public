@@ -27098,6 +27098,42 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_DECILLA
 
+#if P_FAMILY_OMEGADGE
+    const u32 gMonFrontPic_Omegadge[] = INCBIN_U32("graphics/pokemon/omegadge/anim_front.4bpp.smol");
+    const u16 gMonPalette_Omegadge[] = INCBIN_U16("graphics/pokemon/omegadge/normal.gbapal");
+    const u32 gMonBackPic_Omegadge[] = INCBIN_U32("graphics/pokemon/omegadge/back.4bpp.smol");
+    const u16 gMonShinyPalette_Omegadge[] = INCBIN_U16("graphics/pokemon/omegadge/shiny.gbapal");
+    const u8 gMonIcon_Omegadge[] = INCBIN_U8("graphics/pokemon/omegadge/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Omegadge[] = INCBIN_U8("graphics/pokemon/omegadge/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Omegadge[] = INCBIN_COMP("graphics/pokemon/omegadge/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Omegadge[] = INCBIN_U16("graphics/pokemon/omegadge/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Omegadge[] = INCBIN_U16("graphics/pokemon/omegadge/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_OMEGADGE
+
+#if P_FAMILY_SQUEAMATA
+    const u32 gMonFrontPic_Iguanarch[] = INCBIN_U32("graphics/pokemon/iguanarch/anim_front.4bpp.smol");
+    const u16 gMonPalette_Iguanarch[] = INCBIN_U16("graphics/pokemon/iguanarch/normal.gbapal");
+    const u32 gMonBackPic_Iguanarch[] = INCBIN_U32("graphics/pokemon/iguanarch/back.4bpp.smol");
+    const u16 gMonShinyPalette_Iguanarch[] = INCBIN_U16("graphics/pokemon/iguanarch/shiny.gbapal");
+    const u8 gMonIcon_Iguanarch[] = INCBIN_U8("graphics/pokemon/iguanarch/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Iguanarch[] = INCBIN_U8("graphics/pokemon/iguanarch/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Iguanarch[] = INCBIN_COMP("graphics/pokemon/iguanarch/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Iguanarch[] = INCBIN_U16("graphics/pokemon/iguanarch/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Iguanarch[] = INCBIN_U16("graphics/pokemon/iguanarch/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_SQUEAMATA
+
 // Extra Pokémon - PokéSus
 
 #if P_FAMILY_MAGMAR

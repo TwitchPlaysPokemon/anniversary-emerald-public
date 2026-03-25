@@ -42317,6 +42317,59 @@ static const u16 sGawarhedTeachableLearnset[] = {
 };
 #endif //P_FAMILY_DECILLA
 
+#if P_FAMILY_OMEGADGE
+static const u16 sOmegadgeTeachableLearnset[] = {
+    MOVE_BLIZZARD,
+    MOVE_BODY_SLAM,
+    MOVE_COUNTER,
+    MOVE_DEFENSE_CURL,
+    MOVE_DOUBLE_EDGE,
+    MOVE_DOUBLE_TEAM,
+    MOVE_EXPLOSION,
+    MOVE_FIRE_BLAST,
+    MOVE_FIRE_PUNCH,
+    MOVE_FLAMETHROWER,
+    MOVE_FLASH,
+    MOVE_HYPER_BEAM,
+    MOVE_ICE_BEAM,
+    MOVE_MEGA_KICK,
+    MOVE_MEGA_PUNCH,
+    MOVE_REFLECT,
+    MOVE_REST,
+    MOVE_ROAR,
+    MOVE_SEISMIC_TOSS,
+    MOVE_STRENGTH,
+    MOVE_SWIFT,
+    MOVE_THUNDER,
+    MOVE_THUNDERBOLT,
+    MOVE_THUNDER_PUNCH,
+    MOVE_THUNDER_WAVE,
+    MOVE_TOXIC,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_OMEGADGE
+
+#if P_FAMILY_SQUEAMATA
+static const u16 sIguanarchTeachableLearnset[] = {
+    MOVE_BODY_SLAM,
+    MOVE_CUT,
+    MOVE_DIG,
+    MOVE_DOUBLE_EDGE,
+    MOVE_DOUBLE_TEAM,
+    MOVE_HYPER_BEAM,
+    MOVE_REST,
+    MOVE_ROAR,
+    MOVE_ROCK_SLIDE,
+    MOVE_STRENGTH,
+    MOVE_SURF,
+    MOVE_SWIFT,
+    MOVE_THUNDER,
+    MOVE_THUNDERBOLT,
+    MOVE_TOXIC,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_SQUEAMATA
+
 #if P_FAMILY_PHANCERO
 static const u16 sPhanceroTeachableLearnset[] = {
     MOVE_ATTRACT,

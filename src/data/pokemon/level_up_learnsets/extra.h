@@ -22749,6 +22749,34 @@ static const struct LevelUpMove sGawarhedLevelUpLearnset[] = {
 };
 #endif //P_FAMILY_DECILLA
 
+#if P_FAMILY_OMEGADGE
+static const struct LevelUpMove sOmegadgeLevelUpLearnset[] = {
+    LEVEL_UP_MOVE(  1, MOVE_SUPERSONIC),
+    LEVEL_UP_MOVE(  1, MOVE_METAL_SOUND),
+    LEVEL_UP_MOVE(  1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(  1, MOVE_MAGNET_BOMB),
+    LEVEL_UP_MOVE( 48, MOVE_SLAM),
+    LEVEL_UP_MOVE( 50, MOVE_IRON_HEAD),
+    LEVEL_UP_MOVE( 55, MOVE_IRON_DEFENSE),
+    LEVEL_UP_END
+};
+#endif //P_FAMILY_OMEGADGE
+
+#if P_FAMILY_SQUEAMATA
+static const struct LevelUpMove sIguanarchLevelUpLearnset[] = {
+    LEVEL_UP_MOVE(  1, MOVE_SCRATCH),
+    LEVEL_UP_MOVE(  1, MOVE_TAIL_WHIP),
+    LEVEL_UP_MOVE(  1, MOVE_LEER),
+    LEVEL_UP_MOVE(  1, MOVE_BITE),
+    LEVEL_UP_MOVE( 10, MOVE_LEER),
+    LEVEL_UP_MOVE( 20, MOVE_BITE),
+    LEVEL_UP_MOVE( 35, MOVE_GLARE),
+    LEVEL_UP_MOVE( 45, MOVE_DRAGON_RAGE),
+    LEVEL_UP_MOVE( 60, MOVE_SLASH),
+    LEVEL_UP_END
+};
+#endif //P_FAMILY_SQUEAMATA
+
 #if P_FAMILY_MADIO
 static const struct LevelUpMove sGluemadioLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_TELEPORT),
