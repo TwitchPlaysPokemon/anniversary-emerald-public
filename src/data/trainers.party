@@ -836,7 +836,6 @@ Class: Sus
 Pic: Sus
 Gender: Male
 Music: Aqua
-Items: Super Potion
 Double Battle: No
 AI: Basic Trainer
 
@@ -1002,7 +1001,7 @@ AI: Basic Trainer
 
 TT     -  $ (Gliscor Alt) (F) @ Poke Ball
 Ability: Tough Claws
-Level: 54
+Level: 64
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Ball: Great Ball
 - Fly
@@ -1012,7 +1011,7 @@ Ball: Great Ball
 
 ABBNK (Tentacruel Hoenn) (F) @ Master Ball
 Ability: Levin Skin
-Level: 54
+Level: 64
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Ball: Great Ball
 - Dive
@@ -1022,7 +1021,7 @@ Ball: Great Ball
 
 Sableye Blazing (F)
 Ability: Nefarious
-Level: 54
+Level: 64
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Ball: Poke Ball
 - Shadow Ball
@@ -1032,7 +1031,7 @@ Ball: Poke Ball
 
 ,,,      $ (Beedrill) (F)
 Ability: Sniper
-Level: 54
+Level: 64
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Ball: Poke Ball
 - Pursuit
@@ -1042,7 +1041,7 @@ Ball: Poke Ball
 
 BHUUUX $ (Xatu) (M) @ Lucky Egg
 Ability: Synchronize
-Level: 54
+Level: 64
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Ball: Safari Ball
 - Brave Bird
@@ -1052,7 +1051,7 @@ Ball: Safari Ball
 
 iiiiwoooic (Kecleon Green) (M) @ Nugget
 Ability: Color Change
-Level: 54
+Level: 64
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Ball: Great Ball
 - Strength
@@ -1071,7 +1070,7 @@ AI: Basic Trainer
 
 rr (Jolteon Alt) (M) @ Magnet
 Ability: Rough Skin
-Level: 56
+Level: 66
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Ball: Poke Ball
 - Spore
@@ -1081,7 +1080,7 @@ Ball: Poke Ball
 
 S aggor (Entei Alt) @ Charcoal
 Ability: Soundproof
-Level: 54
+Level: 64
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Ball: Poke Ball
 - Tri Attack
@@ -1091,7 +1090,7 @@ Ball: Poke Ball
 
 ,,zzzzyy y (Moltres Alt)
 Ability: Blaze
-Level: 54
+Level: 64
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Ball: Ultra Ball
 - Razor Leaf
@@ -1101,7 +1100,7 @@ Ball: Ultra Ball
 
 Jjpppsz (Donphan Alt) (M) @ Soft Sand
 Ability: Earth Rise
-Level: 54
+Level: 64
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Ball: Poke Ball
 - Bonemerang
@@ -1111,7 +1110,7 @@ Ball: Poke Ball
 
 Fl (Slowbro Alt) (M) @ Shell Bell
 Ability: Insomnia
-Level: 55
+Level: 65
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Ball: Poke Ball
 - Muddy Water
@@ -1121,7 +1120,7 @@ Ball: Poke Ball
 
  99EXQBHM (Latias Alt) (F)
 Ability: Flame Body
-Level: 54
+Level: 64
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Ball: Master Ball
 - Synthesis
@@ -1138,8 +1137,12 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Spoink
-Level: 31
+Grumpig
+Level: 43
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Sableye
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DAISY ===
@@ -2901,12 +2904,11 @@ Class: Unova Winstrate
 Pic: Hilbert
 Gender: Male
 Music: Cool
-Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
 PYRRAATE (Volcarona) (M) @ Expert Belt
-Level: 63
+Level: 72
 Ability: Flame Body
 Ball: Ultra Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -2916,7 +2918,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Bug Buzz
 
 Triphaset (Rotom Mow) @ Lucky Egg
-Level: 62
+Level: 71
 Ability: Levitate
 Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -2926,7 +2928,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Leaf Storm
 
 ADMIN{EMOJI_HEART}{EMOJI_HEART}{EMOJI_HEART} (Swanna) (F) @ Lucky Egg
-Level: 62
+Level: 71
 Ability: Big Pecks
 Ball: Net Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -2936,7 +2938,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Fly
 
 ”{CIRCLE_HOLLOW} (Zekrom) @ Magnet
-Level: 61
+Level: 70
 Ability: Big Pecks
 Ball: Master Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -2946,7 +2948,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Fusion Bolt
 
 Crocorible (Krookodile) (M) @ Shell Bell
-Level: 61
+Level: 70
 Ability: Intimidate
 Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -2956,7 +2958,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Strength
 
 Roitiflam (Emboar) (M) @ Rocky Helmet
-Level: 61
+Level: 70
 Ability: Blaze
 Ball: Poke Ball
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -3170,7 +3172,6 @@ Class: PkMn Trainer 1
 Pic: Red Red
 Gender: Male
 Music: Cool
-Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
@@ -3361,7 +3362,6 @@ Class: PkMn Trainer 1
 Pic: Serena
 Gender: Female
 Music: Cool
-Items: Super Potion
 Double Battle: No
 AI: Basic Trainer
 
@@ -3595,7 +3595,6 @@ Class: PkMn Trainer 1
 Pic: Serena
 Gender: Female
 Music: Cool
-Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
@@ -3702,12 +3701,12 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Duskull
-Level: 29
+Dusclops
+Level: 42
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Shuppet
-Level: 29
+Banette
+Level: 42
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_VALERIE_1 ===
@@ -3788,8 +3787,8 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Shuppet
-Level: 32
+Froslass
+Level: 44
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_VALERIE_2 ===
@@ -3918,7 +3917,6 @@ Class: Elf Coach
 Pic: Kris
 Gender: Female
 Music: Female
-Items: Full Restore
 Double Battle: No
 AI: Check Bad Move
 
@@ -4071,7 +4069,6 @@ Class: Elf Coach
 Pic: Kris
 Gender: Female
 Music: Female
-Items: Full Restore
 Double Battle: No
 AI: Check Bad Move
 
@@ -4499,7 +4496,6 @@ Class: PkMn Trainer 1
 Pic: Nate
 Gender: Male
 Music: Rich
-Items: Full Restore
 Double Battle: No
 AI: Check Bad Move
 
@@ -4600,7 +4596,6 @@ Class: PkMn Trainer 1
 Pic: Nate
 Gender: Male
 Music: Rich
-Items: Full Restore
 Double Battle: No
 AI: Check Bad Move
 
@@ -4818,8 +4813,12 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Rhyhorn
-Level: 31
+Lairon
+Level: 43
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Nidoking
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MT_CHIMNEY_1 ===
@@ -7106,16 +7105,16 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Ralts
-Level: 26
+Chimecho
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Ralts
-Level: 26
+Golduck
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Kirlia
-Level: 26
+Gardevoir
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JOSHUA ===
@@ -7386,16 +7385,16 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Wobbuffet
-Level: 26
+Girafarig
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Natu
-Level: 26
+Xatu
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Kadabra
-Level: 26
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ALEXIS ===
@@ -8148,7 +8147,6 @@ Class: Alola Leader
 Pic: Elio Ultra
 Gender: Male
 Music: Female
-Items: Potion / Potion
 Double Battle: No
 AI: Basic Trainer
 
@@ -8218,7 +8216,6 @@ Class: Johto Leader
 Pic: Cyan
 Gender: Female
 Music: Male
-Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer
 
@@ -8282,7 +8279,6 @@ Class: Unova Leader
 Pic: Hilbert
 Gender: Male
 Music: Male
-Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer
 
@@ -8353,7 +8349,6 @@ Class: Tohoak Leader
 Pic: April
 Gender: Female
 Music: Female
-Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
@@ -8423,7 +8418,6 @@ Class: Orre Leader
 Pic: Michael
 Gender: Male
 Music: Male
-Items: Hyper Potion / Hyper Potion
 Double Battle: Yes
 AI: Basic Trainer
 
@@ -8753,7 +8747,6 @@ Class: Sinnoh Leader 2
 Pic: Lucas
 Gender: Male
 Music: Male
-Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
@@ -9254,7 +9247,7 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Spinda
-Level: 30
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Hypnosis
 - Psybeam
@@ -9262,7 +9255,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Teeter Dance
 
 Slaking
-Level: 32
+Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Focus Punch
 - Yawn
@@ -9802,8 +9795,8 @@ Music: Twins
 Double Battle: No
 AI: Check Bad Move
 
-Raichu Alola @ Oran Berry
-Level: 44
+Raichu @ Oran Berry
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Plusle @ Oran Berry
@@ -14585,7 +14578,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Wobbuffet
-Level: 32
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Destiny Bond
 - Safeguard
@@ -15573,7 +15566,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SusCream (Miltank Amogus) (F) @ Kings Rock
-Level: 51
+Level: 61
 Ability: Sap Sipper
 Ball: Hyper Potion
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -15583,7 +15576,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Milk Drink
 
 Neon (Lanturn Amogus) (M) @ Mystic Water
-Level: 52
+Level: 62
 Ability: Water Absorb
 Ball: Super Potion
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -15593,7 +15586,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Flash
 
 Sussynium (Meganium Amogus) (M) @ Miracle Seed
-Level: 53
+Level: 63
 Ability: Leaf Guard
 Ball: Super Potion
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -15733,7 +15726,7 @@ Double Battle: No
 AI: Basic Trainer
 
 Artoria (Mallarki) (F) @ Shell Bell
-Level: 60
+Level: 70
 Ability: Resolute
 Ball: Great Ball
 IVs: 12 HP / 30 Atk / 30 Def / 26 SpA / 13 SpD / 27 Spe
@@ -15745,7 +15738,7 @@ Nature: Bold
 - Swords Dance
 
 QR (Silviper) (M)
-Level: 60
+Level: 70
 Ability: Strong Jaw
 Ball: Quick Ball
 IVs: 12 HP / 7 Atk / 13 Def / 13 SpA / 12 SpD / 9 Spe
@@ -15757,7 +15750,7 @@ Nature: Relaxed
 - Swords Dance
 
 Zooey (Drasparath) (F) @ Magnet
-Level: 60
+Level: 70
 Ability: Air Control
 Ball: Poke Ball
 IVs: 21 HP / 9 Atk / 24 Def / 5 SpA / 29 SpD / 1 Spe
@@ -15769,7 +15762,7 @@ Nature: Naughty
 - Flamethrower
 
 AGG (Zangaro) (F) @ Black Glasses
-Level: 61
+Level: 71
 Ability: Lithe
 Ball: Quick Ball
 Happiness: 255
@@ -15782,7 +15775,7 @@ Nature: Sassy
 - Swords Dance
 
 Hope (Clefable) (M) @ Rawst Berry
-Level: 60
+Level: 71
 Ability: Cute Charm
 Ball: Poke Ball
 IVs: 22 HP / 26 Atk / 28 Def / 13 SpA / 28 SpD / 14 Spe
@@ -15794,7 +15787,7 @@ Nature: Jolly
 - Moonlight
 
 OOP (Quagsire Alt) (F) @ Soft Sand
-Level: 61
+Level: 71
 Ability: Tenacious
 Ball: Great Ball
 IVs: 25 Atk / 30 Def / 15 SpA / 30 SpD / 11 Spe
@@ -16935,7 +16928,6 @@ Class: PkMn Trainer 1
 Pic: Brendan ORAS
 Gender: Male
 Music: Cool
-Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
@@ -17005,7 +16997,6 @@ Class: PkMn Trainer 1
 Pic: May Em
 Gender: Female
 Music: Cool
-Items: Full Restore
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
@@ -17194,7 +17185,6 @@ Class: PkMn Trainer 1
 Pic: May Em
 Gender: Female
 Music: Cool
-Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
@@ -19139,11 +19129,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Delcatty
-Level: 31
+Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Manectric
-Level: 31
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LEA_AND_JED ===
@@ -19919,7 +19909,7 @@ Double Battle: No
 AI: Basic Trainer
 
 Acccddd (Shaymin Flora) (F) @ Orange Mail
-Level: 46
+Level: 51
 Ability: Natural Cure
 Ball: Master Ball
 Shiny: Yes
@@ -19930,7 +19920,7 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Morning Sun
 
 AAAGGGAAAA (Gallade Alt) (M) @ Choice Band
-Level: 44
+Level: 49
 Ability: Trace
 Ball: Poke Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
@@ -19940,7 +19930,7 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Protect
 
 NODEEWe9 $ (Garchomp) (M) @ Soft Sand
-Level: 45
+Level: 50
 Ability: Rough Skin
 Ball: Poke Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
@@ -19950,7 +19940,7 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Explosion
 
 Avvvv33333 (Shedinja) @ Exp Share
-Level: 48
+Level: 55
 Ability: Wonder Guard
 Ball: Great Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
@@ -19960,7 +19950,7 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Toxic
 
 xq” (Empoleon) (M) @ Orange Mail
-Level: 45
+Level: 50
 Ability: Torrent
 Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -19970,7 +19960,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Drill Peck
 
    T (Linoone) (F) @ Kings Rock
-Level: 44
+Level: 49
 Ability: Pickup
 Ball: Poke Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
@@ -20039,7 +20029,7 @@ Double Battle: No
 AI: Basic Trainer
 
 Acccddd (Shaymin Sky Flora) (F) @ Mech Mail
-Level: 63
+Level: 73
 Ability: Natural Cure
 Ball: Master Ball
 Shiny: Yes
@@ -20052,7 +20042,7 @@ Nature: Mild
 - Morning Sun
 
 AAAGGGAAAA (Gallade Alt) (M) @ Poke Ball
-Level: 61
+Level: 71
 Ability: Trace
 Ball: Poke Ball
 IVs: 27 HP / 16 Atk / 24 Def / 25 SpA / 7 SpD / 7 Spe
@@ -20064,7 +20054,7 @@ Nature: Serious
 - Protect
 
 NODEEWe9 $ (Garchomp) (M) @ Choice Band
-Level: 62
+Level: 72
 Ability: Rough Skin
 Ball: Poke Ball
 IVs: 11 HP / 26 Atk / 25 Def / 27 SpA / 9 SpD / 26 Spe
@@ -20076,7 +20066,7 @@ Nature: Jolly
 - Explosion
 
 T (Linoone) (F) @ Kings Rock
-Level: 61
+Level: 71
 Ability: Pickup
 Ball: Poke Ball
 IVs: 1 HP / 9 Atk / 4 Def / 16 SpD / 28 Spe
@@ -20100,7 +20090,7 @@ Nature: Jolly
 - Toxic
 
 xq” (Empoleon) (M) @ Orange Mail
-Level: 62
+Level: 72
 Ability: Torrent
 Ball: Poke Ball
 IVs: 22 HP / 14 Atk / 19 Def / 1 SpA / 26 SpD / 7 Spe
@@ -21283,8 +21273,8 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Zubat
-Level: 29
+Golbat
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_2 ===
@@ -21296,8 +21286,8 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Poochyena
-Level: 29
+Mightyena
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_3 ===
@@ -21309,8 +21299,8 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Numel
-Level: 29
+Camerupt
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_4 ===
@@ -21322,12 +21312,12 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Baltoy
-Level: 28
+Claydol 
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Zubat
-Level: 28
+Vileplume
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_5 ===
@@ -21339,12 +21329,12 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Baltoy
-Level: 28
+Solrock
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Numel
-Level: 28
+Arcanine
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_6 ===
@@ -21356,8 +21346,8 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Mightyena
-Level: 29
+Honchkrow
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_7 ===
@@ -21369,8 +21359,8 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Zubat
-Level: 29
+Ninetales
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_8 ===
@@ -21382,8 +21372,8 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Poochyena
-Level: 29
+Houndoom
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_9 ===
@@ -21395,8 +21385,8 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Zubat
-Level: 29
+Victreebel
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_10 ===
@@ -21408,8 +21398,8 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Mightyena
-Level: 29
+Torkoal
+Level: 46
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_11 ===
@@ -21421,8 +21411,8 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Baltoy
-Level: 29
+Magmar
+Level: 46
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_12 ===
@@ -21434,8 +21424,8 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Numel
-Level: 29
+Magcargo
+Level: 46
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_13 ===
@@ -21447,8 +21437,8 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Zubat
-Level: 29
+Bellossom
+Level: 46
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_14 ===
@@ -21460,8 +21450,8 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Mightyena
-Level: 29
+Rhydon
+Level: 46
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_15 ===
@@ -21473,8 +21463,8 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Numel
-Level: 29
+Marowak Alola
+Level: 46
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_16 ===
@@ -21486,8 +21476,8 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Baltoy
-Level: 29
+Dugtrio
+Level: 46
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TABITHA_MAGMA_HIDEOUT ===
@@ -21588,7 +21578,7 @@ Double Battle: No
 AI: Basic Trainer
 
 2 (Florges Red Alt) (F)
-Level: 52
+Level: 62
 Ability: Natural Cure
 Ball: Great Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
@@ -21598,7 +21588,7 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Calm Mind
 
 Spout (Simipour) (F) @ Leftovers
-Level: 52
+Level: 62
 Ability: Torrent
 Ball: Poke Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
@@ -21608,7 +21598,7 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Shock Wave
 
 GHKK (Houndoom Mega Alt) (M)
-Level: 51
+Level: 61
 Ability: Drought
 Ball: Great Ball
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
@@ -22248,12 +22238,12 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Dustox
-Level: 29
+Beedrill
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Beautifly
-Level: 29
+Pinsir
+Level: 42
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MYLES ===
@@ -22265,29 +22255,49 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Makuhita
-Level: 25
+Linoone (F)
+Level: 43
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Slash
+- Seed Bomb
+- Assurance
+- Tickle
 
-Wingull
-Level: 25
+Arcanine (M)
+Level: 43
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-
-Tropius
-Level: 25
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Fire Fang
+- Extreme Speed
+- Crunch
+- Howl
 
 Zigzagoon
-Level: 25
+Level: 1
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Extreme Speed
+- Tackle
+- Growl
 
-Electrike
-Level: 25
+Zigzagoon
+Level: 1
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Extreme Speed
+- Tackle
+- Growl
 
-Numel
-Level: 25
+Zigzagoon
+Level: 1
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Extreme Speed
+- Tackle
+- Growl
+
+Zigzagoon
+Level: 1
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+- Extreme Speed
+- Tackle
+- Growl
 
 === TRAINER_PAT ===
 Name: PAT
@@ -22298,28 +22308,28 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Poochyena
-Level: 25
+Clefairy
+Level: 40
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
-Shroomish
-Level: 25
+Jigglypuff
+Level: 40
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
-Electrike
-Level: 25
+Roselia
+Level: 40
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 Marill
-Level: 25
+Level: 40
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
-Sandshrew
-Level: 25
+Smoochum
+Level: 40
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
-Gulpin
-Level: 25
+Elekid
+Level: 40
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_CRISTIN_1 ===
@@ -24251,7 +24261,6 @@ Class: Unova Champion
 Pic: Rosa
 Gender: Male
 Music: Male
-Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer / Smart Switching
 
@@ -24991,7 +25000,6 @@ Class: PkMn Trainer 1
 Pic: Rosa
 Gender: Female
 Music: Cool
-Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
