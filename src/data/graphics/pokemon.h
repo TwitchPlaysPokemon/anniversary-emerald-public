@@ -27062,6 +27062,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_BLOTTLE
 
+#if P_FAMILY_RAMOOSE
+    const u32 gMonFrontPic_Ramoose[] = INCBIN_U32("graphics/pokemon/ramoose/anim_front.4bpp.smol");
+    const u16 gMonPalette_Ramoose[] = INCBIN_U16("graphics/pokemon/ramoose/normal.gbapal");
+    const u32 gMonBackPic_Ramoose[] = INCBIN_U32("graphics/pokemon/ramoose/back.4bpp.smol");
+    const u16 gMonShinyPalette_Ramoose[] = INCBIN_U16("graphics/pokemon/ramoose/shiny.gbapal");
+    const u8 gMonIcon_Ramoose[] = INCBIN_U8("graphics/pokemon/ramoose/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Ramoose[] = INCBIN_U8("graphics/pokemon/ramoose/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Ramoose[] = INCBIN_COMP("graphics/pokemon/ramoose/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Ramoose[] = INCBIN_U16("graphics/pokemon/ramoose/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Ramoose[] = INCBIN_U16("graphics/pokemon/ramoose/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_RAMOOSE
+
 #if P_FAMILY_DECILLA
     const u32 gMonFrontPic_Gawarhed[] = INCBIN_U32("graphics/pokemon/gawarhed/anim_front.4bpp.smol");
     const u16 gMonPalette_Gawarhed[] = INCBIN_U16("graphics/pokemon/gawarhed/normal.gbapal");

@@ -22719,6 +22719,23 @@ static const struct LevelUpMove sPendrakenLevelUpLearnset[] = {
 };
 #endif //P_FAMILY_BLOTTLE
 
+#if P_FAMILY_RAMOOSE
+static const struct LevelUpMove sRamooseLevelUpLearnset[] = {
+    LEVEL_UP_MOVE(  1, MOVE_TACKLE),
+    LEVEL_UP_MOVE( 14, MOVE_SAND_ATTACK),
+    LEVEL_UP_MOVE( 16, MOVE_JUMP_KICK),
+    LEVEL_UP_MOVE( 18, MOVE_CONFUSION),
+    LEVEL_UP_MOVE( 22, MOVE_RAZOR_LEAF),
+    LEVEL_UP_MOVE( 26, MOVE_SUPERSONIC),
+    LEVEL_UP_MOVE( 33, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE( 37, MOVE_LEER),
+    LEVEL_UP_MOVE( 41, MOVE_AGILITY),
+    LEVEL_UP_MOVE( 45, MOVE_THRASH),
+    LEVEL_UP_MOVE( 50, MOVE_GROWTH),
+    LEVEL_UP_END
+};
+#endif //P_FAMILY_RAMOOSE
+
 #if P_FAMILY_DECILLA
 static const struct LevelUpMove sGawarhedLevelUpLearnset[] = {
     LEVEL_UP_MOVE(  1, MOVE_SUBSTITUTE),
