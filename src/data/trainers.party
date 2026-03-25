@@ -2467,7 +2467,7 @@ Double Battle: No
 AI: Check Bad Move
 
 -SJJJJ×  {MN} (Venusaur) (M) @ Persim Berry
-Level: 36
+Level: 38
 Ability: Chlorophyll
 Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -2477,7 +2477,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Razor Leaf
 
 IAS       $ (Raichu) (F) @ Gold Leaf
-Level: 37
+Level: 39
 Ability: Lightning Rod
 Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -2487,7 +2487,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Body Slam
 
 IGGGGGGFCC (Dugtrio) (M) @ Sitrus Berry
-Level: 37
+Level: 39
 Ability: Sand Force
 Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -2497,7 +2497,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Cut
 
 AJJJTUUUUU (Gyarados) (F) @ Persim Berry
-Level: 37
+Level: 39
 Ability: Moxie
 Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -2507,7 +2507,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Bite
 
 IZZZZZZZZQ (Wigglytuff) (M) @ Sitrus Berry
-Level: 38
+Level: 40
 Ability: Frisk
 Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -2517,7 +2517,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Psychic
 
 AAAAAAaaaa (Chatot) (F) @ Light Ball
-Level: 38
+Level: 40
 Ability: Big Pecks
 Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -8358,7 +8358,7 @@ Double Battle: No
 AI: Basic Trainer
 
 AAAAAAAGGG (Scimitooth) (M) @ Kings Rock
-Level: 28
+Level: 36
 Ability: Static
 Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -8368,7 +8368,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Paleobreath
 
 BBCVVIIKKL (Togetic) (M)
-Level: 28
+Level: 37
 Ability: Serene Grace
 Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -8378,7 +8378,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Morning Sun
 
 A  Oxxwqw (Machu) (M) @ Choice Band
-Level: 28
+Level: 38
 Ability: Static
 Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -8388,7 +8388,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Thunder Punch
 
 ppeeffyz (Kinegasus) (F) @ Twisted Spoon
-Level: 28
+Level: 38
 Ability: Run Away
 Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -8398,7 +8398,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Psychic
 
 Ballrus (Sealeo) (M)
-Level: 28
+Level: 36
 Ability: Oblivious
 Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -8408,7 +8408,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Aurora Beam
 
 P,....ef (Snalo) (M) @ Exp Share
-Level: 28
+Level: 36
 Ability: Water Absorb
 Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -8428,7 +8428,7 @@ Double Battle: Yes
 AI: Basic Trainer
 
 ABBBBBBBQ (Blaziken) (M)
-Level: 36
+Level: 38
 Ability: Speed Boost
 Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -8438,7 +8438,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Low Sweep
 
 CCC    / (Sceptile Dragon) (M) @ Great Ball
-Level: 36
+Level: 38
 Ability: Lightning Rod
 Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 25 Def / 24 SpA / 25 SpD / 24 Spe
@@ -8448,7 +8448,7 @@ IVs: 24 HP / 24 Atk / 25 Def / 24 SpA / 25 SpD / 24 Spe
 - Stun Spore
 
 AB- (Swampert XG) (M)
-Level: 36
+Level: 38
 Ability: Lightning Rod
 Ball: Poke Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -8458,7 +8458,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Water Pulse
 
 BCCMMW   $ (Metang XG) @ Eviolite
-Level: 37
+Level: 39
 Ability: Levitate
 Ball: Great Ball
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -8468,7 +8468,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Metal Claw
 
 Vaporeon XG (M) @ Bright Powder
-Level: 38
+Level: 40
 Ability: Storm Drain
 Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -8478,7 +8478,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Scald
 
 Shelgon XG (M) @ Exp Share
-Level: 37
+Level: 39
 Ability: Sheer Force
 Ball: Poke Ball
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -17337,7 +17337,7 @@ Pic: Kris
 Gender: Female
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
 KOOL (Nidoking) (M) @ Scope Lens
 Level: 49
