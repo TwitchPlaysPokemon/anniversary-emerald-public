@@ -1065,13 +1065,16 @@ static enum ItemEffect TrySetMicleBerry(u32 battler, u32 itemId, ActivationTimin
     return effect;
 }
 
-static enum ItemEffect TryHeldIntimidate(u32 battler)
+static enum ItemEffect TryHeldIntimidate(u32 battler, ActivationTiming timing)
 {
     enum ItemEffect effect = ITEM_NO_EFFECT;
 	
     gBattlerAttacker = battler;
     gBattleScripting.battler = battler;
-	BattleScriptExecute(BattleScript_HeldIntimidateActivates);
+	if (timing == IsOnSwitchInFirstTurnActivation)
+		BattleScriptExecute(BattleScript_HeldIntimidateActivates);
+	else
+		BattleScriptCall(BattleScript_HeldIntimidateActivates);
 	SET_STATCHANGER(STAT_ATK, 1, FALSE);
 	effect = ITEM_STATS_CHANGE;
 
@@ -1267,7 +1270,7 @@ enum ItemEffect ItemBattleEffects(u32 itemBattler, u32 battler, enum HoldEffect 
         effect = TrySetMicleBerry(itemBattler, item, timing);
         break;
     case HOLD_EFFECT_INTIMIDATE:
-        effect = TryHeldIntimidate(itemBattler);
+        effect = TryHeldIntimidate(itemBattler, timing);
         break;
     default:
         break;
