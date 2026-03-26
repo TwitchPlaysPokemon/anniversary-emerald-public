@@ -210,6 +210,9 @@ static const u16 sDugtrioFormSpeciesIdTable[] = {
 #if P_ALOLAN_FORMS
     SPECIES_DUGTRIO_ALOLA,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_DUGTRIO_MOE,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_DIGLETT

@@ -436,9 +436,9 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .pokemonOffset = 18,
         .trainerScale = 256,
         .trainerOffset = 0,
-        .frontPic = gMonFrontPic_Dugtrio,
+        .frontPic = gMonFrontPic_DugtrioMoe,
         .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 40) : MON_COORDS_SIZE(48, 48),
-        .frontPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 13 : 11,
+        .frontPicYOffset = 12,
         .frontAnimFrames = ANIM_FRAMES(
             ANIMCMD_FRAME(1, 35),
             ANIMCMD_FRAME(0, 10),
@@ -453,18 +453,18 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         ),
         .frontAnimId = ANIM_H_SHAKE_SLOW,
         .frontAnimDelay = 35,
-        .backPic = gMonBackPic_Dugtrio,
+        .backPic = gMonBackPic_DugtrioMoe,
         .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(48, 48) : MON_COORDS_SIZE(48, 32),
-        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 11 : 17,
+        .backPicYOffset = 11,
         .backAnimId = BACK_ANIM_V_SHAKE,
-        .palette = gMonPalette_Dugtrio,
-        .shinyPalette = gMonShinyPalette_Dugtrio,
-        .iconSprite = gMonIcon_Dugtrio,
+        .palette = gMonPalette_DugtrioMoe,
+        .shinyPalette = gMonShinyPalette_DugtrioMoe,
+        .iconSprite = gMonIcon_DugtrioMoe,
         .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         NO_SHADOW
         FOOTPRINT(Dugtrio)
-        OVERWORLD(
+        /*OVERWORLD(
             sPicTable_Dugtrio,
             SIZE_32x32,
             SHADOW_SIZE_M,
@@ -472,7 +472,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
             sAnimTable_Following,
             gOverworldPalette_Dugtrio,
             gShinyOverworldPalette_Dugtrio
-        )
+        )*/
         .levelUpLearnset = sDugtrioLevelUpLearnset,
         .teachableLearnset = sDugtrioTeachableLearnset,
         .formSpeciesIdTable = sDugtrioFormSpeciesIdTable,
