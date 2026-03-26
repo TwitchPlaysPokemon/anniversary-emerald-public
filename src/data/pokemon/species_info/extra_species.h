@@ -6361,6 +6361,79 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 
 // Snakewood (DX)
 
+#if P_FAMILY_ZIGZAGOON
+    [SPECIES_DRAGOONE] =
+    {
+        .baseHP        = 88,
+        .baseAttack    = 97,
+        .baseDefense   = 50,
+        .baseSpeed     = 78,
+        .baseSpAttack  = 78,
+        .baseSpDefense = 175,
+        .types = MON_TYPES(TYPE_NORMAL, TYPE_DRAGON),
+        .catchRate = 3,
+        .expYield = 221,
+        .evYield_SpDefense = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING, EGG_GROUP_FIELD),
+        .abilities = { ABILITY_PICKUP, ABILITY_BULLETPROOF, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Dragoone"),
+        .cryId = CRY_DRAGOONE,
+        .natDexNum = NATIONAL_DEX_DRAGOONE,
+        .categoryName = _("Ultimate HM"),
+        .height = 80,
+        .weight = 1500,
+        .description = COMPOUND_STRING(
+			"DRAGOONE is like an idea: bullet-proof.\n"
+			"It also has very large Special Defence,\n"
+			"for no reason other than that it's\n"
+			"sensible. Yeah, you heard me."),
+        .pokemonScale = 256,
+        .pokemonOffset = 2,
+        .trainerScale = 403,
+        .trainerOffset = 2,
+        .frontPic = gMonFrontPic_Dragoone,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 7,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 1),
+            ANIMCMD_FRAME(1, 8),
+            ANIMCMD_FRAME(0, 22),
+            ANIMCMD_FRAME(1, 6),
+            ANIMCMD_FRAME(0, 6),
+        ),
+        .frontAnimId = ANIM_H_SHAKE,
+        .frontAnimDelay = 60,
+        .enemyMonElevation = 8,
+        .backPic = gMonBackPic_Dragoone,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 64) : MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_GROW_STUTTER,
+        .palette = gMonPalette_Dragoone,
+        .shinyPalette = gMonShinyPalette_Dragoone,
+        .iconSprite = gMonIcon_Dragoone,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 17, SHADOW_SIZE_L)
+        FOOTPRINT(Dragoone)
+        /*OVERWORLD(
+            sPicTable_Dragoone,
+            SIZE_64x64,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+            gOverworldPalette_Dragoone,
+            gShinyOverworldPalette_Dragoone
+        )*/
+        .levelUpLearnset = sDragooneLevelUpLearnset,
+        .teachableLearnset = sDragooneTeachableLearnset,
+    },
+#endif //P_FAMILY_ZIGZAGOON
+
 #if P_FAMILY_MADIO
     [SPECIES_GLUEMADIO] =
     {
