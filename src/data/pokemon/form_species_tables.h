@@ -73,6 +73,9 @@ static const u16 sPidgeotFormSpeciesIdTable[] = {
 #if P_MEGA_EVOLUTIONS
     SPECIES_PIDGEOT_MEGA,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_PIDGEOT_MOE,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_PIDGEY
