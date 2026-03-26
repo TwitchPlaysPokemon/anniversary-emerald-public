@@ -4004,8 +4004,8 @@
     {
       "id": "LAYOUT_ARTISAN_CAVE_1F",
       "name": "ArtisanCave_1F_Layout",
-      "width": 21,
-      "height": 22,
+      "width": 50,
+      "height": 50,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/ArtisanCave_1F/border.bin",
