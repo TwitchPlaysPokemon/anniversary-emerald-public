@@ -2871,6 +2871,18 @@ static const u16 sMissingNoFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_MISSINGNO
 
+// Extra forms - Moémon
+
+#if P_FAMILY_ELECTABUZZ
+static const u16 sElectabuzzFormSpeciesIdTable[] = {
+    SPECIES_ELECTABUZZ,
+#if P_EXTRA_FORMS
+    SPECIES_ELECTABUZZ_MOE,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_ELECTABUZZ
+
 // Extra forms - Prism
 
 #if P_FAMILY_PORYGON
