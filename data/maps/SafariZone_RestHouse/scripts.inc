@@ -24,8 +24,26 @@ SafariZone_RestHouse_EventScript_Cottonbun::
 	giveitem VAR_0x8007
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_DAILY_COTTONBUN_ITEM
+	random 2
+	call_if_eq VAR_RESULT, 1, SafariZone_RestHouse_EventScript_Cottonbun2
 	release
 	end
+
+SafariZone_RestHouse_EventScript_Cottonbun2::
+	setvar VAR_0x8007, 0
+	specialvar VAR_0x8007, CottonbunGetItem
+	giveitem VAR_0x8007
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	random 3
+	call_if_eq VAR_RESULT, 1, SafariZone_RestHouse_EventScript_Cottonbun3
+	return
+
+SafariZone_RestHouse_EventScript_Cottonbun3::
+	setvar VAR_0x8007, 0
+	specialvar VAR_0x8007, CottonbunGetItem
+	giveitem VAR_0x8007
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	return
 	
 SafariZone_RestHouse_EventScript_CottonbunBite::
 	playse SE_PIN
