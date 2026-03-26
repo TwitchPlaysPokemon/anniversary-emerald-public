@@ -8572,7 +8572,7 @@ Pic: Ethan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Smart Mon Choices / Prediction
 
 GASTER (Marowak) (M) @ Thick Club
 Level: 60
@@ -8611,7 +8611,7 @@ Pic: Kris
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Smart Mon Choices / Prediction
 
 BUS (Electabuzz) (M) @ Magnet
 Level: 60
