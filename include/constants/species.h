@@ -1809,7 +1809,7 @@
 #define SPECIES_MAWILE_MINUS                            1658
 #define SPECIES_MAWILE_MINUS_MEGA                       1659
 
-// Extra - Volt White 36 Redux
+// Extra - Volt White 2 Redux
 #define SPECIES_VOLBEAT_ELECTRIC                        1660
 #define SPECIES_SERPERIOR_DRAGON                        1661
 #define SPECIES_VANILLUXE_FAIRY                         1662
