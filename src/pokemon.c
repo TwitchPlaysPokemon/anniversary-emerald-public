@@ -1743,7 +1743,7 @@ void CalculateMonStats(struct Pokemon *mon)
         return;
 #endif
 
-    if (species == SPECIES_SHEDINJA || species == SPECIES_SHEDINJA_AMOGUS)
+    if (HasShedinjaHPHandling(species))
     {
         newMaxHP = 1;
     }
@@ -7510,6 +7510,15 @@ bool32 IsSpeciesOfType(u32 species, enum Type type)
 {
     if (gSpeciesInfo[species].types[0] == type
      || gSpeciesInfo[species].types[1] == type)
+        return TRUE;
+    return FALSE;
+}
+
+bool32 HasShedinjaHPHandling(u32 species)
+{
+    if (species == SPECIES_SHEDINJA)
+        return TRUE;
+    if (P_BASE_HP_1_SHEDINJA_HANDLING && GetSpeciesBaseHP(species) == 1)
         return TRUE;
     return FALSE;
 }

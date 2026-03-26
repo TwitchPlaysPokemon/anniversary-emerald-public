@@ -2470,6 +2470,26 @@ gCryTable::
 	cry Cry_MissingNo
 	cry Cry_MissingNoRocket
 .endif @ P_FAMILY_MISSINGNO
+
+.if P_FAMILY_KOTORA == TRUE
+	cry Cry_Gorotora
+.endif @ P_FAMILY_KOTORA
+.if P_FAMILY_BLOTTLE == TRUE
+	cry Cry_Pendraken
+.endif @ P_FAMILY_BLOTTLE
+.if P_FAMILY_RAMOOSE == TRUE
+	cry Cry_Ramoose
+.endif @ P_FAMILY_RAMOOSE
+.if P_FAMILY_DECILLA == TRUE
+	cry Cry_Gawarhed
+.endif @ P_FAMILY_DECILLA
+.if P_FAMILY_OMEGADGE == TRUE
+	cry Cry_Omegadge
+.endif @ P_FAMILY_OMEGADGE
+.if P_FAMILY_SQUEAMATA == TRUE
+	cry Cry_Iguanarch
+.endif @ P_FAMILY_SQUEAMATA
+
 .if P_EXTRA_FORMS == TRUE
 	cry Cry_Amogus
 	cry Cry_Amogos
@@ -2482,6 +2502,12 @@ gCryTable::
 	cry Cry_Bonemadio
 	cry Cry_Crazymadio
 	cry Cry_Seamadio
+	cry Cry_Burstmadio
+	cry Cry_Blastmadio
+	cry Cry_Treemadio
+	cry Cry_Aeromadio
+	cry Cry_Normadio
+	cry Cry_Kingmadio
 .endif @ P_FAMILY_MADIO
 
 .endif @ P_CRIES_ENABLED
@@ -4958,6 +4984,26 @@ gCryTable_Reverse::
 	cry_reverse Cry_MissingNo
 	cry_reverse Cry_MissingNoRocket
 .endif @ P_FAMILY_MISSINGNO
+
+.if P_FAMILY_KOTORA == TRUE
+	cry_reverse Cry_Gorotora
+.endif @ P_FAMILY_KOTORA
+.if P_FAMILY_BLOTTLE == TRUE
+	cry_reverse Cry_Pendraken
+.endif @ P_FAMILY_BLOTTLE
+.if P_FAMILY_RAMOOSE == TRUE
+	cry_reverse Cry_Ramoose
+.endif @ P_FAMILY_RAMOOSE
+.if P_FAMILY_DECILLA == TRUE
+	cry_reverse Cry_Gawarhed
+.endif @ P_FAMILY_DECILLA
+.if P_FAMILY_OMEGADGE == TRUE
+	cry_reverse Cry_Omegadge
+.endif @ P_FAMILY_OMEGADGE
+.if P_FAMILY_SQUEAMATA == TRUE
+	cry_reverse Cry_Iguanarch
+.endif @ P_FAMILY_SQUEAMATA
+
 .if P_EXTRA_FORMS == TRUE
 	cry_reverse Cry_Amogus
 	cry_reverse Cry_Amogos
@@ -4970,6 +5016,12 @@ gCryTable_Reverse::
 	cry_reverse Cry_Bonemadio
 	cry_reverse Cry_Crazymadio
 	cry_reverse Cry_Seamadio
+	cry_reverse Cry_Burstmadio
+	cry_reverse Cry_Blastmadio
+	cry_reverse Cry_Treemadio
+	cry_reverse Cry_Aeromadio
+	cry_reverse Cry_Normadio
+	cry_reverse Cry_Kingmadio
 .endif @ P_FAMILY_MADIO
 
 .endif @ P_CRIES_ENABLED
