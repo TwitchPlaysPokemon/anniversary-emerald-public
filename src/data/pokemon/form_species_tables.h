@@ -2914,6 +2914,7 @@ static const u16 sVaporeonFormSpeciesIdTable[] = {
     SPECIES_VAPOREON,
 #if P_EXTRA_FORMS
     SPECIES_VAPOREON_XG,
+    SPECIES_VAPOREON_MOE,
 #endif
     FORM_SPECIES_END,
 };
