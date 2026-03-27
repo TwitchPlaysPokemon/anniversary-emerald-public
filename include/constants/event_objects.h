@@ -535,6 +535,8 @@
 #define OBJ_EVENT_PAL_TAG_PUMBLOOM                0x1187
 #define OBJ_EVENT_PAL_TAG_TRICK_MASTER            0x1188
 #define OBJ_EVENT_PAL_TAG_COTTONBUN               0x1189
+//Extra Field Event
+#define OBJ_EVENT_PAL_TAG_DISGUISE                0x1190
 
 #if OW_FOLLOWERS_POKEBALLS
 // Vanilla

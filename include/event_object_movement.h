@@ -308,6 +308,7 @@ void MovementType_WalkSequenceRightDownLeftUp(struct Sprite *sprite);
 void MovementType_CopyPlayer(struct Sprite *sprite);
 void MovementType_TreeDisguise(struct Sprite *sprite);
 void MovementType_MountainDisguise(struct Sprite *sprite);
+void MovementType_SandDisguise(struct Sprite *sprite);
 void MovementType_CopyPlayerInGrass(struct Sprite *sprite);
 void MovementType_Buried(struct Sprite *sprite);
 void MovementType_WalkInPlace(struct Sprite *sprite);

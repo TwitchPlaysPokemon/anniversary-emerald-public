@@ -42,7 +42,7 @@ gFieldEffectScriptPointers::
 	.4byte gFieldEffectScript_QuestionMarkIcon          @ FLDEFF_QUESTION_MARK_ICON
 	.4byte gFieldEffectScript_FeetInFlowingWater        @ FLDEFF_FEET_IN_FLOWING_WATER
 	.4byte gFieldEffectScript_BikeTireTracks            @ FLDEFF_BIKE_TIRE_TRACKS
-	.4byte gFieldEffectScript_SandDisguisePlaceholder   @ FLDEFF_SAND_DISGUISE
+	.4byte gFieldEffectScript_SandDisguise   			@ FLDEFF_SAND_DISGUISE
 	.4byte gFieldEffectScript_UseRockSmash              @ FLDEFF_USE_ROCK_SMASH
 	.4byte gFieldEffectScript_UseDig                    @ FLDEFF_USE_DIG
 	.4byte gFieldEffectScript_SandPile                  @ FLDEFF_SAND_PILE
@@ -230,7 +230,7 @@ gFieldEffectScript_BikeTireTracks::
 	field_eff_loadfadedpal_callnative gSpritePalette_GeneralFieldEffect0, FldEff_BikeTireTracks
 	field_eff_end
 
-gFieldEffectScript_SandDisguisePlaceholder::
+gFieldEffectScript_SandDisguise::
 	field_eff_callnative ShowSandDisguiseFieldEffect
 	field_eff_end
 
