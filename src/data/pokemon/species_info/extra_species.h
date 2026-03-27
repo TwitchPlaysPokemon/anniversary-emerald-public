@@ -1169,6 +1169,76 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_SHAYMIN
 
+// Fused Crystal
+
+#if P_FAMILY_CHIQUIRTLE
+    [SPECIES_MEGASTOISE] =
+    {
+        .baseHP        = 80,
+        .baseAttack    = 83,
+        .baseDefense   = 100,
+        .baseSpeed     = 79,
+        .baseSpAttack  = 84,
+        .baseSpDefense = 103,
+        .types = MON_TYPES(TYPE_GRASS, TYPE_WATER),
+        .catchRate = 45,
+        .expYield = 209,
+        .evYield_Defense = 1,
+        .evYield_SpDefense = 2,
+        .genderRatio = PERCENT_FEMALE(12.5),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_GRASS),
+        .abilities = { ABILITY_OVERGROW, ABILITY_TORRENT, ABILITY_LEAF_GUARD },
+        .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("Megastoise"),
+        .cryId = CRY_MEGASTOISE,
+        .natDexNum = NATIONAL_DEX_MEGASTOISE,
+        .categoryName = _("Herb"),
+        .height = 18,
+        .weight = 1005,
+        .description = COMPOUND_STRING(
+			"Anyone who stands besides it becomes\n"
+			"refreshed, just as if they were\n"
+			"relaxing in a sunny forest."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 277,
+        .trainerOffset = 1,
+        .frontPic = gMonFrontPic_Megastoise,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 40),
+            ANIMCMD_FRAME(0, 5),
+        ),
+        .frontAnimId = ANIM_GROW_VIBRATE,
+        .backPic = gMonBackPic_Megastoise, // Placeholder
+        .backPicSize = MON_COORDS_SIZE(56, 64),
+        .backPicYOffset = 2,
+        .backAnimId = BACK_ANIM_V_SHAKE,
+        .palette = gMonPalette_Megastoise,
+        .shinyPalette = gMonShinyPalette_Megastoise, // Placeholder
+        .iconSprite = gMonIcon_Megastoise, // Placeholder
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 12, SHADOW_SIZE_L)
+        FOOTPRINT(Megastoise)
+        /*OVERWORLD(
+            sPicTable_Meganium,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Meganium,
+            gShinyOverworldPalette_Meganium
+        )*/
+        .levelUpLearnset = sMegastoiseLevelUpLearnset,
+        .teachableLearnset = sMegastoiseTeachableLearnset,
+    },
+#endif //P_FAMILY_CHIQUIRTLE
+
 // XG
 
 #if P_FAMILY_EEVEE
@@ -6685,10 +6755,10 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .height = 20,
         .weight = 600,
         .description = COMPOUND_STRING(
-			"Téa Barqán brings peace in its wake. Legend\n"
-			"has it that, on seeing one, Nobunaga called\n"
-			"off one of his notoriously bloody military\n"
-			"campaigns."),
+			"Téa Barqán brings peace in its wake.\n"
+			"Legend has it that, on seeing one,\n"
+			"Nobunaga called off one of his\n"
+			"notoriously bloody military campaigns."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 294,
@@ -7105,15 +7175,15 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 17, SHADOW_SIZE_M)
         FOOTPRINT(Seamadio)
-        /*OVERWORLD(
-            sPicTable_Voltorb,
+        OVERWORLD(
+            sPicTable_Seamadio,
             SIZE_32x32,
             SHADOW_SIZE_M,
             TRACKS_SPOT,
             sAnimTable_Following,
-            gOverworldPalette_Voltorb,
+            gOverworldPalette_Seamadio,
             gShinyOverworldPalette_Voltorb
-        )*/
+        )
         .levelUpLearnset = sSeamadioLevelUpLearnset,
         .teachableLearnset = sSeamadioTeachableLearnset,
     },

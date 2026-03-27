@@ -609,6 +609,9 @@
 #define P_FAMILY_PECHARUNT               P_GEN_9_POKEMON
 
 #define P_FAMILY_LIBABEEL                P_EXTRA_POKEMON
+#define P_FAMILY_CHIQUIRTLE              P_EXTRA_POKEMON
+#define P_FAMILY_HOOTDUO                 P_EXTRA_POKEMON
+#define P_FAMILY_ONIXTRET                P_EXTRA_POKEMON
 #define P_FAMILY_PSYCOLT                 P_EXTRA_POKEMON
 #define P_FAMILY_SNALO                   P_EXTRA_POKEMON
 #define P_FAMILY_GRINDON                 P_EXTRA_POKEMON
