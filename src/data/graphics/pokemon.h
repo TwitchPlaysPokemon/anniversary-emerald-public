@@ -27662,6 +27662,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_GRAVEIL
 
+#if P_FAMILY_SCAR_LUGIA
+    const u32 gMonFrontPic_ScarLugia[] = INCBIN_U32("graphics/pokemon/scar_lugia/anim_front.4bpp.smol");
+    const u16 gMonPalette_ScarLugia[] = INCBIN_U16("graphics/pokemon/scar_lugia/normal.gbapal");
+    const u32 gMonBackPic_ScarLugia[] = INCBIN_U32("graphics/pokemon/scar_lugia/back.4bpp.smol");
+    const u16 gMonShinyPalette_ScarLugia[] = INCBIN_U16("graphics/pokemon/scar_lugia/shiny.gbapal");
+    const u8 gMonIcon_ScarLugia[] = INCBIN_U8("graphics/pokemon/scar_lugia/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_ScarLugia[] = INCBIN_U8("graphics/pokemon/scar_lugia/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_ScarLugia[] = INCBIN_COMP("graphics/pokemon/scar_lugia/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_ScarLugia[] = INCBIN_U16("graphics/pokemon/scar_lugia/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_ScarLugia[] = INCBIN_U16("graphics/pokemon/scar_lugia/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_SCAR_LUGIA
+
 #if P_FAMILY_MADIO
     const u32 gMonFrontPic_Gluemadio[] = INCBIN_U32("graphics/pokemon/gluemadio/anim_front.4bpp.smol");
     const u16 gMonPalette_Gluemadio[] = INCBIN_U16("graphics/pokemon/gluemadio/normal.gbapal");

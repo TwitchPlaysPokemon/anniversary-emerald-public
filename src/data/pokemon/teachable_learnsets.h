@@ -42572,6 +42572,44 @@ static const u16 sAzombarillTeachableLearnset[] = {
 };
 #endif //P_FAMILY_GRAVEIL
 
+#if P_FAMILY_SCAR_LUGIA
+static const u16 sScarLugiaTeachableLearnset[] = {
+    MOVE_BLIZZARD,
+    MOVE_CALM_MIND,
+    MOVE_DIVE,
+    MOVE_DOUBLE_TEAM,
+    MOVE_EARTHQUAKE,
+    MOVE_FACADE,
+    MOVE_FLY,
+    MOVE_GIGA_DRAIN,
+    MOVE_HAIL,
+    MOVE_HYPER_BEAM,
+    MOVE_ICE_BEAM,
+    MOVE_LIGHT_SCREEN,
+    MOVE_PROTECT,
+    MOVE_PSYCHIC,
+    MOVE_RAIN_DANCE,
+    MOVE_REFLECT,
+    MOVE_REST,
+    MOVE_ROAR,
+    MOVE_ROCK_SMASH,
+    MOVE_SAFEGUARD,
+    MOVE_SANDSTORM,
+    MOVE_SHADOW_BALL,
+    MOVE_SHOCK_WAVE,
+    MOVE_SKILL_SWAP,
+    MOVE_STEEL_WING,
+    MOVE_STRENGTH,
+    MOVE_SUNNY_DAY,
+    MOVE_SURF,
+    MOVE_THUNDERBOLT,
+    MOVE_TOXIC,
+    MOVE_WATERFALL,
+    MOVE_WATER_PULSE,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_SCAR_LUGIA
+
 #if P_FAMILY_MADIO
 static const u16 sGluemadioTeachableLearnset[] = {
     MOVE_BULK_UP,

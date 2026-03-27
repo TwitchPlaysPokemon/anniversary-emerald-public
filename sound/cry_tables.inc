@@ -2506,6 +2506,9 @@ gCryTable::
 .if P_FAMILY_GRAVEIL == TRUE
 	cry Cry_Azombarill
 .endif @ P_FAMILY_GRAVEIL
+.if P_FAMILY_SCAR_LUGIA == TRUE
+	cry Cry_ScarLugia
+.endif @ P_FAMILY_SCAR_LUGIA
 .if P_FAMILY_MADIO == TRUE
 	cry Cry_Gluemadio
 	cry Cry_Earthmadio
@@ -5030,6 +5033,9 @@ gCryTable_Reverse::
 .if P_FAMILY_GRAVEIL == TRUE
 	cry_reverse Cry_Azombarill
 .endif @ P_FAMILY_GRAVEIL
+.if P_FAMILY_SCAR_LUGIA == TRUE
+	cry_reverse Cry_ScarLugia
+.endif @ P_FAMILY_SCAR_LUGIA
 .if P_FAMILY_MADIO == TRUE
 	cry_reverse Cry_Gluemadio
 	cry_reverse Cry_Earthmadio

@@ -22829,6 +22829,19 @@ static const struct LevelUpMove sAzombarillLevelUpLearnset[] = {
 };
 #endif //P_FAMILY_GRAVEIL
 
+#if P_FAMILY_SCAR_LUGIA
+static const struct LevelUpMove sScarLugiaLevelUpLearnset[] = {
+    LEVEL_UP_MOVE(   33, MOVE_RECOVER),
+    //LEVEL_UP_MOVE(   44, MOVE_STORM_SURGE),
+    LEVEL_UP_MOVE(   55, MOVE_RAIN_DANCE),
+    LEVEL_UP_MOVE(   66, MOVE_SWIFT),
+    LEVEL_UP_MOVE(   77, MOVE_AEROBLAST),
+    LEVEL_UP_MOVE(   88, MOVE_ANCIENT_POWER),
+    LEVEL_UP_MOVE(   99, MOVE_FUTURE_SIGHT),
+    LEVEL_UP_END
+};
+#endif //P_FAMILY_SCAR_LUGIA
+
 #if P_FAMILY_MADIO
 static const struct LevelUpMove sGluemadioLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_TELEPORT),

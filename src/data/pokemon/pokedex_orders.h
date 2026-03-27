@@ -800,6 +800,7 @@ const u16 gPokedexOrder_Alphabetical[] =
     NATIONAL_DEX_SANDYGAST,
     NATIONAL_DEX_SAWK,
     NATIONAL_DEX_SAWSBUCK,
+    NATIONAL_DEX_SCAR_LUGIA,
     NATIONAL_DEX_SCATTERBUG,
     NATIONAL_DEX_SCEPTILE,
 	NATIONAL_DEX_SCIMITOOTH,
@@ -2810,6 +2811,7 @@ const u16 gPokedexOrder_Weight[] =
     NATIONAL_DEX_DRACOVISH,
     // 476.2 lbs / 216.0 kg
     NATIONAL_DEX_LUGIA,
+    NATIONAL_DEX_SCAR_LUGIA,
     // 479.5 lbs / 217.5 kg
     //NATIONAL_DEX_ARAQUANID_TOTEM_SIZED,
     // 485.0 lbs / 220.0 kg
@@ -4370,6 +4372,7 @@ const u16 gPokedexOrder_Height[] =
     // 17'01" / 5.2m
     NATIONAL_DEX_LUGIA,
     NATIONAL_DEX_RAGING_BOLT,
+    NATIONAL_DEX_SCAR_LUGIA,
     // 17'09" / 5.4m
     NATIONAL_DEX_DIALGA,
     // 18'01" / 5.5m

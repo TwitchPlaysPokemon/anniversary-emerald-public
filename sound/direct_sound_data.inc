@@ -6316,6 +6316,12 @@ Cry_Azombarill::
 	.incbin "sound/direct_sound_samples/cries/azombarill.bin"
 .endif @ P_FAMILY_GRAVEIL
 
+.if P_FAMILY_SCAR_LUGIA == TRUE
+	.align 2
+Cry_ScarLugia::
+	.incbin "sound/direct_sound_samples/cries/scar_lugia.bin"
+.endif @ P_FAMILY_SCAR_LUGIA
+
 .if P_FAMILY_MADIO == TRUE
 	.align 2
 Cry_Gluemadio::
