@@ -4430,6 +4430,26 @@
       "secondary_tileset": "gTileset_BattleFrontierOutsideEast",
       "border_filepath": "data/layouts/PetalburgSanctuary_Layout/border.bin",
       "blockdata_filepath": "data/layouts/PetalburgSanctuary_Layout/map.bin"
+    },
+    {
+      "id": "LAYOUT_MAUVILLE_CITY_FOOD_COURT",
+      "name": "MauvilleCity_FoodCourt_Layout",
+      "width": 10,
+      "height": 9,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/MauvilleCity_FoodCourt/border.bin",
+      "blockdata_filepath": "data/layouts/MauvilleCity_FoodCourt/map.bin"
+    },
+    {
+      "id": "LAYOUT_ARTISAN_CAVE_HOST",
+      "name": "ArtisanCave_Host_Layout",
+      "width": 20,
+      "height": 13,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/ArtisanCave_Host/border.bin",
+      "blockdata_filepath": "data/layouts/ArtisanCave_Host/map.bin"
     }
   ]
 }

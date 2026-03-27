@@ -17186,13 +17186,35 @@ Music: Cool
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
-Gloom
+CoolSpheal
 Level: 80
+Ability: Thick Fat
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Ball: Poke Ball
+-Surf
+-Ice Beam
+-Rock Smash
+-Sheer Cold
 
-Roselia
+DumbSpheal
 Level: 80
+Ability: Lightning Rod
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Ball: Poke Ball
+-Sing
+-Bite
+-Thunder
+-Charge
+
+WentSpheal
+Level: 80
+Ability: Overgrow
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Ball: Poke Ball
+-Rock Smash
+-Petal Dance
+-Synthesis
+-Solar Beam
 
 === TRAINER_CATHERINE_3 ===
 Name: CATHERINE

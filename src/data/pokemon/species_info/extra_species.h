@@ -6808,15 +6808,15 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 17, SHADOW_SIZE_M)
         FOOTPRINT(Seamadio)
-        /*OVERWORLD(
-            sPicTable_Voltorb,
+        OVERWORLD(
+            sPicTable_Seamadio,
             SIZE_32x32,
             SHADOW_SIZE_M,
             TRACKS_SPOT,
             sAnimTable_Following,
-            gOverworldPalette_Voltorb,
+            gOverworldPalette_Seamadio,
             gShinyOverworldPalette_Voltorb
-        )*/
+        )
         .levelUpLearnset = sSeamadioLevelUpLearnset,
         .teachableLearnset = sSeamadioTeachableLearnset,
     },

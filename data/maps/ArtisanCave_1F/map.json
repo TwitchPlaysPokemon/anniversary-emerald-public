@@ -157,15 +157,15 @@
       "x": 24,
       "y": 45,
       "elevation": 0,
-      "dest_map": "MAP_ARTISAN_CAVE_1F",
-      "dest_warp_id": "15"
+      "dest_map": "MAP_DESERT_UNDERPASS",
+      "dest_warp_id": "2"
     },
     {
       "x": 3,
       "y": 45,
       "elevation": 0,
-      "dest_map": "MAP_ARTISAN_CAVE_1F",
-      "dest_warp_id": "14"
+      "dest_map": "MAP_DESERT_UNDERPASS",
+      "dest_warp_id": "1"
     },
     {
       "x": 7,
@@ -235,7 +235,7 @@
       "y": 2,
       "elevation": 0,
       "dest_map": "MAP_ARTISAN_CAVE_1F",
-      "dest_warp_id": "024"
+      "dest_warp_id": "24"
     },
     {
       "x": 22,
@@ -255,8 +255,8 @@
       "x": 19,
       "y": 24,
       "elevation": 0,
-      "dest_map": "MAP_ARTISAN_CAVE_1F",
-      "dest_warp_id": "28"
+      "dest_map": "MAP_ROUTE118",
+      "dest_warp_id": "2"
     },
     {
       "x": 18,
@@ -326,14 +326,14 @@
       "y": 7,
       "elevation": 0,
       "dest_map": "MAP_ARTISAN_CAVE_1F",
-      "dest_warp_id": "0"
+      "dest_warp_id": "2"
     },
     {
       "x": 42,
       "y": 9,
       "elevation": 0,
       "dest_map": "MAP_ARTISAN_CAVE_1F",
-      "dest_warp_id": "1"
+      "dest_warp_id": "2"
     },
     {
       "x": 39,
@@ -500,8 +500,8 @@
       "x": 17,
       "y": 36,
       "elevation": 0,
-      "dest_map": "MAP_ARTISAN_CAVE_1F",
-      "dest_warp_id": "63"
+      "dest_map": "MAP_ARTISAN_CAVE_HOST",
+      "dest_warp_id": "0"
     },
     {
       "x": 27,

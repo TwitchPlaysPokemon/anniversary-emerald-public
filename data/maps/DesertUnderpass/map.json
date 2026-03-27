@@ -40,8 +40,7 @@
       "trainer_sight_or_berry_tree_id": "ITEM_RARE_BONE",
       "script": "Common_EventScript_FindItem",
       "flag": "FLAG_ITEM_DESERT_UNDERPASS"
-     
-    }, 
+    },
     {
       "local_id": "LOCALID_PMD_SQUIRTLE",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(SQUIRTLE)",
@@ -164,14 +163,14 @@
       "y": 1,
       "elevation": 0,
       "dest_map": "MAP_ARTISAN_CAVE_1F",
-      "dest_warp_id": "14"
+      "dest_warp_id": "15"
     },
     {
       "x": 120,
       "y": 1,
       "elevation": 0,
       "dest_map": "MAP_ARTISAN_CAVE_1F",
-      "dest_warp_id": "15"
+      "dest_warp_id": "14"
     }
   ],
   "coord_events": [],
