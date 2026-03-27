@@ -6775,10 +6775,10 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .height = 20,
         .weight = 600,
         .description = COMPOUND_STRING(
-			"Téa Barqán brings peace in its wake. Legend\n"
-			"has it that, on seeing one, Nobunaga called\n"
-			"off one of his notoriously bloody military\n"
-			"campaigns."),
+			"Téa Barqán brings peace in its wake.\n"
+			"Legend has it that, on seeing one,\n"
+			"Nobunaga called off one of his\n"
+			"notoriously bloody military campaigns."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 294,
