@@ -916,7 +916,7 @@ $(FLDEFFGFXDIR)/mountain_disguise.4bpp: %.4bpp: %.png
 $(FLDEFFGFXDIR)/ripple.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 2
 
-$(FLDEFFGFXDIR)/sand_disguise_placeholder.4bpp: %.4bpp: %.png
+$(FLDEFFGFXDIR)/sand_disguise.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
 $(FLDEFFGFXDIR)/sand_footprints.4bpp: %.4bpp: %.png

@@ -533,6 +533,8 @@
 #define OBJ_EVENT_PAL_TAG_LYDIA                   0x1186
 #define OBJ_EVENT_PAL_TAG_PUMBLOOM                0x1187
 #define OBJ_EVENT_PAL_TAG_TRICK_MASTER            0x1188
+//Extra Field Event
+#define OBJ_EVENT_PAL_TAG_DISGUISE                0x1189
 
 #if OW_FOLLOWERS_POKEBALLS
 // Vanilla

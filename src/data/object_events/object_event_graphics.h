@@ -329,7 +329,7 @@ const u32 gFieldEffectObjectPic_JumpSmallSplash[] = INCBIN_U32("graphics/field_e
 const u32 gFieldEffectObjectPic_WaterSurfacing[] = INCBIN_U32("graphics/field_effects/pics/water_surfacing.4bpp");
 const u32 gFieldEffectObjectPic_TreeDisguise[] = INCBIN_U32("graphics/field_effects/pics/tree_disguise.4bpp");
 const u32 gFieldEffectObjectPic_MountainDisguise[] = INCBIN_U32("graphics/field_effects/pics/mountain_disguise.4bpp");
-const u32 gFieldEffectObjectPic_SandDisguisePlaceholder[] = INCBIN_U32("graphics/field_effects/pics/sand_disguise_placeholder.4bpp");
+const u32 gFieldEffectObjectPic_SandDisguise[] = INCBIN_U32("graphics/field_effects/pics/sand_disguise.4bpp");
 const u32 gFieldEffectObjectPic_HotSpringsWater[] = INCBIN_U32("graphics/field_effects/pics/hot_springs_water.4bpp");
 const u16 gFieldEffectPal_Ash[] = INCBIN_U16("graphics/field_effects/palettes/ash.gbapal");
 const u16 gFieldEffectPal_DustCloud[] = INCBIN_U16("graphics/field_effects/palettes/big_dust.gbapal");
@@ -512,6 +512,7 @@ const u16 gObjectEventPal_Pumbloom[] = INCBIN_U16("graphics/object_events/palett
 const u32 gObjectEventPic_Logan[] = INCBIN_U32("graphics/object_events/pics/people/logan.4bpp");
 const u32 gObjectEventPic_TrickMaster[] = INCBIN_U32("graphics/object_events/pics/people/trickmaster.4bpp");
 const u16 gObjectEventPal_TrickMaster[] = INCBIN_U16("graphics/object_events/palettes/trickmaster.gbapal");
+const u16 gObjectEventPal_Disguise[] = INCBIN_U16("graphics/object_events/palettes/disguise.gbapal");
 
 const u32 gObjectEventPic_DeoxysOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/deoxys.4bpp");
 const u32 gObjectEventPic_MewOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/mew.4bpp");

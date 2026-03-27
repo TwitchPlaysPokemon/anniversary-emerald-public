@@ -17072,23 +17072,22 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Seed Bomb
 - Revival Blessing
 
-=== TRAINER_CATHERINE_2 ===
-Name: CATHERINE
-Class: Pkmn Ranger
-Pic: Pokemon Ranger F
+=== TRAINER_EXTRA_MADIO_CAVE_2 ===
+Name: GHIIIOO
+Class: PkMn Trainer 1
+Pic: Leaf
 Gender: Female
 Music: Cool
-Items: Full Restore
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
 Gloom
-Level: 30
-IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
+Level: 80
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 Roselia
-Level: 30
-IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
+Level: 80
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_CATHERINE_3 ===
 Name: CATHERINE
@@ -17234,22 +17233,74 @@ TAUROS_PALDEA_AQUA
 Level: 54
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-=== TRAINER_GRUNT_UNUSED ===
-Name: GRUNT
-Class: Team Magma
-Pic: Aqua Grunt F
-Gender: Female
-Music: Aqua
+=== TRAINER_EXTRA_MADIO_CAVE ===
+Name: ASH
+Class: PkMn Trainer 1
+Pic: Red
+Gender: Male
+Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Smart Switching / Smart Mon Choices / Prediction
 
-Wailmer
-Level: 31
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Mewtwo @ Bright Powder
+Level: 72
+Ability: Unnerve
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Ball: Great Ball
+-Blizzard
+-Psybeam
+-Hyper Beam
+-Meteor Mash
 
-Zubat
-Level: 31
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Blastoise @ Persim Berry
+Level: 38
+Ability: Rain Dish
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Ball: Poke Ball
+-Withdraw
+-Surf
+-Water Gun
+-Recover
+
+Moltres @ Bright Powder
+Level: 55
+Ability: Flame Body
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Ball: Master Ball
+-Wing Attack
+-Flame Wheel
+-Agility
+-Growl
+
+Gengar @ Persim Berry
+Level: 73
+Ability: Cursed Body
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Ball: Great Ball
+-Shadow Ball
+-Thunderbolt
+-Psychic
+-Calm Mind
+
+Suicune @ Bright Powder
+Level: 51
+Ability: Inner Focus
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Ball: Great Ball
+-Bite
+-Surf
+-Air Cutter
+-Bubble Beam
+
+Raichu @ Gold Leaf
+Level: 57
+Ability: Lightning Rod
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Ball: Poke Ball
+-Rock Smash
+-Thunderbolt
+-Double Team
+-Thunder
 
 === TRAINER_GRUNT_MT_PYRE_4 ===
 Name: GRUNT
