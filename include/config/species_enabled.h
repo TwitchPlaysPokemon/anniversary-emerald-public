@@ -622,6 +622,10 @@
 #define P_FAMILY_COOLSPHEAL              P_EXTRA_POKEMON
 #define P_FAMILY_MISSINGNO               P_EXTRA_POKEMON
 #define P_FAMILY_M                       P_EXTRA_POKEMON
+#define P_FAMILY_GHASTLIER               P_EXTRA_POKEMON
+#define P_FAMILY_GRAVEIL                 P_EXTRA_POKEMON
+#define P_FAMILY_SCAR_LUGIA              P_EXTRA_POKEMON
+#define P_FAMILY_TEA_BARQAN              P_EXTRA_POKEMON
 #define P_FAMILY_MADIO                   P_EXTRA_POKEMON
 #define P_FAMILY_PHANCERO                P_EXTRA_POKEMON
 

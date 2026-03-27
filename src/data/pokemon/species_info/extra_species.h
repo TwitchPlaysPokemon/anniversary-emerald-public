@@ -6434,6 +6434,75 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_ZIGZAGOON
 
+#if P_FAMILY_GHASTLIER
+    [SPECIES_GENGAZE] =
+    {
+        .baseHP        = 70,
+        .baseAttack    = 75,
+        .baseDefense   = 70,
+        .baseSpeed     = 120,
+        .baseSpAttack  = 140,
+        .baseSpDefense = 75,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_POISON),
+        .catchRate = 45,
+        .expYield = 200,
+        .evYield_SpAttack = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_LEVITATE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_PURPLE,
+        .speciesName = _("Gengaze"),
+        .cryId = CRY_GENGAZE,
+        .natDexNum = NATIONAL_DEX_GENGAZE,
+        .categoryName = _("Eyeswarm"),
+        .height = 15,
+        .weight = 405,
+        .description = COMPOUND_STRING(
+			"The final stage of its undeath, Gengaze\n"
+			"consumes what's brought to feed the many\n"
+			"Ghastlier within it. It can see through\n"
+			"every of the eyes under its control."),
+        .pokemonScale = 256,
+        .pokemonOffset = 2,
+        .trainerScale = 302,
+        .trainerOffset = 2,
+        .frontPic = gMonFrontPic_Gengaze,
+        .frontPicSize = MON_COORDS_SIZE(56, 56),
+        .frontPicYOffset = 5,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 50),
+            ANIMCMD_FRAME(1, 40),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_GROW_IN_STAGES,
+        .backPic = gMonBackPic_Gengaze,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 48) : MON_COORDS_SIZE(64, 48),
+        .backPicYOffset = 9,
+        .backAnimId = BACK_ANIM_SHRINK_GROW_VIBRATE,
+        .palette = gMonPalette_Gengaze,
+        .shinyPalette = gMonShinyPalette_Gengaze,
+        .iconSprite = gMonIcon_Gengaze,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 9, SHADOW_SIZE_L)
+        FOOTPRINT(Gengaze)
+        /*OVERWORLD(
+            sPicTable_Gengaze,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Gengaze,
+            gShinyOverworldPalette_Gengaze
+        )*/
+        .levelUpLearnset = sGengazeLevelUpLearnset,
+        .teachableLearnset = sGengazeTeachableLearnset,
+    },
+#endif //P_FAMILY_GHASTLIER
+
 #if P_FAMILY_MADIO
     [SPECIES_GLUEMADIO] =
     {

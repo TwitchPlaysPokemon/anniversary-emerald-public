@@ -6298,11 +6298,17 @@ Cry_Amogusatma::
 	.incbin "sound/direct_sound_samples/cries/amogusatma.bin"
 .endif @ P_EXTRA_FORMS
 
-.if P_FAMILY_ZIGZAGOON== TRUE
+.if P_FAMILY_ZIGZAGOON == TRUE
 	.align 2
 Cry_Dragoone::
 	.incbin "sound/direct_sound_samples/cries/dragoone.bin"
 .endif @ P_FAMILY_ZIGZAGOON
+
+.if P_FAMILY_GHASTLIER == TRUE
+	.align 2
+Cry_Gengaze::
+	.incbin "sound/direct_sound_samples/cries/gengaze.bin"
+.endif @ P_FAMILY_GHASTLIER
 
 .if P_FAMILY_MADIO == TRUE
 	.align 2

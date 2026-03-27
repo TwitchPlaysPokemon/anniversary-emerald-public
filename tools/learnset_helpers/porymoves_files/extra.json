@@ -2381,6 +2381,90 @@
     "EggMoves": [
 	]
   },
+  "GENGAZE": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_HYPNOSIS"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_LICK"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_SPITE"
+      },
+      {
+        "Level": "8",
+        "Move": "MOVE_SPITE"
+      },
+      {
+        "Level": "13",
+        "Move": "MOVE_MEAN_LOOK"
+      },
+      {
+        "Level": "16",
+        "Move": "MOVE_CURSE"
+      },
+      {
+        "Level": "21",
+        "Move": "MOVE_NIGHT_SHADE"
+      },
+      {
+        "Level": "25",
+        "Move": "MOVE_SHADOW_PUNCH"
+      },
+      {
+        "Level": "31",
+        "Move": "MOVE_CONFUSE_RAY"
+      },
+      {
+        "Level": "39",
+        "Move": "MOVE_DREAM_EATER"
+      },
+      {
+        "Level": "48",
+        "Move": "MOVE_DESTINY_BOND"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+      "MOVE_FOCUS_PUNCH",
+      "MOVE_TOXIC",
+      "MOVE_HIDDEN_POWER",
+      "MOVE_SUNNY_DAY",
+      "MOVE_TAUNT",
+      "MOVE_HYPER_BEAM",
+      "MOVE_PROTECT",
+      "MOVE_RAIN_DANCE",
+      "MOVE_GIGA_DRAIN",
+      "MOVE_FRUSTRATION",
+      "MOVE_THUNDERBOLT",
+      "MOVE_DISCHARGE",
+      "MOVE_RETURN",
+      "MOVE_PSYCHIC",
+      "MOVE_SHADOW_BALL",
+      "MOVE_ICE_PUNCH",
+      "MOVE_DOUBLE_TEAM",
+      "MOVE_SLUDGE_BOMB",
+      "MOVE_TORMENT",
+      "MOVE_FACADE",
+      "MOVE_SECRET_POWER",
+      "MOVE_REST",
+      "MOVE_ATTRACT",
+      "MOVE_THIEF",
+      "MOVE_SKILL_SWAP",
+      "MOVE_SNATCH",
+      "MOVE_STRENGTH",
+      "MOVE_ROCK_SMASH"
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
   "GLUEMADIO": {
     "LevelMoves": [
       {

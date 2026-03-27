@@ -22794,6 +22794,23 @@ static const struct LevelUpMove sDragooneLevelUpLearnset[] = {
 };
 #endif //P_FAMILY_ZIGZAGOON
 
+#if P_FAMILY_GHASTLIER
+static const struct LevelUpMove sGengazeLevelUpLearnset[] = {
+    LEVEL_UP_MOVE(   1, MOVE_HYPNOSIS),
+    LEVEL_UP_MOVE(   1, MOVE_LICK),
+    LEVEL_UP_MOVE(   1, MOVE_SPITE),
+    LEVEL_UP_MOVE(   8, MOVE_SPITE),
+    LEVEL_UP_MOVE(  13, MOVE_MEAN_LOOK),
+    LEVEL_UP_MOVE(  16, MOVE_CURSE),
+    LEVEL_UP_MOVE(  21, MOVE_NIGHT_SHADE),
+    LEVEL_UP_MOVE(  25, MOVE_SHADOW_PUNCH),
+    LEVEL_UP_MOVE(  31, MOVE_CONFUSE_RAY),
+    LEVEL_UP_MOVE(  39, MOVE_DREAM_EATER),
+    LEVEL_UP_MOVE(  48, MOVE_DESTINY_BOND),
+    LEVEL_UP_END
+};
+#endif //P_FAMILY_GHASTLIER
+
 #if P_FAMILY_MADIO
 static const struct LevelUpMove sGluemadioLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_TELEPORT),

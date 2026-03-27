@@ -27626,6 +27626,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_ZIGZAGOON
 
+#if P_FAMILY_GHASTLIER
+    const u32 gMonFrontPic_Gengaze[] = INCBIN_U32("graphics/pokemon/gengaze/anim_front.4bpp.smol");
+    const u16 gMonPalette_Gengaze[] = INCBIN_U16("graphics/pokemon/gengaze/normal.gbapal");
+    const u32 gMonBackPic_Gengaze[] = INCBIN_U32("graphics/pokemon/gengaze/back.4bpp.smol");
+    const u16 gMonShinyPalette_Gengaze[] = INCBIN_U16("graphics/pokemon/gengaze/shiny.gbapal");
+    const u8 gMonIcon_Gengaze[] = INCBIN_U8("graphics/pokemon/gengaze/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Gengaze[] = INCBIN_U8("graphics/pokemon/gengaze/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Gengaze[] = INCBIN_COMP("graphics/pokemon/gengaze/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Gengaze[] = INCBIN_U16("graphics/pokemon/gengaze/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Gengaze[] = INCBIN_U16("graphics/pokemon/gengaze/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_GHASTLIER
+
 #if P_FAMILY_MADIO
     const u32 gMonFrontPic_Gluemadio[] = INCBIN_U32("graphics/pokemon/gluemadio/anim_front.4bpp.smol");
     const u16 gMonPalette_Gluemadio[] = INCBIN_U16("graphics/pokemon/gluemadio/normal.gbapal");

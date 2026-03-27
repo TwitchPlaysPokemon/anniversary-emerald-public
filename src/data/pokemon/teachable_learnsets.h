@@ -42513,6 +42513,36 @@ static const u16 sDragooneTeachableLearnset[] = {
 };
 #endif //P_FAMILY_ZIGZAGOON
 
+#if P_FAMILY_GHASTLIER
+static const u16 sGengazeTeachableLearnset[] = {
+    MOVE_ATTRACT,
+    MOVE_DOUBLE_TEAM,
+    MOVE_DREAM_EATER,
+    MOVE_FACADE,
+    MOVE_FOCUS_PUNCH,
+    MOVE_GIGA_DRAIN,
+    MOVE_HYPER_BEAM,
+    MOVE_ICE_PUNCH,
+    MOVE_PROTECT,
+    MOVE_PSYCHIC,
+    MOVE_RAIN_DANCE,
+    MOVE_REST,
+    MOVE_ROCK_SMASH,
+    MOVE_SHADOW_BALL,
+    MOVE_SKILL_SWAP,
+    MOVE_SLUDGE_BOMB,
+    MOVE_SNATCH,
+    MOVE_STRENGTH,
+    MOVE_SUNNY_DAY,
+    MOVE_TAUNT,
+    MOVE_THIEF,
+    MOVE_THUNDERBOLT,
+    MOVE_TORMENT,
+    MOVE_TOXIC,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_GHASTLIER
+
 #if P_FAMILY_MADIO
 static const u16 sGluemadioTeachableLearnset[] = {
     MOVE_BULK_UP,
