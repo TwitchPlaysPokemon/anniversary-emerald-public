@@ -1175,20 +1175,14 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     [SPECIES_MEGASTOISE] =
     {
         .baseHP        = 80,
-        .baseAttack    = 82,
+        .baseAttack    = 83,
         .baseDefense   = 100,
-        .baseSpeed     = 80,
-        .baseSpAttack  = 83,
-        .baseSpDefense = 100,
-        .types = MON_TYPES(TYPE_GRASS),
+        .baseSpeed     = 79,
+        .baseSpAttack  = 84,
+        .baseSpDefense = 103,
+        .types = MON_TYPES(TYPE_GRASS, TYPE_WATER),
         .catchRate = 45,
-    #if P_UPDATED_EXP_YIELDS >= GEN_8
-        .expYield = 263,
-    #elif P_UPDATED_EXP_YIELDS >= GEN_5
-        .expYield = 236,
-    #else
-        .expYield = 208,
-    #endif
+        .expYield = 209,
         .evYield_Defense = 1,
         .evYield_SpDefense = 2,
         .genderRatio = PERCENT_FEMALE(12.5),
@@ -1196,49 +1190,42 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_GRASS),
-        .abilities = { ABILITY_OVERGROW, ABILITY_NONE, ABILITY_LEAF_GUARD },
+        .abilities = { ABILITY_OVERGROW, ABILITY_TORRENT, ABILITY_LEAF_GUARD },
         .bodyColor = BODY_COLOR_GREEN,
-        .speciesName = _("Meganium"),
-        .cryId = CRY_MEGANIUM,
-        .natDexNum = NATIONAL_DEX_MEGANIUM,
+        .speciesName = _("Megastoise"),
+        .cryId = CRY_MEGASTOISE,
+        .natDexNum = NATIONAL_DEX_MEGASTOISE,
         .categoryName = _("Herb"),
         .height = 18,
         .weight = 1005,
         .description = COMPOUND_STRING(
-            "The fragrance of a Meganium's flower\n"
-            "soothes and calms emotions. In battle,\n"
-            "it gives off more of its becalming scent\n"
-            "to blunt the foe's fighting spirit."),
+			"Anyone who stands besides it becomes\n"
+			"refreshed, just as if they were\n"
+			"relaxing in a sunny forest."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 277,
         .trainerOffset = 1,
-        .frontPic = gMonFrontPic_Meganium,
-        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(64, 64) : MON_COORDS_SIZE(48, 64),
+        .frontPic = gMonFrontPic_Megastoise,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(
             ANIMCMD_FRAME(1, 40),
             ANIMCMD_FRAME(0, 5),
         ),
-        .frontAnimId = P_GBA_STYLE_SPECIES_GFX ? ANIM_V_STRETCH : ANIM_GROW_VIBRATE,
-        .backPic = gMonBackPic_Meganium,
+        .frontAnimId = ANIM_GROW_VIBRATE,
+        .backPic = gMonBackPic_Megastoise, // Placeholder
         .backPicSize = MON_COORDS_SIZE(56, 64),
-        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 0 : 2,
+        .backPicYOffset = 2,
         .backAnimId = BACK_ANIM_V_SHAKE,
-        .palette = gMonPalette_Meganium,
-        .shinyPalette = gMonShinyPalette_Meganium,
-        .iconSprite = gMonIcon_Meganium,
+        .palette = gMonPalette_Megastoise,
+        .shinyPalette = gMonShinyPalette_Megastoise, // Placeholder
+        .iconSprite = gMonIcon_Megastoise, // Placeholder
         .iconPalIndex = 1,
-#if P_GENDER_DIFFERENCES && !P_GBA_STYLE_SPECIES_GFX
-        .frontPicFemale = gMonFrontPic_MeganiumF,
-        .frontPicSizeFemale = MON_COORDS_SIZE(48, 64),
-        .backPicFemale = gMonBackPic_MeganiumF,
-        .backPicSizeFemale = MON_COORDS_SIZE(56, 64),
-#endif //P_GENDER_DIFFERENCES && !P_GBA_STYLE_SPECIES_GFX
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
-        SHADOW(0, 13, SHADOW_SIZE_M)
-        FOOTPRINT(Meganium)
-        OVERWORLD(
+        SHADOW(0, 12, SHADOW_SIZE_L)
+        FOOTPRINT(Megastoise)
+        /*OVERWORLD(
             sPicTable_Meganium,
             SIZE_32x32,
             SHADOW_SIZE_M,
@@ -1246,16 +1233,9 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
             sAnimTable_Following,
             gOverworldPalette_Meganium,
             gShinyOverworldPalette_Meganium
-        )
-        OVERWORLD_FEMALE(
-            sPicTable_MeganiumF,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
-            TRACKS_FOOT,
-            sAnimTable_Following
-        )
-        .levelUpLearnset = sMeganiumLevelUpLearnset,
-        .teachableLearnset = sMeganiumTeachableLearnset,
+        )*/
+        .levelUpLearnset = sMegastoiseLevelUpLearnset,
+        .teachableLearnset = sMegastoiseTeachableLearnset,
     },
 #endif //P_FAMILY_CHIQUIRTLE
 
