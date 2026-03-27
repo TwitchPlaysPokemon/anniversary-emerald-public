@@ -1627,6 +1627,14 @@ static const struct SpriteFrameImage sPicTable_Robored[] = {
     overworld_ascending_frames(gObjectEventPic_Robored, 2, 4),
 };
 
+static const struct SpriteFrameImage sPicTable_Ghost[] = {
+    overworld_ascending_frames(gObjectEventPic_Ghost, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Jenna[] = {
+    overworld_ascending_frames(gObjectEventPic_Jenna, 2, 4),
+};
+
 // Extra NPCs
 
 static const struct SpriteFrameImage sPicTable_Lisia[] = {
