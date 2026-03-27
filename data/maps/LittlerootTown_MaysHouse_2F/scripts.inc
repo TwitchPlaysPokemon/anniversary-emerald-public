@@ -316,6 +316,16 @@ LittlerootTown_MaysHouse_2F_EventScript_TurnOffPlayerPC::
 	special DoPCTurnOffEffect
 	releaseall
 	end
+	
+RivalsHouse_2F_EventScript_CuteDoll::
+	msgbox RivalsHouse_2F_Text_WhatACuteDoll, MSGBOX_DEFAULT
+	releaseall
+	end
+	
+RivalsHouse_2F_EventScript_WantDoll::
+	msgbox RivalsHouse_2F_Text_WishICouldHaveIt, MSGBOX_DEFAULT
+	releaseall
+	end
 
 RivalsHouse_2F_Text_MayWhoAreYou:
 	.string "Huh?\n"
@@ -404,3 +414,12 @@ RivalsHouse_2F_Text_BrendanWhereShouldIGoNext:
 	.string "Hey, {PLAYER}, if I see you while I'm out\n"
 	.string "catching POKéMON, I can pitch you a\l"
 	.string "battle if you'd like.$"
+
+RivalsHouse_2F_Text_WhatACuteDoll:
+	.string "What a cute doll!$"
+	
+RivalsHouse_2F_Text_WishICouldHaveIt:
+	.string "What a cute doll!\p"
+	.string "…It's tempting, but it's probably a bad\n"
+	.string "idea to take it.$"
+	
