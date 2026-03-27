@@ -27134,6 +27134,42 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_SEVIPER
 
+// Extra Pokémon - Spheal Team Six
+
+#if P_FAMILY_COOLSPHEAL
+    const u32 gMonFrontPic_CoolSpheal[] = INCBIN_U32("graphics/pokemon/coolspheal/anim_front.4bpp.smol");
+    const u16 gMonPalette_CoolSpheal[] = INCBIN_U16("graphics/pokemon/coolspheal/normal.gbapal");
+    const u32 gMonBackPic_CoolSpheal[] = INCBIN_U32("graphics/pokemon/coolspheal/back.4bpp.smol");
+    const u16 gMonShinyPalette_CoolSpheal[] = INCBIN_U16("graphics/pokemon/coolspheal/shiny.gbapal");
+    const u8 gMonIcon_CoolSpheal[] = INCBIN_U8("graphics/pokemon/coolspheal/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_CoolSpheal[] = INCBIN_U8("graphics/pokemon/coolspheal/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_CoolSpheal[] = INCBIN_COMP("graphics/pokemon/coolspheal/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_CoolSpheal[] = INCBIN_U16("graphics/pokemon/coolspheal/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_CoolSpheal[] = INCBIN_U16("graphics/pokemon/coolspheal/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+
+    const u32 gMonFrontPic_WentSpheal[] = INCBIN_U32("graphics/pokemon/wentspheal/anim_front.4bpp.smol");
+    const u16 gMonPalette_WentSpheal[] = INCBIN_U16("graphics/pokemon/wentspheal/normal.gbapal");
+    const u32 gMonBackPic_WentSpheal[] = INCBIN_U32("graphics/pokemon/wentspheal/back.4bpp.smol");
+    const u16 gMonShinyPalette_WentSpheal[] = INCBIN_U16("graphics/pokemon/wentspheal/shiny.gbapal");
+    const u8 gMonIcon_WentSpheal[] = INCBIN_U8("graphics/pokemon/wentspheal/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_WentSpheal[] = INCBIN_U8("graphics/pokemon/wentspheal/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_WentSpheal[] = INCBIN_COMP("graphics/pokemon/wentspheal/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_WentSpheal[] = INCBIN_U16("graphics/pokemon/wentspheal/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_WentSpheal[] = INCBIN_U16("graphics/pokemon/wentspheal/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_COOLSPHEAL
+
 // Extra Pokémon - KEP Anniversary
 
 #if P_FAMILY_KOTORA
@@ -27569,6 +27605,26 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u8 gMonIcon_KecleonPurple[] = INCBIN_U8("graphics/pokemon/kecleon/purple/icon.4bpp");
 
 #endif //P_FAMILY_KECLEON
+
+// Extra Pokémon - Snakewood DX
+
+#if P_FAMILY_ZIGZAGOON
+    const u32 gMonFrontPic_Dragoone[] = INCBIN_U32("graphics/pokemon/dragoone/anim_front.4bpp.smol");
+    const u16 gMonPalette_Dragoone[] = INCBIN_U16("graphics/pokemon/dragoone/normal.gbapal");
+    const u32 gMonBackPic_Dragoone[] = INCBIN_U32("graphics/pokemon/dragoone/back.4bpp.smol");
+    const u16 gMonShinyPalette_Dragoone[] = INCBIN_U16("graphics/pokemon/dragoone/shiny.gbapal");
+    const u8 gMonIcon_Dragoone[] = INCBIN_U8("graphics/pokemon/dragoone/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Dragoone[] = INCBIN_U8("graphics/pokemon/dragoone/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Dragoone[] = INCBIN_COMP("graphics/pokemon/dragoone/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Dragoone[] = INCBIN_U16("graphics/pokemon/dragoone/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Dragoone[] = INCBIN_U16("graphics/pokemon/dragoone/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_ZIGZAGOON
 
 #if P_FAMILY_MADIO
     const u32 gMonFrontPic_Gluemadio[] = INCBIN_U32("graphics/pokemon/gluemadio/anim_front.4bpp.smol");

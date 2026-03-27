@@ -4,7 +4,7 @@
 #include "pokemon_storage_system.h"
 #include "save.h"
 
-#define SAVEBLOCK_MOVE_RANGE    128
+#define SAVEBLOCK_MOVE_RANGE    0
 
 /**
  * These structs are to prevent them from being reordered on newer or modern

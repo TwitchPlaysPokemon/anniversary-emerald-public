@@ -255,3 +255,31 @@ bool8 GetInFrontFeederPokeblockAndSteps(void)
 
     return TRUE;
 }
+
+static const u16 sCottonbunItems[] =
+{
+    ITEM_RARE_CANDY,
+    ITEM_SWEET_HEART,
+    ITEM_PEWTER_CRUNCHIES,
+    ITEM_RAGE_CANDY_BAR,
+    ITEM_LAVA_COOKIE,
+    ITEM_OLD_GATEAU,
+    ITEM_CASTELIACONE,
+    ITEM_LUMIOSE_GALETTE,
+    ITEM_SHALOUR_SABLE,
+    ITEM_BIG_MALASADA,
+    ITEM_HONEY,
+	ITEM_PRETZEL,
+	ITEM_CHOCOLATE_SLAB,
+	ITEM_GOBSTOPPER,
+	ITEM_TOBLERONE
+};
+
+u16 CottonbunGetItem(void)
+{
+    u16 prize;
+
+    prize = sCottonbunItems[Random() % ARRAY_COUNT(sCottonbunItems)];
+    return prize;
+}
+

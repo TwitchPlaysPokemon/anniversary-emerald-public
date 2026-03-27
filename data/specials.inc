@@ -573,3 +573,4 @@ gSpecials::
 	def_special SuperRankGetPrize
 	def_special HyperRankGetPrize
 	def_special MasterRankGetPrize
+	def_special CottonbunGetItem

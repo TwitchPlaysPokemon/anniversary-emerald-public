@@ -42496,6 +42496,23 @@ static const u16 sMissingNoRocketTeachableLearnset[] = {
 };
 #endif //P_FAMILY_MISSINGNO
 
+#if P_FAMILY_ZIGZAGOON
+static const u16 sDragooneTeachableLearnset[] = {
+    MOVE_CUT,
+    MOVE_DIG,
+    MOVE_DIVE,
+    MOVE_DRAGON_CLAW,
+    MOVE_EARTHQUAKE,
+    MOVE_FLASH,
+    MOVE_FLY,
+    MOVE_ROCK_SMASH,
+    MOVE_STRENGTH,
+    MOVE_SURF,
+    MOVE_WATERFALL,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_ZIGZAGOON
+
 #if P_FAMILY_MADIO
 static const u16 sGluemadioTeachableLearnset[] = {
     MOVE_BULK_UP,

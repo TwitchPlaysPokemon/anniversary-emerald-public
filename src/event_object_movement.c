@@ -599,6 +599,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Lydia,                 OBJ_EVENT_PAL_TAG_LYDIA},
     {gObjectEventPal_Pumbloom,              OBJ_EVENT_PAL_TAG_PUMBLOOM},
     {gObjectEventPal_TrickMaster,           OBJ_EVENT_PAL_TAG_TRICK_MASTER},
+    {gObjectEventPal_Cottonbun,             OBJ_EVENT_PAL_TAG_COTTONBUN},
     //Extra Field Events
     {gObjectEventPal_Disguise,              OBJ_EVENT_PAL_TAG_DISGUISE},
 #if OW_FOLLOWERS_POKEBALLS

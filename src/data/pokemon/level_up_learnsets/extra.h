@@ -22777,6 +22777,23 @@ static const struct LevelUpMove sIguanarchLevelUpLearnset[] = {
 };
 #endif //P_FAMILY_SQUEAMATA
 
+#if P_FAMILY_ZIGZAGOON
+static const struct LevelUpMove sDragooneLevelUpLearnset[] = {
+    LEVEL_UP_MOVE(   1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(  10, MOVE_HEADBUTT),
+    LEVEL_UP_MOVE(  13, MOVE_SAND_ATTACK),
+    LEVEL_UP_MOVE(  17, MOVE_ODOR_SLEUTH),
+    LEVEL_UP_MOVE(  23, MOVE_MUD_SPORT),
+    LEVEL_UP_MOVE(  41, MOVE_SLASH),
+    //LEVEL_UP_MOVE(  45, MOVE_FIRE_PUMP),
+    LEVEL_UP_MOVE(  45, MOVE_MUDDY_WATER),
+    //LEVEL_UP_MOVE(  46, MOVE_DRACO_FURY),
+    LEVEL_UP_MOVE(  50, MOVE_OUTRAGE),
+    LEVEL_UP_MOVE(  60, MOVE_FISSURE),
+    LEVEL_UP_END
+};
+#endif //P_FAMILY_ZIGZAGOON
+
 #if P_FAMILY_MADIO
 static const struct LevelUpMove sGluemadioLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_TELEPORT),

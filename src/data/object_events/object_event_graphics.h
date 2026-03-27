@@ -512,6 +512,8 @@ const u16 gObjectEventPal_Pumbloom[] = INCBIN_U16("graphics/object_events/palett
 const u32 gObjectEventPic_Logan[] = INCBIN_U32("graphics/object_events/pics/people/logan.4bpp");
 const u32 gObjectEventPic_TrickMaster[] = INCBIN_U32("graphics/object_events/pics/people/trickmaster.4bpp");
 const u16 gObjectEventPal_TrickMaster[] = INCBIN_U16("graphics/object_events/palettes/trickmaster.gbapal");
+const u32 gObjectEventPic_Cottonbun[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/cottonbun.4bpp");
+const u16 gObjectEventPal_Cottonbun[] = INCBIN_U16("graphics/object_events/palettes/cottonbun.gbapal");
 const u16 gObjectEventPal_Disguise[] = INCBIN_U16("graphics/object_events/palettes/disguise.gbapal");
 
 const u32 gObjectEventPic_DeoxysOld[] = INCBIN_U32("graphics/object_events/pics/pokemon_old/deoxys.4bpp");
