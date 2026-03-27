@@ -27680,6 +27680,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_SCAR_LUGIA
 
+#if P_FAMILY_TEA_BARQAN
+    const u32 gMonFrontPic_TeaBarqan[] = INCBIN_U32("graphics/pokemon/tea_barqan/anim_front.4bpp.smol");
+    const u16 gMonPalette_TeaBarqan[] = INCBIN_U16("graphics/pokemon/tea_barqan/normal.gbapal");
+    const u32 gMonBackPic_TeaBarqan[] = INCBIN_U32("graphics/pokemon/tea_barqan/back.4bpp.smol");
+    const u16 gMonShinyPalette_TeaBarqan[] = INCBIN_U16("graphics/pokemon/tea_barqan/shiny.gbapal");
+    const u8 gMonIcon_TeaBarqan[] = INCBIN_U8("graphics/pokemon/tea_barqan/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_TeaBarqan[] = INCBIN_U8("graphics/pokemon/tea_barqan/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_TeaBarqan[] = INCBIN_COMP("graphics/pokemon/tea_barqan/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_TeaBarqan[] = INCBIN_U16("graphics/pokemon/tea_barqan/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_TeaBarqan[] = INCBIN_U16("graphics/pokemon/tea_barqan/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_TEA_BARQAN
+
 #if P_FAMILY_MADIO
     const u32 gMonFrontPic_Gluemadio[] = INCBIN_U32("graphics/pokemon/gluemadio/anim_front.4bpp.smol");
     const u16 gMonPalette_Gluemadio[] = INCBIN_U16("graphics/pokemon/gluemadio/normal.gbapal");

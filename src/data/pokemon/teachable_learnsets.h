@@ -42602,6 +42602,7 @@ static const u16 sScarLugiaTeachableLearnset[] = {
     MOVE_STRENGTH,
     MOVE_SUNNY_DAY,
     MOVE_SURF,
+    MOVE_SWIFT,
     MOVE_THUNDERBOLT,
     MOVE_TOXIC,
     MOVE_WATERFALL,
@@ -42609,6 +42610,40 @@ static const u16 sScarLugiaTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_SCAR_LUGIA
+
+#if P_FAMILY_TEA_BARQAN
+static const u16 sTeaBarqanTeachableLearnset[] = {
+    MOVE_ATTRACT,
+    MOVE_BULK_UP,
+    MOVE_CALM_MIND,
+    MOVE_DIG,
+    MOVE_DOUBLE_TEAM,
+    MOVE_DRAGON_CLAW,
+    MOVE_EARTHQUAKE,
+    MOVE_FACADE,
+    MOVE_GIGA_DRAIN,
+    MOVE_HYPER_BEAM,
+    MOVE_ICE_PUNCH,
+    MOVE_LIGHT_SCREEN,
+    MOVE_PROTECT,
+    MOVE_REFLECT,
+    MOVE_REST,
+    MOVE_ROAR,
+    MOVE_ROCK_SLIDE,
+    MOVE_ROCK_SMASH,
+    MOVE_ROCK_TOMB,
+    MOVE_SAFEGUARD,
+    MOVE_SANDSTORM,
+    MOVE_SHOCK_WAVE,
+    MOVE_SKILL_SWAP,
+    MOVE_STRENGTH,
+    MOVE_SUNNY_DAY,
+    MOVE_TORMENT,
+    MOVE_WATERFALL,
+    MOVE_WATER_PULSE,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_TEA_BARQAN
 
 #if P_FAMILY_MADIO
 static const u16 sGluemadioTeachableLearnset[] = {
