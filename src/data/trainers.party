@@ -3636,49 +3636,143 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Quick Attack
 - Sky Attack
 
-=== TRAINER_BROOKE_3 ===
-Name: BROOKE
-Class: Cooltrainer
-Pic: Cooltrainer F
-Gender: Female
-Music: Cool
-Items: Hyper Potion
+=== TRAINER_JPDEV_1 ===
+Name: AAIII
+Class: Kanto Trainer JP
+Pic: Red Blue
+Gender: Male
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
-Pelipper
-Level: 29
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+SHITASASUHI (Zapdos) @ Bright Powder
+Level: 83
+Ability: Static
+Ball: Master Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt
+- Fly
+- Earthquake
+- Swords Dance
 
-Numel
-Level: 29
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+SHITASASUHI (Zapdos) @ Bright Powder
+Level: 82
+Ability: Static
+Ball: Master Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt
+- Razor Wind
+- Mimic
+- Whirlwind
 
-Roselia
-Level: 29
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+HOIIISHI (Parasect) (M) @ Gold Leaf
+Level: 81
+Ability: Damp
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Body Slam
+- Dig
+- Spore
+- Swords Dance
 
-=== TRAINER_BROOKE_4 ===
-Name: BROOKE
-Class: Cooltrainer
-Pic: Cooltrainer F
-Gender: Female
-Music: Cool
-Items: Full Restore
+AKIKAKAKA (Blastoise) (M) @ Persim Berry
+Level: 81
+Ability: Rain Dish
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Seismic Toss
+- Fissure
+- Bide
+
+MIMUFUNUHE (Arcanine) (M) @ Gold Leaf
+Level: 81
+Ability: Justified
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fire Blast
+- Jump Kick
+- Skull Bash
+- Toxic
+
+MUHAHACHITA (Marowak) (F) @ Gold Leaf
+Level: 81
+Ability: Battle Armor
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Mega Kick
+- Bubble Beam
+- Counter
+
+=== TRAINER_JPDEV_2 ===
+Name: SHICHINANA
+Class: Kanto Trainer JP
+Pic: Red Green
+Gender: Male
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
-Pelipper
-Level: 32
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+SAKAKEIRU (Mewtwo) @ Bright Powder
+Level: 97
+Ability: Unnerve
+Ball: Ultra Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Water Gun
+- Metronome
+- Self-Destruct
 
-Numel
-Level: 32
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+TSUNUCHINI (Butterfree) (F) @ Persim Berry
+Level: 85
+Ability: Tinted Lens
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Mega Drain
+- Sleep Powder
+- Double Team
 
-Roselia
-Level: 32
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+KAKAROTTO (Fearow) (F) @ Oran Berry
+Level: 86
+Ability: Sniper
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fly
+- Hyper Beam
+- Swift
+- Mimic
+
+AKASENENU (Omastar) (M) @ Persim Berry
+Level: 85
+Ability: Weak Armor
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Seismic Toss
+- Horn Drill
+- Reflect
+
+RARAMUMESU (Gyarados) (F) @ Persim Berry
+Level: 87
+Ability: Moxie
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Thunderbolt
+- Ice Beam
+- Reflect
+
+CHITSUNE (Venusaur) (M) @ Persim Berry
+Level: 86
+Ability: Chlorophyll
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Razor Leaf
+- Body Slam
+- Sleep Powder
+- Swords Dance
 
 === TRAINER_BROOKE_5 ===
 Name: Etr
