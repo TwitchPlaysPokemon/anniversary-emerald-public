@@ -2465,6 +2465,83 @@
     "EggMoves": [
 	]
   },
+  "AZOMBARILL": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_TACKLE"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_TAIL_WHIP"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_WATER_GUN"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_DEFENSE_CURL"
+      },
+      {
+        "Level": "3",
+        "Move": "MOVE_DEFENSE_CURL"
+      },
+      {
+        "Level": "6",
+        "Move": "MOVE_TAIL_WHIP"
+      },
+      {
+        "Level": "10",
+        "Move": "MOVE_WATER_GUN"
+      },
+      {
+        "Level": "15",
+        "Move": "MOVE_ROLLOUT"
+      },
+      {
+        "Level": "34",
+        "Move": "MOVE_DOUBLE_EDGE"
+      },
+      {
+        "Level": "45",
+        "Move": "MOVE_RAIN_DANCE"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+      "MOVE_FOCUS_PUNCH",
+      "MOVE_WATER_PULSE",
+      "MOVE_TOXIC",
+      "MOVE_HAIL",
+      "MOVE_HIDDEN_POWER",
+      "MOVE_ICE_BEAM",
+      "MOVE_BLIZZARD",
+      "MOVE_HYPER_BEAM",
+      "MOVE_PROTECT",
+      "MOVE_RAIN_DANCE",
+      "MOVE_FRUSTRATION",
+      "MOVE_RETURN",
+      "MOVE_DIG",
+      "MOVE_ICE_PUNCH",
+      "MOVE_DOUBLE_TEAM",
+      "MOVE_BEAT_UP",
+      "MOVE_FACADE",
+      "MOVE_SECRET_POWER",
+      "MOVE_REST",
+      "MOVE_ATTRACT",
+      "MOVE_SURF",
+      "MOVE_STRENGTH",
+      "MOVE_ROCK_SMASH",
+      "MOVE_WATERFALL",
+      "MOVE_DIVE"
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
   "GLUEMADIO": {
     "LevelMoves": [
       {

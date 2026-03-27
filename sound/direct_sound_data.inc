@@ -6310,6 +6310,12 @@ Cry_Gengaze::
 	.incbin "sound/direct_sound_samples/cries/gengaze.bin"
 .endif @ P_FAMILY_GHASTLIER
 
+.if P_FAMILY_GRAVEIL == TRUE
+	.align 2
+Cry_Azombarill::
+	.incbin "sound/direct_sound_samples/cries/azombarill.bin"
+.endif @ P_FAMILY_GRAVEIL
+
 .if P_FAMILY_MADIO == TRUE
 	.align 2
 Cry_Gluemadio::

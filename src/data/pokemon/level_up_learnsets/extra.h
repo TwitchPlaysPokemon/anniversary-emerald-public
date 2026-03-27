@@ -22811,6 +22811,24 @@ static const struct LevelUpMove sGengazeLevelUpLearnset[] = {
 };
 #endif //P_FAMILY_GHASTLIER
 
+#if P_FAMILY_GRAVEIL
+static const struct LevelUpMove sAzombarillLevelUpLearnset[] = {
+    LEVEL_UP_MOVE(   1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(   1, MOVE_TAIL_WHIP),
+    LEVEL_UP_MOVE(   1, MOVE_WATER_GUN),
+    LEVEL_UP_MOVE(   1, MOVE_DEFENSE_CURL),
+    LEVEL_UP_MOVE(   3, MOVE_DEFENSE_CURL),
+    LEVEL_UP_MOVE(   6, MOVE_TAIL_WHIP),
+    LEVEL_UP_MOVE(  10, MOVE_WATER_GUN),
+    LEVEL_UP_MOVE(  15, MOVE_ROLLOUT),
+    //LEVEL_UP_MOVE(  24, MOVE_BOILINGWATER),
+    LEVEL_UP_MOVE(  34, MOVE_DOUBLE_EDGE),
+    LEVEL_UP_MOVE(  45, MOVE_RAIN_DANCE),
+    //LEVEL_UP_MOVE(  57, MOVE_STORM_SURGE),
+    LEVEL_UP_END
+};
+#endif //P_FAMILY_GRAVEIL
+
 #if P_FAMILY_MADIO
 static const struct LevelUpMove sGluemadioLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_TELEPORT),

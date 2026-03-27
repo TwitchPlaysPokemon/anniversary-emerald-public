@@ -27644,6 +27644,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_GHASTLIER
 
+#if P_FAMILY_GRAVEIL
+    const u32 gMonFrontPic_Azombarill[] = INCBIN_U32("graphics/pokemon/azombarill/anim_front.4bpp.smol");
+    const u16 gMonPalette_Azombarill[] = INCBIN_U16("graphics/pokemon/azombarill/normal.gbapal");
+    const u32 gMonBackPic_Azombarill[] = INCBIN_U32("graphics/pokemon/azombarill/back.4bpp.smol");
+    const u16 gMonShinyPalette_Azombarill[] = INCBIN_U16("graphics/pokemon/azombarill/shiny.gbapal");
+    const u8 gMonIcon_Azombarill[] = INCBIN_U8("graphics/pokemon/azombarill/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Azombarill[] = INCBIN_U8("graphics/pokemon/azombarill/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Azombarill[] = INCBIN_COMP("graphics/pokemon/azombarill/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Azombarill[] = INCBIN_U16("graphics/pokemon/azombarill/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Azombarill[] = INCBIN_U16("graphics/pokemon/azombarill/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_GRAVEIL
+
 #if P_FAMILY_MADIO
     const u32 gMonFrontPic_Gluemadio[] = INCBIN_U32("graphics/pokemon/gluemadio/anim_front.4bpp.smol");
     const u16 gMonPalette_Gluemadio[] = INCBIN_U16("graphics/pokemon/gluemadio/normal.gbapal");

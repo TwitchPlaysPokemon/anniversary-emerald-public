@@ -42543,6 +42543,35 @@ static const u16 sGengazeTeachableLearnset[] = {
 };
 #endif //P_FAMILY_GHASTLIER
 
+#if P_FAMILY_GRAVEIL
+static const u16 sAzombarillTeachableLearnset[] = {
+    MOVE_ATTRACT,
+    MOVE_BLIZZARD,
+    MOVE_DEFENSE_CURL,
+    MOVE_DIG,
+    MOVE_DIVE,
+    MOVE_DOUBLE_EDGE,
+    MOVE_DOUBLE_TEAM,
+    MOVE_FACADE,
+    MOVE_FOCUS_PUNCH,
+    MOVE_HAIL,
+    MOVE_HYPER_BEAM,
+    MOVE_ICE_BEAM,
+    MOVE_ICE_PUNCH,
+    MOVE_PROTECT,
+    MOVE_RAIN_DANCE,
+    MOVE_REST,
+    MOVE_ROCK_SMASH,
+    MOVE_ROLLOUT,
+    MOVE_STRENGTH,
+    MOVE_SURF,
+    MOVE_TOXIC,
+    MOVE_WATERFALL,
+    MOVE_WATER_PULSE,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_GRAVEIL
+
 #if P_FAMILY_MADIO
 static const u16 sGluemadioTeachableLearnset[] = {
     MOVE_BULK_UP,

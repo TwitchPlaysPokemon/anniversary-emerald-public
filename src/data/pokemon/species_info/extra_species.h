@@ -6503,6 +6503,76 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_GHASTLIER
 
+#if P_FAMILY_GRAVEIL
+    [SPECIES_AZOMBARILL] =
+    {
+        .baseHP        = 120,
+        .baseAttack    = 70,
+        .baseDefense   = 100,
+        .baseSpeed     = 70,
+        .baseSpAttack  = 60,
+        .baseSpDefense = 100,
+        .types = MON_TYPES(TYPE_WATER, TYPE_DISEASE),
+        .catchRate = 75,
+        .expYield = 163,
+        .evYield_HP = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 10,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_THICK_FAT, ABILITY_HUGE_POWER, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_RED,
+        .speciesName = _("Azombarill"),
+        .cryId = CRY_AZOMBARILL,
+        .natDexNum = NATIONAL_DEX_AZOMBARILL,
+        .categoryName = _("Dead Rabbit"),
+        .height = 8,
+        .weight = 285,
+        .description = COMPOUND_STRING(
+			"Azombarill was so far decayed that its\n" 
+			"brain broke and it thought it was a\n"
+			"chicken. An angry, murderous chicken."),
+        .pokemonScale = 448,
+        .pokemonOffset = 16,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Azombarill,
+        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 48) : MON_COORDS_SIZE(56, 64),
+        .frontPicYOffset = 9,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_BOUNCE_ROTATE_TO_SIDES_SMALL_SLOW,
+        .backPic = gMonBackPic_Azombarill,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(64, 48) : MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 8,
+        .backAnimId = BACK_ANIM_DIP_RIGHT_SIDE,
+        .palette = gMonPalette_Azombarill,
+        .shinyPalette = gMonShinyPalette_Azombarill,
+        .iconSprite = gMonIcon_Azombarill,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-5, 4, SHADOW_SIZE_S)
+        FOOTPRINT(Azombarill)
+        /*OVERWORLD(
+            sPicTable_Azombarill,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Azombarill,
+            gShinyOverworldPalette_Azombarill
+        )*/
+        .levelUpLearnset = sAzombarillLevelUpLearnset,
+        .teachableLearnset = sAzombarillTeachableLearnset,
+    },
+#endif //P_FAMILY_GRAVEIL
+
 #if P_FAMILY_MADIO
     [SPECIES_GLUEMADIO] =
     {
