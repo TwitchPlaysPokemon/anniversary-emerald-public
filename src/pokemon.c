@@ -6123,6 +6123,7 @@ u16 GetBattleBGM(void)
         case TRAINER_CLASS_ORRE_TRAINER:
             return MUS_VS_ORRE_R3;
         case TRAINER_CLASS_KANTO_TRAINER:
+        case TRAINER_CLASS_KANTO_TRAINER_JP:
             return MUS_RG_VS_TRAINER;
         case TRAINER_CLASS_KANTO_INTERVIEWER:
             return MUS_RG_VS_GYM_LEADER;

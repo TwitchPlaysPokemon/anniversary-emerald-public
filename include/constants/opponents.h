@@ -105,8 +105,8 @@
 #define TRAINER_CAROLINE                     99
 #define TRAINER_JULIE                       100
 #define TRAINER_RED_LEAGUE                  101
-#define TRAINER_BROOKE_3                    102
-#define TRAINER_BROOKE_4                    103
+#define TRAINER_JPDEV_1                     102
+#define TRAINER_JPDEV_2                     103
 #define TRAINER_BROOKE_5                    104
 #define TRAINER_PATRICIA                    105
 #define TRAINER_KINDRA                      106
