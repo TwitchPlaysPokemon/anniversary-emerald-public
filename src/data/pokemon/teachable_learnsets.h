@@ -42496,6 +42496,82 @@ static const u16 sMissingNoRocketTeachableLearnset[] = {
 };
 #endif //P_FAMILY_MISSINGNO
 
+#if P_FAMILY_ZIGZAGOON
+static const u16 sDragooneTeachableLearnset[] = {
+    MOVE_CUT,
+    MOVE_DIG,
+    MOVE_DIVE,
+    MOVE_DRAGON_CLAW,
+    MOVE_EARTHQUAKE,
+    MOVE_FLASH,
+    MOVE_FLY,
+    MOVE_ROCK_SMASH,
+    MOVE_STRENGTH,
+    MOVE_SURF,
+    MOVE_WATERFALL,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_ZIGZAGOON
+
+#if P_FAMILY_GHASTLIER
+static const u16 sGengazeTeachableLearnset[] = {
+    MOVE_ATTRACT,
+    MOVE_DOUBLE_TEAM,
+    MOVE_DREAM_EATER,
+    MOVE_FACADE,
+    MOVE_FOCUS_PUNCH,
+    MOVE_GIGA_DRAIN,
+    MOVE_HYPER_BEAM,
+    MOVE_ICE_PUNCH,
+    MOVE_PROTECT,
+    MOVE_PSYCHIC,
+    MOVE_RAIN_DANCE,
+    MOVE_REST,
+    MOVE_ROCK_SMASH,
+    MOVE_SHADOW_BALL,
+    MOVE_SKILL_SWAP,
+    MOVE_SLUDGE_BOMB,
+    MOVE_SNATCH,
+    MOVE_STRENGTH,
+    MOVE_SUNNY_DAY,
+    MOVE_TAUNT,
+    MOVE_THIEF,
+    MOVE_THUNDERBOLT,
+    MOVE_TORMENT,
+    MOVE_TOXIC,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_GHASTLIER
+
+#if P_FAMILY_GRAVEIL
+static const u16 sAzombarillTeachableLearnset[] = {
+    MOVE_ATTRACT,
+    MOVE_BLIZZARD,
+    MOVE_DEFENSE_CURL,
+    MOVE_DIG,
+    MOVE_DIVE,
+    MOVE_DOUBLE_EDGE,
+    MOVE_DOUBLE_TEAM,
+    MOVE_FACADE,
+    MOVE_FOCUS_PUNCH,
+    MOVE_HAIL,
+    MOVE_HYPER_BEAM,
+    MOVE_ICE_BEAM,
+    MOVE_ICE_PUNCH,
+    MOVE_PROTECT,
+    MOVE_RAIN_DANCE,
+    MOVE_REST,
+    MOVE_ROCK_SMASH,
+    MOVE_ROLLOUT,
+    MOVE_STRENGTH,
+    MOVE_SURF,
+    MOVE_TOXIC,
+    MOVE_WATERFALL,
+    MOVE_WATER_PULSE,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_GRAVEIL
+
 #if P_FAMILY_MADIO
 static const u16 sGluemadioTeachableLearnset[] = {
     MOVE_BULK_UP,

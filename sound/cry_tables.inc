@@ -2496,6 +2496,16 @@ gCryTable::
 	cry Cry_Amogusmathias
 	cry Cry_Amogusatma
 .endif @ P_EXTRA_FORMS
+
+.if P_FAMILY_ZIGZAGOON == TRUE
+	cry Cry_Dragoone
+.endif @ P_FAMILY_ZIGZAGOON
+.if P_FAMILY_GHASTLIER == TRUE
+	cry Cry_Gengaze
+.endif @ P_FAMILY_GHASTLIER
+.if P_FAMILY_GRAVEIL == TRUE
+	cry Cry_Azombarill
+.endif @ P_FAMILY_GRAVEIL
 .if P_FAMILY_MADIO == TRUE
 	cry Cry_Gluemadio
 	cry Cry_Earthmadio
@@ -5010,6 +5020,16 @@ gCryTable_Reverse::
 	cry_reverse Cry_Amogusmathias
 	cry_reverse Cry_Amogusatma
 .endif @ P_EXTRA_FORMS
+
+.if P_FAMILY_ZIGZAGOON == TRUE
+	cry_reverse Cry_Dragoone
+.endif @ P_FAMILY_ZIGZAGOON
+.if P_FAMILY_GHASTLIER == TRUE
+	cry_reverse Cry_Gengaze
+.endif @ P_FAMILY_GHASTLIER
+.if P_FAMILY_GRAVEIL == TRUE
+	cry_reverse Cry_Azombarill
+.endif @ P_FAMILY_GRAVEIL
 .if P_FAMILY_MADIO == TRUE
 	cry_reverse Cry_Gluemadio
 	cry_reverse Cry_Earthmadio
