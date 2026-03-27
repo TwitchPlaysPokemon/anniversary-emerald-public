@@ -6434,6 +6434,303 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_ZIGZAGOON
 
+#if P_FAMILY_GHASTLIER
+    [SPECIES_GENGAZE] =
+    {
+        .baseHP        = 70,
+        .baseAttack    = 75,
+        .baseDefense   = 70,
+        .baseSpeed     = 120,
+        .baseSpAttack  = 140,
+        .baseSpDefense = 75,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_POISON),
+        .catchRate = 45,
+        .expYield = 200,
+        .evYield_SpAttack = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_LEVITATE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_PURPLE,
+        .speciesName = _("Gengaze"),
+        .cryId = CRY_GENGAZE,
+        .natDexNum = NATIONAL_DEX_GENGAZE,
+        .categoryName = _("Eyeswarm"),
+        .height = 15,
+        .weight = 405,
+        .description = COMPOUND_STRING(
+			"The final stage of its undeath, Gengaze\n"
+			"consumes what's brought to feed the many\n"
+			"Ghastlier within it. It can see through\n"
+			"every of the eyes under its control."),
+        .pokemonScale = 256,
+        .pokemonOffset = 2,
+        .trainerScale = 302,
+        .trainerOffset = 2,
+        .frontPic = gMonFrontPic_Gengaze,
+        .frontPicSize = MON_COORDS_SIZE(56, 56),
+        .frontPicYOffset = 5,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 50),
+            ANIMCMD_FRAME(1, 40),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_GROW_IN_STAGES,
+        .backPic = gMonBackPic_Gengaze,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 48) : MON_COORDS_SIZE(64, 48),
+        .backPicYOffset = 9,
+        .backAnimId = BACK_ANIM_SHRINK_GROW_VIBRATE,
+        .palette = gMonPalette_Gengaze,
+        .shinyPalette = gMonShinyPalette_Gengaze,
+        .iconSprite = gMonIcon_Gengaze,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 9, SHADOW_SIZE_L)
+        FOOTPRINT(Gengaze)
+        /*OVERWORLD(
+            sPicTable_Gengaze,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Gengaze,
+            gShinyOverworldPalette_Gengaze
+        )*/
+        .levelUpLearnset = sGengazeLevelUpLearnset,
+        .teachableLearnset = sGengazeTeachableLearnset,
+    },
+#endif //P_FAMILY_GHASTLIER
+
+#if P_FAMILY_GRAVEIL
+    [SPECIES_AZOMBARILL] =
+    {
+        .baseHP        = 120,
+        .baseAttack    = 70,
+        .baseDefense   = 100,
+        .baseSpeed     = 70,
+        .baseSpAttack  = 60,
+        .baseSpDefense = 100,
+        .types = MON_TYPES(TYPE_WATER, TYPE_DISEASE),
+        .catchRate = 75,
+        .expYield = 163,
+        .evYield_HP = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 10,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_THICK_FAT, ABILITY_HUGE_POWER, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_RED,
+        .speciesName = _("Azombarill"),
+        .cryId = CRY_AZOMBARILL,
+        .natDexNum = NATIONAL_DEX_AZOMBARILL,
+        .categoryName = _("Dead Rabbit"),
+        .height = 8,
+        .weight = 285,
+        .description = COMPOUND_STRING(
+			"Azombarill was so far decayed that its\n" 
+			"brain broke and it thought it was a\n"
+			"chicken. An angry, murderous chicken."),
+        .pokemonScale = 448,
+        .pokemonOffset = 16,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Azombarill,
+        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 48) : MON_COORDS_SIZE(56, 64),
+        .frontPicYOffset = 9,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_BOUNCE_ROTATE_TO_SIDES_SMALL_SLOW,
+        .backPic = gMonBackPic_Azombarill,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(64, 48) : MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 8,
+        .backAnimId = BACK_ANIM_DIP_RIGHT_SIDE,
+        .palette = gMonPalette_Azombarill,
+        .shinyPalette = gMonShinyPalette_Azombarill,
+        .iconSprite = gMonIcon_Azombarill,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-5, 4, SHADOW_SIZE_S)
+        FOOTPRINT(Azombarill)
+        /*OVERWORLD(
+            sPicTable_Azombarill,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Azombarill,
+            gShinyOverworldPalette_Azombarill
+        )*/
+        .levelUpLearnset = sAzombarillLevelUpLearnset,
+        .teachableLearnset = sAzombarillTeachableLearnset,
+    },
+#endif //P_FAMILY_GRAVEIL
+
+#if P_FAMILY_SCAR_LUGIA
+    [SPECIES_SCAR_LUGIA] =
+    {
+        .baseHP        = 106,
+        .baseAttack    = 90,
+        .baseDefense   = 130,
+        .baseSpeed     = 110,
+        .baseSpAttack  = 90,
+        .baseSpDefense = 154,
+        .types = MON_TYPES(TYPE_PSYCHIC, TYPE_FLYING),
+        .catchRate = 3,
+        .expYield = 220,
+        .evYield_SpDefense = 3,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 120,
+        .friendship = 0,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_PRESSURE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_WHITE,
+        .speciesName = _("Scar Lugia"),
+        .cryId = CRY_SCAR_LUGIA,
+        .natDexNum = NATIONAL_DEX_SCAR_LUGIA,
+        .categoryName = _("Scar Master"),
+        .height = 52,
+        .weight = 2160,
+        .description = COMPOUND_STRING(
+			"You know, this SCAR LUGIA is quite\n"
+			"similar to the one they have at CIPHER.\n"
+			"Hohoho, no! Patented Zombie. Old SENEX\n"
+			"recipe!"),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 721,
+        .trainerOffset = 19,
+        .frontPic = gMonFrontPic_ScarLugia,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_GROW_IN_STAGES,
+        .frontAnimDelay = 20,
+        .enemyMonElevation = 5,
+        .backPic = gMonBackPic_ScarLugia,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 1,
+        .backAnimId = BACK_ANIM_SHAKE_GLOW_RED,
+        .palette = gMonPalette_ScarLugia,
+        .shinyPalette = gMonShinyPalette_ScarLugia,
+        .iconSprite = gMonIcon_ScarLugia,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 18, SHADOW_SIZE_L)
+        FOOTPRINT(ScarLugia)
+        /*OVERWORLD(
+            sPicTable_Lugia,
+            SIZE_64x64,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+            gOverworldPalette_Lugia,
+            gShinyOverworldPalette_Lugia
+        )*/
+        .isLegendary = TRUE,
+        .isFrontierBanned = TRUE,
+        .perfectIVCount = LEGENDARY_PERFECT_IV_COUNT,
+        .levelUpLearnset = sScarLugiaLevelUpLearnset,
+        .teachableLearnset = sScarLugiaTeachableLearnset,
+    },
+#endif //P_FAMILY_SCAR_LUGIA
+
+#if P_FAMILY_TEA_BARQAN
+    [SPECIES_TEA_BARQAN] =
+    {
+        .baseHP        = 112,
+        .baseAttack    = 80,
+        .baseDefense   = 112,
+        .baseSpeed     = 112,
+        .baseSpAttack  = 80,
+        .baseSpDefense = 112,
+        .types = MON_TYPES(TYPE_DRAGON, TYPE_ROCK),
+        .catchRate = 3,
+        .expYield = 211,
+        .evYield_Defense = 1,
+        .evYield_SpDefense = 1,
+        .evYield_Speed = 1,
+        .genderRatio = MON_MALE,
+        .eggCycles = 120,
+        .friendship = 90,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_MARVEL_SCALE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Téa Barqán"),
+        .cryId = CRY_TEA_BARQAN,
+        .natDexNum = NATIONAL_DEX_TEA_BARQAN,
+        .categoryName = _("Peace Bring"),
+        .height = 20,
+        .weight = 600,
+        .description = COMPOUND_STRING(
+			"Téa Barqán brings peace in its wake. Legend\n"
+			"has it that, on seeing one, Nobunaga called\n"
+			"off one of his notoriously bloody military\n"
+			"campaigns."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 294,
+        .trainerOffset = 3,
+        .frontPic = gMonFrontPic_TeaBarqan,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 6,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_V_SHAKE,
+        .backPic = gMonBackPic_TeaBarqan,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 13,
+        .backAnimId = BACK_ANIM_H_SHAKE,
+        .palette = gMonPalette_TeaBarqan,
+        .shinyPalette = gMonShinyPalette_TeaBarqan,
+        .iconSprite = gMonIcon_TeaBarqan,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 7, SHADOW_SIZE_L)
+        FOOTPRINT(TeaBarqan)
+        /*OVERWORLD(
+            sPicTable_TeaBarqan,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+            gOverworldPalette_TeaBarqan,
+            gShinyOverworldPalette_TeaBarqan
+        )*/
+        .isLegendary = TRUE,
+        .perfectIVCount = LEGENDARY_PERFECT_IV_COUNT,
+        .levelUpLearnset = sTeaBarqanLevelUpLearnset,
+        .teachableLearnset = sTeaBarqanTeachableLearnset,
+    },
+#endif //P_FAMILY_TEA_BARQAN
+
 #if P_FAMILY_MADIO
     [SPECIES_GLUEMADIO] =
     {

@@ -678,8 +678,8 @@
 #define FLAG_HIDE_SANCTUARY_TRAINER          0x271 // Previously Unused Flag
 #define FLAG_RECEIVED_DIPLOMA                0x272 // Previously Unused Flag
 #define FLAG_BATTLED_BIRCH                   0x273 // Previously Unused Flag
+#define FLAG_HIDE_LEAGUE_RED                 0x274 // Previously Unused Flag
 
-#define FLAG_UNUSED_0x274  0x274 // Unused Flag
 #define FLAG_UNUSED_0x275  0x275 // Unused Flag
 #define FLAG_UNUSED_0x276  0x276 // Unused Flag
 #define FLAG_UNUSED_0x277  0x277 // Unused Flag
