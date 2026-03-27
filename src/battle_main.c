@@ -397,6 +397,7 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_PALDEA_ELITE] = { _("ELITE FOUR"), 25, BALL_ULTRA },
     [TRAINER_CLASS_WORLD_ELITE] = { _("ELITE FOUR"), 25, BALL_ULTRA },
     [TRAINER_CLASS_UNOVA_CHAMPION] = { _("{PKMN} TRAINER"), 50 },
+    [TRAINER_CLASS_PROF] = { _("PROF."), 15 },
 };
 
 static void (*const sTurnActionsFuncsTable[])(void) =

@@ -25,6 +25,7 @@ LilycoveCity_CoveLilyMotel_2F_EventScript_AllHoennMonsFanfare::
 LilycoveCity_CoveLilyMotel_2F_EventScript_ShowDiploma::
 	message LilycoveCity_CoveLilyMotel_2F_Text_FilledPokedexGiveYouThis
 	waitmessage
+	setflag FLAG_RECEIVED_DIPLOMA
 	call Common_EventScript_PlayGymBadgeFanfare
 	special Special_ShowDiploma
 	waitstate
@@ -74,6 +75,10 @@ LilycoveCity_CoveLilyMotel_2F_EventScript_MetScott::
 	
 LilycoveCity_CoveLilyMotel_2F_EventScript_Bookshelf::
 	msgbox LilycoveCity_CoveLilyMotel_2F_Text_Bookshelf, MSGBOX_SIGN
+	end
+	
+LilycoveCity_CoveLilyMotel_2F_EventScript_AngryDev::
+	msgbox LilycoveCity_CoveLilyMotel_2F_Text_ThisIsEndOfBeta, MSGBOX_NPC
 	end
 
 LilycoveCity_CoveLilyMotel_2F_Text_ShowMeCompletedDex:
@@ -165,6 +170,22 @@ LilycoveCity_CoveLilyMotel_2F_Text_Bookshelf:
 	.string "“This means erasing your current\n"
 	.string "game and starting a brand new one.”\p"
 	.string "Sure, that sounds right.$"
+
+LilycoveCity_CoveLilyMotel_2F_Text_ThisIsEndOfBeta:
+	.string "This is end of beta…\p"
+	.string "I not move until next version.\p"
+	.string "PLEASE DON'T NOT ASK FOR NEXT BETA\n"
+	.string "RELEASE\p"
+	.string "I GET TIRE OF\p"
+	.string "WORKING ON IT ALL TIME.\n"
+	.string "NOBODY LETS PLAY LAST VERSION!!!.\p"
+	.string "SO FORK THIS.\n"
+	.string "I'MM NOT FNINNISH IT BECAUSE\l"
+	.string "NOBODY CARE!!!!\p"
+	.string "YOU ALL ARE MOTHERFORK AND I TAKE\n"
+	.string "SHIP ON YOURE HACKING FORUM\p"
+	.string "FORK.\n"
+	.string "YOU.$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_PetraIntro:
 	.string "RECHTS$"

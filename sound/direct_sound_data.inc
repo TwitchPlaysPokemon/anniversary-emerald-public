@@ -6161,6 +6161,12 @@ Cry_Libabeel::
 	.incbin "sound/direct_sound_samples/cries/libabeel.bin"
 .endif @ P_FAMILY_LIBABEEL
 
+.if P_FAMILY_PHANCERO == TRUE
+	.align 2
+Cry_Phancero::
+	.incbin "sound/direct_sound_samples/cries/phancero.bin"
+.endif @ P_FAMILY_PHANCERO
+
 .if P_FAMILY_PIKACHU == TRUE
 	.align 2
 Cry_Machu::
@@ -6238,6 +6244,42 @@ Cry_MissingNoRocket::
 	.incbin "sound/direct_sound_samples/cries/missingno_rocket.bin"
 .endif @ P_FAMILY_MISSINGNO
 
+.if P_FAMILY_KOTORA == TRUE
+	.align 2
+Cry_Gorotora::
+	.incbin "sound/direct_sound_samples/cries/gorotora.bin"
+.endif @ P_FAMILY_KOTORA
+
+.if P_FAMILY_BLOTTLE == TRUE
+	.align 2
+Cry_Pendraken::
+	.incbin "sound/direct_sound_samples/cries/pendraken.bin"
+.endif @ P_FAMILY_BLOTTLE
+
+.if P_FAMILY_RAMOOSE == TRUE
+	.align 2
+Cry_Ramoose::
+	.incbin "sound/direct_sound_samples/cries/ramoose.bin"
+.endif @ P_FAMILY_RAMOOSE
+
+.if P_FAMILY_DECILLA == TRUE
+	.align 2
+Cry_Gawarhed::
+	.incbin "sound/direct_sound_samples/cries/gawarhed.bin"
+.endif @ P_FAMILY_DECILLA
+
+.if P_FAMILY_OMEGADGE == TRUE
+	.align 2
+Cry_Omegadge::
+	.incbin "sound/direct_sound_samples/cries/omegadge.bin"
+.endif @ P_FAMILY_OMEGADGE
+
+.if P_FAMILY_SQUEAMATA == TRUE
+	.align 2
+Cry_Iguanarch::
+	.incbin "sound/direct_sound_samples/cries/iguanarch.bin"
+.endif @ P_FAMILY_SQUEAMATA
+
 .if P_EXTRA_FORMS == TRUE
 	.align 2
 Cry_Amogus::
@@ -6276,6 +6318,30 @@ Cry_Crazymadio::
 		.align 2
 Cry_Seamadio::
 	.incbin "sound/direct_sound_samples/cries/seamadio.bin"
+
+		.align 2
+Cry_Burstmadio::
+	.incbin "sound/direct_sound_samples/cries/burstmadio.bin"
+
+		.align 2
+Cry_Blastmadio::
+	.incbin "sound/direct_sound_samples/cries/blastmadio.bin"
+
+		.align 2
+Cry_Treemadio::
+	.incbin "sound/direct_sound_samples/cries/treemadio.bin"
+
+		.align 2
+Cry_Aeromadio::
+	.incbin "sound/direct_sound_samples/cries/aeromadio.bin"
+
+		.align 2
+Cry_Normadio::
+	.incbin "sound/direct_sound_samples/cries/normadio.bin"
+
+		.align 2
+Cry_Kingmadio::
+	.incbin "sound/direct_sound_samples/cries/kingmadio.bin"
 .endif @ P_FAMILY_MADIO
 
 .endif @ P_CRIES_ENABLED
@@ -6889,6 +6955,10 @@ DirectSoundWaveData_synthbrass2::
 	.align 2
 DirectSoundWaveData_chiff::
 	.incbin "sound/direct_sound_samples/chiff.bin"
+	
+	.align 2
+DirectSoundWaveData_sc88pro_piano1_36::
+	.incbin "sound/direct_sound_samples/sc88pro_piano1_36.bin"
 
 	.align 2
 DirectSoundWaveData_yume_0::

@@ -1809,7 +1809,7 @@
 #define SPECIES_MAWILE_MINUS                            1658
 #define SPECIES_MAWILE_MINUS_MEGA                       1659
 
-// Extra - Volt White 36 Redux
+// Extra - Volt White 2 Redux
 #define SPECIES_VOLBEAT_ELECTRIC                        1660
 #define SPECIES_SERPERIOR_DRAGON                        1661
 #define SPECIES_VANILLUXE_FAIRY                         1662
@@ -1894,7 +1894,11 @@
 
 #define SPECIES_PHANCERO                                1723
 
-#define SPECIES_EGG                                     (SPECIES_PHANCERO + 1)
+#define SPECIES_COOLSPHEAL                              1724
+#define SPECIES_WENTSPHEAL                              1725
+#define SPECIES_DUMBSPHEAL                              1726
+
+#define SPECIES_EGG                                     (SPECIES_DUMBSPHEAL + 1)
 
 #define NUM_SPECIES SPECIES_EGG
 

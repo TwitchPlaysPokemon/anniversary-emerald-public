@@ -676,9 +676,9 @@
 #define FLAG_RECEIVED_EON_TICKET             0x26F // Previously Unused Flag
 #define FLAG_REMATCH_LIZA_NEXT               0x270 // Previously Unused Flag
 #define FLAG_HIDE_SANCTUARY_TRAINER          0x271 // Previously Unused Flag
+#define FLAG_RECEIVED_DIPLOMA                0x272 // Previously Unused Flag
+#define FLAG_BATTLED_BIRCH                   0x273 // Previously Unused Flag
 
-#define FLAG_UNUSED_0x272  0x272 // Unused Flag
-#define FLAG_UNUSED_0x273  0x273 // Unused Flag
 #define FLAG_UNUSED_0x274  0x274 // Unused Flag
 #define FLAG_UNUSED_0x275  0x275 // Unused Flag
 #define FLAG_UNUSED_0x276  0x276 // Unused Flag
@@ -1219,8 +1219,8 @@
 #define FLAG_ITEM_ROUTE_134_STAR_PIECE                              0x487
 #define FLAG_ITEM_ROUTE_114_ENERGY_POWDER                           0x488
 #define FLAG_ITEM_ROUTE_115_PP_UP                                   0x489
-#define FLAG_ITEM_ARTISAN_CAVE_B1F_HP_UP                            0x48A
-#define FLAG_ITEM_ARTISAN_CAVE_1F_CARBOS                            0x48B
+#define FLAG_ITEM_MADIO_CAVE_CATCHING_CHARM                         0x48A
+#define FLAG_ITEM_ARTISAN_CAVE_B1F_HP_UP                            0x48B
 #define FLAG_ITEM_MAGMA_HIDEOUT_2F_2R_MAX_ELIXIR                    0x48C
 #define FLAG_ITEM_MAGMA_HIDEOUT_2F_2R_FULL_RESTORE                  0x48D
 #define FLAG_ITEM_MAGMA_HIDEOUT_3F_1R_NUGGET                        0x48E
@@ -1602,8 +1602,8 @@
 #define FLAG_DAILY_APPRENTICE_LEAVES                (DAILY_FLAGS_START + 0x14)
 
 #define FLAG_DAILY_PUMBLOOM_BERRY                   (DAILY_FLAGS_START + 0x15) // Previously Unused Flag
+#define FLAG_DAILY_COTTONBUN_ITEM                   (DAILY_FLAGS_START + 0x16) // Previously Unused Flag
 
-#define FLAG_UNUSED_0x936                           (DAILY_FLAGS_START + 0x16) // Unused Flag
 #define FLAG_UNUSED_0x937                           (DAILY_FLAGS_START + 0x17) // Unused Flag
 #define FLAG_UNUSED_0x938                           (DAILY_FLAGS_START + 0x18) // Unused Flag
 #define FLAG_UNUSED_0x939                           (DAILY_FLAGS_START + 0x19) // Unused Flag

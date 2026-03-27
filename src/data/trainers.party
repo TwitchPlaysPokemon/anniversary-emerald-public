@@ -2204,22 +2204,74 @@ IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 - Earth Power
 - Aura Sphere
 
-=== TRAINER_LOLA_4 ===
-Name: LOLA
-Class: Tuber F
-Pic: Tuber F
-Gender: Female
-Music: Girl
+=== TRAINER_PROF_BIRCH ===
+Name: BIRCH
+Class: Prof
+Pic: Birch
+Gender: Male
+Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Marill
-Level: 32
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Mightyena (M) @ Salac Berry  
+Level: 100
+Ability: Intimidate  
+Ball: Nest Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Body Slam  
+- Trailblaze  
+- Play Rough  
+- Roar  
 
-Marill
-Level: 32
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Breloom (F) @ Toxic Orb  
+Level: 100
+Ability: Poison Heal  
+Ball: Potion
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Brick Break  
+- Bullet Seed  
+- Fling  
+- Leech Seed  
+
+Torkoal (F) @ Leftovers  
+Level: 100
+Ability: White Smoke  
+Ball: Heavy Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Ancient Power  
+- Flare Blitz  
+- Body Press  
+- Iron Defense  
+
+Relicanth (M) @ Rindo Berry  
+Level: 100
+Ability: Rock Head  
+Ball: Net Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Ancient Power  
+- Head Smash  
+- Waterfall  
+- Rock Polish  
+
+Claydol @ Sitrus Berry  
+Level: 100
+Ability: Levitate  
+Ball: Dusk Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Ancient Power  
+- Stored Power  
+- Calm Mind  
+- Substitute  
+
+Altaria (M) @ Lum Berry  
+Level: 100
+Ability: Natural Cure  
+Ball: Fast Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Acrobatics  
+- Earthquake  
+- Rest  
+- Sleep Talk  
 
 === TRAINER_LOLA_5 ===
 Name: A

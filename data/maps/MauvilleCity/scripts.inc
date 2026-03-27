@@ -561,7 +561,7 @@ MauvilleCity_Text_UncleVisitUsSometime:
 	.string "his POKéMON.\p"
 	.string "Why don't you visit us in VERDANTURF\n"
 	.string "sometime?\l"
-	.string "I'm sure WALLY would enjoy it.$"
+	.string "I'm sure Teru would enjoy it.$"
 
 
 MauvilleCity_Text_WallyPokenavCall:

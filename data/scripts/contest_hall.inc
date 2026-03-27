@@ -1200,7 +1200,7 @@ ContestHall_EventScript_ReceiveContestRibbon::
 	return
 	
 ContestHall_EventScript_TrySetLisiaVisible::
-	goto_if_eq VAR_CONTEST_RANK, CONTEST_RANK_NORMAL, ContestHall_EventScript_SetLisiaVisible
+	goto_if_eq VAR_CONTEST_RANK, CONTEST_RANK_MASTER, ContestHall_EventScript_SetLisiaVisible
 	return
 
 ContestHall_EventScript_SetLisiaVisible::

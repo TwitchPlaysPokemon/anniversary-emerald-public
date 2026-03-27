@@ -1548,6 +1548,8 @@ bool32 SelectMatchCallMessage(int trainerId)
 
     matchCallId = GetTrainerMatchCallId(trainerId);
     sBattleFrontierStreakInfo.facilityId = 0;
+	
+	EnableChattyQuick();
 
     // If the player is on the same route as the trainer
     // and they can be rematched, they will always request a battle
@@ -1577,6 +1579,9 @@ bool32 SelectMatchCallMessage(int trainerId)
     }
 
     BuildMatchCallString(matchCallId, matchCallText);
+	
+	DisableChatty();
+	
     return newRematchRequest;
 }
 

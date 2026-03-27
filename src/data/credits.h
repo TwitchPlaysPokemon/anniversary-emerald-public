@@ -2,7 +2,6 @@ enum
 {
     PAGE_TITLE,
     PAGE_DIRECTOR,
-    PAGE_ART_DIRECTOR,
     PAGE_WORLD_DIRECTOR,
     PAGE_LEAD_PROGRAMMER,
     PAGE_PROGRAMMERS_1,
@@ -23,28 +22,21 @@ enum
     PAGE_MAP_DESIGNERS,
     PAGE_BATTLE_FRONTIER_DATA,
     PAGE_PARAMETRIC_DESIGNERS,
-    PAGE_POKEDEX_TEXT,
     PAGE_ENVIRONMENT_AND_TOOL_PROGRAMS_1,
     PAGE_PKMN_DESIGNERS_1,
     PAGE_PKMN_DESIGNERS_2,
     PAGE_PKMN_DESIGNERS_3,
     PAGE_PKMN_DESIGNERS_4,
-    PAGE_SUPPORT_PROGRAMMERS,
     PAGE_NCL_PRODUCT_TESTING,
-    PAGE_PACKAGE_AND_MANUAL,
     PAGE_SPECIAL_THANKS_1,
     PAGE_SPECIAL_THANKS_2,
     PAGE_SPECIAL_THANKS_3,
-    PAGE_SPECIAL_THANKS_4,
     PAGE_INFORMATION_SUPERVISORS,
     PAGE_ARTWORK_1,
     PAGE_ARTWORK_2,
-    PAGE_ARTWORK_3,
     PAGE_COORDINATORS,
     PAGE_ENGLISH_VERSION,
-    PAGE_TRANSLATOR,
     PAGE_TEXT_EDITOR,
-    PAGE_NCL_COORDINATOR,
     PAGE_PROGRAMMERS_5,
     PAGE_GRAPHIC_DESIGNER,
     PAGE_ENVIRONMENT_AND_TOOL_PROGRAMS_2,
@@ -55,9 +47,8 @@ enum
     PAGE_TASK_MANAGERS,
     PAGE_PRODUCERS,
     PAGE_EXECUTIVE_DIRECTOR,
-    PAGE_EXECUTIVE_PRODUCERS_1,
-    PAGE_EXECUTIVE_PRODUCERS_2,
     PAGE_ATITLE,
+    PAGE_THISSONG,
     PAGE_CONTRIBUTIONS,
     PAGE_CONTRIBUTIONS2,
     PAGE_CONTENT,
@@ -91,14 +82,13 @@ enum
     PAGE_HACKS9,
     PAGE_HACKS10,
     PAGE_SUS1,
-    PAGE_SUS2,
     PAGE_HACKS11,
     PAGE_HACKS12,
     PAGE_HACKS13,
-    PAGE_HACKS14,
     PAGE_SW97R1,
     PAGE_SW97R2,
     PAGE_SW97R3,
+    PAGE_HACKS14,
     PAGE_HACKS15,
     PAGE_HACKS16,
     PAGE_HACKS17,
@@ -109,7 +99,6 @@ enum
     PAGE_HACKS22,
     PAGE_HACKS23,
     PAGE_HACKS24,
-    PAGE_HACKS25,
     PAGE_REQUEST,
     PAGE_COUNT
 };
@@ -286,6 +275,7 @@ static const u8 sCreditsText_WithContributions[]              = _("With contribu
 static const u8 sCreditsText_WithContent[]                    = _("With content from");
 static const u8 sCreditsText_Tustin2121[]                     = _("Tustin2121");
 static const u8 sCreditsText_MezmerKaiser[]                   = _("MezmerKaiser");
+static const u8 sCreditsText_ShinkoNetCavy[]                    = _("ShinkoNetCavy");
 static const u8 sCreditsText_PokeemeraldExpansion[]           = _("Pokeemerald Expansion by Rom Hacking Hideout");
 static const u8 sCreditsText_AugustinGDLV[]                   = _("AugustinGDLV");
 static const u8 sCreditsText_Alex[]                           = _("Alex");
@@ -392,7 +382,7 @@ static const u8 sCreditsText_ToTH[]                    = _("Trick or Treat House
 static const u8 sCreditsText_PKMNVF[]                    = _("POKéMON Victory Fire");
 static const u8 sCreditsText_PKMNResolute[]                    = _("POKéMON Resolute");
 static const u8 sCreditsText_PKMNMegaPower[]                    = _("POKéMON Mega Power");
-static const u8 sCreditsText_PKMNNameless[]                    = _("POKéMONNameless");
+static const u8 sCreditsText_PKMNNameless[]                    = _("POKéMON Nameless");
 static const u8 sCreditsText_Wind1158[]                    = _("Wind1158");
 static const u8 sCreditsText_PKMNBronze[]                    = _("POKéMON Bronze");
 static const u8 sCreditsText_Freako[]                    = _("Freako");
@@ -462,6 +452,12 @@ static const u8 sCreditsText_PKMNXGR[]                    = _("POKéMON XG Remix
 static const u8 sCreditsText_Cheeseboy100[]                    = _("Cheeseboy100");
 static const u8 sCreditsText_PKMNYellowCramorant[]                    = _("POKéMON Yellow: Cramorant Edition");
 static const u8 sCreditsText_CramODev[]                    = _("Cram-o-dev");
+static const u8 sCreditsText_Kurausukun[]                    = _("Kurausukun");
+static const u8 sCreditsText_ipatix[]                    = _("ipatix");
+static const u8 sCreditsText_CreditsMusic[]                    = _("Custom Credits Music");
+static const u8 sCreditsText_Arranged[]                    = _("Arranged by");
+static const u8 sCreditsText_DarrenAng[]                    = _("Darren Ang");
+static const u8 sCreditsText_MusicMike[]                    = _("MusicMike512");
 static const u8 sCreditsText_Unk[]                    = _("Developer Unknown");
 static const u8 sCreditsText_Request[]                    = _("If you believe you should be here,");
 static const u8 sCreditsText_Request2[]                    = _("please, contact us.");
@@ -630,6 +626,7 @@ static const struct CreditsEntry sCreditsEntry_ErikJohnson                      
 static const struct CreditsEntry sCreditsEntry_TPPDevs                          = { 0,  TRUE, sCreditsText_TPPDevs};
 static const struct CreditsEntry sCreditsEntry_YugnatZero                       = { 11,  FALSE, sCreditsText_YugnatZero};
 static const struct CreditsEntry sCreditsEntry_SolarisSect                      = { 11,  FALSE, sCreditsText_SolarisSect};
+static const struct CreditsEntry sCreditsEntry_ShinkoNetCavy                      = { 11,  FALSE, sCreditsText_ShinkoNetCavy};
 static const struct CreditsEntry sCreditsEntry_MyRattata                        = { 11,  FALSE, sCreditsText_MyRattata};
 static const struct CreditsEntry sCreditsEntry_M4                               = { 11,  FALSE, sCreditsText_M4};
 static const struct CreditsEntry sCreditsEntry_Krizste                          = { 11,  FALSE, sCreditsText_Krizste};
@@ -813,6 +810,12 @@ static const struct CreditsEntry sCreditsEntry_PKMNXGR   = { 0,  TRUE, sCreditsT
 static const struct CreditsEntry sCreditsEntry_Cheeseboy100   = { 11,  FALSE, sCreditsText_Cheeseboy100};
 static const struct CreditsEntry sCreditsEntry_PKMNYellowCramorant   = { 0,  TRUE, sCreditsText_PKMNYellowCramorant};
 static const struct CreditsEntry sCreditsEntry_CramODev   = { 11,  FALSE, sCreditsText_CramODev};
+static const struct CreditsEntry sCreditsEntry_ipatix   = { 11,  FALSE, sCreditsText_ipatix};
+static const struct CreditsEntry sCreditsEntry_CreditsMusic   = { 0,  TRUE, sCreditsText_CreditsMusic};
+static const struct CreditsEntry sCreditsEntry_Arranged   = { 0,  TRUE, sCreditsText_Arranged};
+static const struct CreditsEntry sCreditsEntry_DarrenAng   = { 11,  FALSE, sCreditsText_DarrenAng};
+static const struct CreditsEntry sCreditsEntry_MusicMike   = { 11,  FALSE, sCreditsText_MusicMike};
+static const struct CreditsEntry sCreditsEntry_Kurausukun   = { 11,  FALSE, sCreditsText_Kurausukun};
 static const struct CreditsEntry sCreditsEntry_Unk   = { 11,  FALSE, sCreditsText_Unk};
 static const struct CreditsEntry sCreditsEntry_Request   = { 0,  TRUE, sCreditsText_Request};
 static const struct CreditsEntry sCreditsEntry_Request2   = { 11,  FALSE, sCreditsText_Request2};
@@ -834,21 +837,14 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
         &sCreditsEntry_Director,
         &sCreditsEntry_ShigekiMorimoto,
         _,
-        _,
-    },
-    [PAGE_ART_DIRECTOR] = {
-        _,
-        &sCreditsEntry_ArtDirector,
-        &sCreditsEntry_KenSugimori,
-        _,
-        _,
+        _
     },
     [PAGE_WORLD_DIRECTOR] = {
-        _,
         &sCreditsEntry_WorldDirector,
         &sCreditsEntry_JunichiMasuda,
         _,
-        _,
+        &sCreditsEntry_ArtDirector,
+        &sCreditsEntry_KenSugimori
     },
     [PAGE_LEAD_PROGRAMMER] = {
         &sCreditsEntry_LeadProgrammer,
@@ -970,11 +966,11 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
         &sCreditsEntry_TetsujiOhta,
     },
     [PAGE_BATTLE_FRONTIER_DATA] = {
-        _,
         &sCreditsEntry_BattleFrontierData,
         &sCreditsEntry_TetsujiOhta,
         _,
-        _,
+        &sCreditsEntry_PokedexText,
+        &sCreditsEntry_KenjiMatsushima
     },
     [PAGE_PARAMETRIC_DESIGNERS] = {
         &sCreditsEntry_ParametricDesigners,
@@ -982,13 +978,6 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
         &sCreditsEntry_ShigekiMorimoto,
         &sCreditsEntry_TetsujiOhta,
         &sCreditsEntry_KojiNishino,
-    },
-    [PAGE_POKEDEX_TEXT] = {
-        _,
-        &sCreditsEntry_PokedexText,
-        &sCreditsEntry_KenjiMatsushima,
-        _,
-        _,
     },
     [PAGE_ENVIRONMENT_AND_TOOL_PROGRAMS_1] = {
         &sCreditsEntry_EnvAndToolPgrms,
@@ -1002,56 +991,42 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
         &sCreditsEntry_KenSugimori,
         &sCreditsEntry_MotofumiFujiwara,
         &sCreditsEntry_ShigekiMorimoto,
-        _,
+        &sCreditsEntry_MuneoSaito
     },
     [PAGE_PKMN_DESIGNERS_2] = {
         &sCreditsEntry_PkmnDesigners,
         &sCreditsEntry_HironobuYoshida,
         &sCreditsEntry_SatoshiOhta,
         &sCreditsEntry_AsukaIwashita,
-        _,
+        &sCreditsEntry_RenaYoshikawa
     },
     [PAGE_PKMN_DESIGNERS_3] = {
         &sCreditsEntry_PkmnDesigners,
         &sCreditsEntry_TakaoUnno,
         &sCreditsEntry_KanakoEo,
         &sCreditsEntry_AimiTomita,
-        _,
+        &sCreditsEntry_JunOkutani
     },
     [PAGE_PKMN_DESIGNERS_4] = {
         &sCreditsEntry_PkmnDesigners,
         &sCreditsEntry_AtsukoNishida,
-        &sCreditsEntry_MuneoSaito,
-        &sCreditsEntry_RenaYoshikawa,
-        &sCreditsEntry_JunOkutani,
-    },
-    [PAGE_SUPPORT_PROGRAMMERS] = {
-        _,
         &sCreditsEntry_SupportProgrammers,
         &sCreditsEntry_SatoshiMitsuhara,
-        &sCreditsEntry_DaisukeHoshino,
-        _,
+        &sCreditsEntry_DaisukeHoshino
     },
     [PAGE_NCL_PRODUCT_TESTING] = {
-        _,
         &sCreditsEntry_NCLProductTesting,
         &sCreditsEntry_NCLSuperMarioClub,
         _,
-        _,
-    },
-    [PAGE_PACKAGE_AND_MANUAL] = {
-        _,
         &sCreditsEntry_PackageAndManual,
-        &sCreditsEntry_KenSugimori,
-        _,
-        _,
+        &sCreditsEntry_KenSugimori
     },
     [PAGE_SPECIAL_THANKS_1] = {
-        _,
         &sCreditsEntry_SpecialThanks,
         &sCreditsEntry_KenjiTominaga,
         &sCreditsEntry_HirokiEnomoto,
-        _,
+        &sCreditsEntry_NorihideOkamura,
+        &sCreditsEntry_ShunsukeKohori
     },
     [PAGE_SPECIAL_THANKS_2] = {
         &sCreditsEntry_SpecialThanks,
@@ -1065,14 +1040,7 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
         &sCreditsEntry_MikikoOhhashi,
         &sCreditsEntry_TakanaoKondo,
         &sCreditsEntry_RuiKawaguchi,
-        _,
-    },
-    [PAGE_SPECIAL_THANKS_4] = {
-        &sCreditsEntry_SpecialThanks,
-        &sCreditsEntry_TakahiroOhnishi,
-        &sCreditsEntry_NorihideOkamura,
-        &sCreditsEntry_ShunsukeKohori,
-        _,
+        &sCreditsEntry_TakahiroOhnishi
     },
     [PAGE_INFORMATION_SUPERVISORS] = {
         &sCreditsEntry_InfoSupervisors,
@@ -1082,20 +1050,13 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
         &sCreditsEntry_NaokoYanase,
     },
     [PAGE_ARTWORK_1] = {
-        _,
         &sCreditsEntry_Artwork,
         &sCreditsEntry_SachikoNakamichi,
         &sCreditsEntry_FujikoNomura,
-        _,
+        &sCreditsEntry_HideyukiNakajima,
+        &sCreditsEntry_HidenoriSaeki
     },
     [PAGE_ARTWORK_2] = {
-        _,
-        &sCreditsEntry_Artwork,
-        &sCreditsEntry_HideyukiNakajima,
-        &sCreditsEntry_HidenoriSaeki,
-        _,
-    },
-    [PAGE_ARTWORK_3] = {
         &sCreditsEntry_Artwork,
         &sCreditsEntry_YokoWatanabe,
         &sCreditsEntry_SakaeKimura,
@@ -1110,32 +1071,18 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
         _,
     },
     [PAGE_ENGLISH_VERSION] = {
-        _,
         &sCreditsEntry_EnglishVersion,
         &sCreditsEntry_HiroNakamura,
         &sCreditsEntry_SethMcMahill,
-        _,
-    },
-    [PAGE_TRANSLATOR] = {
-        _,
         &sCreditsEntry_Translator,
-        &sCreditsEntry_NobOgasawara,
-        _,
-        _,
+        &sCreditsEntry_NobOgasawara
     },
     [PAGE_TEXT_EDITOR] = {
-        _,
         &sCreditsEntry_TextEditor,
         &sCreditsEntry_TeresaLillygren,
         _,
-        _,
-    },
-    [PAGE_NCL_COORDINATOR] = {
-        _,
         &sCreditsEntry_NCLCoordinator,
         &sCreditsEntry_KimikoNakamichi,
-        _,
-        _,
     },
     [PAGE_PROGRAMMERS_5] = {
         &sCreditsEntry_Programmers,
@@ -1201,25 +1148,11 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
         &sCreditsEntry_HiroakiTsuru,
     },
     [PAGE_EXECUTIVE_DIRECTOR] = {
-        _,
         &sCreditsEntry_ExecutiveDirector,
         &sCreditsEntry_SatoshiTajiri,
-        _,
-        _,
-    },
-    [PAGE_EXECUTIVE_PRODUCERS_1] = {
-        _,
         &sCreditsEntry_ExecProducers,
         &sCreditsEntry_SatoruIwata,
-        _,
-        _,
-    },
-    [PAGE_EXECUTIVE_PRODUCERS_2] = {
-        _,
-        &sCreditsEntry_ExecProducers,
-        &sCreditsEntry_TsunekazIshihara,
-        _,
-        _,
+        &sCreditsEntry_TsunekazIshihara
     },
     [PAGE_ATITLE] = {
         _,
@@ -1230,24 +1163,31 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
     },
     [PAGE_CONTRIBUTIONS] = {
         &sCreditsEntry_TPPDevs,
-        _,
         &sCreditsEntry_YugnatZero,
         &sCreditsEntry_SolarisSect,
-        &sCreditsEntry_M4
+        &sCreditsEntry_M4,
+        _
     },
     [PAGE_CONTRIBUTIONS2] = {
         &sCreditsEntry_TPPDevs,
-        _,
         &sCreditsEntry_MyRattata,
         &sCreditsEntry_Krizste,
-        &sCreditsEntry_Tustin2121
+        &sCreditsEntry_Tustin2121,
+        _
     },
     [PAGE_CONTENT] = {
-        _,
-        _,
         &sCreditsEntry_WithContent,
-        _,
-        _
+        &sCreditsEntry_MezmerKaiser,
+        &sCreditsEntry_Kurausukun, 
+        &sCreditsEntry_ipatix, 
+        &sCreditsEntry_ShinkoNetCavy
+    },
+    [PAGE_THISSONG] = {
+        &sCreditsEntry_CreditsMusic,
+        &sCreditsEntry_Arranged,
+        &sCreditsEntry_DarrenAng,
+        &sCreditsEntry_MusicMike,
+        &sCreditsEntry_Tustin2121
     },
     [PAGE_EXPANSION1] = {
         &sCreditsEntry_PokeemeraldExpansion,
@@ -1328,31 +1268,32 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
     },
     [PAGE_EXPANSION12] = {
         &sCreditsEntry_PokeemeraldExpansion,
-        _,
         &sCreditsEntry_FrankDeBlasio,
+        &sCreditsEntry_leo60228,
         _,
-        &sCreditsEntry_leo60228 
+        _
     },
     [PAGE_AQUA1] = {
         &sCreditsEntry_TeamAquasAssetRepo,
         &sCreditsEntry_Kasen,
         &sCreditsEntry_PurrfectDoodle,
         &sCreditsEntry_Lisnovski,
-        &sCreditsEntry_Fanof4869 
+        _
     },
     [PAGE_AQUA2] = {
         &sCreditsEntry_TeamAquasAssetRepo,
         &sCreditsEntry_hyooppa,
         &sCreditsEntry_kwenio,
         &sCreditsEntry_Ringloom,
-        &sCreditsEntry_Lhea 
+        _ 
     },
     [PAGE_AQUA3] = {
         &sCreditsEntry_TeamAquasAssetRepo,
         &sCreditsEntry_nico,
-        _,
-        &sCreditsEntry_WithContent,
-        &sCreditsEntry_MezmerKaiser 
+        &sCreditsEntry_Lhea,
+        &sCreditsEntry_Fanof4869,
+        _
+
     },
     [PAGE_TPPHACKS1] = {
         &sCreditsEntry_TPPAnniCrys,
@@ -1377,9 +1318,9 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
     },
     [PAGE_HACKS2] = {
         &sCreditsEntry_PKMNBlazedGlazed,
-        _,
         &sCreditsEntry_Lucbui,
         &sCreditsEntry_tudou,
+        _,
         _ 
     },
     [PAGE_HACKS3] = {
@@ -1419,16 +1360,16 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
     },
     [PAGE_KEP1] = {
         &sCreditsEntry_KEP,
-        _,
         &sCreditsEntry_PvK,
         &sCreditsEntry_Albatross,
-        &sCreditsEntry_RussellBriggs
+        &sCreditsEntry_RussellBriggs,
+        _
     },
     [PAGE_KEP2] = {
         &sCreditsEntry_KEP,
-        _,
         &sCreditsEntry_MementoMartha,
         &sCreditsEntry_Zeta_Null,
+        _,
         _
     },
     [PAGE_HACKS8] = {
@@ -1457,14 +1398,7 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
         &sCreditsEntry_susieqt,
         &sCreditsEntry_ZoomTen,
         &sCreditsEntry_Innersloth,
-        _ 
-    },
-    [PAGE_SUS2] = {
-        &sCreditsEntry_Pokesus,
-        _,
-        &sCreditsEntry_NobodyElse,
-        _,
-        _ 
+        &sCreditsEntry_NobodyElse
     },
     [PAGE_HACKS11] = {
         &sCreditsEntry_PKMNPrism,
@@ -1474,20 +1408,13 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
         &sCreditsEntry_Crystal_ 
     },
     [PAGE_HACKS12] = {
-        &sCreditsEntry_PKMNPrism,
-        &sCreditsEntry_koolboyman,
-        &sCreditsEntry_RainbowDevs,
-        &sCreditsEntry_PKMNPyrite,
-        &sCreditsEntry_Crystal_ 
-    },
-    [PAGE_HACKS13] = {
         &sCreditsEntry_PKMNRenegadePlatinum,
         &sCreditsEntry_Drayano,
         _,
         &sCreditsEntry_PKMNResolute,
         &sCreditsEntry_Wind1158 
     },
-    [PAGE_HACKS14] = {
+    [PAGE_HACKS13] = {
         &sCreditsEntry_PKMNRisingRuby,
         &sCreditsEntry_Drayano,
         _,
@@ -1510,82 +1437,82 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
     },
     [PAGE_SW97R3] = {
         &sCreditsEntry_PKMNSW97R,
-        _,
         &sCreditsEntry_Bencc,
         &sCreditsEntry_Scarlax,
+        _,
         _ 
     },
-    [PAGE_HACKS15] = {
+    [PAGE_HACKS14] = {
         &sCreditsEntry_PKMNStar,
         &sCreditsEntry_Rusyaas,
         _,
         &sCreditsEntry_PKMNStormSilver,
         &sCreditsEntry_Drayano 
     },
-    [PAGE_HACKS16] = {
+    [PAGE_HACKS15] = {
         &sCreditsEntry_TWWSC,
         &sCreditsEntry_Joexv,
         _,
         &sCreditsEntry_PKMNTEEX,
         &sCreditsEntry_LCCoolJ95 
     },
-    [PAGE_HACKS17] = {
+    [PAGE_HACKS16] = {
         &sCreditsEntry_TouhoumonPuppetPlay18,
-        _,
         &sCreditsEntry_HemoglobinA1c,
         &sCreditsEntry_AichiyaSanae,
-        &sCreditsEntry_TUMENECO 
+        &sCreditsEntry_TUMENECO,
+        _
     },
-    [PAGE_HACKS18] = {
+    [PAGE_HACKS17] = {
         &sCreditsEntry_PKMNUltra,
         &sCreditsEntry_Unk,
         _,
         _,
         _
     },
-    [PAGE_HACKS19] = {
+    [PAGE_HACKS18] = {
         &sCreditsEntry_PKMNUnbound,
         &sCreditsEntry_Skeli,
         &sCreditsEntry_trietnio,
         &sCreditsEntry_Criminon,
         &sCreditsEntry_PascalvandenBos 
     },
-    [PAGE_HACKS20] = {
+    [PAGE_HACKS19] = {
         &sCreditsEntry_PKMNVega,
         &sCreditsEntry_Anon,
         _,
         &sCreditsEntry_PKMNVF,
         &sCreditsEntry_Wind1158
     },
-    [PAGE_HACKS21] = {
+    [PAGE_HACKS20] = {
         &sCreditsEntry_PKMNVioPlus,
         &sCreditsEntry_Inidar,
         _,
         &sCreditsEntry_PKMNVoltWhite,
         &sCreditsEntry_Drayano
     },
-    [PAGE_HACKS22] = {
+    [PAGE_HACKS21] = {
         &sCreditsEntry_PKMNVoltWhite2R,
         &sCreditsEntry_AphexCubed,
         &sCreditsEntry_Drayano,
         &sCreditsEntry_PKMNWaningMoon,
         &sCreditsEntry_Kobazco
     },
-    [PAGE_HACKS23] = {
+    [PAGE_HACKS22] = {
         &sCreditsEntry_PKMNWasteland,
         &sCreditsEntry_z3bra,
         _,
         &sCreditsEntry_PKMNWiltingY,
         &sCreditsEntry_BuffelSaft 
     },
-    [PAGE_HACKS24] = {
+    [PAGE_HACKS23] = {
         &sCreditsEntry_PKMNXG,
         &sCreditsEntry_StarsMmd,
         &sCreditsEntry_PKMNXGR,
         &sCreditsEntry_Cheeseboy100,
         &sCreditsEntry_StarsMmd 
     },
-    [PAGE_HACKS25] = {
+    [PAGE_HACKS24] = {
         _,
         &sCreditsEntry_PKMNYellowCramorant,
         _,

@@ -796,7 +796,7 @@ DewfordTown_Text_YeahDefinitionOfInRightNow:
 
 DewfordTown_Text_IveGotAProblem:
 	.string "Hello... I've got a problem.\p"
-	.string "I can't go home beause the boat\n"
+	.string "I can't go home because the boat\n"
 	.string "is stuck here and I don't have\l"
 	.string "a second badge...\p"
 	.string "Is it possible to do something\n"
