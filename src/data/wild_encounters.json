@@ -10805,64 +10805,64 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 1,
-                "max_level": 1,
-                "species": "SPECIES_AEROMADIO"
+                "min_level": 40,
+                "max_level": 40,
+                "species": "SPECIES_SMEARGLE"
               },
               {
-                "min_level": 1,
-                "max_level": 1,
-                "species": "SPECIES_BONEMADIO"
+                "min_level": 41,
+                "max_level": 41,
+                "species": "SPECIES_SMEARGLE"
               },
               {
-                "min_level": 1,
-                "max_level": 1,
-                "species": "SPECIES_TREEMADIO"
+                "min_level": 42,
+                "max_level": 42,
+                "species": "SPECIES_SMEARGLE"
               },
               {
-                "min_level": 1,
-                "max_level": 1,
-                "species": "SPECIES_SEAMADIO"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_SMEARGLE"
               },
               {
-                "min_level": 1,
-                "max_level": 1,
-                "species": "SPECIES_TREEMADIO"
+                "min_level": 44,
+                "max_level": 44,
+                "species": "SPECIES_SMEARGLE"
               },
               {
-                "min_level": 1,
-                "max_level": 1,
-                "species": "SPECIES_SEAMADIO"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_SMEARGLE"
               },
               {
-                "min_level": 1,
-                "max_level": 1,
-                "species": "SPECIES_CRAZYMADIO"
+                "min_level": 46,
+                "max_level": 46,
+                "species": "SPECIES_SMEARGLE"
               },
               {
-                "min_level": 1,
-                "max_level": 1,
-                "species": "SPECIES_NORMADIO"
+                "min_level": 47,
+                "max_level": 47,
+                "species": "SPECIES_SMEARGLE"
               },
               {
-                "min_level": 1,
-                "max_level": 1,
-                "species": "SPECIES_GLUEMADIO"
+                "min_level": 48,
+                "max_level": 48,
+                "species": "SPECIES_SMEARGLE"
               },
               {
-                "min_level": 1,
-                "max_level": 1,
-                "species": "SPECIES_EARTHMADIO"
+                "min_level": 49,
+                "max_level": 49,
+                "species": "SPECIES_SMEARGLE"
               },
               {
-                "min_level": 1,
-                "max_level": 1,
-                "species": "SPECIES_BURSTMADIO"
+                "min_level": 50,
+                "max_level": 50,
+                "species": "SPECIES_SMEARGLE"
               },
               {
-                "min_level": 1,
-                "max_level": 1,
-                "species": "SPECIES_KINGMADIO"
+                "min_level": 50,
+                "max_level": 50,
+                "species": "SPECIES_SMEARGLE"
               }
             ]
           }

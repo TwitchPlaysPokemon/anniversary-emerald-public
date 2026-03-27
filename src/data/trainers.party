@@ -3567,27 +3567,74 @@ Tropius
 Level: 42
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-=== TRAINER_BROOKE_2 ===
-Name: BROOKE
-Class: Cooltrainer
-Pic: Cooltrainer F
-Gender: Female
-Music: Cool
-Items: Hyper Potion
+=== TRAINER_RED_LEAGUE ===
+Name: RED
+Class: Kanto Interviewer
+Pic: Red Red
+Gender: Male
+Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-Wingull
-Level: 26
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+AA-j (Zapdos) @ Bright Powder
+Level: 81
+Ability: Static
+Ball: Master Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Thunder Shock
+- Drill Peck
+- Take Down
+- Thunder
 
-Numel
-Level: 26
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+AAAAAAAAAA (Nidoking) (M) @ Persim Berry
+Level: 54
+Ability: Sheer Force
+Ball: Safari Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Surf
+- Poison Sting
+- Strength
+- Fury Attack
 
-Roselia
-Level: 26
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+Omastar (M) @ Persim Berry
+Level: 52
+Ability: Weak Armor
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Hydro Pump
+- Withdraw
+- Surf
+- Horn Attack
+
+AATTVVV (Venomoth) (M) @ Gold Leaf
+Level: 39
+Ability: Wonder Skin
+Ball: Safari Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Disable
+- Poison Powder
+- Leech Life
+- Stun Spore
+
+AIIIIIIRRR (Lapras) (F) @ Persim Berry
+Level: 31
+Ability: Hydration
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Confuse Ray
+- Mist
+- Surf
+- Strength
+
+aaabaaajss (Pidgeot) (M) @ Persim Berry
+Level: 69
+Ability: Big Pecks
+Ball: Poke Ball
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Mirror Move
+- Sand-Attack
+- Quick Attack
+- Sky Attack
 
 === TRAINER_BROOKE_3 ===
 Name: BROOKE
