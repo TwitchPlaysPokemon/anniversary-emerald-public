@@ -6656,6 +6656,81 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_SCAR_LUGIA
 
+#if P_FAMILY_TEA_BARQAN
+    [SPECIES_TEA_BARQAN] =
+    {
+        .baseHP        = 112,
+        .baseAttack    = 80,
+        .baseDefense   = 112,
+        .baseSpeed     = 112,
+        .baseSpAttack  = 80,
+        .baseSpDefense = 112,
+        .types = MON_TYPES(TYPE_DRAGON, TYPE_ROCK),
+        .catchRate = 3,
+        .expYield = 211,
+        .evYield_Defense = 1,
+        .evYield_SpDefense = 1,
+        .evYield_Speed = 1,
+        .genderRatio = MON_MALE,
+        .eggCycles = 120,
+        .friendship = 90,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_MARVEL_SCALE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Téa Barqán"),
+        .cryId = CRY_TEA_BARQAN,
+        .natDexNum = NATIONAL_DEX_TEA_BARQAN,
+        .categoryName = _("Peace Bring"),
+        .height = 20,
+        .weight = 600,
+        .description = COMPOUND_STRING(
+			"Téa Barqán brings peace in its wake. Legend\n"
+			"has it that, on seeing one, Nobunaga called\n"
+			"off one of his notoriously bloody military\n"
+			"campaigns."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 294,
+        .trainerOffset = 3,
+        .frontPic = gMonFrontPic_TeaBarqan,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 6,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_V_SHAKE,
+        .backPic = gMonBackPic_TeaBarqan,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 13,
+        .backAnimId = BACK_ANIM_H_SHAKE,
+        .palette = gMonPalette_TeaBarqan,
+        .shinyPalette = gMonShinyPalette_TeaBarqan,
+        .iconSprite = gMonIcon_TeaBarqan,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 7, SHADOW_SIZE_L)
+        FOOTPRINT(TeaBarqan)
+        /*OVERWORLD(
+            sPicTable_TeaBarqan,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+            gOverworldPalette_TeaBarqan,
+            gShinyOverworldPalette_TeaBarqan
+        )*/
+        .isLegendary = TRUE,
+        .perfectIVCount = LEGENDARY_PERFECT_IV_COUNT,
+        .levelUpLearnset = sTeaBarqanLevelUpLearnset,
+        .teachableLearnset = sTeaBarqanTeachableLearnset,
+    },
+#endif //P_FAMILY_TEA_BARQAN
+
 #if P_FAMILY_MADIO
     [SPECIES_GLUEMADIO] =
     {

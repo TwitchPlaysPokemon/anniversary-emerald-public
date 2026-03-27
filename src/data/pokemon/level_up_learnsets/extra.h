@@ -22842,6 +22842,23 @@ static const struct LevelUpMove sScarLugiaLevelUpLearnset[] = {
 };
 #endif //P_FAMILY_SCAR_LUGIA
 
+#if P_FAMILY_TEA_BARQAN
+static const struct LevelUpMove sTeaBarqanLevelUpLearnset[] = {
+    LEVEL_UP_MOVE(    1, MOVE_SAND_ATTACK),
+    LEVEL_UP_MOVE(    5, MOVE_MEMENTO),
+    LEVEL_UP_MOVE(   10, MOVE_HELPING_HAND),
+    LEVEL_UP_MOVE(   15, MOVE_SAFEGUARD),
+    LEVEL_UP_MOVE(   20, MOVE_DRAGON_BREATH),
+    LEVEL_UP_MOVE(   25, MOVE_PROTECT),
+    LEVEL_UP_MOVE(   30, MOVE_REFRESH),
+    LEVEL_UP_MOVE(   35, MOVE_RECOVER),
+    LEVEL_UP_MOVE(   40, MOVE_ROCK_BLAST),
+    LEVEL_UP_MOVE(   45, MOVE_SKULL_BASH),
+    LEVEL_UP_MOVE(   50, MOVE_ROCK_SLIDE),
+    LEVEL_UP_END
+};
+#endif //P_FAMILY_TEA_BARQAN
+
 #if P_FAMILY_MADIO
 static const struct LevelUpMove sGluemadioLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_TELEPORT),
