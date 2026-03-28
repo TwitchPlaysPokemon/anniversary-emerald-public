@@ -1242,12 +1242,12 @@ Double Battle: No
 AI: Basic Trainer
 
 Medicham
-Level: 43
+Level: 70
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Psychic
 
 Claydol
-Level: 43
+Level: 70
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Skill Swap
 - Earthquake
@@ -2894,12 +2894,16 @@ Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Cacturne
-Level: 43
+Gogoat
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-Pelipper
-Level: 43
+Jellicent
+Level: 70
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+
+Darmanitan
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_ALBERT ===
@@ -2912,12 +2916,16 @@ Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Magneton
-Level: 43
+Magnezone
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-Muk
-Level: 43
+Sigilyph
+Level: 70
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+
+Floatzel
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_SAMUEL ===
@@ -2930,16 +2938,16 @@ Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Swellow
-Level: 42
+Staraptor
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Mawile
-Level: 42
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-Kadabra
-Level: 42
+Alakazam
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_VITO ===
@@ -3022,15 +3030,15 @@ Double Battle: No
 AI: Basic Trainer
 
 Kecleon
-Level: 42
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-Graveler
-Level: 42
+Golurk
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Wailord
-Level: 42
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_DEV_1 ===
@@ -3487,8 +3495,16 @@ Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Roselia
-Level: 45
+Roserade
+Level: 70
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+
+Froslass
+Level: 70
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+
+Sylveon
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_SHANNON ===
@@ -3516,15 +3532,15 @@ Double Battle: No
 AI: Basic Trainer
 
 Torkoal
-Level: 42
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Medicham
-Level: 42
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-Ludicolo
-Level: 42
+Bellossom
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_CAROLINE ===
@@ -3538,11 +3554,15 @@ Double Battle: No
 AI: Basic Trainer
 
 Skarmory
-Level: 43
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-Sableye
-Level: 43
+Spiritomb
+Level: 70
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+
+Throh
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_JULIE ===
@@ -3555,16 +3575,16 @@ Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Sandslash
-Level: 42
+Ninetales Alola
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-Ninetales
-Level: 42
+Sandslash Alola
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-Tropius
-Level: 42
+Dewgong
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_RED_LEAGUE ===
@@ -3850,15 +3870,23 @@ Pic: Hex Maniac
 Gender: Female
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer 
 
-Banette
-Level: 41
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Chandelure @ Enigma Berry
+Level: 68
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Inferno
+- Burning Jealousy
+- Shadow Ball
+- Energy Ball
 
-Lunatone
-Level: 41
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Mimikyu @ Mimikium Z
+Level: 68
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Play Rough
+- Phantom Force
+- Drain Punch
+- Leech Life
 
 === TRAINER_KINDRA ===
 Name: KINDRA
@@ -7290,15 +7318,23 @@ Pic: Psychic M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Force Setup First Turn
 
-Kadabra
-Level: 41
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Starmie @ Expert Belt
+Level: 68
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Hydro Pump
+- Thunder
+- Blizzard
+- Gravity
 
-Solrock
-Level: 41
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Exeggutor @ Sitrus Berry
+Level: 68
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Leaf Storm
+- Psychic
+- Sleep Powder
+- Gravity
 
 === TRAINER_CAMERON_1 ===
 Name: {PK}{PK}{PK}{PK}{PK}
@@ -7570,15 +7606,30 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Kirlia
-Level: 41
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Mr. Rime @ Light Clay
+Level: 68
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Blizzard
+- Psychic
+- Reflect
+- Light Screen
 
-Xatu
-Level: 41
+Gardevoir @ Leftovers
+Level: 69
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Psychic Noise
+- Alluring Voice
+- Vacuum Wave
+- Trick Room
+
+Absol @ Choice Band
+Level: 68
+Ability: Justified
+- Night Slash
+- Psycho Cut
+- Rock Slide
 
 === TRAINER_JACKI_1 ===
 Name: BBBBBa
@@ -8844,7 +8895,7 @@ Pic: Akari
 Gender: Female
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Smart Mon Choices / Prediction
+AI: Basic Trainer / Smart Switching / Smart Mon Choices / Prediction 
 
 'liLla (Lilligant Hisui) (F)
 Level: 67
@@ -10730,20 +10781,20 @@ Double Battle: No
 AI: Basic Trainer
 
 Slaking
-Level: 43
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Attract
-- Ice Beam
-- Thunderbolt
-- Flamethrower
+- Giga Impact
+- Heavy Slam
+- Drain Punch
+- Throat Chop
 
-Dusclops
-Level: 43
+Dusknoir
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Skill Swap
 - Protect
 - Will O Wisp
-- Toxic
+- Helping Hand
 
 === TRAINER_KATELYNN ===
 Name: KATELYNN
@@ -10756,20 +10807,20 @@ Double Battle: No
 AI: Basic Trainer
 
 Gardevoir
-Level: 43
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Skill Swap
 - Psychic
 - Thunderbolt
 - Calm Mind
 
-Slaking
-Level: 43
+Archeops 
+Level: 70
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Earthquake
-- Shadow Ball
-- Aerial Ace
-- Brick Break
+- Rock Slide
+- Acrobatics
+- Outrage
+- Crunch
 
 === TRAINER_JAYLEN ===
 Name: JAYLEN
@@ -12592,10 +12643,10 @@ Pic: Rei
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Smart Switching / Smart Mon Choices / Prediction
 
 yeet (Wyrdeer) (M)
-Level: 60
+Level: 70
 Ability: Frisk
 Ball: Full Restore
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -12605,7 +12656,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Calm Mind
 
 roc (Typhlosion Hisui) (M)
-Level: 61
+Level: 71
 Ability: Blaze
 Ball: Full Restore
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -12615,7 +12666,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Aerial Ace
 
 wulll (Kleavor) (M)
-Level: 60
+Level: 70
 Ability: Sheer Force
 Ball: Full Restore
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -12625,7 +12676,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Double Hit
 
 qii-zzz (Dialga)
-Level: 62
+Level: 72
 Ability: Pressure
 Ball: Full Restore
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -12635,7 +12686,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Roar of Time
 
 1Q (Palkia)
-Level: 62
+Level: 72
 Ability: Pressure
 Ball: Full Restore
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -12645,7 +12696,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Spacial Rend
 
 oooz (Golduck)
-Level: 60
+Level: 70
 Ability: Cloud Nine
 Ball: Full Restore
 Shiny: Yes
@@ -12717,10 +12768,10 @@ Pic: Rei
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Smart Switching / Smart Mon Choices / Prediction
 
 Pastry (Cresselia) (F)
-Level: 77
+Level: 87
 Ability: Levitate
 Ball: Full Restore
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
@@ -12730,7 +12781,7 @@ IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 - Lunar Blessing
 
 Heatran (M)
-Level: 76
+Level: 86
 Ability: Flash Fire
 Ball: Full Restore
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
@@ -12740,7 +12791,7 @@ IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 - Magma Storm
 
 Chrysler (Sneasler) (F)
-Level: 76
+Level: 86
 Ability: Pressure
 Ball: Full Restore
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
@@ -12750,7 +12801,7 @@ IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 - Swords Dance
 
 qii-zzz (Dialga)
-Level: 78
+Level: 88
 Ability: Pressure
 Ball: Full Restore
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
@@ -12760,7 +12811,7 @@ IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 - Roar of Time
 
 1Q (Palkia Origin)
-Level: 78
+Level: 88
 Ability: Pressure
 Ball: Full Restore
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
@@ -12770,7 +12821,7 @@ IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 - Spacial Rend
 
 Enamorus (F)
-Level: 76
+Level: 86
 Ability: Healer
 Ball: Full Restore
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
@@ -13260,13 +13311,13 @@ Items: Full Restore
 Double Battle: No
 
 Claydol
-Level: 43
+Level: 70
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Skill Swap
 - Earthquake
 
 Lanturn
-Level: 43
+Level: 70
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Thunderbolt
 - Earthquake
@@ -16503,7 +16554,7 @@ Double Battle: No
 AI: Basic Trainer
 
 Lunatone
-Level: 43
+Level: 70
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Explosion
 - Reflect
@@ -16511,12 +16562,12 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Psychic
 
 Solrock
-Level: 43
+Level: 70
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Explosion
-- Reflect
-- Light Screen
-- Shadow Ball
+- Rock Slide
+- Zen Headbutt
+- Fire Spin
 
 === TRAINER_ISAAC_2 ===
 Name: ISAAC
@@ -16765,12 +16816,12 @@ Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Sableye
-Level: 43
+Gengar
+Level: 70
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Absol
-Level: 43
+Trevenant
+Level: 70
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GARRISON ===
@@ -25927,10 +25978,25 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
+AI: Basic Trainer
 
-Chimecho
-Level: 41
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Wyrdeer @ Chocolate Slab
+Level: 68
+Ability: Intimidate
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Return
+- Psyshield Bash
+- Lunge
+- Wild Charge
+
+Malamar @ Salac Berry
+Level: 68
+Ability: Contrary
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Psycho Cut
+- Night Slash
+- Superpower
+- Liquidation
 
 === TRAINER_ALVARO ===
 Name: ALVARO
@@ -25939,14 +26005,34 @@ Pic: Psychic M
 Gender: Male
 Music: Intense
 Double Battle: No
+AI: Basic Trainer
 
-Banette
-Level: 41
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Indeedee (F) @ Room Service
+Level: 68
+Ability: Psychic Surge
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Psyshock
+- Hyper Voice
+- Energy Ball
+- Trick Room
 
-Kadabra
-Level: 41
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Gallade @ Expert Belt
+Level: 69
+Ability: Sharpness
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Psycho Cut
+- Sacred Sword
+- Aqua Cutter
+- Leaf Blade
+
+Porygon2 @ Eviolite
+Level: 68
+Ability: Trace
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Tri-Attack
+- Thunderbolt
+- Flash Cannon
+- Recover
 
 === TRAINER_EVERETT ===
 Name: EVERETT
@@ -25955,10 +26041,24 @@ Pic: Gentleman
 Gender: Male
 Music: Rich
 Double Battle: No
+AI: Basic Trainer
 
-Wobbuffet
-Level: 41
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Granbull @ Chocolate Slab
+Level: 68
+Ability: Intimidate
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Play Rough
+- Brick Break
+- Temper Flare
+- Crunch
+
+Donphan @ Assault Vest
+Level: 68
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- High Horsepower
+- Trailblaze
+- Knock Off
+- Ice Shard
 
 === TRAINER_DREAM_BATTLE ===
 Name: A
