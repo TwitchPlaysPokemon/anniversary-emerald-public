@@ -1,4 +1,17 @@
 {
+  "OVERQWIL": {
+    "LevelMoves": [
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+      "MOVE_DIVE"
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
   "MISSING_NO": {
     "LevelMoves": [
       {
