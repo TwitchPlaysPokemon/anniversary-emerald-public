@@ -26900,6 +26900,44 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_PHANCERO
 
+// Extra Pokémon - Fused Crystal
+
+#if P_FAMILY_CHIQUIRTLE
+    const u32 gMonFrontPic_Megastoise[] = INCBIN_U32("graphics/pokemon/megastoise/anim_front.4bpp.smol");
+    const u16 gMonPalette_Megastoise[] = INCBIN_U16("graphics/pokemon/megastoise/normal.gbapal");
+    const u32 gMonBackPic_Megastoise[] = INCBIN_U32("graphics/pokemon/megastoise/back.4bpp.smol");
+    const u16 gMonShinyPalette_Megastoise[] = INCBIN_U16("graphics/pokemon/megastoise/shiny.gbapal");
+    const u8 gMonIcon_Megastoise[] = INCBIN_U8("graphics/pokemon/megastoise/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Megastoise[] = INCBIN_U8("graphics/pokemon/megastoise/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Megastoise[] = INCBIN_COMP("graphics/pokemon/megastoise/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Megastoise[] = INCBIN_U16("graphics/pokemon/megastoise/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Megastoise[] = INCBIN_U16("graphics/pokemon/megastoise/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_CHIQUIRTLE
+
+#if P_FAMILY_HOOTDUO
+    const u32 gMonFrontPic_Noctdrio[] = INCBIN_U32("graphics/pokemon/noctdrio/anim_front.4bpp.smol");
+    const u16 gMonPalette_Noctdrio[] = INCBIN_U16("graphics/pokemon/noctdrio/normal.gbapal");
+    const u32 gMonBackPic_Noctdrio[] = INCBIN_U32("graphics/pokemon/noctdrio/back.4bpp.smol");
+    const u16 gMonShinyPalette_Noctdrio[] = INCBIN_U16("graphics/pokemon/noctdrio/shiny.gbapal");
+    const u8 gMonIcon_Noctdrio[] = INCBIN_U8("graphics/pokemon/noctdrio/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Noctdrio[] = INCBIN_U8("graphics/pokemon/noctdrio/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Noctdrio[] = INCBIN_COMP("graphics/pokemon/noctdrio/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Noctdrio[] = INCBIN_U16("graphics/pokemon/noctdrio/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Noctdrio[] = INCBIN_U16("graphics/pokemon/noctdrio/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_HOOTDUO
+
 // Extra Pokémon - Vega
 
 #if P_FAMILY_PIKACHU

@@ -42227,6 +42227,58 @@ static const u16 sLibabeelTeachableLearnset[] = {
 };
 #endif //P_FAMILY_LIBABEEL
 
+#if P_FAMILY_CHIQUIRTLE
+static const u16 sMegastoiseTeachableLearnset[] = {
+    MOVE_ATTRACT,
+    MOVE_BLIZZARD,
+    MOVE_BODY_SLAM,
+    MOVE_COUNTER,
+    MOVE_CUT,
+    MOVE_DEFENSE_CURL,
+    MOVE_DIG,
+    MOVE_DOUBLE_TEAM,
+    MOVE_DYNAMIC_PUNCH,
+    MOVE_EARTHQUAKE,
+    MOVE_ENDURE,
+    MOVE_FLASH,
+    MOVE_FURY_CUTTER,
+    MOVE_GIGA_DRAIN,
+    MOVE_HYPER_BEAM,
+    MOVE_ICE_BEAM,
+    MOVE_ICE_PUNCH,
+    MOVE_ICY_WIND,
+    MOVE_IRON_TAIL,
+    MOVE_LIGHT_SCREEN,
+    MOVE_MUD_SLAP,
+    MOVE_PROTECT,
+    MOVE_RAIN_DANCE,
+    MOVE_REFLECT,
+    MOVE_REST,
+    MOVE_ROAR,
+    MOVE_ROCK_SMASH,
+    MOVE_ROLLOUT,
+    MOVE_SAFEGUARD,
+    MOVE_SLEEP_TALK,
+    MOVE_SNORE,
+    MOVE_SOLAR_BEAM,
+    MOVE_STRENGTH,
+    MOVE_SUNNY_DAY,
+    MOVE_SURF,
+    MOVE_SWAGGER,
+    MOVE_SWORDS_DANCE,
+    MOVE_TOXIC,
+    MOVE_WATERFALL,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_CHIQUIRTLE
+
+#if P_FAMILY_HOOTDUO
+static const u16 sNoctdrioTeachableLearnset[] = {
+    MOVE_ATTRACT,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_HOOTDUO
+
 #if P_FAMILY_KOTORA
 static const u16 sGorotoraTeachableLearnset[] = {
     MOVE_BODY_SLAM,

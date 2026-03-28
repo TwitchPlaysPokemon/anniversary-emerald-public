@@ -2433,6 +2433,13 @@ gCryTable::
 	cry Cry_Phancero
 .endif @ P_FAMILY_PHANCERO
 
+.if P_FAMILY_CHIQUIRTLE == TRUE
+	cry Cry_Megastoise
+.endif @ P_FAMILY_CHIQUIRTLE
+.if P_FAMILY_HOOTDUO == TRUE
+	cry Cry_Noctdrio
+.endif @ P_FAMILY_HOOTDUO
+
 .if P_FAMILY_PIKACHU == TRUE
 	cry Cry_Machu
 .endif @ P_FAMILY_PIKACHU
@@ -4962,6 +4969,13 @@ gCryTable_Reverse::
 .if P_FAMILY_PHANCERO == TRUE
 	cry_reverse Cry_Phancero
 .endif @ P_FAMILY_PHANCERO
+
+.if P_FAMILY_CHIQUIRTLE == TRUE
+	cry_reverse Cry_Megastoise
+.endif @ P_FAMILY_CHIQUIRTLE
+.if P_FAMILY_HOOTDUO == TRUE
+	cry_reverse Cry_Noctdrio
+.endif @ P_FAMILY_HOOTDUO
 
 .if P_FAMILY_PIKACHU == TRUE
 	cry_reverse Cry_Machu

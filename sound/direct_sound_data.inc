@@ -6167,6 +6167,18 @@ Cry_Phancero::
 	.incbin "sound/direct_sound_samples/cries/phancero.bin"
 .endif @ P_FAMILY_PHANCERO
 
+.if P_FAMILY_CHIQUIRTLE == TRUE
+	.align 2
+Cry_Megastoise::
+	.incbin "sound/direct_sound_samples/cries/megastoise.bin"
+.endif @ P_FAMILY_CHIQUIRTLE
+
+.if P_FAMILY_HOOTDUO == TRUE
+	.align 2
+Cry_Noctdrio::
+	.incbin "sound/direct_sound_samples/cries/noctdrio.bin"
+.endif @ P_FAMILY_HOOTDUO
+
 .if P_FAMILY_PIKACHU == TRUE
 	.align 2
 Cry_Machu::
