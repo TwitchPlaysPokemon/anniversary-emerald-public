@@ -6179,6 +6179,12 @@ Cry_Noctdrio::
 	.incbin "sound/direct_sound_samples/cries/noctdrio.bin"
 .endif @ P_FAMILY_HOOTDUO
 
+.if P_FAMILY_ONIXTRET == TRUE
+	.align 2
+Cry_Steelurret::
+	.incbin "sound/direct_sound_samples/cries/steelurret.bin"
+.endif @ P_FAMILY_ONIXTRET
+
 .if P_FAMILY_PIKACHU == TRUE
 	.align 2
 Cry_Machu::

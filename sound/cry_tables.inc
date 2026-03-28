@@ -2439,6 +2439,9 @@ gCryTable::
 .if P_FAMILY_HOOTDUO == TRUE
 	cry Cry_Noctdrio
 .endif @ P_FAMILY_HOOTDUO
+.if P_FAMILY_ONIXTRET == TRUE
+	cry Cry_Steelurret
+.endif @ P_FAMILY_ONIXTRET
 
 .if P_FAMILY_PIKACHU == TRUE
 	cry Cry_Machu
@@ -4976,6 +4979,9 @@ gCryTable_Reverse::
 .if P_FAMILY_HOOTDUO == TRUE
 	cry_reverse Cry_Noctdrio
 .endif @ P_FAMILY_HOOTDUO
+.if P_FAMILY_ONIXTRET == TRUE
+	cry_reverse Cry_Steelurret
+.endif @ P_FAMILY_ONIXTRET
 
 .if P_FAMILY_PIKACHU == TRUE
 	cry_reverse Cry_Machu

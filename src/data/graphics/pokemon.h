@@ -26938,6 +26938,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_HOOTDUO
 
+#if P_FAMILY_ONIXTRET
+    const u32 gMonFrontPic_Steelurret[] = INCBIN_U32("graphics/pokemon/steelurret/anim_front.4bpp.smol");
+    const u16 gMonPalette_Steelurret[] = INCBIN_U16("graphics/pokemon/steelurret/normal.gbapal");
+    const u32 gMonBackPic_Steelurret[] = INCBIN_U32("graphics/pokemon/steelurret/back.4bpp.smol");
+    const u16 gMonShinyPalette_Steelurret[] = INCBIN_U16("graphics/pokemon/steelurret/shiny.gbapal");
+    const u8 gMonIcon_Steelurret[] = INCBIN_U8("graphics/pokemon/steelurret/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Steelurret[] = INCBIN_U8("graphics/pokemon/steelurret/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Steelurret[] = INCBIN_COMP("graphics/pokemon/steelurret/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Steelurret[] = INCBIN_U16("graphics/pokemon/steelurret/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Steelurret[] = INCBIN_U16("graphics/pokemon/steelurret/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_ONIXTRET
+
 // Extra Pokémon - Vega
 
 #if P_FAMILY_PIKACHU
