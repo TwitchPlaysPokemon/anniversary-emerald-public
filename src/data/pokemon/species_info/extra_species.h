@@ -1239,6 +1239,145 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_CHIQUIRTLE
 
+#if P_FAMILY_HOOTDUO
+    [SPECIES_NOCTDRIO] =
+    {
+        .baseHP        = 80,
+        .baseAttack    = 80,
+        .baseDefense   = 60,
+        .baseSpeed     = 85,
+        .baseSpAttack  = 68,
+        .baseSpDefense = 78,
+        .types = MON_TYPES(TYPE_FLYING, TYPE_NORMAL),
+        .catchRate = 64,
+        .expYield = 160,
+        .evYield_HP = 2,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 17,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
+        .abilities = { ABILITY_INSOMNIA, ABILITY_EARLY_BIRD, ABILITY_TINTED_LENS },
+        .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Noctdrio"),
+        .cryId = CRY_NOCTDRIO,
+        .natDexNum = NATIONAL_DEX_NOCTDRIO,
+        .categoryName = _("Owl"),
+        .height = 16,
+        .weight = 408,
+        .description = COMPOUND_STRING(
+			"Its extremely soft feathers make no\n"
+			"sound in flight. It silently sneaks\n"
+			"up on prey without being detected."),
+        .pokemonScale = 278,
+        .pokemonOffset = 3,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Noctdrio,
+        .frontPicSize = MON_COORDS_SIZE(40, 64),
+        .frontPicYOffset = 2,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 40),
+            ANIMCMD_FRAME(0, 20),
+        ),
+        .frontAnimId = ANIM_V_STRETCH,
+        .backPic = gMonBackPic_Noctdrio, // Placeholder
+        .backPicSize = MON_COORDS_SIZE(48, 64),
+        .backPicYOffset = 3,
+        .backAnimId = BACK_ANIM_TRIANGLE_DOWN,
+        .palette = gMonPalette_Noctdrio,
+        .shinyPalette = gMonShinyPalette_Noctdrio, // Placeholder
+        .iconSprite = gMonIcon_Noctdrio, // Placeholder
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(6, 11, SHADOW_SIZE_M)
+        FOOTPRINT(Noctdrio)
+        /*OVERWORLD(
+            sPicTable_Noctdrio,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+            gOverworldPalette_Noctdrio,
+            gShinyOverworldPalette_Noctdrio
+        )*/
+        .levelUpLearnset = sNoctdrioLevelUpLearnset,
+        .teachableLearnset = sNoctdrioTeachableLearnset,
+    },
+#endif //P_FAMILY_HOOTDUO
+
+#if P_FAMILY_ONIXTRET
+    [SPECIES_STEELURRET] =
+    {
+        .baseHP        = 80,
+        .baseAttack    = 81,
+        .baseDefense   = 132,
+        .baseSpeed     = 60,
+        .baseSpAttack  = 50,
+        .baseSpDefense = 60,
+        .types = MON_TYPES(TYPE_STEEL, TYPE_NORMAL),
+        .catchRate = 47,
+        .expYield = 156,
+        .evYield_Defense = 2,
+        .itemRare = ITEM_METAL_COAT,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL, EGG_GROUP_FIELD),
+        .abilities = { ABILITY_ROCK_HEAD, ABILITY_KEEN_EYE, ABILITY_SHEER_FORCE },
+        .bodyColor = BODY_COLOR_GRAY,
+        .speciesName = _("Steelurret"),
+        .cryId = CRY_STEELURRET,
+        .natDexNum = NATIONAL_DEX_STEELURRET,
+        .categoryName = _("Iron Snake"),
+        .height = 92,
+        .weight = 4000,
+        .description = COMPOUND_STRING(
+			"The many small metal particles that\n"
+			"cover this Pokémon's body reflect\n"
+			"bright light well."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 516,
+        .trainerOffset = 13,
+        .frontPic = gMonFrontPic_Steelurret,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 7),
+            ANIMCMD_FRAME(1, 21),
+            ANIMCMD_FRAME(0, 13),
+            ANIMCMD_FRAME(1, 21),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_V_SHAKE,
+        .frontAnimDelay = 45,
+        .backPic = gMonBackPic_Steelurret, // Placeholder
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 2,
+        .backAnimId = BACK_ANIM_V_SHAKE,
+        .palette = gMonPalette_Steelurret,
+        .shinyPalette = gMonShinyPalette_Steelurret, // Placeholder
+        .iconSprite = gMonIcon_Steelurret, // Placeholder
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(3, 11, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Steelurret)
+        /*OVERWORLD(
+            sPicTable_Steelurret,
+            SIZE_64x64,
+            SHADOW_SIZE_M,
+            TRACKS_SLITHER,
+            sAnimTable_Following,
+            gOverworldPalette_Steelurret,
+            gShinyOverworldPalette_Steelurret
+        )*/
+        .levelUpLearnset = sSteelurretLevelUpLearnset,
+        .teachableLearnset = sSteelurretTeachableLearnset,
+    },
+#endif //P_FAMILY_ONIXTRET
+
 // XG
 
 #if P_FAMILY_EEVEE

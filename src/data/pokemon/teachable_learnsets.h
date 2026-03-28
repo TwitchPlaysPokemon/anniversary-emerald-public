@@ -42273,6 +42273,56 @@ static const u16 sMegastoiseTeachableLearnset[] = {
 };
 #endif //P_FAMILY_CHIQUIRTLE
 
+#if P_FAMILY_HOOTDUO
+static const u16 sNoctdrioTeachableLearnset[] = {
+    MOVE_ATTRACT,
+    MOVE_DOUBLE_TEAM,
+    MOVE_DREAM_EATER,
+    MOVE_ENDURE,
+    MOVE_FLASH,
+    MOVE_FLY,
+    MOVE_HYPER_BEAM,
+    MOVE_MUD_SLAP,
+    MOVE_PROTECT,
+    MOVE_REFLECT,
+    MOVE_REST,
+    MOVE_SLEEP_TALK,
+    MOVE_SNORE,
+    MOVE_STEEL_WING,
+    MOVE_SUNNY_DAY,
+    MOVE_SWAGGER,
+    MOVE_SWIFT,
+    MOVE_THIEF,
+    MOVE_TOXIC,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_HOOTDUO
+
+#if P_FAMILY_ONIXTRET
+static const u16 sSteelurretTeachableLearnset[] = {
+    MOVE_ATTRACT,
+    MOVE_DOUBLE_TEAM,
+    MOVE_DREAM_EATER,
+    MOVE_ENDURE,
+    MOVE_FLASH,
+    MOVE_FLY,
+    MOVE_HYPER_BEAM,
+    MOVE_MUD_SLAP,
+    MOVE_PROTECT,
+    MOVE_REFLECT,
+    MOVE_REST,
+    MOVE_SLEEP_TALK,
+    MOVE_SNORE,
+    MOVE_STEEL_WING,
+    MOVE_SUNNY_DAY,
+    MOVE_SWAGGER,
+    MOVE_SWIFT,
+    MOVE_THIEF,
+    MOVE_TOXIC,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_ONIXTRET
+
 #if P_FAMILY_KOTORA
 static const u16 sGorotoraTeachableLearnset[] = {
     MOVE_BODY_SLAM,

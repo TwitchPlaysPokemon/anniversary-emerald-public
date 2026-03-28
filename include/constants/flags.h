@@ -517,7 +517,7 @@
 #define FLAG_DEFEATED_LUGIA                  0x1DD
 
 #define FLAG_ITEM_DESERT_UNDERPASS           0x1DE 
-#define FLAG_UNUSED_0x1DF                    0x1DF // Unused Flag
+#define FLAG_ITEM_VICTORY_ROAD_1F_EXTRA                    0x1DF // Unused Flag
 #define FLAG_UNUSED_0x1E0                    0x1E0 // Unused Flag
 #define FLAG_UNUSED_0x1E1                    0x1E1 // Unused Flag
 #define FLAG_UNUSED_0x1E2                    0x1E2 // Unused Flag
