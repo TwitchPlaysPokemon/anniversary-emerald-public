@@ -5323,7 +5323,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DawnDP = {
 
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanORAS = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_BRENDAN,
+    .paletteTag = OBJ_EVENT_PAL_TAG_BRENDAN_EM,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,
