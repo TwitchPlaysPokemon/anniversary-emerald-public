@@ -12439,7 +12439,7 @@ static const u16 sOverqwilTeachableLearnset[] = {
     MOVE_BLIZZARD,
     MOVE_BRINE,
     MOVE_DARK_PULSE,
-    MOVE_DIVE,
+    MOVE_DIVE,    
     MOVE_DOUBLE_EDGE,
     MOVE_ENDURE,
     MOVE_FACADE,
