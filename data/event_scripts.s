@@ -1169,3 +1169,7 @@ EventScript_VsSeekerChargingDone::
 	.include "data/scripts/apricorn_tree.inc"
 
 	.include "data/maps/PetalburgSanctuary/scripts.inc"
+
+	.include "data/maps/MauvilleCity_FoodCourt/scripts.inc"
+
+	.include "data/maps/ArtisanCave_Host/scripts.inc"
