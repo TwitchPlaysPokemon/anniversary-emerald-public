@@ -17186,25 +17186,66 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_JENNA ===
 Name: JENNA
-Class: Pkmn Ranger
-Pic: Pokemon Ranger F
+Class: PkMn Trainer 1
+Pic: Jenna
 Gender: Female
 Music: Cool
-Items: Full Restore
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
-Bellossom
-Level: 41
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+ZTKBFCC (Heatmor) (F) @ Choice Specs 
+Level: 81
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Ability: White Smoke
+-Flamethrower
+-Dig
+-Drain Punch
+-Giga Drain
 
-Roserade
-Level: 41
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SOULCASKET (Spiritomb) (M) @ Leftovers
+Level: 78
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Ability: Infiltrator
+-Shadow Ball
+-Dark Pulse
+-Nasty Plot
+-Hypnosis
 
-Shiftry
-Level: 41
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+AACDF (Unfezant) (M) @ Choice Band
+Level: 78
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Ability: Rivalry
+-Return
+-Giga Impact
+-Fly
+-Steel Wing
+
+MAN (Jellicent) (M) @ Shell Bell
+Level: 75
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Ability: Damp
+-Surf
+-Shadow Ball
+-Ice Beam
+-Giga Drain
+
+MLcdDMGx    (Durant) (F) @ Expert Belt
+Level: 76
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Ability: Truant
+-Meteor Mash
+-X-Scissor
+-Dig
+-Giga Drain
+
+Frostbyt (Cryogonal) @ Life Orb
+Level: 76
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Ability: Levitate
+-Ice Beam
+-Flash Cannon
+-Light Screen
+-Recover
 
 === TRAINER_SOPHIA ===
 Name: SOPHIA
