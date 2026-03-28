@@ -1239,6 +1239,73 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_CHIQUIRTLE
 
+#if P_FAMILY_HOOTDUO
+    [SPECIES_NOCTDRIO] =
+    {
+        .baseHP        = 80,
+        .baseAttack    = 80,
+        .baseDefense   = 60,
+        .baseSpeed     = 85,
+        .baseSpAttack  = 68,
+        .baseSpDefense = 78,
+        .types = MON_TYPES(TYPE_FLYING, TYPE_NORMAL),
+        .catchRate = 64,
+        .expYield = 160,
+        .evYield_HP = 2,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 17,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
+        .abilities = { ABILITY_INSOMNIA, ABILITY_EARLY_BIRD, ABILITY_TINTED_LENS },
+        .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Noctdrio"),
+        .cryId = CRY_NOCTDRIO,
+        .natDexNum = NATIONAL_DEX_NOCTDRIO,
+        .categoryName = _("Owl"),
+        .height = 16,
+        .weight = 408,
+        .description = COMPOUND_STRING(
+			"Its extremely soft feathers make no\n"
+			"sound in flight. It silently sneaks\n"
+			"up on prey without being detected."),
+        .pokemonScale = 278,
+        .pokemonOffset = 3,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Noctdrio,
+        .frontPicSize = MON_COORDS_SIZE(40, 64),
+        .frontPicYOffset = 2,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 40),
+            ANIMCMD_FRAME(0, 20),
+        ),
+        .frontAnimId = ANIM_V_STRETCH,
+        .backPic = gMonBackPic_Noctdrio, // Placeholder
+        .backPicSize = MON_COORDS_SIZE(48, 64),
+        .backPicYOffset = 3,
+        .backAnimId = BACK_ANIM_TRIANGLE_DOWN,
+        .palette = gMonPalette_Noctdrio,
+        .shinyPalette = gMonShinyPalette_Noctdrio, // Placeholder
+        .iconSprite = gMonIcon_Noctdrio, // Placeholder
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(6, 11, SHADOW_SIZE_M)
+        FOOTPRINT(Noctdrio)
+        /*OVERWORLD(
+            sPicTable_Noctdrio,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+            gOverworldPalette_Noctdrio,
+            gShinyOverworldPalette_Noctdrio
+        )*/
+        .levelUpLearnset = sNoctdrioLevelUpLearnset,
+        .teachableLearnset = sNoctdrioTeachableLearnset,
+    },
+#endif //P_FAMILY_HOOTDUO
+
 // XG
 
 #if P_FAMILY_EEVEE

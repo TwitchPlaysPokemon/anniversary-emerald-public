@@ -42272,6 +42272,13 @@ static const u16 sMegastoiseTeachableLearnset[] = {
 };
 #endif //P_FAMILY_CHIQUIRTLE
 
+#if P_FAMILY_HOOTDUO
+static const u16 sNoctdrioTeachableLearnset[] = {
+    MOVE_ATTRACT,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_HOOTDUO
+
 #if P_FAMILY_KOTORA
 static const u16 sGorotoraTeachableLearnset[] = {
     MOVE_BODY_SLAM,
