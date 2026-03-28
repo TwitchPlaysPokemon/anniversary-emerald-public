@@ -40,20 +40,32 @@ LilycoveCity_CoveLilyMotel_2F_EventScript_GraphicArtist::
 	msgbox LilycoveCity_CoveLilyMotel_2F_Text_ImTheGraphicArtist, MSGBOX_NPC
 	end
 
-LilycoveCity_CoveLilyMotel_2F_EventScript_FatMan::
+LilycoveCity_CoveLilyMotel_2F_EventScript_Debug1::
 	chattybattle_single TRAINER_DEV_3, LilycoveCity_CoveLilyMotel_2F_Text_UuooIntro, LilycoveCity_CoveLilyMotel_2F_Text_UuooDefeat
 	chattyenable
 	msgbox LilycoveCity_CoveLilyMotel_2F_Text_GirlsAreCute, MSGBOX_NPC
 	end
 
-LilycoveCity_CoveLilyMotel_2F_EventScript_Woman::
+LilycoveCity_CoveLilyMotel_2F_EventScript_Debug2::
 	chattybattle_single TRAINER_DEV_1, LilycoveCity_CoveLilyMotel_2F_Text_PetraIntro, LilycoveCity_CoveLilyMotel_2F_Text_PetraDefeat
 	chattyenable
 	msgbox LilycoveCity_CoveLilyMotel_2F_Text_SeaBreezeTicklesHeart, MSGBOX_NPC
 	end
 
-LilycoveCity_CoveLilyMotel_2F_EventScript_GameBoyKid::
+LilycoveCity_CoveLilyMotel_2F_EventScript_Debug3::
 	chattybattle_single TRAINER_DEV_2, LilycoveCity_CoveLilyMotel_2F_Text_PetraIntro, LilycoveCity_CoveLilyMotel_2F_Text_PetraDefeat
+	chattyenable
+	msgbox LilycoveCity_CoveLilyMotel_2F_Text_NeverLeaveWithoutGameBoy, MSGBOX_NPC
+	end
+
+LilycoveCity_CoveLilyMotel_2F_EventScript_Translator1::
+	chattybattle_single TRAINER_JPDEV_1, LilycoveCity_CoveLilyMotel_2F_Text_JpBlueIntro, LilycoveCity_CoveLilyMotel_2F_Text_JpBlueDefeat
+	chattyenable
+	msgbox LilycoveCity_CoveLilyMotel_2F_Text_SeaBreezeTicklesHeart, MSGBOX_NPC
+	end
+
+LilycoveCity_CoveLilyMotel_2F_EventScript_Translator2::
+	chattybattle_single TRAINER_JPDEV_2, LilycoveCity_CoveLilyMotel_2F_Text_JpGreenIntro, LilycoveCity_CoveLilyMotel_2F_Text_JpGreenDefeat
 	chattyenable
 	msgbox LilycoveCity_CoveLilyMotel_2F_Text_NeverLeaveWithoutGameBoy, MSGBOX_NPC
 	end
@@ -198,3 +210,15 @@ LilycoveCity_CoveLilyMotel_2F_Text_UuooIntro:
 	
 LilycoveCity_CoveLilyMotel_2F_Text_UuooDefeat:
 	.string "next$"
+
+LilycoveCity_CoveLilyMotel_2F_Text_JpBlueIntro:
+	.string "jô$"
+	
+LilycoveCity_CoveLilyMotel_2F_Text_JpBlueDefeat:
+	.string "shita$"
+
+LilycoveCity_CoveLilyMotel_2F_Text_JpGreenIntro:
+	.string "hidari2$"
+	
+LilycoveCity_CoveLilyMotel_2F_Text_JpGreenDefeat:
+	.string "migi2$"

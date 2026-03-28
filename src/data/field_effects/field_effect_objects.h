@@ -1124,22 +1124,22 @@ const struct SpriteTemplate gFieldEffectObjectTemplate_MountainDisguise = {
     .callback = UpdateDisguiseFieldEffect,
 };
 
-static const struct SpriteFrameImage sPicTable_SandDisguisePlaceholder[] = {
-    overworld_frame(gFieldEffectObjectPic_SandDisguisePlaceholder, 2, 4, 0),
-    overworld_frame(gFieldEffectObjectPic_SandDisguisePlaceholder, 2, 4, 1),
-    overworld_frame(gFieldEffectObjectPic_SandDisguisePlaceholder, 2, 4, 2),
-    overworld_frame(gFieldEffectObjectPic_SandDisguisePlaceholder, 2, 4, 3),
-    overworld_frame(gFieldEffectObjectPic_SandDisguisePlaceholder, 2, 4, 4),
-    overworld_frame(gFieldEffectObjectPic_SandDisguisePlaceholder, 2, 4, 5),
-    overworld_frame(gFieldEffectObjectPic_SandDisguisePlaceholder, 2, 4, 6),
+static const struct SpriteFrameImage sPicTable_SandDisguise[] = {
+    overworld_frame(gFieldEffectObjectPic_SandDisguise, 2, 4, 0),
+    overworld_frame(gFieldEffectObjectPic_SandDisguise, 2, 4, 1),
+    overworld_frame(gFieldEffectObjectPic_SandDisguise, 2, 4, 2),
+    overworld_frame(gFieldEffectObjectPic_SandDisguise, 2, 4, 3),
+    overworld_frame(gFieldEffectObjectPic_SandDisguise, 2, 4, 4),
+    overworld_frame(gFieldEffectObjectPic_SandDisguise, 2, 4, 5),
+    overworld_frame(gFieldEffectObjectPic_SandDisguise, 2, 4, 6),
 };
 
-const struct SpriteTemplate gFieldEffectObjectTemplate_SandDisguisePlaceholder = {
+const struct SpriteTemplate gFieldEffectObjectTemplate_SandDisguise = {
     .tileTag = TAG_NONE,
-    .paletteTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_DISGUISE,
     .oam = &gObjectEventBaseOam_16x32,
     .anims = sAnimTable_TreeDisguise,
-    .images = sPicTable_SandDisguisePlaceholder,
+    .images = sPicTable_SandDisguise,
     .affineAnims = gDummySpriteAffineAnimTable,
     .callback = UpdateDisguiseFieldEffect,
 };

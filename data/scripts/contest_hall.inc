@@ -1196,11 +1196,16 @@ ContestHall_EventScript_ReceiveContestRibbon::
 	waitfanfare
 	special BufferContestWinnerMonName
 	msgbox ContestHall_Text_PutRibbonOnMon, MSGBOX_DEFAULT
+	msgbox ContestHall_Text_AndOfCourse, MSGBOX_DEFAULT
+	goto_if_eq VAR_CONTEST_RANK, CONTEST_RANK_NORMAL, ContestHall_EventScript_GiveNormalRankPrize
+	goto_if_eq VAR_CONTEST_RANK, CONTEST_RANK_SUPER, ContestHall_EventScript_GiveSuperRankPrize
+	goto_if_eq VAR_CONTEST_RANK, CONTEST_RANK_HYPER, ContestHall_EventScript_GiveHyperRankPrize
+	goto_if_eq VAR_CONTEST_RANK, CONTEST_RANK_MASTER, ContestHall_EventScript_GiveMasterRankPrize
 	releaseall
 	return
 	
 ContestHall_EventScript_TrySetLisiaVisible::
-	goto_if_eq VAR_CONTEST_RANK, CONTEST_RANK_NORMAL, ContestHall_EventScript_SetLisiaVisible
+	goto_if_eq VAR_CONTEST_RANK, CONTEST_RANK_MASTER, ContestHall_EventScript_SetLisiaVisible
 	return
 
 ContestHall_EventScript_SetLisiaVisible::
@@ -1620,6 +1625,10 @@ ContestHall_Text_ReceivedRibbon:
 ContestHall_Text_PutRibbonOnMon:
 	.string "{PLAYER} put the RIBBON on\n"
 	.string "{STR_VAR_1}.$"
+
+ContestHall_Text_AndOfCourse:
+	.string "And of course, this special\n"
+	.string "prize as well!$"
 
 ContestHall_Text_PickUpPrizeAtCounterLater:
 	.string "Please pick up your prize at\n"
