@@ -1307,8 +1307,6 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 #endif //P_FAMILY_HOOTDUO
 
 #if P_FAMILY_ONIXTRET
-
-#if P_GEN_2_CROSS_EVOS
     [SPECIES_STEELURRET] =
     {
         .baseHP        = 80,
@@ -1364,7 +1362,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .iconSprite = gMonIcon_Steelurret, // Placeholder
         .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
-        SHADOW(2, 12, SHADOW_SIZE_XL_BATTLE_ONLY)
+        SHADOW(3, 11, SHADOW_SIZE_XL_BATTLE_ONLY)
         FOOTPRINT(Steelurret)
         /*OVERWORLD(
             sPicTable_Steelurret,
