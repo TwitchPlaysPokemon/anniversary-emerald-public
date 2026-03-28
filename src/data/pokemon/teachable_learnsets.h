@@ -10811,6 +10811,7 @@ static const u16 sQwilfishHisuiTeachableLearnset[] = {
 
 static const u16 sOverqwilTeachableLearnset[] = {
     MOVE_BLIZZARD,
+    MOVE_DIVE,
     MOVE_DOUBLE_EDGE,
     MOVE_ENDURE,
     MOVE_FACADE,
