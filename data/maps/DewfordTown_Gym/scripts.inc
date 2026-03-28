@@ -442,6 +442,9 @@ DewfordTown_Gym_Text_GymStatueCertified:
 	.string "{PLAYER}$"
 
 DewfordTown_Gym_Text_BrawlyPreRematch:
+	.string "anarchy$"
+
+DewfordTown_Gym_Text_BrawlyPreRematchOld:
 	.string "BRAWLY: A wave may draw back, but it\n"
 	.string "always returns to the shore.\p"
 	.string "A giant wave of a talent like you…\n"
@@ -450,6 +453,9 @@ DewfordTown_Gym_Text_BrawlyPreRematch:
 	.string "you've gone!$"
 
 DewfordTown_Gym_Text_BrawlyRematchDefeat:
+	.string "democracy$"
+
+DewfordTown_Gym_Text_BrawlyRematchDefeatOld:
 	.string "Wow!\n"
 	.string "Swamped again!$"
 

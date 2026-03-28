@@ -6167,6 +6167,12 @@ Cry_Phancero::
 	.incbin "sound/direct_sound_samples/cries/phancero.bin"
 .endif @ P_FAMILY_PHANCERO
 
+.if P_FAMILY_CHIQUIRTLE == TRUE
+	.align 2
+Cry_Megastoise::
+	.incbin "sound/direct_sound_samples/cries/megastoise.bin"
+.endif @ P_FAMILY_CHIQUIRTLE
+
 .if P_FAMILY_PIKACHU == TRUE
 	.align 2
 Cry_Machu::
@@ -6297,6 +6303,36 @@ Cry_Amogusmathias::
 Cry_Amogusatma::
 	.incbin "sound/direct_sound_samples/cries/amogusatma.bin"
 .endif @ P_EXTRA_FORMS
+
+.if P_FAMILY_ZIGZAGOON == TRUE
+	.align 2
+Cry_Dragoone::
+	.incbin "sound/direct_sound_samples/cries/dragoone.bin"
+.endif @ P_FAMILY_ZIGZAGOON
+
+.if P_FAMILY_GHASTLIER == TRUE
+	.align 2
+Cry_Gengaze::
+	.incbin "sound/direct_sound_samples/cries/gengaze.bin"
+.endif @ P_FAMILY_GHASTLIER
+
+.if P_FAMILY_GRAVEIL == TRUE
+	.align 2
+Cry_Azombarill::
+	.incbin "sound/direct_sound_samples/cries/azombarill.bin"
+.endif @ P_FAMILY_GRAVEIL
+
+.if P_FAMILY_SCAR_LUGIA == TRUE
+	.align 2
+Cry_ScarLugia::
+	.incbin "sound/direct_sound_samples/cries/scar_lugia.bin"
+.endif @ P_FAMILY_SCAR_LUGIA
+
+.if P_FAMILY_TEA_BARQAN == TRUE
+	.align 2
+Cry_TeaBarqan::
+	.incbin "sound/direct_sound_samples/cries/tea_barqan.bin"
+.endif @ P_FAMILY_TEA_BARQAN
 
 .if P_FAMILY_MADIO == TRUE
 	.align 2

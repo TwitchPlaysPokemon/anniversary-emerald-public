@@ -2433,6 +2433,10 @@ gCryTable::
 	cry Cry_Phancero
 .endif @ P_FAMILY_PHANCERO
 
+.if P_FAMILY_CHIQUIRTLE == TRUE
+	cry Cry_Megastoise
+.endif @ P_FAMILY_CHIQUIRTLE
+
 .if P_FAMILY_PIKACHU == TRUE
 	cry Cry_Machu
 .endif @ P_FAMILY_PIKACHU
@@ -2496,6 +2500,22 @@ gCryTable::
 	cry Cry_Amogusmathias
 	cry Cry_Amogusatma
 .endif @ P_EXTRA_FORMS
+
+.if P_FAMILY_ZIGZAGOON == TRUE
+	cry Cry_Dragoone
+.endif @ P_FAMILY_ZIGZAGOON
+.if P_FAMILY_GHASTLIER == TRUE
+	cry Cry_Gengaze
+.endif @ P_FAMILY_GHASTLIER
+.if P_FAMILY_GRAVEIL == TRUE
+	cry Cry_Azombarill
+.endif @ P_FAMILY_GRAVEIL
+.if P_FAMILY_SCAR_LUGIA == TRUE
+	cry Cry_ScarLugia
+.endif @ P_FAMILY_SCAR_LUGIA
+.if P_FAMILY_TEA_BARQAN == TRUE
+	cry Cry_TeaBarqan
+.endif @ P_FAMILY_TEA_BARQAN
 .if P_FAMILY_MADIO == TRUE
 	cry Cry_Gluemadio
 	cry Cry_Earthmadio
@@ -4947,6 +4967,10 @@ gCryTable_Reverse::
 	cry_reverse Cry_Phancero
 .endif @ P_FAMILY_PHANCERO
 
+.if P_FAMILY_CHIQUIRTLE == TRUE
+	cry_reverse Cry_Megastoise
+.endif @ P_FAMILY_CHIQUIRTLE
+
 .if P_FAMILY_PIKACHU == TRUE
 	cry_reverse Cry_Machu
 .endif @ P_FAMILY_PIKACHU
@@ -5010,6 +5034,22 @@ gCryTable_Reverse::
 	cry_reverse Cry_Amogusmathias
 	cry_reverse Cry_Amogusatma
 .endif @ P_EXTRA_FORMS
+
+.if P_FAMILY_ZIGZAGOON == TRUE
+	cry_reverse Cry_Dragoone
+.endif @ P_FAMILY_ZIGZAGOON
+.if P_FAMILY_GHASTLIER == TRUE
+	cry_reverse Cry_Gengaze
+.endif @ P_FAMILY_GHASTLIER
+.if P_FAMILY_GRAVEIL == TRUE
+	cry_reverse Cry_Azombarill
+.endif @ P_FAMILY_GRAVEIL
+.if P_FAMILY_SCAR_LUGIA == TRUE
+	cry_reverse Cry_ScarLugia
+.endif @ P_FAMILY_SCAR_LUGIA
+.if P_FAMILY_TEA_BARQAN == TRUE
+	cry_reverse Cry_TeaBarqan
+.endif @ P_FAMILY_TEA_BARQAN
 .if P_FAMILY_MADIO == TRUE
 	cry_reverse Cry_Gluemadio
 	cry_reverse Cry_Earthmadio
