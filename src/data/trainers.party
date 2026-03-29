@@ -17368,7 +17368,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_JENNA ===
 Name: Jd
-Class: PkMn Trainer 1
+Class: Unova BW3
 Pic: Jenna
 Gender: Female
 Music: Cool
@@ -17511,23 +17511,82 @@ Ball: Poke Ball
 -Synthesis
 -Solar Beam
 
-=== TRAINER_CATHERINE_3 ===
-Name: CATHERINE
-Class: Pkmn Ranger
-Pic: Pokemon Ranger F
+=== TRAINER_GHOST ===
+Name: 1
+Class: PkMn Trainer 1
+Pic: Ghost
 Gender: Female
-Music: Cool
-Items: Full Restore
+Music: Suspicious
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Smart Mon Choices / Prediction
 
-Gloom
-Level: 33
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+F4 (Azombarill) (F) @ Shell Bell
+Level: 83
+Ability: Huge Power
+Ball: Poke Ball
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+EVs: 68 HP / 103 Atk / 103 Def / 106 SpA / 32 SpD / 98 Spe 
+-Waterfall
+-Rollout
+-Rock Smash
+-Yawn
 
-Roselia
-Level: 33
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Alt (Celebi) @ Focus Band
+Level: 71
+Ability: Natural Cure
+Ball: Poke Ball
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+EVs: 136 HP / 87 Atk / 114 Def / 66 SpA / 22 SpD / 85 Spe 
+-Psychic
+-Water Spout
+-Eruption
+-Soft-boiled
+
+Téa Barqán (M) @ Lax Incense
+Level: 65
+Ability: Marvel Scale
+Ball: Ultra Ball
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+EVs: 45 HP / 77 Atk / 26 Def / 61 SpA / 36 SpD / 49 Spe 
+-Dragon Claw
+-Rock Slide
+-Giga Drain
+-Recover
+
+Bacevy (Gengaze) (M) @ Magnet
+Level: 65
+Ability: Levitate
+Ball: Poke Ball
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+EVs: 105 HP / 88 Atk / 83 Def / 59 SpA / 45 SpD / 130 Spe 
+-Thunderbolt
+-Ice Punch
+-Hypnosis
+-Curse
+
+UOI71aa (Dragoone) (F) @ EXP Share
+Level: 54
+Ability: Pickup
+Ball: Ultra Ball
+Shiny: Yes
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+EVs: 84 HP / 140 Atk / 28 Def / 75 SpA / 23 SpD / 83 Spe 
+-Outrage
+-Slash
+-Earthquake
+-Dive
+
+ADDDDJl.. (Scar Lugia) @ Leftovers
+Level: 54
+Ability: Pressure
+Ball: Poke Ball
+Shiny: Yes
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+EVs: 86 HP / 76 Atk / 69 Def / 102 SpA / 44 SpD / 133 Spe 
+-Fly
+-Ice Beam
+-Toxic
+-Recover
 
 === TRAINER_CATHERINE_4 ===
 Name: CATHERINE
