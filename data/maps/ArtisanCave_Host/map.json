@@ -15,7 +15,7 @@
   "connections": null,
   "object_events": [
     {
-      "graphics_id": "OBJ_EVENT_GFX_APRICORN_TREE",
+      "graphics_id": "OBJ_EVENT_GFX_GHOST",
       "x": 10,
       "y": 5,
       "elevation": 0,
