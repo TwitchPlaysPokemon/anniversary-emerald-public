@@ -679,9 +679,9 @@
 #define FLAG_RECEIVED_DIPLOMA                0x272 // Previously Unused Flag
 #define FLAG_BATTLED_BIRCH                   0x273 // Previously Unused Flag
 #define FLAG_HIDE_LEAGUE_RED                 0x274 // Previously Unused Flag
+#define FLAG_HIDE_PHANCERO                   0x275 // Previously Unused Flag
+#define FLAG_DEFEATED_PHANCERO               0x276 // Previously Unused Flag
 
-#define FLAG_UNUSED_0x275  0x275 // Unused Flag
-#define FLAG_UNUSED_0x276  0x276 // Unused Flag
 #define FLAG_UNUSED_0x277  0x277 // Unused Flag
 #define FLAG_UNUSED_0x278  0x278 // Unused Flag
 #define FLAG_UNUSED_0x279  0x279 // Unused Flag

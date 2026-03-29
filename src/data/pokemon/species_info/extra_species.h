@@ -909,15 +909,15 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(1, 17, SHADOW_SIZE_XL_BATTLE_ONLY)
         FOOTPRINT(Phancero)
-        /*OVERWORLD(
+        OVERWORLD(
             sPicTable_Phancero,
             SIZE_32x32,
             SHADOW_SIZE_M,
-            TRACKS_FOOT,
+            TRACKS_NONE,
             sAnimTable_Following,
             gOverworldPalette_Phancero,
             gShinyOverworldPalette_Phancero
-        )*/
+        )
         .isLegendary = TRUE,
         .isFrontierBanned = TRUE,
         .perfectIVCount = LEGENDARY_PERFECT_IV_COUNT,
