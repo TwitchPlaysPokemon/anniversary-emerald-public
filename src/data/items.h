@@ -15148,66 +15148,66 @@ const struct Item gItemsInfo[] =
 	
     [ITEM_EASY_ORB] =
     {
-        .name = ITEM_NAME("Poké Ball"),
+        .name = ITEM_NAME("Easy Orb"),
         .price = 200,
         .description = COMPOUND_STRING(
             "A tool used for\n"
             "catching wild\n"
-            "Pokémon."),
+            "Bonéka."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
-        .secondaryId = BALL_POKE,
-        .iconPic = gItemIcon_PokeBall,
-        .iconPalette = gItemIconPalette_PokeBall,
+        .secondaryId = BALL_EASY,
+        .iconPic = gItemIcon_EasyOrb,
+        .iconPalette = gItemIconPalette_EasyOrb,
     },
 	
     [ITEM_NORMAL_ORB] =
     {
-        .name = ITEM_NAME("Poké Ball"),
-        .price = 200,
+        .name = ITEM_NAME("Normal Orb"),
+        .price = 600,
         .description = COMPOUND_STRING(
-            "A tool used for\n"
-            "catching wild\n"
-            "Pokémon."),
+            "A good Orb with a\n"
+            "higher catch rate\n"
+            "than an Easy Orb."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
-        .secondaryId = BALL_POKE,
-        .iconPic = gItemIcon_PokeBall,
-        .iconPalette = gItemIconPalette_PokeBall,
+        .secondaryId = BALL_NORMAL,
+        .iconPic = gItemIcon_NormalOrb,
+        .iconPalette = gItemIconPalette_NormalOrb,
     },
 	
     [ITEM_LUNATIC_ORB] =
     {
-        .name = ITEM_NAME("Poké Ball"),
-        .price = 200,
+        .name = ITEM_NAME("Lunatic Orb"),
+        .price = 0,
         .description = COMPOUND_STRING(
-            "A tool used for\n"
-            "catching wild\n"
-            "Pokémon."),
+            "The best Orb that\n"
+            "catches a Bonéka\n"
+            "without fail."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
-        .secondaryId = BALL_POKE,
-        .iconPic = gItemIcon_PokeBall,
-        .iconPalette = gItemIconPalette_PokeBall,
+        .secondaryId = BALL_LUNATIC,
+        .iconPic = gItemIcon_LunaticOrb,
+        .iconPalette = gItemIconPalette_LunaticOrb,
     },
 	
     [ITEM_MOE_BALL] =
     {
-        .name = ITEM_NAME("Poké Ball"),
+        .name = ITEM_NAME("Moé Ball"),
         .price = 200,
         .description = COMPOUND_STRING(
             "A tool used for\n"
             "catching wild\n"
-            "Pokémon."),
+            "Moémon."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
-        .secondaryId = BALL_POKE,
-        .iconPic = gItemIcon_PokeBall,
-        .iconPalette = gItemIconPalette_PokeBall,
+        .secondaryId = BALL_MOE,
+        .iconPic = gItemIcon_MoeBall,
+        .iconPalette = gItemIconPalette_MoeBall,
     },
 	
     [ITEM_PINK_BOW] =

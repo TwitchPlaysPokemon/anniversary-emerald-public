@@ -12438,6 +12438,7 @@ static const u16 sOverqwilTeachableLearnset[] = {
     MOVE_BLIZZARD,
     MOVE_BRINE,
     MOVE_DARK_PULSE,
+    MOVE_DIVE,
     MOVE_DOUBLE_EDGE,
     MOVE_ENDURE,
     MOVE_FACADE,
@@ -42227,6 +42228,13 @@ static const u16 sLibabeelTeachableLearnset[] = {
 };
 #endif //P_FAMILY_LIBABEEL
 
+#if P_FAMILY_CIRNO
+static const u16 sCirnoTeachableLearnset[] = {
+    MOVE_ICE_PUNCH,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_CIRNO
+
 #if P_FAMILY_CHIQUIRTLE
 static const u16 sMegastoiseTeachableLearnset[] = {
     MOVE_ATTRACT,
@@ -42275,9 +42283,63 @@ static const u16 sMegastoiseTeachableLearnset[] = {
 #if P_FAMILY_HOOTDUO
 static const u16 sNoctdrioTeachableLearnset[] = {
     MOVE_ATTRACT,
+    MOVE_DOUBLE_TEAM,
+    MOVE_DREAM_EATER,
+    MOVE_ENDURE,
+    MOVE_FLASH,
+    MOVE_FLY,
+    MOVE_HYPER_BEAM,
+    MOVE_MUD_SLAP,
+    MOVE_PROTECT,
+    MOVE_REFLECT,
+    MOVE_REST,
+    MOVE_SLEEP_TALK,
+    MOVE_SNORE,
+    MOVE_STEEL_WING,
+    MOVE_SUNNY_DAY,
+    MOVE_SWAGGER,
+    MOVE_SWIFT,
+    MOVE_THIEF,
+    MOVE_TOXIC,
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_HOOTDUO
+
+#if P_FAMILY_ONIXTRET
+static const u16 sSteelurretTeachableLearnset[] = {
+    MOVE_ATTRACT,
+    MOVE_CUT,
+    MOVE_DEFENSE_CURL,
+    MOVE_DIG,
+    MOVE_DOUBLE_TEAM,
+    MOVE_EARTHQUAKE,
+    MOVE_ENDURE,
+    MOVE_FIRE_PUNCH,
+    MOVE_FURY_CUTTER,
+    MOVE_HYPER_BEAM,
+    MOVE_ICE_PUNCH,
+    MOVE_IRON_TAIL,
+    MOVE_MUD_SLAP,
+    MOVE_PROTECT,
+    MOVE_REST,
+    MOVE_ROAR,
+    MOVE_ROCK_SLIDE,
+    MOVE_ROCK_SMASH,
+    MOVE_ROLLOUT,
+    MOVE_SANDSTORM,
+    MOVE_SHADOW_BALL,
+    MOVE_SLEEP_TALK,
+    MOVE_SNORE,
+    MOVE_STRENGTH,
+    MOVE_SUNNY_DAY,
+    MOVE_SURF,
+    MOVE_SWAGGER,
+    MOVE_SWIFT,
+    MOVE_THIEF,
+    MOVE_TOXIC,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_ONIXTRET
 
 #if P_FAMILY_KOTORA
 static const u16 sGorotoraTeachableLearnset[] = {

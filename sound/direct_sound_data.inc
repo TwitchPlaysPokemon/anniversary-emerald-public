@@ -6167,6 +6167,12 @@ Cry_Phancero::
 	.incbin "sound/direct_sound_samples/cries/phancero.bin"
 .endif @ P_FAMILY_PHANCERO
 
+.if P_FAMILY_CIRNO == TRUE
+	.align 2
+Cry_Cirno::
+	.incbin "sound/direct_sound_samples/cries/cirno.bin"
+.endif @ P_FAMILY_CIRNO
+
 .if P_FAMILY_CHIQUIRTLE == TRUE
 	.align 2
 Cry_Megastoise::
@@ -6178,6 +6184,12 @@ Cry_Megastoise::
 Cry_Noctdrio::
 	.incbin "sound/direct_sound_samples/cries/noctdrio.bin"
 .endif @ P_FAMILY_HOOTDUO
+
+.if P_FAMILY_ONIXTRET == TRUE
+	.align 2
+Cry_Steelurret::
+	.incbin "sound/direct_sound_samples/cries/steelurret.bin"
+.endif @ P_FAMILY_ONIXTRET
 
 .if P_FAMILY_PIKACHU == TRUE
 	.align 2

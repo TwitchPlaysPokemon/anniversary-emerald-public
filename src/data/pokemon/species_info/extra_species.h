@@ -157,6 +157,77 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_M
 
+// Touhoumon
+
+#if P_FAMILY_CIRNO
+    [SPECIES_CIRNO] =
+    {
+        .baseHP        = 70,
+        .baseAttack    = 105,
+        .baseDefense   = 65,
+        .baseSpeed     = 105,
+        .baseSpAttack  = 125,
+        .baseSpDefense = 30,
+        .types = MON_TYPES(TYPE_ICE, TYPE_FLYING),
+        .catchRate = 45,
+        .expYield = 180,
+        .evYield_SpAttack = 3,
+        .itemCommon = ITEM_ASPEAR_BERRY,
+        .itemRare = ITEM_PETAYA_BERRY,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE, EGG_GROUP_FAIRY),
+        .abilities = { ABILITY_SPEED_BOOST, ABILITY_GUTS, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_YELLOW,
+        .speciesName = _("Cirno"),
+        .cryId = CRY_CIRNO,
+        .natDexNum = NATIONAL_DEX_CIRNO,
+        .categoryName = _("Ice Fairy"),
+        .height = 5,
+        .weight = 500,
+        .description = COMPOUND_STRING(
+			"She can usually be seen while\n"
+			"playing in Misty Lake. She is\n"
+			"the perfect baka."),
+        .pokemonScale = 426,
+        .pokemonOffset = 10,
+        .trainerScale = 256,
+        .trainerOffset = -2,
+        .frontPic = gMonFrontPic_Cirno,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 2,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_RISING_WOBBLE,
+        .backPic = gMonBackPic_Cirno,
+        .backPicSize = MON_COORDS_SIZE(56, 56),
+        .backPicYOffset = 1,
+        .backAnimId = BACK_ANIM_SHAKE_GLOW_BLUE,
+        .palette = gMonPalette_Cirno,
+        .shinyPalette = gMonShinyPalette_Cirno,
+        .iconSprite = gMonIcon_Cirno,
+        .iconPalIndex = 1, // Bad palette
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(1, 10, SHADOW_SIZE_M)
+        FOOTPRINT(Cirno)
+        /*OVERWORLD(
+            sPicTable_Cirno,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Cirno,
+            gShinyOverworldPalette_Cirno
+        )*/
+        .levelUpLearnset = sCirnoLevelUpLearnset,
+        .teachableLearnset = sCirnoTeachableLearnset, // Incomplete
+    },
+#endif //P_FAMILY_CIRNO
+
 // Moemon
 
 #if P_FAMILY_CHARMANDER
@@ -1305,6 +1376,78 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .teachableLearnset = sNoctdrioTeachableLearnset,
     },
 #endif //P_FAMILY_HOOTDUO
+
+#if P_FAMILY_ONIXTRET
+    [SPECIES_STEELURRET] =
+    {
+        .baseHP        = 80,
+        .baseAttack    = 81,
+        .baseDefense   = 132,
+        .baseSpeed     = 60,
+        .baseSpAttack  = 50,
+        .baseSpDefense = 60,
+        .types = MON_TYPES(TYPE_STEEL, TYPE_NORMAL),
+        .catchRate = 47,
+        .expYield = 156,
+        .evYield_Defense = 2,
+        .itemRare = ITEM_METAL_COAT,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL, EGG_GROUP_FIELD),
+        .abilities = { ABILITY_ROCK_HEAD, ABILITY_KEEN_EYE, ABILITY_SHEER_FORCE },
+        .bodyColor = BODY_COLOR_GRAY,
+        .speciesName = _("Steelurret"),
+        .cryId = CRY_STEELURRET,
+        .natDexNum = NATIONAL_DEX_STEELURRET,
+        .categoryName = _("Iron Snake"),
+        .height = 92,
+        .weight = 4000,
+        .description = COMPOUND_STRING(
+			"The many small metal particles that\n"
+			"cover this Pokémon's body reflect\n"
+			"bright light well."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 516,
+        .trainerOffset = 13,
+        .frontPic = gMonFrontPic_Steelurret,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 7),
+            ANIMCMD_FRAME(1, 21),
+            ANIMCMD_FRAME(0, 13),
+            ANIMCMD_FRAME(1, 21),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_V_SHAKE,
+        .frontAnimDelay = 45,
+        .backPic = gMonBackPic_Steelurret, // Placeholder
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 2,
+        .backAnimId = BACK_ANIM_V_SHAKE,
+        .palette = gMonPalette_Steelurret,
+        .shinyPalette = gMonShinyPalette_Steelurret, // Placeholder
+        .iconSprite = gMonIcon_Steelurret, // Placeholder
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(3, 11, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Steelurret)
+        /*OVERWORLD(
+            sPicTable_Steelurret,
+            SIZE_64x64,
+            SHADOW_SIZE_M,
+            TRACKS_SLITHER,
+            sAnimTable_Following,
+            gOverworldPalette_Steelurret,
+            gShinyOverworldPalette_Steelurret
+        )*/
+        .levelUpLearnset = sSteelurretLevelUpLearnset,
+        .teachableLearnset = sSteelurretTeachableLearnset,
+    },
+#endif //P_FAMILY_ONIXTRET
 
 // XG
 
