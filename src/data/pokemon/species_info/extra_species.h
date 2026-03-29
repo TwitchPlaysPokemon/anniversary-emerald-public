@@ -157,6 +157,77 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_M
 
+// Touhoumon
+
+#if P_FAMILY_CIRNO
+    [SPECIES_CIRNO] =
+    {
+        .baseHP        = 70,
+        .baseAttack    = 105,
+        .baseDefense   = 65,
+        .baseSpeed     = 105,
+        .baseSpAttack  = 125,
+        .baseSpDefense = 30,
+        .types = MON_TYPES(TYPE_ICE, TYPE_FLYING),
+        .catchRate = 45,
+        .expYield = 180,
+        .evYield_SpAttack = 3,
+        .itemCommon = ITEM_ASPEAR_BERRY,
+        .itemRare = ITEM_PETAYA_BERRY,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE, EGG_GROUP_FAIRY),
+        .abilities = { ABILITY_SPEED_BOOST, ABILITY_GUTS, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_YELLOW,
+        .speciesName = _("Cirno"),
+        .cryId = CRY_CIRNO,
+        .natDexNum = NATIONAL_DEX_CIRNO,
+        .categoryName = _("Ice Fairy"),
+        .height = 5,
+        .weight = 500,
+        .description = COMPOUND_STRING(
+			"She can usually be seen while\n"
+			"playing in Misty Lake. She is\n"
+			"the perfect baka."),
+        .pokemonScale = 426,
+        .pokemonOffset = 10,
+        .trainerScale = 256,
+        .trainerOffset = -2,
+        .frontPic = gMonFrontPic_Cirno,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 2,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_RISING_WOBBLE,
+        .backPic = gMonBackPic_Cirno,
+        .backPicSize = MON_COORDS_SIZE(56, 56),
+        .backPicYOffset = 1,
+        .backAnimId = BACK_ANIM_SHAKE_GLOW_BLUE,
+        .palette = gMonPalette_Cirno,
+        .shinyPalette = gMonShinyPalette_Cirno,
+        .iconSprite = gMonIcon_Cirno,
+        .iconPalIndex = 1, // Bad palette
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(1, 10, SHADOW_SIZE_M)
+        FOOTPRINT(Cirno)
+        /*OVERWORLD(
+            sPicTable_Cirno,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Cirno,
+            gShinyOverworldPalette_Cirno
+        )*/
+        .levelUpLearnset = sCirnoLevelUpLearnset,
+        .teachableLearnset = sCirnoTeachableLearnset, // Incomplete
+    },
+#endif //P_FAMILY_CIRNO
+
 // Moemon
 
 #if P_FAMILY_CHARMANDER

@@ -306,6 +306,22 @@
     "EggMoves": [
 	  ]
   },
+  "CIRNO": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_ICE_PUNCH"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
   "MEGASTOISE": {
     "LevelMoves": [
       {

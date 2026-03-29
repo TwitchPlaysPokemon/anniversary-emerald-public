@@ -630,6 +630,12 @@
 #define P_FAMILY_SCAR_LUGIA              P_EXTRA_POKEMON
 #define P_FAMILY_TEA_BARQAN              P_EXTRA_POKEMON
 #define P_FAMILY_MADIO                   P_EXTRA_POKEMON
+#define P_FAMILY_SANAE                   P_EXTRA_POKEMON
+#define P_FAMILY_CIRNO                   P_EXTRA_POKEMON
+#define P_FAMILY_MOMIJI                  P_EXTRA_POKEMON
+#define P_FAMILY_SATORI                  P_EXTRA_POKEMON
+#define P_FAMILY_TOKIKO                  P_EXTRA_POKEMON
+#define P_FAMILY_MIMA                    P_EXTRA_POKEMON
 #define P_FAMILY_PHANCERO                P_EXTRA_POKEMON
 
 #define P_EXTRA_FORMS                    TRUE
