@@ -40,6 +40,8 @@ enum __attribute__((packed)) Type
     NUMBER_OF_MON_TYPES
 };
 
+#define NUMBER_OF_MON_TERATYPES TYPE_ABNORMAL + 1
+
 // Pokémon egg groups
 #define EGG_GROUP_NONE                0
 #define EGG_GROUP_MONSTER             1
