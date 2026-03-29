@@ -2067,7 +2067,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TRICK_MASTER_1 ===
-Name: Master
+Name: MASTER
 Class: Trick Master
 Pic: Trick Master
 Gender: Male
@@ -2136,7 +2136,7 @@ IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 - Toxic
 
 === TRAINER_TRICK_MASTER_2 ===
-Name: Master
+Name: MASTER
 Class: Trick Master
 Pic: Trick Master
 Gender: Male
