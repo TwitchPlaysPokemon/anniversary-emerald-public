@@ -1173,3 +1173,5 @@ EventScript_VsSeekerChargingDone::
 	.include "data/maps/MauvilleCity_FoodCourt/scripts.inc"
 
 	.include "data/maps/ArtisanCave_Host/scripts.inc"
+
+	.include "data/maps/ArtisanCave_Mausoleum/scripts.inc"

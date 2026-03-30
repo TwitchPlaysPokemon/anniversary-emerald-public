@@ -567,7 +567,7 @@
 #define TRAINER_SOPHIA                      561
 #define TRAINER_EXTRA_MADIO_CAVE_2          562
 #define TRAINER_GHOST                       563
-#define TRAINER_CATHERINE_4                 564
+#define TRAINER_GDO                564
 #define TRAINER_CATHERINE_5                 565
 #define TRAINER_JULIO                       566
 #define TRAINER_GRUNT_SEAFLOOR_CAVERN_5     567

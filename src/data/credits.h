@@ -413,6 +413,7 @@ static const u8 sCreditsText_TPPFCrys[]                    = _("TPP Fused Crysta
 static const u8 sCreditsText_Legtendga[]                    = _("Legtendga");
 static const u8 sCreditsText_PKMNGrandColo[]                    = _("POKéMON Grand Colosseum");
 static const u8 sCreditsText_Kya[]                    = _("Kya");
+static const u8 sCreditsText_GDO[]                    = _("A Grand Day Out");
 static const u8 sCreditsText_HypnosLullaby[]                    = _("Hypno’s Lullaby");
 static const u8 sCreditsText_Moemon[]                    = _("Moemon Fire Red Revival");
 static const u8 sCreditsText_Moetal[]                    = _("Moetal");
@@ -773,6 +774,7 @@ static const struct CreditsEntry sCreditsEntry_TPPFCrys   = { 0,  TRUE, sCredits
 static const struct CreditsEntry sCreditsEntry_Legtendga   = { 11,  FALSE, sCreditsText_Legtendga};
 static const struct CreditsEntry sCreditsEntry_PKMNGrandColo   = { 0,  TRUE, sCreditsText_PKMNGrandColo};
 static const struct CreditsEntry sCreditsEntry_Kya   = { 11,  FALSE, sCreditsText_Kya};
+static const struct CreditsEntry sCreditsEntry_GDO   = { 0,  TRUE, sCreditsText_GDO};
 static const struct CreditsEntry sCreditsEntry_HypnosLullaby   = { 0,  TRUE, sCreditsText_HypnosLullaby};
 static const struct CreditsEntry sCreditsEntry_Moemon   = { 0,  TRUE, sCreditsText_Moemon};
 static const struct CreditsEntry sCreditsEntry_Moetal   = { 11,  FALSE, sCreditsText_Moetal};
@@ -1351,16 +1353,17 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
     [PAGE_HACKS6] = {
         &sCreditsEntry_PKMNGrandColo,
         &sCreditsEntry_Kya,
-        _,
-        &sCreditsEntry_HarvestCraft,
-        &sCreditsEntry_RuFF 
+        _, 
+        &sCreditsEntry_GDO,
+        &sCreditsEntry_TheCutlerine
+
     },
     [PAGE_HACKS7] = {
+        &sCreditsEntry_HarvestCraft,
+        &sCreditsEntry_RuFF,
+        _,
         &sCreditsEntry_HypnosLullaby,
-        &sCreditsEntry_Unk,
-        _,
-        _,
-        _ 
+        &sCreditsEntry_Unk
     },
     [PAGE_KEP1] = {
         &sCreditsEntry_KEP,

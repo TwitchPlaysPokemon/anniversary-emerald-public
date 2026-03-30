@@ -17587,23 +17587,62 @@ EVs: 86 HP / 76 Atk / 69 Def / 102 SpA / 44 SpD / 133 Spe
 -Toxic
 -Recover
 
-=== TRAINER_CATHERINE_4 ===
-Name: CATHERINE
-Class: Pkmn Ranger
-Pic: Pokemon Ranger F
-Gender: Female
-Music: Cool
-Items: Full Restore
+=== TRAINER_GDO ===
+Name: ASRY
+Class: Kanto Trainer
+Pic: Red
+Gender: Male
+Music: Male
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Check Bad Move
 
-Gloom
-Level: 36
+FOOT (Butterfree) (F)
+Level: 17
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Ability: Compound Eyes
+-Tackle
+-Stun Spore
+-Confusion
+-Sleep Powder
 
-Roselia
-Level: 36
+Marowak (F)
+Level: 29
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Ability: Lightning Rod
+-Headbutt
+-Bonemerang
+-Bone Club
+-Focus Energy
+
+G.. (Mankey) (F)
+Level: 14
+IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Ability: Vital Spirit
+-Scratch
+-Leer
+-Low Kick
+-Karate Chop
+
+Rattata (F)
+Level: 4
+IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Ability: Run Away
+-Tackle
+-Tail Whip
+
+AAAD (Spearow) (F) @ ITEM_POKE_BALL
+Level: 11
+IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Ability: Keen Eye
+-Peck
+-Growl
+-Leer
+
+77 (Abra) (M)
+Level: 13
+IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Ability: Inner Focus
+-Teleport
 
 === TRAINER_CATHERINE_5 ===
 Name: ACCPPQ
