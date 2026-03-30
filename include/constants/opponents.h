@@ -566,7 +566,7 @@
 #define TRAINER_JENNA                       560
 #define TRAINER_SOPHIA                      561
 #define TRAINER_EXTRA_MADIO_CAVE_2          562
-#define TRAINER_CATHERINE_3                 563
+#define TRAINER_GHOST                       563
 #define TRAINER_CATHERINE_4                 564
 #define TRAINER_CATHERINE_5                 565
 #define TRAINER_JULIO                       566
