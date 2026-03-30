@@ -2438,6 +2438,10 @@ enum PokemonCry
     CRY_PHANCERO,
 #endif //P_FAMILY_PHANCERO
 
+#if P_FAMILY_SANAE
+    CRY_SANAE,
+#endif //P_FAMILY_SANAE
+
 #if P_FAMILY_CIRNO
     CRY_CIRNO,
 #endif //P_FAMILY_CIRNO

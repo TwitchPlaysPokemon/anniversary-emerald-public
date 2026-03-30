@@ -26754,6 +26754,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 
 // Extra Pokémon - Touhoumon
 
+#if P_FAMILY_SANAE
+    const u32 gMonFrontPic_Sanae[] = INCBIN_U32("graphics/pokemon/sanae/anim_front.4bpp.smol");
+    const u16 gMonPalette_Sanae[] = INCBIN_U16("graphics/pokemon/sanae/normal.gbapal");
+    const u32 gMonBackPic_Sanae[] = INCBIN_U32("graphics/pokemon/sanae/back.4bpp.smol");
+    const u16 gMonShinyPalette_Sanae[] = INCBIN_U16("graphics/pokemon/sanae/shiny.gbapal");
+    const u8 gMonIcon_Sanae[] = INCBIN_U8("graphics/pokemon/sanae/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Sanae[] = INCBIN_U8("graphics/pokemon/sanae/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Sanae[] = INCBIN_COMP("graphics/pokemon/sanae/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Sanae[] = INCBIN_U16("graphics/pokemon/sanae/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Sanae[] = INCBIN_U16("graphics/pokemon/sanae/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_SANAE
+
 #if P_FAMILY_CIRNO
     const u32 gMonFrontPic_Cirno[] = INCBIN_U32("graphics/pokemon/cirno/anim_front.4bpp.smol");
     const u16 gMonPalette_Cirno[] = INCBIN_U16("graphics/pokemon/cirno/normal.gbapal");

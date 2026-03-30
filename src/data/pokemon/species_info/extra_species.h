@@ -159,6 +159,75 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 
 // Touhoumon
 
+#if P_FAMILY_SANAE
+    [SPECIES_SANAE] =
+    {
+        .baseHP        = 90,
+        .baseAttack    = 60,
+        .baseDefense   = 115,
+        .baseSpeed     = 70,
+        .baseSpAttack  = 80,
+        .baseSpDefense = 115,
+        .types = MON_TYPES(TYPE_FAITH, TYPE_WIND),
+        .catchRate = 45,
+        .expYield = 210,
+        .evYield_SpDefense = 3,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE),
+        .abilities = { ABILITY_SERENE_GRACE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("Sanae"),
+        .cryId = CRY_SANAE,
+        .natDexNum = NATIONAL_DEX_SANAE,
+        .categoryName = _("Miko"),
+        .height = 6,
+        .weight = 1000,
+        .description = COMPOUND_STRING(
+			"She used to live in the\n"
+			"outside world, making her\n"
+			"common sense better. Her main\n"
+			"objective is gathering faith."),
+        .pokemonScale = 332,
+        .pokemonOffset = 11,
+        .trainerScale = 256,
+        .trainerOffset = -2,
+        .frontPic = gMonFrontPic_Sanae,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 1,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 1),
+            ANIMCMD_FRAME(1, 36),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_H_SLIDE,
+        .backPic = gMonBackPic_Sanae,
+        .backPicSize = MON_COORDS_SIZE(56, 56),
+        .backPicYOffset = 2,
+        .backAnimId = BACK_ANIM_DIP_RIGHT_SIDE,
+        .palette = gMonPalette_Sanae,
+        .shinyPalette = gMonShinyPalette_Sanae,
+        .iconSprite = gMonIcon_Sanae,
+        .iconPalIndex = 0, // Bad palette
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(6, 12, SHADOW_SIZE_M)
+        FOOTPRINT(Sanae)
+        /*OVERWORLD(
+            sPicTable_Sanae,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Sanae,
+            gShinyOverworldPalette_Sanae
+        )*/
+        .levelUpLearnset = sSanaeLevelUpLearnset,
+        .teachableLearnset = sSanaeTeachableLearnset, // Incomplete
+    },
+#endif //P_FAMILY_SANAE
+
 #if P_FAMILY_CIRNO
     [SPECIES_CIRNO] =
     {

@@ -6167,6 +6167,11 @@ Cry_Phancero::
 	.incbin "sound/direct_sound_samples/cries/phancero.bin"
 .endif @ P_FAMILY_PHANCERO
 
+.if P_FAMILY_SANAE == TRUE
+	.align 2
+Cry_Sanae::
+	.incbin "sound/direct_sound_samples/cries/sanae.bin"
+.endif @ P_FAMILY_SANAE
 .if P_FAMILY_CIRNO == TRUE
 	.align 2
 Cry_Cirno::

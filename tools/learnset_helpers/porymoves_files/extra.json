@@ -306,6 +306,22 @@
     "EggMoves": [
 	  ]
   },
+  "SANAE": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_AEROBLAST"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
   "CIRNO": {
     "LevelMoves": [
       {
