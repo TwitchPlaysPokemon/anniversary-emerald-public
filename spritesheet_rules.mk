@@ -645,6 +645,9 @@ $(OBJEVENTGFXDIR)/people/trickmaster.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/pokemon_old/cottonbun.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+$(OBJEVENTGFXDIR)/pokemon_old/snorlax_shoes.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 
 $(OBJEVENTGFXDIR)/pokemon_old/azumarill.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 2

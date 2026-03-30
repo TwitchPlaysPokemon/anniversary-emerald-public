@@ -331,6 +331,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Pumbloom;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Logan;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TrickMaster;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Cottonbun;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SnorlaxShoes;
 
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
@@ -656,6 +657,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_LOGAN] =                    &gObjectEventGraphicsInfo_Logan,
     [OBJ_EVENT_GFX_TRICK_MASTER] =             &gObjectEventGraphicsInfo_TrickMaster,
     [OBJ_EVENT_GFX_COTTONBUN] =                &gObjectEventGraphicsInfo_Cottonbun,
+    [OBJ_EVENT_GFX_SNORLAX_SHOES] =            &gObjectEventGraphicsInfo_SnorlaxShoes,
 };
 
 const struct ObjectEventGraphicsInfo *const gMauvilleOldManGraphicsInfoPointers[] = {
