@@ -306,11 +306,43 @@
     "EggMoves": [
 	  ]
   },
+  "SANAE": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_AEROBLAST"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
   "CIRNO": {
     "LevelMoves": [
       {
         "Level": "1",
         "Move": "MOVE_ICE_PUNCH"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
+  "MOMIJI": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_RAGE"
       }
     ],
     "PreEvoMoves": [

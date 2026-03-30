@@ -26754,6 +26754,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 
 // Extra Pokémon - Touhoumon
 
+#if P_FAMILY_SANAE
+    const u32 gMonFrontPic_Sanae[] = INCBIN_U32("graphics/pokemon/sanae/anim_front.4bpp.smol");
+    const u16 gMonPalette_Sanae[] = INCBIN_U16("graphics/pokemon/sanae/normal.gbapal");
+    const u32 gMonBackPic_Sanae[] = INCBIN_U32("graphics/pokemon/sanae/back.4bpp.smol");
+    const u16 gMonShinyPalette_Sanae[] = INCBIN_U16("graphics/pokemon/sanae/shiny.gbapal");
+    const u8 gMonIcon_Sanae[] = INCBIN_U8("graphics/pokemon/sanae/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Sanae[] = INCBIN_U8("graphics/pokemon/sanae/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Sanae[] = INCBIN_COMP("graphics/pokemon/sanae/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Sanae[] = INCBIN_U16("graphics/pokemon/sanae/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Sanae[] = INCBIN_U16("graphics/pokemon/sanae/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_SANAE
+
 #if P_FAMILY_CIRNO
     const u32 gMonFrontPic_Cirno[] = INCBIN_U32("graphics/pokemon/cirno/anim_front.4bpp.smol");
     const u16 gMonPalette_Cirno[] = INCBIN_U16("graphics/pokemon/cirno/normal.gbapal");
@@ -26771,6 +26789,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_PKMN_OBJECTS_SHARE_PALETTES
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_CIRNO
+
+#if P_FAMILY_MOMIJI
+    const u32 gMonFrontPic_Momiji[] = INCBIN_U32("graphics/pokemon/momiji/anim_front.4bpp.smol");
+    const u16 gMonPalette_Momiji[] = INCBIN_U16("graphics/pokemon/momiji/normal.gbapal");
+    const u32 gMonBackPic_Momiji[] = INCBIN_U32("graphics/pokemon/momiji/back.4bpp.smol");
+    const u16 gMonShinyPalette_Momiji[] = INCBIN_U16("graphics/pokemon/momiji/shiny.gbapal");
+    const u8 gMonIcon_Momiji[] = INCBIN_U8("graphics/pokemon/momiji/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Momiji[] = INCBIN_U8("graphics/pokemon/momiji/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Momiji[] = INCBIN_COMP("graphics/pokemon/momiji/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Momiji[] = INCBIN_U16("graphics/pokemon/momiji/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Momiji[] = INCBIN_U16("graphics/pokemon/momiji/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_MOMIJI
 
 // Extra Pokémon - Moémon
 
@@ -27083,6 +27119,26 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_PKMN_OBJECTS_SHARE_PALETTES
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_LAQUAGON
+
+// Extra Pokémon - Chatty Crystal
+
+#if P_FAMILY_SNORLAX
+    const u32 gMonFrontPic_SnorlaxShoes[] = INCBIN_U32("graphics/pokemon/snorlax/shoes/anim_front.4bpp.smol");
+    const u16 gMonPalette_SnorlaxShoes[] = INCBIN_U16("graphics/pokemon/snorlax/shoes/normal.gbapal");
+    const u32 gMonBackPic_SnorlaxShoes[] = INCBIN_U32("graphics/pokemon/snorlax/shoes/back.4bpp.smol");
+    const u16 gMonShinyPalette_SnorlaxShoes[] = INCBIN_U16("graphics/pokemon/snorlax/shoes/shiny.gbapal");
+    const u8 gMonIcon_SnorlaxShoes[] = INCBIN_U8("graphics/pokemon/snorlax/shoes/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_SnorlaxShoes[] = INCBIN_U8("graphics/pokemon/snorlax/shoes/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    //const u32 gObjectEventPic_SnorlaxShoes[] = INCBIN_COMP("graphics/pokemon/snorlax/shoes/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    //const u16 gOverworldPalette_SnorlaxShoes[] = INCBIN_U16("graphics/pokemon/snorlax/shoes/overworld_normal.gbapal");
+    //const u16 gShinyOverworldPalette_SnorlaxShoes[] = INCBIN_U16("graphics/pokemon/snorlax/shoes/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_SNORLAX
 
 // Extra Pokémon - Blazing Emerald
 

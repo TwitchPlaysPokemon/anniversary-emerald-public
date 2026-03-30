@@ -2433,9 +2433,15 @@ gCryTable::
 	cry Cry_Phancero
 .endif @ P_FAMILY_PHANCERO
 
+.if P_FAMILY_SANAE == TRUE
+	cry Cry_Sanae
+.endif @ P_FAMILY_SANAE
 .if P_FAMILY_CIRNO == TRUE
 	cry Cry_Cirno
 .endif @ P_FAMILY_CIRNO
+.if P_FAMILY_MOMIJI == TRUE
+	cry Cry_Momiji
+.endif @ P_FAMILY_MOMIJI
 
 .if P_FAMILY_CHIQUIRTLE == TRUE
 	cry Cry_Megastoise
@@ -4977,9 +4983,15 @@ gCryTable_Reverse::
 	cry_reverse Cry_Phancero
 .endif @ P_FAMILY_PHANCERO
 
+.if P_FAMILY_SANAE == TRUE
+	cry_reverse Cry_Sanae
+.endif @ P_FAMILY_SANAE
 .if P_FAMILY_CIRNO == TRUE
 	cry_reverse Cry_Cirno
 .endif @ P_FAMILY_CIRNO
+.if P_FAMILY_MOMIJI == TRUE
+	cry_reverse Cry_Momiji
+.endif @ P_FAMILY_MOMIJI
 
 .if P_FAMILY_CHIQUIRTLE == TRUE
 	cry_reverse Cry_Megastoise

@@ -1898,7 +1898,9 @@
 #define SPECIES_WENTSPHEAL                              1725
 #define SPECIES_DUMBSPHEAL                              1726
 
-#define SPECIES_EGG                                     (SPECIES_DUMBSPHEAL + 1)
+#define SPECIES_SNORLAX_SHOES                           1727
+
+#define SPECIES_EGG                                     (SPECIES_SNORLAX_SHOES + 1)
 
 #define NUM_SPECIES SPECIES_EGG
 

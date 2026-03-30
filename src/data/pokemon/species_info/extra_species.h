@@ -159,6 +159,75 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 
 // Touhoumon
 
+#if P_FAMILY_SANAE
+    [SPECIES_SANAE] =
+    {
+        .baseHP        = 90,
+        .baseAttack    = 60,
+        .baseDefense   = 115,
+        .baseSpeed     = 70,
+        .baseSpAttack  = 80,
+        .baseSpDefense = 115,
+        .types = MON_TYPES(TYPE_FAITH, TYPE_WIND),
+        .catchRate = 45,
+        .expYield = 210,
+        .evYield_SpDefense = 3,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE),
+        .abilities = { ABILITY_SERENE_GRACE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("Sanae"),
+        .cryId = CRY_SANAE,
+        .natDexNum = NATIONAL_DEX_SANAE,
+        .categoryName = _("Miko"),
+        .height = 6,
+        .weight = 1000,
+        .description = COMPOUND_STRING(
+			"She used to live in the\n"
+			"outside world, making her\n"
+			"common sense better. Her main\n"
+			"objective is gathering faith."),
+        .pokemonScale = 332,
+        .pokemonOffset = 11,
+        .trainerScale = 256,
+        .trainerOffset = -2,
+        .frontPic = gMonFrontPic_Sanae,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 1,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 1),
+            ANIMCMD_FRAME(1, 36),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_H_SLIDE,
+        .backPic = gMonBackPic_Sanae,
+        .backPicSize = MON_COORDS_SIZE(56, 56),
+        .backPicYOffset = 2,
+        .backAnimId = BACK_ANIM_DIP_RIGHT_SIDE,
+        .palette = gMonPalette_Sanae,
+        .shinyPalette = gMonShinyPalette_Sanae,
+        .iconSprite = gMonIcon_Sanae,
+        .iconPalIndex = 0, // Bad palette
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(6, 12, SHADOW_SIZE_M)
+        FOOTPRINT(Sanae)
+        /*OVERWORLD(
+            sPicTable_Sanae,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Sanae,
+            gShinyOverworldPalette_Sanae
+        )*/
+        .levelUpLearnset = sSanaeLevelUpLearnset,
+        .teachableLearnset = sSanaeTeachableLearnset, // Incomplete
+    },
+#endif //P_FAMILY_SANAE
+
 #if P_FAMILY_CIRNO
     [SPECIES_CIRNO] =
     {
@@ -227,6 +296,76 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .teachableLearnset = sCirnoTeachableLearnset, // Incomplete
     },
 #endif //P_FAMILY_CIRNO
+
+#if P_FAMILY_POOCHYENA
+    [SPECIES_MOMIJI] =
+    {
+        .baseHP        = 80,
+        .baseAttack    = 130,
+        .baseDefense   = 80,
+        .baseSpeed     = 90,
+        .baseSpAttack  = 50,
+        .baseSpDefense = 50,
+        .types = MON_TYPES(TYPE_BEAST, TYPE_STEEL),
+        .catchRate = 45,
+        .expYield = 160,
+        .evYield_Attack = 2,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE, EGG_GROUP_FIELD),
+        .abilities = { ABILITY_INTIMIDATE, ABILITY_GUTS, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_WHITE,
+        .speciesName = _("Momiji"),
+        .cryId = CRY_MOMIJI,
+        .natDexNum = NATIONAL_DEX_MOMIJI,
+        .categoryName = _("Wolf Tengu"),
+        .height = 5,
+        .weight = 250,
+        .description = COMPOUND_STRING(
+			"While she has free time, she enjoys\n"
+			"playing a rather time-consuming game\n"
+			"called Dai Shogi."),
+        .pokemonScale = 312,
+        .pokemonOffset = 2,
+        .trainerScale = 256,
+        .trainerOffset = -2,
+        .frontPic = gMonFrontPic_Momiji,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 27),
+            ANIMCMD_FRAME(1, 6),
+            ANIMCMD_FRAME(0, 6),
+            ANIMCMD_FRAME(1, 6),
+            ANIMCMD_FRAME(0, 6),
+        ),
+        .frontAnimId = ANIM_RAPID_H_HOPS,
+        .backPic = gMonBackPic_Momiji,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 1,
+        .backAnimId = BACK_ANIM_JOLT_RIGHT,
+        .palette = gMonPalette_Momiji,
+        .shinyPalette = gMonShinyPalette_Momiji,
+        .iconSprite = gMonIcon_Momiji,
+        .iconPalIndex = 1, // Bad palette
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(5, 11, SHADOW_SIZE_L)
+        FOOTPRINT(Momiji)
+        /*OVERWORLD(
+            sPicTable_Momiji,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Momiji,
+            gShinyOverworldPalette_Momiji
+        )*/
+        .levelUpLearnset = sMomijiLevelUpLearnset,
+        .teachableLearnset = sMomijiTeachableLearnset, // Incomplete
+    },
+#endif //P_FAMILY_POOCHYENA
 
 // Moemon
 
@@ -980,15 +1119,15 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(1, 17, SHADOW_SIZE_XL_BATTLE_ONLY)
         FOOTPRINT(Phancero)
-        /*OVERWORLD(
+        OVERWORLD(
             sPicTable_Phancero,
             SIZE_32x32,
             SHADOW_SIZE_M,
-            TRACKS_FOOT,
+            TRACKS_NONE,
             sAnimTable_Following,
             gOverworldPalette_Phancero,
             gShinyOverworldPalette_Phancero
-        )*/
+        )
         .isLegendary = TRUE,
         .isFrontierBanned = TRUE,
         .perfectIVCount = LEGENDARY_PERFECT_IV_COUNT,
@@ -2330,6 +2469,81 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .teachableLearnset = sNostratosTeachableLearnset,
     },
 #endif //P_FAMILY_LAQUAGON
+
+// Chatty Crystal
+
+#if P_FAMILY_SNORLAX
+    [SPECIES_SNORLAX_SHOES] =
+    {
+        .baseHP        = 160,
+        .baseAttack    = 110,
+        .baseDefense   = 65,
+        .baseSpeed     = 30,
+        .baseSpAttack  = 65,
+        .baseSpDefense = P_UPDATED_STATS >= GEN_2 ? 110 : 65,
+        .types = MON_TYPES(TYPE_NORMAL),
+        .catchRate = 25,
+        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 189 : 154,
+        .evYield_HP = 2,
+        .itemCommon = ITEM_LEFTOVERS,
+        .itemRare = ITEM_LEFTOVERS,
+        .genderRatio = PERCENT_FEMALE(12.5),
+        .eggCycles = 40,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER),
+        .abilities = { ABILITY_IMMUNITY, ABILITY_THICK_FAT, ABILITY_GLUTTONY },
+        .bodyColor = BODY_COLOR_BLACK,
+        .speciesName = _("Snorlax"),
+        .cryId = CRY_SNORLAX,
+        .natDexNum = NATIONAL_DEX_SNORLAX,
+        .categoryName = _("Sleeping"),
+        .height = 21,
+        .weight = 4600,
+        .description = COMPOUND_STRING(
+            "Snorlax's typical day consists of nothing\n"
+            "more than eating and sleeping. It is such\n"
+            "a docile Pokémon that there are children\n"
+            "who use its big belly as a place to play."),
+        .pokemonScale = 256,
+        .pokemonOffset = 4,
+        .trainerScale = 423,
+        .trainerOffset = 11,
+        .frontPic = gMonFrontPic_SnorlaxShoes,
+        .frontPicSize = MON_COORDS_SIZE(64, 56),
+        .frontPicYOffset = 5,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 50),
+            ANIMCMD_FRAME(1, 50),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_SWING_CONCAVE,
+        .backPic = gMonBackPic_SnorlaxShoes,
+        .backPicSize = MON_COORDS_SIZE(64, 48),
+        .backPicYOffset = 13,
+        .backAnimId = BACK_ANIM_DIP_RIGHT_SIDE,
+        .palette = gMonPalette_SnorlaxShoes,
+        .shinyPalette = gMonShinyPalette_SnorlaxShoes,
+        .iconSprite = gMonIcon_SnorlaxShoes,
+        .iconPalIndex = 3,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 9, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(SnorlaxShoes)
+        /*OVERWORLD(
+            sPicTable_Snorlax,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Snorlax,
+            gShinyOverworldPalette_Snorlax
+        )*/
+        .levelUpLearnset = sSnorlaxLevelUpLearnset,
+        .teachableLearnset = sSnorlaxTeachableLearnset,
+        .eggMoveLearnset = sSnorlaxEggMoveLearnset,
+        .formSpeciesIdTable = sSnorlaxFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_SNORLAX
 
 // Renegade Platinum
 

@@ -1695,3 +1695,15 @@ static const struct SpriteFrameImage sPicTable_TrickMaster[] = {
 static const struct SpriteFrameImage sPicTable_Cottonbun[] = {
     overworld_ascending_frames(gObjectEventPic_Cottonbun, 2, 4),
 };
+
+static const struct SpriteFrameImage sPicTable_SnorlaxShoes[] = {
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+};
