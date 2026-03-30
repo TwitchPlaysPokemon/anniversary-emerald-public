@@ -297,6 +297,76 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_CIRNO
 
+#if P_FAMILY_POOCHYENA
+    [SPECIES_MOMIJI] =
+    {
+        .baseHP        = 80,
+        .baseAttack    = 130,
+        .baseDefense   = 80,
+        .baseSpeed     = 90,
+        .baseSpAttack  = 50,
+        .baseSpDefense = 50,
+        .types = MON_TYPES(TYPE_BEAST, TYPE_STEEL),
+        .catchRate = 45,
+        .expYield = 160,
+        .evYield_Attack = 2,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE, EGG_GROUP_FIELD),
+        .abilities = { ABILITY_INTIMIDATE, ABILITY_GUTS, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_WHITE,
+        .speciesName = _("Momiji"),
+        .cryId = CRY_MOMIJI,
+        .natDexNum = NATIONAL_DEX_MOMIJI,
+        .categoryName = _("Wolf Tengu"),
+        .height = 5,
+        .weight = 250,
+        .description = COMPOUND_STRING(
+			"While she has free time, she enjoys\n"
+			"playing a rather time-consuming game\n"
+			"called Dai Shogi."),
+        .pokemonScale = 312,
+        .pokemonOffset = 2,
+        .trainerScale = 256,
+        .trainerOffset = -2,
+        .frontPic = gMonFrontPic_Momiji,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 27),
+            ANIMCMD_FRAME(1, 6),
+            ANIMCMD_FRAME(0, 6),
+            ANIMCMD_FRAME(1, 6),
+            ANIMCMD_FRAME(0, 6),
+        ),
+        .frontAnimId = ANIM_RAPID_H_HOPS,
+        .backPic = gMonBackPic_Momiji,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 1,
+        .backAnimId = BACK_ANIM_JOLT_RIGHT,
+        .palette = gMonPalette_Momiji,
+        .shinyPalette = gMonShinyPalette_Momiji,
+        .iconSprite = gMonIcon_Momiji,
+        .iconPalIndex = 1, // Bad palette
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(5, 11, SHADOW_SIZE_L)
+        FOOTPRINT(Momiji)
+        /*OVERWORLD(
+            sPicTable_Momiji,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Momiji,
+            gShinyOverworldPalette_Momiji
+        )*/
+        .levelUpLearnset = sMomijiLevelUpLearnset,
+        .teachableLearnset = sMomijiTeachableLearnset, // Incomplete
+    },
+#endif //P_FAMILY_POOCHYENA
+
 // Moemon
 
 #if P_FAMILY_CHARMANDER

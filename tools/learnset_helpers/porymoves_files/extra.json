@@ -338,6 +338,22 @@
     "EggMoves": [
 	]
   },
+  "MOMIJI": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_RAGE"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
   "MEGASTOISE": {
     "LevelMoves": [
       {

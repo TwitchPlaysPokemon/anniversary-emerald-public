@@ -6177,6 +6177,11 @@ Cry_Sanae::
 Cry_Cirno::
 	.incbin "sound/direct_sound_samples/cries/cirno.bin"
 .endif @ P_FAMILY_CIRNO
+.if P_FAMILY_MOMIJI == TRUE
+	.align 2
+Cry_Momiji::
+	.incbin "sound/direct_sound_samples/cries/momiji.bin"
+.endif @ P_FAMILY_MOMIJI
 
 .if P_FAMILY_CHIQUIRTLE == TRUE
 	.align 2

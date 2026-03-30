@@ -2439,6 +2439,9 @@ gCryTable::
 .if P_FAMILY_CIRNO == TRUE
 	cry Cry_Cirno
 .endif @ P_FAMILY_CIRNO
+.if P_FAMILY_MOMIJI == TRUE
+	cry Cry_Momiji
+.endif @ P_FAMILY_MOMIJI
 
 .if P_FAMILY_CHIQUIRTLE == TRUE
 	cry Cry_Megastoise
@@ -4986,6 +4989,9 @@ gCryTable_Reverse::
 .if P_FAMILY_CIRNO == TRUE
 	cry_reverse Cry_Cirno
 .endif @ P_FAMILY_CIRNO
+.if P_FAMILY_MOMIJI == TRUE
+	cry_reverse Cry_Momiji
+.endif @ P_FAMILY_MOMIJI
 
 .if P_FAMILY_CHIQUIRTLE == TRUE
 	cry_reverse Cry_Megastoise

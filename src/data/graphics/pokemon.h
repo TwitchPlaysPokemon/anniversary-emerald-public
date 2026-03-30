@@ -26790,6 +26790,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_CIRNO
 
+#if P_FAMILY_MOMIJI
+    const u32 gMonFrontPic_Momiji[] = INCBIN_U32("graphics/pokemon/momiji/anim_front.4bpp.smol");
+    const u16 gMonPalette_Momiji[] = INCBIN_U16("graphics/pokemon/momiji/normal.gbapal");
+    const u32 gMonBackPic_Momiji[] = INCBIN_U32("graphics/pokemon/momiji/back.4bpp.smol");
+    const u16 gMonShinyPalette_Momiji[] = INCBIN_U16("graphics/pokemon/momiji/shiny.gbapal");
+    const u8 gMonIcon_Momiji[] = INCBIN_U8("graphics/pokemon/momiji/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Momiji[] = INCBIN_U8("graphics/pokemon/momiji/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Momiji[] = INCBIN_COMP("graphics/pokemon/momiji/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Momiji[] = INCBIN_U16("graphics/pokemon/momiji/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Momiji[] = INCBIN_U16("graphics/pokemon/momiji/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_MOMIJI
+
 // Extra Pokémon - Moémon
 
 #if P_FAMILY_CHARMANDER
