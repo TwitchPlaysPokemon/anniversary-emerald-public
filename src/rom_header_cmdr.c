@@ -66,7 +66,7 @@ struct CommanderRomHeader
     /*0x9C*/ u32 SecurityKeyOffset;
     /*0xA0*/ u32 ContestResources;
     /*0xA4*/ u32 PartyMenuInternal;
-    /*0xA8*/ u32 pcItemsOffset;
+    /*0xA8*/ u32 ItemsOffset;
     /*0xAC*/ u8 pcItemsCount;
     /*0xAD*/ u8 bagCountItems;
     /*0xAE*/ u8 bagCountKeyItems;
@@ -125,5 +125,5 @@ __attribute__((section(".text.header_cmdr"))) USED static const struct Commander
     .bagCountTMHMs = BAG_TMHM_COUNT,
     .bagCountBerries = BAG_BERRIES_COUNT,
     .pcItemsCount = PC_ITEMS_COUNT,
-    .pcItemsOffset = offsetof(struct SaveBlock1, pcItems),
+    .ItemsOffset = offsetof(struct SaveBlock1, bag),
 };
