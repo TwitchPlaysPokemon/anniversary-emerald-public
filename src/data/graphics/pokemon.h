@@ -27064,6 +27064,26 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_LAQUAGON
 
+// Extra Pokémon - Chatty Crystal
+
+#if P_FAMILY_SNORLAX
+    const u32 gMonFrontPic_SnorlaxShoes[] = INCBIN_U32("graphics/pokemon/snorlax/shoes/anim_front.4bpp.smol");
+    const u16 gMonPalette_SnorlaxShoes[] = INCBIN_U16("graphics/pokemon/snorlax/shoes/normal.gbapal");
+    const u32 gMonBackPic_SnorlaxShoes[] = INCBIN_U32("graphics/pokemon/snorlax/shoes/back.4bpp.smol");
+    const u16 gMonShinyPalette_SnorlaxShoes[] = INCBIN_U16("graphics/pokemon/snorlax/shoes/shiny.gbapal");
+    const u8 gMonIcon_SnorlaxShoes[] = INCBIN_U8("graphics/pokemon/snorlax/shoes/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_SnorlaxShoes[] = INCBIN_U8("graphics/pokemon/snorlax/shoes/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    //const u32 gObjectEventPic_SnorlaxShoes[] = INCBIN_COMP("graphics/pokemon/snorlax/shoes/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    //const u16 gOverworldPalette_SnorlaxShoes[] = INCBIN_U16("graphics/pokemon/snorlax/shoes/overworld_normal.gbapal");
+    //const u16 gShinyOverworldPalette_SnorlaxShoes[] = INCBIN_U16("graphics/pokemon/snorlax/shoes/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_SNORLAX
+
 // Extra Pokémon - Blazing Emerald
 
 #if P_FAMILY_TENTACOOL
