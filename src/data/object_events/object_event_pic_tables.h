@@ -1698,4 +1698,12 @@ static const struct SpriteFrameImage sPicTable_Cottonbun[] = {
 
 static const struct SpriteFrameImage sPicTable_SnorlaxShoes[] = {
     obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
 };
