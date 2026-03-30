@@ -599,6 +599,9 @@ static const u16 sSnorlaxFormSpeciesIdTable[] = {
 #if P_GIGANTAMAX_FORMS
     SPECIES_SNORLAX_GMAX,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_SNORLAX_SHOES,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_SNORLAX
