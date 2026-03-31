@@ -11,8 +11,8 @@ SSTidalCorridor_OnFrame:
 	.2byte 0
 
 SSTidalCorridor_EventScript_DepartSlateportForLilycove::
-	clearflag FLAG_BATTLED_DREAM_GIRL
-	cleartrainerflag TRAINER_DREAM_BATTLE
+	checktrainerflag TRAINER_DREAM_BATTLE
+	call_if_eq VAR_RESULT, FALSE, SSTidalCorridor_EventScript_ResetDreamBattle
 	special SetSSTidalFlag
 	setvar VAR_SS_TIDAL_STATE, SS_TIDAL_DEPART_SLATEPORT
 	lockall
@@ -22,14 +22,18 @@ SSTidalCorridor_EventScript_DepartSlateportForLilycove::
 	end
 
 SSTidalCorridor_EventScript_DepartLilycoveForSlateport::
-	clearflag FLAG_BATTLED_DREAM_GIRL
-	cleartrainerflag TRAINER_DREAM_BATTLE
+	checktrainerflag TRAINER_DREAM_BATTLE
+	call_if_eq VAR_RESULT, FALSE, SSTidalCorridor_EventScript_ResetDreamBattle
 	setvar VAR_SS_TIDAL_STATE, SS_TIDAL_DEPART_LILYCOVE
 	lockall
 	playse SE_DING_DONG
 	msgbox SSTidal_Text_HopeYouEnjoyVoyage, MSGBOX_DEFAULT
 	releaseall
 	end
+	
+SSTidalCorridor_EventScript_ResetDreamBattle:
+	clearflag FLAG_BATTLED_DREAM_GIRL
+	return
 
 SSTidalRooms_EventScript_HalfwayToSlateport::
 	special SetSSTidalFlag
