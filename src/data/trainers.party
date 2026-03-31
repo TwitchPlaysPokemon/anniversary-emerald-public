@@ -18756,7 +18756,7 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move / Basic Trainer / Smart Switching / Smart Mon Choices / Prediction
 
-!j {LEFT_PAREN}9999reej (Primarina) (F) @ Leftovers 
+!j {LEFT_PAREN}9999reej (SPECIES_PRIMARINA_X) (F) @ Leftovers 
 Level: 100
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe 
 Ability: Lightning Rod 
@@ -18765,7 +18765,7 @@ Ability: Lightning Rod
 -Spore
 -Tail Glow
 
-BZYYH (Blacephalon) @ Choice Specs 
+BZYYH (SPECIES_BLACEPHALON_ALT) @ Choice Specs 
 Level: 73
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 Ability: Aftermath
