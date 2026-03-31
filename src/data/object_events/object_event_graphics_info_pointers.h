@@ -320,6 +320,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_GreenRed;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Robored;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Ghost;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jenna;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Anon;
 // Extra NPCs
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lisia;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jasmine;
@@ -648,6 +649,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_ROBORED] =                  &gObjectEventGraphicsInfo_Robored,
     [OBJ_EVENT_GFX_GHOST] =                  &gObjectEventGraphicsInfo_Ghost,
     [OBJ_EVENT_GFX_JENNA] =                  &gObjectEventGraphicsInfo_Jenna,
+    [OBJ_EVENT_GFX_ANON] =                  &gObjectEventGraphicsInfo_Anon,
 	// Extra NPCs
     [OBJ_EVENT_GFX_LISIA] =                    &gObjectEventGraphicsInfo_Lisia,
     [OBJ_EVENT_GFX_JASMINE] =                  &gObjectEventGraphicsInfo_Jasmine,

@@ -98,6 +98,10 @@ BattleFrontier_OutsideWest_EventScript_UnusedNPC2::
 BattleFrontier_OutsideWest_EventScript_Boy1::
 	msgbox BattleFrontier_OutsideWest_Text_BestOutOfAllMyFriends, MSGBOX_NPC
 	end
+	
+BattleFrontier_OutsideWest_EventScript_Shoelax::
+	msgbox BattleFrontier_OutsideWest_Text_Shoelax, MSGBOX_NPC
+	end
 
 BattleFrontier_OutsideWest_EventScript_Fisherman2::
 	lock
@@ -509,9 +513,13 @@ BattleFrontier_OutsideWest_Text_FansOverThereUsedToBeTrainers:
 
 BattleFrontier_OutsideWest_Text_MonWithLongTailInFrontier:
 	.string "I heard a rumor that someone saw\n"
-	.string "a POKéMON with an unusually long tail\l"
+	.string "a POKéMON with an unusually round body\l"
 	.string "somewhere in the BATTLE FRONTIER.\p"
 	.string "It must be adorable. I'm sure of it…\p"
 	.string "Oh, challenges can wait. I feel driven\n"
 	.string "to find the delightful creature!$"
+
+BattleFrontier_OutsideWest_Text_Shoelax:
+	.string "Oh great, another one.$"
+
 
