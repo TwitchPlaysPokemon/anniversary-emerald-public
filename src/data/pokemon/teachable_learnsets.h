@@ -42236,7 +42236,6 @@ static const u16 sSanaeTeachableLearnset[] = {
 
 #if P_FAMILY_CIRNO
 static const u16 sCirnoTeachableLearnset[] = {
-    MOVE_ICE_PUNCH,
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_CIRNO
@@ -42246,6 +42245,18 @@ static const u16 sMomijiTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_MOMIJI
+
+#if P_FAMILY_SATORI
+static const u16 sSatoriTeachableLearnset[] = {
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_SATORI
+
+#if P_FAMILY_TOKIKO
+static const u16 sTokikoTeachableLearnset[] = {
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_TOKIKO
 
 #if P_FAMILY_CHIQUIRTLE
 static const u16 sMegastoiseTeachableLearnset[] = {

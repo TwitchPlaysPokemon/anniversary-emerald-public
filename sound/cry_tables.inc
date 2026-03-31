@@ -2442,6 +2442,12 @@ gCryTable::
 .if P_FAMILY_MOMIJI == TRUE
 	cry Cry_Momiji
 .endif @ P_FAMILY_MOMIJI
+.if P_FAMILY_SATORI == TRUE
+	cry Cry_Satori
+.endif @ P_FAMILY_SATORI
+.if P_FAMILY_TOKIKO == TRUE
+	cry Cry_Tokiko
+.endif @ P_FAMILY_TOKIKO
 
 .if P_FAMILY_CHIQUIRTLE == TRUE
 	cry Cry_Megastoise
@@ -4992,6 +4998,12 @@ gCryTable_Reverse::
 .if P_FAMILY_MOMIJI == TRUE
 	cry_reverse Cry_Momiji
 .endif @ P_FAMILY_MOMIJI
+.if P_FAMILY_SATORI == TRUE
+	cry_reverse Cry_Satori
+.endif @ P_FAMILY_SATORI
+.if P_FAMILY_TOKIKO == TRUE
+	cry_reverse Cry_Tokiko
+.endif @ P_FAMILY_TOKIKO
 
 .if P_FAMILY_CHIQUIRTLE == TRUE
 	cry_reverse Cry_Megastoise

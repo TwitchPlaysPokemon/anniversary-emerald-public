@@ -310,7 +310,7 @@
     "LevelMoves": [
       {
         "Level": "1",
-        "Move": "MOVE_AEROBLAST"
+        "Move": "MOVE_HIDDEN_POWER"
       }
     ],
     "PreEvoMoves": [
@@ -326,7 +326,7 @@
     "LevelMoves": [
       {
         "Level": "1",
-        "Move": "MOVE_ICE_PUNCH"
+        "Move": "MOVE_HIDDEN_POWER"
       }
     ],
     "PreEvoMoves": [
@@ -342,7 +342,39 @@
     "LevelMoves": [
       {
         "Level": "1",
-        "Move": "MOVE_RAGE"
+        "Move": "MOVE_HIDDEN_POWER"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
+  "SATORI": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_HIDDEN_POWER"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
+  "TOKIKO": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_HIDDEN_POWER"
       }
     ],
     "PreEvoMoves": [
