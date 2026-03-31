@@ -4460,6 +4460,16 @@
       "secondary_tileset": "gTileset_Facility",
       "border_filepath": "data/layouts/ArtisanCave_Mausoleum/border.bin",
       "blockdata_filepath": "data/layouts/ArtisanCave_Mausoleum/map.bin"
+    },
+    {
+      "id": "LAYOUT_FAROFF_RANCH",
+      "name": "FaroffRanch_Layout",
+      "width": 26,
+      "height": 24,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Fortree",
+      "border_filepath": "data/layouts/FaroffRanch/border.bin",
+      "blockdata_filepath": "data/layouts/FaroffRanch/map.bin"
     }
   ]
 }

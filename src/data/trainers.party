@@ -17474,12 +17474,12 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_EXTRA_MADIO_CAVE_2 ===
 Name: GHIIIOO
-Class: PkMn Trainer 1
+Class: Kanto Trainer
 Pic: Leaf
 Gender: Female
 Music: Cool
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Check Bad Move / Try To Faint 
 
 CoolSpheal
 Level: 80
@@ -17513,7 +17513,7 @@ Ball: Poke Ball
 
 === TRAINER_GHOST ===
 Name: 1
-Class: PkMn Trainer 1
+Class: PkMn Trainer 2
 Pic: Ghost
 Gender: Female
 Music: Suspicious
@@ -17753,7 +17753,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_EXTRA_MADIO_CAVE ===
 Name: ASH
-Class: PkMn Trainer 1
+Class: Kanto Trainer
 Pic: Red
 Gender: Male
 Music: Male
@@ -18735,22 +18735,68 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Aurora Beam
 - Haze
 
-=== TRAINER_HALEY_2 ===
-Name: HALEY
-Class: Lass
-Pic: Lass
+=== TRAINER_ANON ===
+Name: Gg113ktyh4
+Class: Star
+Pic: Anon
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Check Bad Move / Basic Trainer / Smart Switching / Smart Mon Choices / Prediction
 
-Lombre
-Level: 26
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+!j {LEFT_PAREN}9999reej (Primarina) (F) @ Leftovers 
+Level: 100
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe 
+Ability: Lightning Rod 
+-Sparkling Aria
+-Ice Beam
+-Spore
+-Tail Glow
 
-Shroomish
-Level: 26
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+BZYYH (Blacephalon) @ Choice Specs 
+Level: 73
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Ability: Aftermath
+-Flamethrower
+-Shadow Ball
+-Parabolic Charge
+-Psychic
+
+HYPERRACC (Linoone) (M) @ Mago Berry
+Level: 91
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Ability: Gluttony
+-Shadow Claw
+-Storm Throw
+-Extreme Speed
+-Belly Drum
+
+Mooimi (SPECIES_MIMIKYU) (M) @ Mimikium Z
+Level: 89
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Ability: Disguise
+-Hone Claws
+-Play Rough
+-Shadow Claw
+-Light Screen
+
+MEIRA (SPECIES_LURANTIS_TOTEM) (F) @ Grassium Z
+Level: 75
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Ability: Leaf Guard
+-Leech Life
+-Petal Blizzard
+-Brick Break
+-Solar Blade
+
+FennekinS ‘% (Delphox) (M) @ Heat Rock
+Level: 86
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Ability: Blaze
+-Sunny Day
+-Psychic
+-Flamethrower
+-Light Screen
 
 === TRAINER_HALEY_3 ===
 Name: HALEY

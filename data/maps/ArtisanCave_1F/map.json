@@ -437,8 +437,8 @@
       "x": 34,
       "y": 36,
       "elevation": 0,
-      "dest_map": "MAP_ARTISAN_CAVE_1F",
-      "dest_warp_id": "54"
+      "dest_map": "MAP_FAROFF_RANCH",
+      "dest_warp_id": "0"
     },
     {
       "x": 4,

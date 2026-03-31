@@ -1175,3 +1175,5 @@ EventScript_VsSeekerChargingDone::
 	.include "data/maps/ArtisanCave_Host/scripts.inc"
 
 	.include "data/maps/ArtisanCave_Mausoleum/scripts.inc"
+
+	.include "data/maps/FaroffRanch/scripts.inc"

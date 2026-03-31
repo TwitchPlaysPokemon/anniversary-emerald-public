@@ -567,7 +567,7 @@
 #define TRAINER_SOPHIA                      561
 #define TRAINER_EXTRA_MADIO_CAVE_2          562
 #define TRAINER_GHOST                       563
-#define TRAINER_GDO                564
+#define TRAINER_GDO                         564
 #define TRAINER_CATHERINE_5                 565
 #define TRAINER_JULIO                       566
 #define TRAINER_GRUNT_SEAFLOOR_CAVERN_5     567
@@ -610,7 +610,7 @@
 #define TRAINER_HALEY_1                     604
 #define TRAINER_JANICE                      605
 #define TRAINER_VIVI                        606
-#define TRAINER_HALEY_2                     607
+#define TRAINER_ANON                     607
 #define TRAINER_HALEY_3                     608
 #define TRAINER_HALEY_4                     609
 #define TRAINER_HALEY_5                     610
