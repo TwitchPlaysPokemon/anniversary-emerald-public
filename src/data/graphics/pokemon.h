@@ -26826,6 +26826,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_SATORI
 
+#if P_FAMILY_TOKIKO
+    const u32 gMonFrontPic_Tokiko[] = INCBIN_U32("graphics/pokemon/tokiko/anim_front.4bpp.smol");
+    const u16 gMonPalette_Tokiko[] = INCBIN_U16("graphics/pokemon/tokiko/normal.gbapal");
+    const u32 gMonBackPic_Tokiko[] = INCBIN_U32("graphics/pokemon/tokiko/back.4bpp.smol");
+    const u16 gMonShinyPalette_Tokiko[] = INCBIN_U16("graphics/pokemon/tokiko/shiny.gbapal");
+    const u8 gMonIcon_Tokiko[] = INCBIN_U8("graphics/pokemon/tokiko/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Tokiko[] = INCBIN_U8("graphics/pokemon/tokiko/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Tokiko[] = INCBIN_COMP("graphics/pokemon/tokiko/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Tokiko[] = INCBIN_U16("graphics/pokemon/tokiko/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Tokiko[] = INCBIN_U16("graphics/pokemon/tokiko/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_TOKIKO
+
 // Extra Pokémon - Moémon
 
 #if P_FAMILY_CHARMANDER

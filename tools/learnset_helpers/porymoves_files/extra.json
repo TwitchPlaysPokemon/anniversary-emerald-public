@@ -370,6 +370,22 @@
     "EggMoves": [
 	]
   },
+  "TOKIKO": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_HIDDEN_POWER"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
   "MEGASTOISE": {
     "LevelMoves": [
       {

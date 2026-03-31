@@ -6187,6 +6187,11 @@ Cry_Momiji::
 Cry_Satori::
 	.incbin "sound/direct_sound_samples/cries/satori.bin"
 .endif @ P_FAMILY_SATORI
+.if P_FAMILY_TOKIKO == TRUE
+	.align 2
+Cry_Tokiko::
+	.incbin "sound/direct_sound_samples/cries/tokiko.bin"
+.endif @ P_FAMILY_TOKIKO
 
 .if P_FAMILY_CHIQUIRTLE == TRUE
 	.align 2

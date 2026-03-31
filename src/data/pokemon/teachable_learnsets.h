@@ -42252,6 +42252,12 @@ static const u16 sSatoriTeachableLearnset[] = {
 };
 #endif //P_FAMILY_SATORI
 
+#if P_FAMILY_TOKIKO
+static const u16 sTokikoTeachableLearnset[] = {
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_TOKIKO
+
 #if P_FAMILY_CHIQUIRTLE
 static const u16 sMegastoiseTeachableLearnset[] = {
     MOVE_ATTRACT,

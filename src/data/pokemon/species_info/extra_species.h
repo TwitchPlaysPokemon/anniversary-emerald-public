@@ -435,6 +435,81 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_SATORI
 
+#if P_FAMILY_TOKIKO
+    [SPECIES_TOKIKO] =
+    {
+        .baseHP        = 100,
+        .baseAttack    = 80,
+        .baseDefense   = 100,
+        .baseSpeed     = 70,
+        .baseSpAttack  = 40,
+        .baseSpDefense = 90,
+        .types = MON_TYPES(TYPE_FLYING),
+        .catchRate = 45,
+        .expYield = 120,
+        .evYield_HP = 2,
+        .itemRare = ITEM_STARF_BERRY,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE, EGG_GROUP_FLYING),
+        .abilities = { ABILITY_LIMBER, ABILITY_EARLY_BIRD, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_RED,
+        .speciesName = _("Tokiko"),
+        .cryId = CRY_TOKIKO,
+        .natDexNum = NATIONAL_DEX_TOKIKO,
+        .categoryName = _("Book Reader"),
+        .height = 5,
+        .weight = 250,
+        .description = COMPOUND_STRING(
+			"Even though her power is not so great,\n"
+			"she is brilliant enough to explain\n"
+			"what she learned from books."),
+        .pokemonScale = 282,
+        .pokemonOffset = -1,
+        .trainerScale = 272,
+        .trainerOffset = -2,
+        .frontPic = gMonFrontPic_Tokiko,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 1,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 7),
+            ANIMCMD_FRAME(0, 7),
+            ANIMCMD_FRAME(1, 7),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 7),
+            ANIMCMD_FRAME(0, 7),
+            ANIMCMD_FRAME(1, 7),
+            ANIMCMD_FRAME(0, 7),
+        ),
+        .frontAnimId = ANIM_V_JUMPS_SMALL,
+        .frontAnimDelay = 2,
+        .backPic = gMonBackPic_Tokiko,
+        .backPicSize = MON_COORDS_SIZE(64, 56),
+        .backPicYOffset = 1,
+        .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
+        .palette = gMonPalette_Tokiko,
+        .shinyPalette = gMonShinyPalette_Tokiko,
+        .iconSprite = gMonIcon_Tokiko,
+        .iconPalIndex = 1, // Bad palette 
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(9, 10, SHADOW_SIZE_S)
+        FOOTPRINT(Tokiko)
+        /*OVERWORLD(
+            sPicTable_Tokiko,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Tokiko,
+            gShinyOverworldPalette_Tokiko
+        )*/
+        .levelUpLearnset = sTokikoLevelUpLearnset,
+        .teachableLearnset = sTokikoTeachableLearnset, // Incomplete
+    },
+#endif //P_FAMILY_TOKIKO
+
 // Moemon
 
 #if P_FAMILY_CHARMANDER
