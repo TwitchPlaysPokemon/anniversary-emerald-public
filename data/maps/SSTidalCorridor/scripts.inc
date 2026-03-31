@@ -11,6 +11,7 @@ SSTidalCorridor_OnFrame:
 	.2byte 0
 
 SSTidalCorridor_EventScript_DepartSlateportForLilycove::
+	call SSTidalCorridor_EventScript_ResetBoatBattles
 	checktrainerflag TRAINER_DREAM_BATTLE
 	call_if_eq VAR_RESULT, FALSE, SSTidalCorridor_EventScript_ResetDreamBattle
 	special SetSSTidalFlag
@@ -22,6 +23,7 @@ SSTidalCorridor_EventScript_DepartSlateportForLilycove::
 	end
 
 SSTidalCorridor_EventScript_DepartLilycoveForSlateport::
+	call SSTidalCorridor_EventScript_ResetBoatBattles
 	checktrainerflag TRAINER_DREAM_BATTLE
 	call_if_eq VAR_RESULT, FALSE, SSTidalCorridor_EventScript_ResetDreamBattle
 	setvar VAR_SS_TIDAL_STATE, SS_TIDAL_DEPART_LILYCOVE
@@ -33,6 +35,15 @@ SSTidalCorridor_EventScript_DepartLilycoveForSlateport::
 	
 SSTidalCorridor_EventScript_ResetDreamBattle:
 	clearflag FLAG_BATTLED_DREAM_GIRL
+	return
+	
+SSTidalCorridor_EventScript_ResetBoatBattles:
+	cleartrainerflag TRAINER_COLTON
+	cleartrainerflag TRAINER_MICAH
+	cleartrainerflag TRAINER_THOMAS
+	cleartrainerflag TRAINER_LEA_AND_JED
+	cleartrainerflag TRAINER_GARRET
+	cleartrainerflag TRAINER_NAOMI
 	return
 
 SSTidalRooms_EventScript_HalfwayToSlateport::
