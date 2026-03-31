@@ -12,6 +12,7 @@ SSTidalCorridor_OnFrame:
 
 SSTidalCorridor_EventScript_DepartSlateportForLilycove::
 	clearflag FLAG_BATTLED_DREAM_GIRL
+	cleartrainerflag TRAINER_DREAM_BATTLE
 	special SetSSTidalFlag
 	setvar VAR_SS_TIDAL_STATE, SS_TIDAL_DEPART_SLATEPORT
 	lockall
@@ -22,6 +23,7 @@ SSTidalCorridor_EventScript_DepartSlateportForLilycove::
 
 SSTidalCorridor_EventScript_DepartLilycoveForSlateport::
 	clearflag FLAG_BATTLED_DREAM_GIRL
+	cleartrainerflag TRAINER_DREAM_BATTLE
 	setvar VAR_SS_TIDAL_STATE, SS_TIDAL_DEPART_LILYCOVE
 	lockall
 	playse SE_DING_DONG
