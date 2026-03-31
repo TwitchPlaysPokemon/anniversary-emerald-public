@@ -6127,6 +6127,7 @@ u16 GetBattleBGM(void)
             return MUS_RG_VS_TRAINER;
         case TRAINER_CLASS_KANTO_INTERVIEWER:
             return MUS_RG_VS_GYM_LEADER;
+        case TRAINER_CLASS_PKMN_TRAINER_2:
         case TRAINER_CLASS_RIVAL:
             if (gBattleTypeFlags & BATTLE_TYPE_FRONTIER)
                 return MUS_VS_RIVAL;
@@ -6137,6 +6138,7 @@ u16 GetBattleBGM(void)
             return MUS_VS_ELITE_FOUR;
         case TRAINER_CLASS_ALOLA_LEADER:
         case TRAINER_CLASS_CYENN_ELITE:
+        case TRAINER_CLASS_STAR:
             return MUS_VS_KAHUNA;
         case TRAINER_CLASS_ORRE_LEADER:
         case TRAINER_CLASS_ORRE_ELITE:
