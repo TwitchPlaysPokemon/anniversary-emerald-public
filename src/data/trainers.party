@@ -17494,7 +17494,7 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint 
 
 CoolSpheal
-Level: 80
+Level: 90
 Ability: Thick Fat
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Ball: Poke Ball
@@ -17504,7 +17504,7 @@ Ball: Poke Ball
 -Sheer Cold
 
 DumbSpheal
-Level: 80
+Level: 90
 Ability: Lightning Rod
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Ball: Poke Ball
@@ -17514,7 +17514,7 @@ Ball: Poke Ball
 -Charge
 
 WentSpheal
-Level: 80
+Level: 90
 Ability: Overgrow
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Ball: Poke Ball
@@ -17530,70 +17530,76 @@ Pic: Ghost
 Gender: Female
 Music: Suspicious
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Smart Mon Choices / Prediction
+AI: Basic Trainer / Smart Switching / Prediction
 
 F4 (Azombarill) (F) @ Shell Bell
-Level: 83
+Level: 96
 Ability: Huge Power
 Ball: Poke Ball
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 EVs: 68 HP / 103 Atk / 103 Def / 106 SpA / 32 SpD / 98 Spe 
+Nature: Lax
 -Waterfall
 -Rollout
 -Rock Smash
 -Yawn
 
 Alt (Celebi) @ Focus Band
-Level: 71
+Level: 95
 Ability: Natural Cure
 Ball: Poke Ball
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 EVs: 136 HP / 87 Atk / 114 Def / 66 SpA / 22 SpD / 85 Spe 
+Nature: Naive
 -Psychic
 -Water Spout
 -Eruption
 -Soft-boiled
 
 Tea Barqan (M) @ Lax Incense
-Level: 65
+Level: 95
 Ability: Marvel Scale
 Ball: Ultra Ball
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 EVs: 45 HP / 77 Atk / 26 Def / 61 SpA / 36 SpD / 49 Spe 
+Nature: Hasty
 -Dragon Claw
 -Rock Slide
 -Giga Drain
 -Recover
 
 Bacevy (Gengaze) (M) @ Magnet
-Level: 65
+Level: 95
 Ability: Levitate
 Ball: Poke Ball
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 EVs: 105 HP / 88 Atk / 83 Def / 59 SpA / 45 SpD / 130 Spe 
+Nature: Lonely
 -Thunderbolt
 -Ice Punch
 -Hypnosis
 -Curse
 
 UOI71aa (Dragoone) (F) @ EXP Share
-Level: 54
+Level: 94
 Ability: Pickup
 Ball: Ultra Ball
 Shiny: Yes
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 EVs: 84 HP / 140 Atk / 28 Def / 75 SpA / 23 SpD / 83 Spe 
+Nature: Lax
 -Outrage
 -Slash
 -Earthquake
 -Dive
 
 ADDDDJl.. (Scar Lugia) @ Leftovers
-Level: 54
+Level: 94
 Ability: Pressure
 Ball: Poke Ball
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 EVs: 86 HP / 76 Atk / 69 Def / 102 SpA / 44 SpD / 133 Spe 
+Nature: Bashful
 -Fly
 -Ice Beam
 -Toxic
@@ -17773,7 +17779,7 @@ Double Battle: No
 AI: Basic Trainer / Smart Switching / Smart Mon Choices / Prediction
 
 Mewtwo @ Bright Powder
-Level: 72
+Level: 93
 Ability: Unnerve
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Ball: Great Ball
@@ -17783,7 +17789,7 @@ Ball: Great Ball
 -Meteor Mash
 
 Blastoise @ Persim Berry
-Level: 38
+Level: 90
 Ability: Rain Dish
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Ball: Poke Ball
@@ -17793,7 +17799,7 @@ Ball: Poke Ball
 -Recover
 
 Moltres @ Bright Powder
-Level: 55
+Level: 92
 Ability: Flame Body
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Ball: Master Ball
@@ -17813,7 +17819,7 @@ Ball: Great Ball
 -Calm Mind
 
 Suicune @ Bright Powder
-Level: 51
+Level: 91
 Ability: Inner Focus
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Ball: Great Ball
@@ -17823,7 +17829,7 @@ Ball: Great Ball
 -Bubble Beam
 
 Raichu @ Gold Leaf
-Level: 57
+Level: 92
 Ability: Lightning Rod
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Ball: Poke Ball
@@ -18754,37 +18760,43 @@ Pic: Anon
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move / Basic Trainer / Smart Switching / Smart Mon Choices / Prediction
+AI: Basic Trainer / Smart Switching / Prediction
 
 !j {LEFT_PAREN}9999reej (SPECIES_PRIMARINA_X) (F) @ Leftovers 
-Level: 100
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe 
+Level: 95
+IVs: 23 HP / 8 Atk / 4 Def / 19 SpA / 5 SpD / 18 Spe
+EVs: 67 HP / 104 Atk / 75 Def / 84 SpA / 47 SpD / 133 Spe
 Ability: Lightning Rod 
+Nature: Quirky
 -Sparkling Aria
 -Ice Beam
 -Spore
 -Tail Glow
 
-BZYYH (SPECIES_BLACEPHALON_ALT) @ Choice Specs 
-Level: 73
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+BZYYH (Blacephalon Alt) @ Choice Specs 
+Level: 93
+IVs: 14 HP / 18 Atk / 19 Def / 22 SpA / 12 SpD / 27 Spe
+EVs: 87 HP / 109 Atk / 63 Def / 101 SpA / 51 SpD / 99 Spe
 Ability: Aftermath
+Nature: Hardy
 -Flamethrower
 -Shadow Ball
 -Parabolic Charge
 -Psychic
 
 HYPERRACC (Linoone) (M) @ Mago Berry
-Level: 91
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Level: 94
+IVs: 21 HP / 8 Atk / 29 Def / 11 SpA / 22 SpD / 4 Spe
+EVs: 86 HP / 178 Atk / 58 Def / 63 SpA / 23 SpD / 102 Spe
 Ability: Gluttony
+Nature: Hasty
 -Shadow Claw
 -Storm Throw
 -Extreme Speed
 -Belly Drum
 
 Mooimi (SPECIES_MIMIKYU) (M) @ Mimikium Z
-Level: 89
+Level: 94
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 Ability: Disguise
 -Hone Claws
@@ -18793,18 +18805,22 @@ Ability: Disguise
 -Light Screen
 
 MEIRA (SPECIES_LURANTIS_TOTEM) (F) @ Grassium Z
-Level: 75
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Level: 93
+IVs: 29 HP / 6 Atk / 14 Def / 22 SpA / 22 SpD / 10 Spe
+EVs: 85 HP / 136 Atk / 59 Def / 67 SpA / 49 SpD / 114 Spe
 Ability: Leaf Guard
+Nature: Docile
 -Leech Life
 -Petal Blizzard
 -Brick Break
 -Solar Blade
 
 FennekinS ‘% (Delphox) (M) @ Heat Rock
-Level: 86
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Level: 94
+IVs: 29 HP / 24 Atk / 23 Def / 16 SpA / 9 SpD / 11 Spe
+EVs: 62 HP / 123 Atk / 56 Def / 90 SpA / 53 SpD / 126 Spe
 Ability: Blaze
+Nature: Careful
 -Sunny Day
 -Psychic
 -Flamethrower
