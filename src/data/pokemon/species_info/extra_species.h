@@ -4090,6 +4090,72 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 #endif //P_MEGA_EVOLUTIONS
 #endif //P_FAMILY_MAWILE
 
+// Star
+
+#if P_FAMILY_POPPLIO
+    [SPECIES_PRIMARINA_X] =
+    {
+        .baseHP        = 100,
+        .baseAttack    = 34,
+        .baseDefense   = 74,
+        .baseSpeed     = 80,
+        .baseSpAttack  = 126,
+        .baseSpDefense = 116,
+        .types = MON_TYPES(TYPE_WATER, TYPE_ELECTRIC),
+        .catchRate = 45,
+        .expYield = 265,
+        .evYield_Attack = 1,
+        .genderRatio = PERCENT_FEMALE(12.5),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_FAIRY),
+        .abilities = { ABILITY_VOLT_ABSORB, ABILITY_LIGHTNING_ROD, ABILITY_LIQUID_VOICE },
+        .bodyColor = BODY_COLOR_PINK,
+        .speciesName = _("Primarina-X"),
+        .cryId = CRY_PRIMARINA,
+        .natDexNum = NATIONAL_DEX_PRIMARINA, // Out of Pokédex
+        .categoryName = _("Raika Style"),
+        .height = 6,
+        .weight = 78,
+        .description = COMPOUND_STRING(
+            "This Primarina is powered by its\n"
+            "Trainer's bond with Captain Raika,\n"
+            "the Electric-type expert."),
+        .pokemonScale = 267,
+        .pokemonOffset = 2,
+        .trainerScale = 286,
+        .trainerOffset = 1,
+        .frontPic = gMonFrontPic_PrimarinaX,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .frontAnimId = ANIM_SHAKE_FLASH_YELLOW_SLOW,
+        .backPic = gMonBackPic_PrimarinaX,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_SHAKE_FLASH_YELLOW,
+        .palette = gMonPalette_PrimarinaX,
+        .shinyPalette = gMonShinyPalette_PrimarinaX,
+        .iconSprite = gMonIcon_PrimarinaX,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-1, 12, SHADOW_SIZE_L)
+        FOOTPRINT(PrimarinaX)
+        /*OVERWORLD(
+            sPicTable_Primarina,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Primarina,
+            gShinyOverworldPalette_Primarina
+        )*/
+        .levelUpLearnset = sPrimarinaXLevelUpLearnset,
+        .teachableLearnset = sPrimarinaXTeachableLearnset, // Incomplete
+    },
+#endif //P_FAMILY_POPPLIO
+
 // Volt White 2 Redux
 
 #if P_FAMILY_VOLBEAT_ILLUMISE

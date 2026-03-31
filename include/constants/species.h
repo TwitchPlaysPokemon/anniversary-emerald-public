@@ -1707,7 +1707,7 @@
 #define SPECIES_GROUDON_ALT                             1588
 #define SPECIES_GROUDON_PRIMAL_ALT                      1589
 #define SPECIES_CRANIDOS_ALT                            1590
-#define SPECIES_BASTIODON_ALT                           1591
+#define SPECIES_BLACEPHALON_ALT                         1591
 #define SPECIES_LOPUNNY_MEGA_ALT                        1592
 #define SPECIES_ABOMASNOW_MEGA_ALT                      1593
 #define SPECIES_ROTOM_FROST_ALT                         1594
@@ -1894,13 +1894,18 @@
 
 #define SPECIES_PHANCERO                                1723
 
+// Extra - Spheal team Six
 #define SPECIES_COOLSPHEAL                              1724
 #define SPECIES_WENTSPHEAL                              1725
 #define SPECIES_DUMBSPHEAL                              1726
 
+// Extra - Chatty Crystal
 #define SPECIES_SNORLAX_SHOES                           1727
 
-#define SPECIES_EGG                                     (SPECIES_SNORLAX_SHOES + 1)
+// Extra - Star
+#define SPECIES_PRIMARINA_X                             1728
+
+#define SPECIES_EGG                                     (SPECIES_PRIMARINA_X + 1)
 
 #define NUM_SPECIES SPECIES_EGG
 

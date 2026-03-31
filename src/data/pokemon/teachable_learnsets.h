@@ -42370,6 +42370,13 @@ static const u16 sSteelurretTeachableLearnset[] = {
 };
 #endif //P_FAMILY_ONIXTRET
 
+#if P_FAMILY_POPPLIO
+static const u16 sPrimarinaXTeachableLearnset[] = {
+    MOVE_THUNDERBOLT,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_POPPLIO
+
 #if P_FAMILY_KOTORA
 static const u16 sGorotoraTeachableLearnset[] = {
     MOVE_BODY_SLAM,

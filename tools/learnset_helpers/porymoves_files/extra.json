@@ -2334,6 +2334,22 @@
     "EggMoves": [
 	]
   },
+  "PRIMARINA_X": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_THUNDERBOLT"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
   "GOROTORA": {
     "LevelMoves": [
       {
