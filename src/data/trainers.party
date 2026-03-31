@@ -12805,13 +12805,15 @@ Pic: Rei
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Smart Mon Choices / Prediction
+AI: Basic Trainer / Smart Switching / Prediction
 
 Pastry (Cresselia) (F)
 Level: 87
 Ability: Levitate
 Ball: Full Restore
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+IVs: 31 HP / 13 Atk / 4 Def / 31 SpA / 9 SpD / 31 Spe
+EVs: 3 HP / 41 Atk / 10 Def / 38 SpA / 17 SpD / 4 Spe
+Nature: Naughty
 - Calm Mind
 - Psychic
 - Ice Beam
@@ -12821,7 +12823,9 @@ Heatran (M)
 Level: 86
 Ability: Flash Fire
 Ball: Full Restore
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+IVs: 31 HP / 6 Atk / 31 Def / 12 SpA / 5 SpD / 31 Spe
+EVs: 3 HP / 41 Atk / 10 Def / 38 SpA / 17 SpD / 4 Spe
+Nature: Naughty
 - Iron Head
 - Crunch
 - Earth Power
@@ -12831,7 +12835,9 @@ Chrysler (Sneasler) (F)
 Level: 86
 Ability: Pressure
 Ball: Full Restore
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+IVs: 26 HP / 3 Atk / 14 Def / 7 SpA / 7 SpD / 7 Spe
+EVs: 67 HP / 133 Atk / 48 Def / 140 SpA / 38 SpD / 84 Spe
+Nature: Quiet
 - Close Combat
 - Dire Claw
 - False Swipe
@@ -12841,7 +12847,9 @@ qii-zzz (Dialga)
 Level: 88
 Ability: Pressure
 Ball: Full Restore
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+IVs: 31 HP / 31 Atk / 13 Def / 31 SpA / 26 SpD / 11 Spe
+EVs: 38 HP / 152 Atk / 60 Def / 129 SpA / 51 SpD / 80 Spe
+Nature: Adamant
 - Earth Power
 - Iron Tail
 - Flash Cannon
@@ -12851,7 +12859,9 @@ IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 Level: 88
 Ability: Pressure
 Ball: Full Restore
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+IVs: 22 HP / 31 Atk / 31 Def / 18 SpA / 0 SpD / 31 Spe
+EVs: 39 HP / 145 Atk / 71 Def / 123 SpA / 52 SpD / 80 Spe
+Nature: Jolly
 - Earth Power
 - Aqua Tail
 - Hydro Pump
@@ -12861,7 +12871,9 @@ Enamorus (F)
 Level: 86
 Ability: Healer
 Ball: Full Restore
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 20 SpA / 20 SpD / 7 Spe
+EVs: 5 HP / 91 Atk / 23 Def / 92 SpA / 38 SpD / 9 Spe
+Nature: Bold
 - Extrasensory
 - Crunch
 - Moonblast
@@ -24821,64 +24833,76 @@ Pic: Rosa
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching
+AI: Basic Trainer / Smart Switching / Prediction 
 
 Bianca (Latias) (F) @ Soul Dew
-Level: 93
+Level: 100
 Ability: Levitate
 Ball: Master Ball
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 0 HP / 7 Atk / 12 Def / 16 SpA / 22 SpD / 18 Spe
+EVs: 0 HP / 0 Atk / 6 Def / 252 SpA / 0 SpD / 252 Spe
+Nature: Modest
 - Psychic
 - Ice Beam
 - Calm Mind
 - Recover
 
 ‘Verizo (Virizion) @ Choice Band
-Level: 93
+Level: 100
 Ability: Justified
 Ball: Ultra Ball
 Happiness: 255
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 13 HP / 13 Atk / 22 Def / 14 SpA / 24 SpD / 0 Spe
+EVs: 2 HP / 252 Atk / 4 Def / 0 SpA / 0 SpD / 252 Spe
+Nature: Adamant
 - Close Combat
 - Leaf Blade
 - Return
 - Stone Edge
 
 Gungnir (Cloyster) (F) @ Leftovers
-Level: 93
+Level: 100
 Ability: Skill Link
 Ball: Poke Ball
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 21 HP / 25 Atk / 9 Def / 31 SpA / 23 SpD / 26 Spe
+EVs: 5 HP / 253 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+Nature: Adamant
 - Icicle Spear
 - Dive
 - Rock Blast
 - Shell Smash
 
 Zenith (Kyurem White)
-Level: 93
+Level: 100
 Ability: Turboblaze
 Ball: Ultra Ball
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 25 HP / 6 Atk / 20 Def / 2 SpA / 0 SpD / 9 Spe
+EVs: 100 HP / 68 Atk / 68 Def / 100 SpA / 74 SpD / 100 Spe
+Nature: Modest
 - Draco Meteor
 - Ice Beam
 - Fusion Flare
 - Earth Power
 
 ghycICEIV (Cinccino) (M) @ Kings Rock
-Level: 93
+Level: 100
 Ability: Skill Link
 Ball: Premier Ball
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 29 HP / 29 Atk / 7 Def / 9 SpA / 6 SpD / 30 Spe
+EVs: 17 HP / 217 Atk / 14 Def / 13 SpD / 249 Spe
+Nature: Brave
 - Tail Slap
 - Bullet Seed
 - Rock Blast
 - U-Turn
 
 DEEBY4 (Crustle) (M) @ Silver Powder
-Level: 93
+Level: 100
 Ability: Sturdy
 Ball: Great Ball
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 13 HP / 24 Atk / 18 Def / 15 SpA / 6 SpD / 30 Spe
+EVs: 52 HP / 255 Atk / 69 Def / 0 SpA / 42 SpD / 92 Spe
+Nature: Impish
 - X-Scissor
 - Rock Slide
 - Shadow Claw
