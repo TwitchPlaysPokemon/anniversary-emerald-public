@@ -4465,6 +4465,73 @@ const struct SpeciesInfo gSpeciesInfoAlt[] =
     },
 #endif //P_FAMILY_TAPU_LELE
 
+#if P_FAMILY_BLACEPHALON
+    [SPECIES_BLACEPHALON_ALT] =
+    {
+        .baseHP        = 53,
+        .baseAttack    = 127,
+        .baseDefense   = 53,
+        .baseSpeed     = 107,
+        .baseSpAttack  = 151,
+        .baseSpDefense = 79,
+        .types = MON_TYPES(TYPE_FIRE, TYPE_GHOST),
+        .catchRate = 30,
+        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_8) ? 285 : 257,
+        .evYield_SpAttack = 3,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 120,
+        .friendship = 0,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_AFTERMATH, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_WHITE,
+        .noFlip = TRUE,
+        .speciesName = _("Blacephalon"),
+        .cryId = CRY_BLACEPHALON,
+        .natDexNum = NATIONAL_DEX_BLACEPHALON,
+        .categoryName = _("Fireworks"),
+        .height = 18,
+        .weight = 130,
+        .description = COMPOUND_STRING(
+            "It slithers toward people and explode\n"
+            "its head without warning. It is\n"
+            "one kind of Ultra Beast."),
+        .pokemonScale = 267,
+        .pokemonOffset = 2,
+        .trainerScale = 286,
+        .trainerOffset = 1,
+        .frontPic = gMonFrontPic_Blacephalon,
+        .frontPicSize = MON_COORDS_SIZE(56, 64),
+        .frontPicYOffset = 1,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .frontAnimId = ANIM_SHAKE_GLOW_RED,
+        .backPic = gMonBackPic_Blacephalon,
+        .backPicSize = MON_COORDS_SIZE(64, 48),
+        .backPicYOffset = 9,
+        //.backAnimId = BACK_ANIM_NONE,
+        .palette = gMonPalette_Blacephalon,
+        .shinyPalette = gMonShinyPalette_Blacephalon,
+        .iconSprite = gMonIcon_Blacephalon,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 13, SHADOW_SIZE_M)
+        FOOTPRINT(Blacephalon)
+        OVERWORLD(
+            sPicTable_Blacephalon,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Blacephalon,
+            gShinyOverworldPalette_Blacephalon
+        )
+        .isUltraBeast = TRUE,
+        .perfectIVCount = LEGENDARY_PERFECT_IV_COUNT,
+        .levelUpLearnset = sBlacephalonLevelUpLearnset,
+        .teachableLearnset = sBlacephalonTeachableLearnset,
+    },
+#endif //P_FAMILY_BLACEPHALON
+
 #if P_FAMILY_MELTAN
     [SPECIES_MELMETAL_ALT] =
     {
