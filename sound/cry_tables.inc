@@ -2448,6 +2448,9 @@ gCryTable::
 .if P_FAMILY_TOKIKO == TRUE
 	cry Cry_Tokiko
 .endif @ P_FAMILY_TOKIKO
+.if P_FAMILY_MIMA == TRUE
+	cry Cry_Mima
+.endif @ P_FAMILY_MIMA
 
 .if P_FAMILY_CHIQUIRTLE == TRUE
 	cry Cry_Megastoise
@@ -5004,6 +5007,9 @@ gCryTable_Reverse::
 .if P_FAMILY_TOKIKO == TRUE
 	cry_reverse Cry_Tokiko
 .endif @ P_FAMILY_TOKIKO
+.if P_FAMILY_MIMA == TRUE
+	cry_reverse Cry_Mima
+.endif @ P_FAMILY_MIMA
 
 .if P_FAMILY_CHIQUIRTLE == TRUE
 	cry_reverse Cry_Megastoise
