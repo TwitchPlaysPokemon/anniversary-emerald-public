@@ -516,11 +516,11 @@
 #define FLAG_DEFEATED_HO_OH                  0x1DC
 #define FLAG_DEFEATED_LUGIA                  0x1DD
 
-#define FLAG_ITEM_DESERT_UNDERPASS           0x1DE 
-#define FLAG_ITEM_VICTORY_ROAD_1F_EXTRA                    0x1DF // Unused Flag
-#define FLAG_UNUSED_0x1E0                    0x1E0 // Unused Flag
-#define FLAG_UNUSED_0x1E1                    0x1E1 // Unused Flag
-#define FLAG_UNUSED_0x1E2                    0x1E2 // Unused Flag
+#define FLAG_ITEM_DESERT_UNDERPASS           0x1DE // New Rare Bone, linked to Madio Cave
+#define FLAG_ITEM_VICTORY_ROAD_1F_EXTRA      0x1DF // New XL EXP Candy, linked to Madio Cave
+#define FLAG_SNAKEWOOD_DOLL                  0x1E0 // Reward for fighting the Snakewood Host
+#define FLAG_RESPAWN_BMU                    0x1E1 // Respawn Flag for Bloodmoon Ursaluna
+#define FLAG_CAUGHT_BMU                    0x1E2 // Catch Flag for Bloodmoon Ursaluna
 #define FLAG_UNUSED_0x1E3                    0x1E3 // Unused Flag
 
 // Mystery Gift Flags (Unknown)

@@ -157,6 +157,359 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_M
 
+// Touhoumon
+
+#if P_FAMILY_SANAE
+    [SPECIES_SANAE] =
+    {
+        .baseHP        = 90,
+        .baseAttack    = 60,
+        .baseDefense   = 115,
+        .baseSpeed     = 70,
+        .baseSpAttack  = 80,
+        .baseSpDefense = 115,
+        .types = MON_TYPES(TYPE_FAITH, TYPE_WIND),
+        .catchRate = 45,
+        .expYield = 210,
+        .evYield_SpDefense = 3,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE),
+        .abilities = { ABILITY_SERENE_GRACE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("Sanae"),
+        .cryId = CRY_SANAE,
+        .natDexNum = NATIONAL_DEX_SANAE,
+        .categoryName = _("Miko"),
+        .height = 6,
+        .weight = 1000,
+        .description = COMPOUND_STRING(
+			"She used to live in the\n"
+			"outside world, making her\n"
+			"common sense better. Her main\n"
+			"objective is gathering faith."),
+        .pokemonScale = 332,
+        .pokemonOffset = 11,
+        .trainerScale = 256,
+        .trainerOffset = -2,
+        .frontPic = gMonFrontPic_Sanae,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 1,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 1),
+            ANIMCMD_FRAME(1, 36),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_H_SLIDE,
+        .backPic = gMonBackPic_Sanae,
+        .backPicSize = MON_COORDS_SIZE(56, 56),
+        .backPicYOffset = 2,
+        .backAnimId = BACK_ANIM_DIP_RIGHT_SIDE,
+        .palette = gMonPalette_Sanae,
+        .shinyPalette = gMonShinyPalette_Sanae,
+        .iconSprite = gMonIcon_Sanae,
+        .iconPalIndex = 0, // Bad palette
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(6, 12, SHADOW_SIZE_M)
+        FOOTPRINT(Sanae)
+        /*OVERWORLD(
+            sPicTable_Sanae,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Sanae,
+            gShinyOverworldPalette_Sanae
+        )*/
+        .levelUpLearnset = sSanaeLevelUpLearnset,
+        .teachableLearnset = sSanaeTeachableLearnset, // Incomplete
+    },
+#endif //P_FAMILY_SANAE
+
+#if P_FAMILY_CIRNO
+    [SPECIES_CIRNO] =
+    {
+        .baseHP        = 70,
+        .baseAttack    = 105,
+        .baseDefense   = 65,
+        .baseSpeed     = 105,
+        .baseSpAttack  = 125,
+        .baseSpDefense = 30,
+        .types = MON_TYPES(TYPE_ICE, TYPE_FLYING),
+        .catchRate = 45,
+        .expYield = 180,
+        .evYield_SpAttack = 3,
+        .itemCommon = ITEM_ASPEAR_BERRY,
+        .itemRare = ITEM_PETAYA_BERRY,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE, EGG_GROUP_FAIRY),
+        .abilities = { ABILITY_SPEED_BOOST, ABILITY_GUTS, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_YELLOW,
+        .speciesName = _("Cirno"),
+        .cryId = CRY_CIRNO,
+        .natDexNum = NATIONAL_DEX_CIRNO,
+        .categoryName = _("Ice Fairy"),
+        .height = 5,
+        .weight = 500,
+        .description = COMPOUND_STRING(
+			"She can usually be seen while\n"
+			"playing in Misty Lake. She is\n"
+			"the perfect baka."),
+        .pokemonScale = 426,
+        .pokemonOffset = 10,
+        .trainerScale = 256,
+        .trainerOffset = -2,
+        .frontPic = gMonFrontPic_Cirno,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 2,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_RISING_WOBBLE,
+        .backPic = gMonBackPic_Cirno,
+        .backPicSize = MON_COORDS_SIZE(56, 56),
+        .backPicYOffset = 1,
+        .backAnimId = BACK_ANIM_SHAKE_GLOW_BLUE,
+        .palette = gMonPalette_Cirno,
+        .shinyPalette = gMonShinyPalette_Cirno,
+        .iconSprite = gMonIcon_Cirno,
+        .iconPalIndex = 1, // Bad palette
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(1, 10, SHADOW_SIZE_M)
+        FOOTPRINT(Cirno)
+        /*OVERWORLD(
+            sPicTable_Cirno,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Cirno,
+            gShinyOverworldPalette_Cirno
+        )*/
+        .levelUpLearnset = sCirnoLevelUpLearnset,
+        .teachableLearnset = sCirnoTeachableLearnset, // Incomplete
+    },
+#endif //P_FAMILY_CIRNO
+
+#if P_FAMILY_MOMIJI
+    [SPECIES_MOMIJI] =
+    {
+        .baseHP        = 80,
+        .baseAttack    = 130,
+        .baseDefense   = 80,
+        .baseSpeed     = 90,
+        .baseSpAttack  = 50,
+        .baseSpDefense = 50,
+        .types = MON_TYPES(TYPE_BEAST, TYPE_STEEL),
+        .catchRate = 45,
+        .expYield = 160,
+        .evYield_Attack = 2,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE, EGG_GROUP_FIELD),
+        .abilities = { ABILITY_INTIMIDATE, ABILITY_GUTS, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_WHITE,
+        .speciesName = _("Momiji"),
+        .cryId = CRY_MOMIJI,
+        .natDexNum = NATIONAL_DEX_MOMIJI,
+        .categoryName = _("Wolf Tengu"),
+        .height = 5,
+        .weight = 250,
+        .description = COMPOUND_STRING(
+			"While she has free time, she enjoys\n"
+			"playing a rather time-consuming game\n"
+			"called Dai Shogi."),
+        .pokemonScale = 312,
+        .pokemonOffset = 2,
+        .trainerScale = 256,
+        .trainerOffset = -2,
+        .frontPic = gMonFrontPic_Momiji,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 27),
+            ANIMCMD_FRAME(1, 6),
+            ANIMCMD_FRAME(0, 6),
+            ANIMCMD_FRAME(1, 6),
+            ANIMCMD_FRAME(0, 6),
+        ),
+        .frontAnimId = ANIM_RAPID_H_HOPS,
+        .backPic = gMonBackPic_Momiji,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 1,
+        .backAnimId = BACK_ANIM_JOLT_RIGHT,
+        .palette = gMonPalette_Momiji,
+        .shinyPalette = gMonShinyPalette_Momiji,
+        .iconSprite = gMonIcon_Momiji,
+        .iconPalIndex = 1, // Bad palette
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(5, 11, SHADOW_SIZE_L)
+        FOOTPRINT(Momiji)
+        /*OVERWORLD(
+            sPicTable_Momiji,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Momiji,
+            gShinyOverworldPalette_Momiji
+        )*/
+        .levelUpLearnset = sMomijiLevelUpLearnset,
+        .teachableLearnset = sMomijiTeachableLearnset, // Incomplete
+    },
+#endif //P_FAMILY_MOMIJI
+
+#if P_FAMILY_SATORI
+    [SPECIES_SATORI] =
+    {
+        .baseHP        = 95,
+        .baseAttack    = 60,
+        .baseDefense   = 80,
+        .baseSpeed     = 90,
+        .baseSpAttack  = 120,
+        .baseSpDefense = 85,
+        .types = MON_TYPES(TYPE_HEART),
+        .catchRate = 45,
+        .expYield = 210,
+        .evYield_SpAttack = 3,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_FLUCTUATING,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE),
+        .abilities = { ABILITY_TRACE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_PINK,
+        .speciesName = _("Satori"),
+        .cryId = CRY_SATORI, // CSatori cry
+        .natDexNum = NATIONAL_DEX_SATORI,
+        .categoryName = _("Satori"),
+        .height = 5,
+        .weight = 1500,
+        .description = COMPOUND_STRING(
+			"Her ability to read people's hearts\n"
+			"allows her to use other people's\n"
+			"danmaku."),
+        .pokemonScale = 271,
+        .pokemonOffset = 10,
+        .trainerScale = 272,
+        .trainerOffset = -2,
+        .frontPic = gMonFrontPic_Satori,
+        .frontPicSize = MON_COORDS_SIZE(64, 56),
+        .frontPicYOffset = 2,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 12),
+            ANIMCMD_FRAME(1, 45),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_GROW_VIBRATE,
+        .backPic = gMonBackPic_Satori,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 48) : MON_COORDS_SIZE(64, 48),
+        .backPicYOffset = 1,
+        .backAnimId = BACK_ANIM_SHRINK_GROW_VIBRATE,
+        .palette = gMonPalette_Satori, // Bad palette
+        .shinyPalette = gMonShinyPalette_Satori,
+        .iconSprite = gMonIcon_Satori,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(2, 10, SHADOW_SIZE_S)
+        FOOTPRINT(Satori)
+        /*OVERWORLD(
+            sPicTable_Satori,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+            gOverworldPalette_Satori,
+            gShinyOverworldPalette_Satori
+        )*/
+        .levelUpLearnset = sSatoriLevelUpLearnset,
+        .teachableLearnset = sSatoriTeachableLearnset, // Incomplete
+    },
+#endif //P_FAMILY_SATORI
+
+#if P_FAMILY_TOKIKO
+    [SPECIES_TOKIKO] =
+    {
+        .baseHP        = 100,
+        .baseAttack    = 80,
+        .baseDefense   = 100,
+        .baseSpeed     = 70,
+        .baseSpAttack  = 40,
+        .baseSpDefense = 90,
+        .types = MON_TYPES(TYPE_FLYING),
+        .catchRate = 45,
+        .expYield = 120,
+        .evYield_HP = 2,
+        .itemRare = ITEM_STARF_BERRY,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE, EGG_GROUP_FLYING),
+        .abilities = { ABILITY_LIMBER, ABILITY_EARLY_BIRD, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_RED,
+        .speciesName = _("Tokiko"),
+        .cryId = CRY_TOKIKO,
+        .natDexNum = NATIONAL_DEX_TOKIKO,
+        .categoryName = _("Book Reader"),
+        .height = 5,
+        .weight = 250,
+        .description = COMPOUND_STRING(
+			"Even though her power is not so great,\n"
+			"she is brilliant enough to explain\n"
+			"what she learned from books."),
+        .pokemonScale = 282,
+        .pokemonOffset = -1,
+        .trainerScale = 272,
+        .trainerOffset = -2,
+        .frontPic = gMonFrontPic_Tokiko,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 1,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 7),
+            ANIMCMD_FRAME(0, 7),
+            ANIMCMD_FRAME(1, 7),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 7),
+            ANIMCMD_FRAME(0, 7),
+            ANIMCMD_FRAME(1, 7),
+            ANIMCMD_FRAME(0, 7),
+        ),
+        .frontAnimId = ANIM_V_JUMPS_SMALL,
+        .frontAnimDelay = 2,
+        .backPic = gMonBackPic_Tokiko,
+        .backPicSize = MON_COORDS_SIZE(64, 56),
+        .backPicYOffset = 1,
+        .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
+        .palette = gMonPalette_Tokiko,
+        .shinyPalette = gMonShinyPalette_Tokiko,
+        .iconSprite = gMonIcon_Tokiko,
+        .iconPalIndex = 1, // Bad palette 
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(9, 10, SHADOW_SIZE_S)
+        FOOTPRINT(Tokiko)
+        /*OVERWORLD(
+            sPicTable_Tokiko,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Tokiko,
+            gShinyOverworldPalette_Tokiko
+        )*/
+        .levelUpLearnset = sTokikoLevelUpLearnset,
+        .teachableLearnset = sTokikoTeachableLearnset, // Incomplete
+    },
+#endif //P_FAMILY_TOKIKO
+
 // Moemon
 
 #if P_FAMILY_CHARMANDER

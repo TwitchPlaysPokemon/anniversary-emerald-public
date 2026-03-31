@@ -2433,6 +2433,22 @@ gCryTable::
 	cry Cry_Phancero
 .endif @ P_FAMILY_PHANCERO
 
+.if P_FAMILY_SANAE == TRUE
+	cry Cry_Sanae
+.endif @ P_FAMILY_SANAE
+.if P_FAMILY_CIRNO == TRUE
+	cry Cry_Cirno
+.endif @ P_FAMILY_CIRNO
+.if P_FAMILY_MOMIJI == TRUE
+	cry Cry_Momiji
+.endif @ P_FAMILY_MOMIJI
+.if P_FAMILY_SATORI == TRUE
+	cry Cry_Satori
+.endif @ P_FAMILY_SATORI
+.if P_FAMILY_TOKIKO == TRUE
+	cry Cry_Tokiko
+.endif @ P_FAMILY_TOKIKO
+
 .if P_FAMILY_CHIQUIRTLE == TRUE
 	cry Cry_Megastoise
 .endif @ P_FAMILY_CHIQUIRTLE
@@ -4972,6 +4988,22 @@ gCryTable_Reverse::
 .if P_FAMILY_PHANCERO == TRUE
 	cry_reverse Cry_Phancero
 .endif @ P_FAMILY_PHANCERO
+
+.if P_FAMILY_SANAE == TRUE
+	cry_reverse Cry_Sanae
+.endif @ P_FAMILY_SANAE
+.if P_FAMILY_CIRNO == TRUE
+	cry_reverse Cry_Cirno
+.endif @ P_FAMILY_CIRNO
+.if P_FAMILY_MOMIJI == TRUE
+	cry_reverse Cry_Momiji
+.endif @ P_FAMILY_MOMIJI
+.if P_FAMILY_SATORI == TRUE
+	cry_reverse Cry_Satori
+.endif @ P_FAMILY_SATORI
+.if P_FAMILY_TOKIKO == TRUE
+	cry_reverse Cry_Tokiko
+.endif @ P_FAMILY_TOKIKO
 
 .if P_FAMILY_CHIQUIRTLE == TRUE
 	cry_reverse Cry_Megastoise

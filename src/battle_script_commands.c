@@ -13611,6 +13611,7 @@ static void Cmd_handleballthrow(void)
                     ballMultiplier = 150;
                 break;
             case BALL_GREAT:
+            case BALL_NORMAL:
                 ballMultiplier = 150;
                 break;
             case BALL_SAFARI:
@@ -13822,7 +13823,7 @@ static void Cmd_handleballthrow(void)
                 maxShakes = BALL_3_SHAKES_SUCCESS;
             }
 
-            if (ballId == BALL_MASTER)
+            if (ballId == BALL_MASTER || ballId == BALL_LUNATIC)
             {
                 shakes = maxShakes;
             }

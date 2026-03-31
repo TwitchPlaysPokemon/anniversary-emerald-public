@@ -32,8 +32,15 @@ enum __attribute__((packed)) Type
     TYPE_DISEASE = 25,
     TYPE_SHADOW = 26,
     TYPE_ABNORMAL = 27,
+    TYPE_FAITH = 28,
+    TYPE_WIND = 29,
+    TYPE_BEAST = 30,
+    TYPE_HEART = 31,
+    TYPE_REASON = 32,
     NUMBER_OF_MON_TYPES
 };
+
+#define NUMBER_OF_MON_TERATYPES TYPE_ABNORMAL + 1
 
 // Pokémon egg groups
 #define EGG_GROUP_NONE                0

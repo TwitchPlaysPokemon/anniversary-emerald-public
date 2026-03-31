@@ -42228,6 +42228,36 @@ static const u16 sLibabeelTeachableLearnset[] = {
 };
 #endif //P_FAMILY_LIBABEEL
 
+#if P_FAMILY_SANAE
+static const u16 sSanaeTeachableLearnset[] = {
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_SANAE
+
+#if P_FAMILY_CIRNO
+static const u16 sCirnoTeachableLearnset[] = {
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_CIRNO
+
+#if P_FAMILY_MOMIJI
+static const u16 sMomijiTeachableLearnset[] = {
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_MOMIJI
+
+#if P_FAMILY_SATORI
+static const u16 sSatoriTeachableLearnset[] = {
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_SATORI
+
+#if P_FAMILY_TOKIKO
+static const u16 sTokikoTeachableLearnset[] = {
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_TOKIKO
+
 #if P_FAMILY_CHIQUIRTLE
 static const u16 sMegastoiseTeachableLearnset[] = {
     MOVE_ATTRACT,

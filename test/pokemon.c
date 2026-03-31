@@ -41,7 +41,7 @@ TEST("Terastallization type can be set to any type except TYPE_NONE")
     u32 i;
     enum Type teraType;
     struct Pokemon mon;
-    for (i = 1; i < NUMBER_OF_MON_TYPES; i++)
+    for (i = 1; i < NUMBER_OF_MON_TERATYPES; i++)
     {
         PARAMETRIZE { teraType = i; }
     }
@@ -55,7 +55,7 @@ TEST("Terastallization type is reset to the default types when setting Tera Type
     u32 i;
     enum Type teraType, typeNone;
     struct Pokemon mon;
-    for (i = 1; i < NUMBER_OF_MON_TYPES; i++)
+    for (i = 1; i < NUMBER_OF_MON_TERATYPES; i++)
     {
         PARAMETRIZE { teraType = i; typeNone = TYPE_NONE; }
     }

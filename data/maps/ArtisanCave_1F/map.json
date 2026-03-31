@@ -535,8 +535,8 @@
       "x": 2,
       "y": 48,
       "elevation": 0,
-      "dest_map": "MAP_ARTISAN_CAVE_1F",
-      "dest_warp_id": "68"
+      "dest_map": "MAP_ARTISAN_CAVE_MAUSOLEUM",
+      "dest_warp_id": "0"
     },
     {
       "x": 11,

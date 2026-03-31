@@ -26752,6 +26752,98 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_M
 
+// Extra Pokémon - Touhoumon
+
+#if P_FAMILY_SANAE
+    const u32 gMonFrontPic_Sanae[] = INCBIN_U32("graphics/pokemon/sanae/anim_front.4bpp.smol");
+    const u16 gMonPalette_Sanae[] = INCBIN_U16("graphics/pokemon/sanae/normal.gbapal");
+    const u32 gMonBackPic_Sanae[] = INCBIN_U32("graphics/pokemon/sanae/back.4bpp.smol");
+    const u16 gMonShinyPalette_Sanae[] = INCBIN_U16("graphics/pokemon/sanae/shiny.gbapal");
+    const u8 gMonIcon_Sanae[] = INCBIN_U8("graphics/pokemon/sanae/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Sanae[] = INCBIN_U8("graphics/pokemon/sanae/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Sanae[] = INCBIN_COMP("graphics/pokemon/sanae/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Sanae[] = INCBIN_U16("graphics/pokemon/sanae/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Sanae[] = INCBIN_U16("graphics/pokemon/sanae/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_SANAE
+
+#if P_FAMILY_CIRNO
+    const u32 gMonFrontPic_Cirno[] = INCBIN_U32("graphics/pokemon/cirno/anim_front.4bpp.smol");
+    const u16 gMonPalette_Cirno[] = INCBIN_U16("graphics/pokemon/cirno/normal.gbapal");
+    const u32 gMonBackPic_Cirno[] = INCBIN_U32("graphics/pokemon/cirno/back.4bpp.smol");
+    const u16 gMonShinyPalette_Cirno[] = INCBIN_U16("graphics/pokemon/cirno/shiny.gbapal");
+    const u8 gMonIcon_Cirno[] = INCBIN_U8("graphics/pokemon/cirno/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Cirno[] = INCBIN_U8("graphics/pokemon/cirno/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Cirno[] = INCBIN_COMP("graphics/pokemon/cirno/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Cirno[] = INCBIN_U16("graphics/pokemon/cirno/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Cirno[] = INCBIN_U16("graphics/pokemon/cirno/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_CIRNO
+
+#if P_FAMILY_MOMIJI
+    const u32 gMonFrontPic_Momiji[] = INCBIN_U32("graphics/pokemon/momiji/anim_front.4bpp.smol");
+    const u16 gMonPalette_Momiji[] = INCBIN_U16("graphics/pokemon/momiji/normal.gbapal");
+    const u32 gMonBackPic_Momiji[] = INCBIN_U32("graphics/pokemon/momiji/back.4bpp.smol");
+    const u16 gMonShinyPalette_Momiji[] = INCBIN_U16("graphics/pokemon/momiji/shiny.gbapal");
+    const u8 gMonIcon_Momiji[] = INCBIN_U8("graphics/pokemon/momiji/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Momiji[] = INCBIN_U8("graphics/pokemon/momiji/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Momiji[] = INCBIN_COMP("graphics/pokemon/momiji/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Momiji[] = INCBIN_U16("graphics/pokemon/momiji/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Momiji[] = INCBIN_U16("graphics/pokemon/momiji/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_MOMIJI
+
+#if P_FAMILY_SATORI
+    const u32 gMonFrontPic_Satori[] = INCBIN_U32("graphics/pokemon/satori/anim_front.4bpp.smol");
+    const u16 gMonPalette_Satori[] = INCBIN_U16("graphics/pokemon/satori/normal.gbapal");
+    const u32 gMonBackPic_Satori[] = INCBIN_U32("graphics/pokemon/satori/back.4bpp.smol");
+    const u16 gMonShinyPalette_Satori[] = INCBIN_U16("graphics/pokemon/satori/shiny.gbapal");
+    const u8 gMonIcon_Satori[] = INCBIN_U8("graphics/pokemon/satori/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Satori[] = INCBIN_U8("graphics/pokemon/satori/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Satori[] = INCBIN_COMP("graphics/pokemon/satori/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Satori[] = INCBIN_U16("graphics/pokemon/satori/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Satori[] = INCBIN_U16("graphics/pokemon/satori/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_SATORI
+
+#if P_FAMILY_TOKIKO
+    const u32 gMonFrontPic_Tokiko[] = INCBIN_U32("graphics/pokemon/tokiko/anim_front.4bpp.smol");
+    const u16 gMonPalette_Tokiko[] = INCBIN_U16("graphics/pokemon/tokiko/normal.gbapal");
+    const u32 gMonBackPic_Tokiko[] = INCBIN_U32("graphics/pokemon/tokiko/back.4bpp.smol");
+    const u16 gMonShinyPalette_Tokiko[] = INCBIN_U16("graphics/pokemon/tokiko/shiny.gbapal");
+    const u8 gMonIcon_Tokiko[] = INCBIN_U8("graphics/pokemon/tokiko/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Tokiko[] = INCBIN_U8("graphics/pokemon/tokiko/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Tokiko[] = INCBIN_COMP("graphics/pokemon/tokiko/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Tokiko[] = INCBIN_U16("graphics/pokemon/tokiko/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Tokiko[] = INCBIN_U16("graphics/pokemon/tokiko/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_TOKIKO
+
 // Extra Pokémon - Moémon
 
 #if P_FAMILY_CHARMANDER

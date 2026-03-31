@@ -178,9 +178,10 @@
 #define TRAINER_PIC_ROBORED              160
 #define TRAINER_PIC_GHOST                161
 #define TRAINER_PIC_JENNA                162
-#define TRAINER_PIC_BIRCH                163
+#define TRAINER_PIC_ANON                 163
+#define TRAINER_PIC_BIRCH                164
 // End Hosts
-#define TRAINER_PIC_COUNT                164
+#define TRAINER_PIC_COUNT                165
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0
@@ -456,6 +457,7 @@ enum TrainerClassID
 	TRAINER_CLASS_WORLD_ELITE,
 	TRAINER_CLASS_UNOVA_CHAMPION,
 	TRAINER_CLASS_PROF,
+    TRAINER_CLASS_UNOVA_BW3,
     TRAINER_CLASS_COUNT,
 };
 

@@ -306,6 +306,86 @@
     "EggMoves": [
 	  ]
   },
+  "SANAE": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_HIDDEN_POWER"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
+  "CIRNO": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_HIDDEN_POWER"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
+  "MOMIJI": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_HIDDEN_POWER"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
+  "SATORI": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_HIDDEN_POWER"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
+  "TOKIKO": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_HIDDEN_POWER"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
   "MEGASTOISE": {
     "LevelMoves": [
       {
