@@ -386,6 +386,22 @@
     "EggMoves": [
 	]
   },
+  "MIMA": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_HIDDEN_POWER"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+	]
+  },
   "MEGASTOISE": {
     "LevelMoves": [
       {
@@ -2314,6 +2330,22 @@
       "MOVE_DREAM_EATER",
       "MOVE_THUNDER_WAVE",
       "MOVE_SUBSTITUTE"
+	],
+    "EggMoves": [
+	]
+  },
+  "PRIMARINA_X": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_THUNDERBOLT"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+    ],
+    "TutorMoves": [
 	],
     "EggMoves": [
 	]

@@ -2153,6 +2153,9 @@ const u16 gItemIconPalette_SlowpokeTail[] = INCBIN_U16("graphics/items/icon_pale
 const u32 gItemIcon_GoldDust[] = INCBIN_U32("graphics/items/icons/gold_dust.4bpp.smol");
 const u16 gItemIconPalette_GoldDust[] = INCBIN_U16("graphics/items/icon_palettes/gold_dust.gbapal");
 
+const u32 gItemIcon_Blazer[] = INCBIN_U32("graphics/items/icons/blazer.4bpp.smol");
+const u16 gItemIconPalette_Blazer[] = INCBIN_U16("graphics/items/icon_palettes/blazer.gbapal");
+
 const u32 gItemIcon_RancidPokeblock[] = INCBIN_U32("graphics/items/icons/rancid_pokeblock.4bpp.smol");
 const u16 gItemIconPalette_RancidPokeblock[] = INCBIN_U16("graphics/items/icon_palettes/rancid_pokeblock.gbapal");
 

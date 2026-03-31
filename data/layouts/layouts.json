@@ -4470,6 +4470,16 @@
       "secondary_tileset": "gTileset_Fortree",
       "border_filepath": "data/layouts/FaroffRanch/border.bin",
       "blockdata_filepath": "data/layouts/FaroffRanch/map.bin"
+    },
+    {
+      "id": "LAYOUT_UNKNOWN_DUNGEON",
+      "name": "UnknownDungeon_Layout",
+      "width": 20,
+      "height": 30,
+      "primary_tileset": "gTileset_SecretBase",
+      "secondary_tileset": "gTileset_SecretBaseBlueCave",
+      "border_filepath": "data/layouts/UnknownDungeon/border.bin",
+      "blockdata_filepath": "data/layouts/UnknownDungeon/map.bin"
     }
   ]
 }

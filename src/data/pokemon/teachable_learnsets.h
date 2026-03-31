@@ -42258,6 +42258,12 @@ static const u16 sTokikoTeachableLearnset[] = {
 };
 #endif //P_FAMILY_TOKIKO
 
+#if P_FAMILY_MIMA
+static const u16 sMimaTeachableLearnset[] = {
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_MIMA
+
 #if P_FAMILY_CHIQUIRTLE
 static const u16 sMegastoiseTeachableLearnset[] = {
     MOVE_ATTRACT,
@@ -42363,6 +42369,13 @@ static const u16 sSteelurretTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_ONIXTRET
+
+#if P_FAMILY_POPPLIO
+static const u16 sPrimarinaXTeachableLearnset[] = {
+    MOVE_THUNDERBOLT,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_POPPLIO
 
 #if P_FAMILY_KOTORA
 static const u16 sGorotoraTeachableLearnset[] = {

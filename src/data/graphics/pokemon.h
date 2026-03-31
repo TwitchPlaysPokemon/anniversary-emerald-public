@@ -26844,6 +26844,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_TOKIKO
 
+#if P_FAMILY_MIMA
+    const u32 gMonFrontPic_Mima[] = INCBIN_U32("graphics/pokemon/mima/anim_front.4bpp.smol");
+    const u16 gMonPalette_Mima[] = INCBIN_U16("graphics/pokemon/mima/normal.gbapal");
+    const u32 gMonBackPic_Mima[] = INCBIN_U32("graphics/pokemon/mima/back.4bpp.smol");
+    const u16 gMonShinyPalette_Mima[] = INCBIN_U16("graphics/pokemon/mima/shiny.gbapal");
+    const u8 gMonIcon_Mima[] = INCBIN_U8("graphics/pokemon/mima/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Mima[] = INCBIN_U8("graphics/pokemon/mima/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Mima[] = INCBIN_COMP("graphics/pokemon/mima/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Mima[] = INCBIN_U16("graphics/pokemon/mima/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Mima[] = INCBIN_U16("graphics/pokemon/mima/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_MIMA
+
 // Extra Pokémon - Moémon
 
 #if P_FAMILY_CHARMANDER
@@ -27337,6 +27355,26 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_PKMN_OBJECTS_SHARE_PALETTES
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_COOLSPHEAL
+
+// Extra Pokémon - Star
+
+#if P_FAMILY_POPPLIO
+    const u32 gMonFrontPic_PrimarinaX[] = INCBIN_U32("graphics/pokemon/primarina_x/anim_front.4bpp.smol");
+    const u16 gMonPalette_PrimarinaX[] = INCBIN_U16("graphics/pokemon/primarina_x/normal.gbapal");
+    const u32 gMonBackPic_PrimarinaX[] = INCBIN_U32("graphics/pokemon/primarina_x/back.4bpp.smol");
+    const u16 gMonShinyPalette_PrimarinaX[] = INCBIN_U16("graphics/pokemon/primarina_x/shiny.gbapal");
+    const u8 gMonIcon_PrimarinaX[] = INCBIN_U8("graphics/pokemon/primarina_x/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_PrimarinaX[] = INCBIN_U8("graphics/pokemon/primarina_x/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_PrimarinaX[] = INCBIN_COMP("graphics/pokemon/primarina_x/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_PrimarinaX[] = INCBIN_U16("graphics/pokemon/primarina_x/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_PrimarinaX[] = INCBIN_U16("graphics/pokemon/primarina_x/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_POPPLIO
 
 // Extra Pokémon - KEP Anniversary
 
