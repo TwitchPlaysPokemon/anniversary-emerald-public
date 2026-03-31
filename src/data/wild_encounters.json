@@ -11616,12 +11616,12 @@
               {
                 "min_level": 50,
                 "max_level": 55,
-                "species": "SPECIES_SNORLAX"
+                "species": "SPECIES_EEVEE_STARTER"
               },
               {
                 "min_level": 50,
                 "max_level": 55,
-                "species": "SPECIES_SNORLAX"
+                "species": "SPECIES_PIKACHU_STARTER"
               }
             ]
           }
