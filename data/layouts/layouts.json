@@ -4470,6 +4470,16 @@
       "secondary_tileset": "gTileset_Fortree",
       "border_filepath": "data/layouts/FaroffRanch/border.bin",
       "blockdata_filepath": "data/layouts/FaroffRanch/map.bin"
+    },
+    {
+      "id": "LAYOUT_ARTISAN_CAVE_MINI_KANTO",
+      "name": "ArtisanCave_MiniKanto_Layout",
+      "width": 62,
+      "height": 59,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Rustboro",
+      "border_filepath": "data/layouts/ArtisanCave_MiniKanto/border.bin",
+      "blockdata_filepath": "data/layouts/ArtisanCave_MiniKanto/map.bin"
     }
   ]
 }
