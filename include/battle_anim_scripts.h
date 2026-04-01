@@ -1024,6 +1024,8 @@ extern const u8 gBattleAnimMove_DiamondBlast[];
 extern const u8 gBattleAnimMove_GulpMissileMove[];
 extern const u8 gBattleAnimMove_SuperGlitch[];
 extern const u8 gBattleAnimMove_ShadowRush[];
+extern const u8 gBattleAnimMove_DataStream[];
+extern const u8 gBattleAnimMove_ShadowSwipe[];
 
 // special animations
 extern const u8 gBattleAnimSpecial_LevelUp[];
