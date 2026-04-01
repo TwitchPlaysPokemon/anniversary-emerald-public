@@ -2785,17 +2785,36 @@ Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Sableye
-Level: 44
+Boltund @ Rare Bone
+Level: 82
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Wild Charge
+- Play Rough
+- Charm
 
-Medicham
-Level: 44
+Dachsbun @ Rare Bone
+Level: 82
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Play Rough
+- Bounce
+- Work Up
+- Wish
 
-Sharpedo
-Level: 44
+Mabosstiff @ Rare Bone
+Level: 82
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Jaw Lock
+- Outrage
+- Lunge
+- Charm
+
+Smeargle @ Wide Lens
+Level: 82
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Shell Smash
+- Population Bomb
+- Spore
+- Sucker Punch
 
 === TRAINER_LEROY ===
 Name: LEROY
@@ -2804,16 +2823,42 @@ Pic: Cooltrainer M
 Gender: Male
 Music: Cool
 Items: Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer
 
-Mawile
-Level: 46
+Toxtricity @ Choice Specs
+Level: 84
+Ability: Punk Rock
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Sludge Bomb
+- Overdrive
+- Boomburst
 
-Starmie
-Level: 46
+Exploud @ Assault Vest
+Level: 84
+Ability: Soundproof
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Boomburst
+- Fire Blast
+- Shadow Ball
+- Blizzard
+
+Kommo-o @ Kommonium Z 
+Level: 84
+Ability: Soundproof
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Clanging Scales
+- Drain Punch
+- Flash Cannon
+
+Mr. Mime @ Eject Button
+Level: 84
+Ability: Soundproof
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Psychic
+- Dazzling Gleam
+- Mystical Fire
+- Ally Switch
 
 === TRAINER_WILTON_1 ===
 Name: RED
@@ -3400,13 +3445,38 @@ Items: Full Restore
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
-Lairon
-Level: 45
+Ninetales Alola @ Icy Rock
+Level: 83
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Freeze-Dry
+- Blizzard
+- Moonblast
+- Aurora Veil
 
-Manectric
-Level: 45
+Flygon @ Loaded Dice
+Level: 83
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Earthquake
+- Scale Shot
+- Power-Up Punch
+- Dragon Dance
+
+SPECIES_ORICORIO_SENSU @ Expert Belt
+Level: 83
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Tera Type: Fighting
+- Revelation Dance
+- Air Slash
+- Alluring Voice
+- Quiver Dance
+
+Volcarona @ Charti Berry
+Level: 83
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Bug Buzz
+- Flamethrower
+- Giga Drain
+- Will-O-Wisp
 
 === TRAINER_BROOKE_1 ===
 Name: Etr
