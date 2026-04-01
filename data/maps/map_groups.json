@@ -435,7 +435,8 @@
     "MeteorFalls_StevensCave",
     "ArtisanCave_Host",
     "ArtisanCave_Mausoleum",
-    "ArtisanCave_MiniKanto"
+    "ArtisanCave_MiniKanto",
+    "ArtisanCave_MiniKanto_Interiors"
   ],
   "gMapGroup_IndoorDynamic": [
     "SecretBase_RedCave1",

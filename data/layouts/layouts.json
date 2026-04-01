@@ -4490,6 +4490,16 @@
       "secondary_tileset": "gTileset_SecretBaseBlueCave",
       "border_filepath": "data/layouts/UnknownDungeon/border.bin",
       "blockdata_filepath": "data/layouts/UnknownDungeon/map.bin"
+    },
+    {
+      "id": "LAYOUT_ARTISAN_CAVE_MINI_KANTO_INTERIORS",
+      "name": "ArtisanCave_MiniKanto_Interiors_Layout",
+      "width": 24,
+      "height": 17,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/ArtisanCave_MiniKanto_Interiors/border.bin",
+      "blockdata_filepath": "data/layouts/ArtisanCave_MiniKanto_Interiors/map.bin"
     }
   ]
 }
