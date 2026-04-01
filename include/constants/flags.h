@@ -686,11 +686,12 @@
 #define FLAG_ITEM_SKY_PILLAR_THICK_CLUB      0x279 // Previously Unused Flag
 #define FLAG_RECEIVED_LOADED_DICE            0x27A // Previously Unused Flag
 
-#define FLAG_UNUSED_0x27B  0x27B // Unused Flag
-#define FLAG_UNUSED_0x27C  0x27C // Unused Flag
-#define FLAG_UNUSED_0x27D  0x27D // Unused Flag
-#define FLAG_UNUSED_0x27E  0x27E // Unused Flag
-#define FLAG_UNUSED_0x27F  0x27F // Unused Flag
+#define FLAG_HIDE_LILYCOVE_CONTEST_HALL_NORMAL_FAN   0x27B // Previously Unused Flag
+#define FLAG_HIDE_LILYCOVE_CONTEST_HALL_SUPER_FAN    0x27C // Previously Unused Flag
+#define FLAG_HIDE_LILYCOVE_CONTEST_HALL_RICH_FAN     0x27D // Previously Unused Flag
+#define FLAG_HIDE_LILYCOVE_CONTEST_HALL_BERRY_FAN    0x27E // Previously Unused Flag
+#define FLAG_HIDE_LILYCOVE_CONTEST_HALL_VITAMIN_FAN  0x27F // Previously Unused Flag
+
 #define FLAG_UNUSED_0x280  0x280 // Unused Flag
 #define FLAG_UNUSED_0x281  0x281 // Unused Flag
 #define FLAG_UNUSED_0x282  0x282 // Unused Flag

@@ -420,6 +420,7 @@ LilycoveCity_ContestLobby_EventScript_LeadToContestHall::
 	waitmovement 0
 	applymovement LOCALID_PLAYER, LilycoveCity_ContestLobby_Movement_PlayerApproachReceptionist
 	waitmovement 0
+	call LilycoveCity_ContestLobby_EventScript_HideAllFans
 	msgbox LilycoveCity_ContestLobby_Text_ComeThroughHere, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_CONTEST_LOBBY_RECEPTIONIST, LilycoveCity_ContestLobby_Movement_ReceptionistWalkToContestHall
@@ -1020,6 +1021,119 @@ LilycoveCity_ContestLobby_EventScript_LisiaGiveEonTicket::
 	msgbox LilycoveCity_ContestLobby_Text_KeepBeingDazzling, MSGBOX_DEFAULT
 	release
 	end
+	
+LilycoveCity_ContestLobby_EventScript_HideAllFans::
+	setflag FLAG_HIDE_LILYCOVE_CONTEST_HALL_NORMAL_FAN
+	setflag FLAG_HIDE_LILYCOVE_CONTEST_HALL_SUPER_FAN
+	setflag FLAG_HIDE_LILYCOVE_CONTEST_HALL_BERRY_FAN
+	setflag FLAG_HIDE_LILYCOVE_CONTEST_HALL_RICH_FAN
+	setflag FLAG_HIDE_LILYCOVE_CONTEST_HALL_VITAMIN_FAN
+	return
+
+LilycoveCity_ContestLobby_EventScript_NormalFanGift::
+	lock
+	faceplayer
+	goto_if_set FLAG_TEMP_A, LilycoveCity_ContestLobby_EventScript_NormalFan
+	msgbox LilycoveCity_ContestLobby_Text_NormalFanGift, MSGBOX_DEFAULT
+	setvar VAR_0x8007, 0
+	specialvar VAR_0x8007, NormalRankGetPrize
+	checkitemspace VAR_0x8007
+	goto_if_eq VAR_RESULT, FALSE, LilycoveCity_ContestLobby_EventScript_NotEnoughSpace
+	giveitem VAR_0x8007
+	setflag FLAG_TEMP_A
+	setflag FLAG_HIDE_LILYCOVE_CONTEST_HALL_NORMAL_FAN
+	msgbox LilycoveCity_ContestLobby_Text_NormalFan, MSGBOX_DEFAULT
+	release
+	end
+	
+LilycoveCity_ContestLobby_EventScript_NormalFan::
+	msgbox LilycoveCity_ContestLobby_Text_NormalFan, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_ContestLobby_EventScript_SuperFanGift::
+	lock
+	faceplayer
+	goto_if_set FLAG_TEMP_B, LilycoveCity_ContestLobby_EventScript_SuperFan
+	msgbox LilycoveCity_ContestLobby_Text_SuperFanGift, MSGBOX_DEFAULT
+	setvar VAR_0x8007, 0
+	specialvar VAR_0x8007, SuperRankGetPrize
+	checkitemspace VAR_0x8007
+	goto_if_eq VAR_RESULT, FALSE, LilycoveCity_ContestLobby_EventScript_NotEnoughSpace
+	giveitem VAR_0x8007
+	setflag FLAG_TEMP_B
+	setflag FLAG_HIDE_LILYCOVE_CONTEST_HALL_SUPER_FAN
+	msgbox LilycoveCity_ContestLobby_Text_SuperFan, MSGBOX_DEFAULT
+	release
+	end
+	
+LilycoveCity_ContestLobby_EventScript_SuperFan::
+	msgbox LilycoveCity_ContestLobby_Text_SuperFan, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_ContestLobby_EventScript_BerryFanGift::
+	lock
+	faceplayer
+	goto_if_set FLAG_TEMP_C, LilycoveCity_ContestLobby_EventScript_BerryFan
+	msgbox LilycoveCity_ContestLobby_Text_BerryFanGift, MSGBOX_DEFAULT
+	setvar VAR_0x8007, 0
+	specialvar VAR_0x8007, BerryFanGetGift
+	checkitemspace VAR_0x8007
+	goto_if_eq VAR_RESULT, FALSE, LilycoveCity_ContestLobby_EventScript_NotEnoughSpace
+	giveitem VAR_0x8007
+	setflag FLAG_TEMP_C
+	setflag FLAG_HIDE_LILYCOVE_CONTEST_HALL_BERRY_FAN
+	msgbox LilycoveCity_ContestLobby_Text_BerryFan, MSGBOX_DEFAULT
+	release
+	end
+	
+LilycoveCity_ContestLobby_EventScript_BerryFan::
+	msgbox LilycoveCity_ContestLobby_Text_BerryFan, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_ContestLobby_EventScript_RichFanGift::
+	lock
+	faceplayer
+	goto_if_set FLAG_TEMP_D, LilycoveCity_ContestLobby_EventScript_RichFan
+	msgbox LilycoveCity_ContestLobby_Text_RichFanGift, MSGBOX_DEFAULT
+	setvar VAR_0x8007, 0
+	specialvar VAR_0x8007, RichFanGetGift
+	checkitemspace VAR_0x8007
+	goto_if_eq VAR_RESULT, FALSE, LilycoveCity_ContestLobby_EventScript_NotEnoughSpace
+	giveitem VAR_0x8007
+	setflag FLAG_TEMP_D
+	setflag FLAG_HIDE_LILYCOVE_CONTEST_HALL_RICH_FAN
+	msgbox LilycoveCity_ContestLobby_Text_RichFan, MSGBOX_DEFAULT
+	release
+	end
+	
+LilycoveCity_ContestLobby_EventScript_RichFan::
+	msgbox LilycoveCity_ContestLobby_Text_RichFan, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_ContestLobby_EventScript_VitaminFanGift::
+	lock
+	faceplayer
+	goto_if_set FLAG_TEMP_F, LilycoveCity_ContestLobby_EventScript_VitaminFan
+	msgbox LilycoveCity_ContestLobby_Text_VitaminFanGift, MSGBOX_DEFAULT
+	setvar VAR_0x8007, 0
+	specialvar VAR_0x8007, VitaminFanGetGift
+	checkitemspace VAR_0x8007
+	goto_if_eq VAR_RESULT, FALSE, LilycoveCity_ContestLobby_EventScript_NotEnoughSpace
+	giveitem VAR_0x8007
+	setflag FLAG_TEMP_F
+	setflag FLAG_HIDE_LILYCOVE_CONTEST_HALL_VITAMIN_FAN
+	msgbox LilycoveCity_ContestLobby_Text_VitaminFan, MSGBOX_DEFAULT
+	release
+	end
+	
+LilycoveCity_ContestLobby_EventScript_VitaminFan::
+	msgbox LilycoveCity_ContestLobby_Text_VitaminFan, MSGBOX_DEFAULT
+	release
+	end
 
 LilycoveCity_ContestLobby_Text_LadyGaveMePokeblockCase:
 	.string "Yippee!\p"
@@ -1157,3 +1271,48 @@ LilycoveCity_ContestLobby_Text_YouWereIncredible:
 
 LilycoveCity_ContestLobby_Text_KeepBeingDazzling:
 	.string "Keep being dazzling!$"
+	
+LilycoveCity_ContestLobby_Text_NormalFanGift:
+	.string "Hey, you're {PLAYER}, right?\n"
+	.string "I saw you compete!\p"
+	.string "I'd like you to have this.$"
+
+LilycoveCity_ContestLobby_Text_NormalFan:
+	.string "Keep up the good work!$"
+	
+LilycoveCity_ContestLobby_Text_SuperFanGift:
+	.string "{PLAYER}! Your performance today was\n"
+	.string "inspiring!\p"
+	.string "Please, take this, you deserve it.$"
+
+LilycoveCity_ContestLobby_Text_SuperFan:
+	.string "I hope to see you on stage again soon!$"
+
+LilycoveCity_ContestLobby_Text_BerryFanGift:
+	.string "You're… {PLAYER}, is that it?\p"
+	.string "I came from far away to see today's\n"
+	.string "show, and I loved it!\p"
+	.string "Here, let me give you this.$"
+
+LilycoveCity_ContestLobby_Text_BerryFan:
+	.string "Thak you for doing your best!$"
+
+LilycoveCity_ContestLobby_Text_RichFanGift:
+	.string "{PLAYER}, is it? Your performance\n"
+	.string "today was positively delightful!\p"
+	.string "I want to encourage such fervent\n"
+	.string "passion. Here, take this.$"
+
+LilycoveCity_ContestLobby_Text_RichFan:
+	.string "No need to thank me. I'm happy\n"
+	.string "to support you!$"
+
+LilycoveCity_ContestLobby_Text_VitaminFanGift:
+	.string "Oh, {PLAYER}! You did fantastic\n"
+	.string "on stage. I couln't take my eyes\l"
+	.string "off your POKéMON!\p"
+	.string "Why don't you take this? Maybe\n"
+	.string "you'll have a use for it.$"
+
+LilycoveCity_ContestLobby_Text_VitaminFan:
+	.string "It's been a pleasure to chat!$"
