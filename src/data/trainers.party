@@ -18896,22 +18896,80 @@ Nature: Careful
 -Flamethrower
 -Light Screen
 
-=== TRAINER_HALEY_3 ===
-Name: HALEY
-Class: Lass
-Pic: Lass
-Gender: Female
-Music: Female
+=== TRAINER_SSS ===
+Name: SSS
+Class: PkMn Trainer 1
+Pic: Ethan
+Gender: Male
+Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Smart Switching / Prediction
 
-Lombre
-Level: 29
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+TACO (Typhlosion) (M) @ Amulet Coin
+Level: 92
+Ball: Poke Ball
+IVs: 2 HP / 8 Atk / 16 Def / 18 SpA / 18 SpD / 12 Spe
+EVs: 252 HP / 252 Atk / 252 Def / 252 SpA / 252 SpD / 252 Spe
+Ability: Blaze
+-Flamethrower
+-Rollout
+-Strength
+-Dynamic Punch
 
-Breloom
-Level: 29
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+KLUUUUUUUU (GOROTORA) (F) @ Hard Stone 
+Level: 58
+Ball: Great Ball
+IVs: 6 HP / 12 Atk / 28 Def / 2 SpA / 2 SpD / 6 Spe
+EVs: 154 HP / 160 Atk / 159 Def / 152 SpA / 152 SpD / 164 Spe
+Ability: Static
+-Thunder Wave
+-Head Smash
+-Thunderbolt
+-Crunch
+
+EATSMARILL (Huntail) (M) @ Mystic Water
+Level: 72
+Ball: Poke Ball
+IVs: 26 HP / 22 Atk / 10 Def / 22 SpA / 22 SpD / 0 Spe
+EVs: 193 HP / 209 Atk / 212 Def / 185 SpA / 185 SpD / 191 Spe
+Ability: Strong Jaw
+-Surf
+-Iron Tail
+-Waterfall
+-Whirlpool
+
+AAAAAA (Lugia) @ Amulet Coin
+Level: 71
+Ball: Great Ball
+IVs: 24 HP / 30 Atk / 18 Def / 20 SpA / 20 SpD / 20 Spe
+EVs: 29 HP / 31 Atk / 27 Def / 30 SpA / 30 SpD / 31 Spe
+Ability: Multiscale
+-Iron Tail
+-Ancient Power
+-Icy Wind
+-Aeroblast
+
+STITCHES (Pangoro) (M) @ Leftovers
+Level: 100
+Ball: Poke Ball
+IVs: 16 HP / 18 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+EVs: 252 HP / 252 Atk / 252 Def / 252 SpA / 252 SpD / 252 Spe
+Ability: Cursed Body
+-Body Slam
+-Crunch
+-Shadow Ball
+-Thief
+
+AMMNNNQ (Ho-Oh) @ Charcoal
+Level: 50
+Ball: Master Ball
+IVs: 26 HP / 26 Atk / 18 Def / 22 SpA / 22 SpD / 16 Spe
+EVs: 61 HP / 64 Atk / 81 Def / 79 SpA / 79 SpD / 82 Spe
+Ability: Regenerator
+-Fly
+-Fire Blast
+-Rock Smash
+-Psychic
 
 === TRAINER_HALEY_4 ===
 Name: HALEY

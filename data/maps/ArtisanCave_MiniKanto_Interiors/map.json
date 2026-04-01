@@ -63,7 +63,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "3",
-      "script": "NULL",
+      "script": "MiniKanto_EventScript_SSS",
       "flag": "0"
     }
   ],
@@ -79,7 +79,7 @@
       "x": 18,
       "y": 5,
       "elevation": 0,
-      "dest_map": "MAP_ARTISAN_CAVE_MINI_KANTO_INTERIORS",
+      "dest_map": "MAP_ARTISAN_CAVE_MINI_KANTO",
       "dest_warp_id": "2"
     },
     {
@@ -93,7 +93,7 @@
       "x": 19,
       "y": 5,
       "elevation": 0,
-      "dest_map": "MAP_ARTISAN_CAVE_MINI_KANTO_INTERIORS",
+      "dest_map": "MAP_ARTISAN_CAVE_MINI_KANTO",
       "dest_warp_id": "2"
     },
     {
