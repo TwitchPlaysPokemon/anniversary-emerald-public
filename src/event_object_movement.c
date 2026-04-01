@@ -348,6 +348,7 @@ static void (*const sMovementTypeCallbacks[])(struct Sprite *) =
     [MOVEMENT_TYPE_WALK_SLOWLY_IN_PLACE_LEFT] = MovementType_WalkSlowlyInPlace,
     [MOVEMENT_TYPE_WALK_SLOWLY_IN_PLACE_RIGHT] = MovementType_WalkSlowlyInPlace,
     [MOVEMENT_TYPE_FOLLOW_PLAYER] = MovementType_FollowPlayer,
+    [MOVEMENT_TYPE_SAND_DISGUISE] = MovementType_SandDisguise,
 };
 
 static const bool8 sMovementTypeHasRange[NUM_MOVEMENT_TYPES] = {
@@ -477,6 +478,7 @@ const u8 gInitialMovementTypeFacingDirections[NUM_MOVEMENT_TYPES] = {
     [MOVEMENT_TYPE_WALK_SLOWLY_IN_PLACE_LEFT] = DIR_WEST,
     [MOVEMENT_TYPE_WALK_SLOWLY_IN_PLACE_RIGHT] = DIR_EAST,
     [MOVEMENT_TYPE_FOLLOW_PLAYER] = DIR_SOUTH,
+    [MOVEMENT_TYPE_SAND_DISGUISE] = DIR_SOUTH,
 };
 
 #include "data/object_events/object_event_graphics_info_pointers.h"
@@ -587,6 +589,9 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_EthanHGSS,             OBJ_EVENT_PAL_TAG_ETHAN_HGSS},
     {gObjectEventPal_GreenRed,              OBJ_EVENT_PAL_TAG_GREEN_RED},
     {gObjectEventPal_Robored,               OBJ_EVENT_PAL_TAG_ROBORED},
+    {gObjectEventPal_Ghost,               OBJ_EVENT_PAL_TAG_GHOST},
+    {gObjectEventPal_Jenna,               OBJ_EVENT_PAL_TAG_JENNA},
+    {gObjectEventPal_Anon,               OBJ_EVENT_PAL_TAG_ANON},
 	//Extra NPCs
     {gObjectEventPal_Lisia,                 OBJ_EVENT_PAL_TAG_LISIA},
     {gObjectEventPal_Jasmine,               OBJ_EVENT_PAL_TAG_JASMINE},
@@ -598,6 +603,8 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Pumbloom,              OBJ_EVENT_PAL_TAG_PUMBLOOM},
     {gObjectEventPal_TrickMaster,           OBJ_EVENT_PAL_TAG_TRICK_MASTER},
     {gObjectEventPal_Cottonbun,             OBJ_EVENT_PAL_TAG_COTTONBUN},
+    //Extra Field Events
+    {gObjectEventPal_Disguise,              OBJ_EVENT_PAL_TAG_DISGUISE},
 #if OW_FOLLOWERS_POKEBALLS
     {gObjectEventPal_MasterBall,            OBJ_EVENT_PAL_TAG_BALL_MASTER},
     {gObjectEventPal_UltraBall,             OBJ_EVENT_PAL_TAG_BALL_ULTRA},
@@ -5996,6 +6003,21 @@ void MovementType_MountainDisguise(struct Sprite *sprite)
     UpdateObjectEventCurrentMovement(&gObjectEvents[sprite->sObjEventId], sprite, MovementType_Disguise_Callback);
 }
 
+void MovementType_SandDisguise(struct Sprite *sprite)
+{
+    struct ObjectEvent *objectEvent;
+
+    objectEvent = &gObjectEvents[sprite->sObjEventId];
+    if (objectEvent->directionSequenceIndex == 0 || (objectEvent->directionSequenceIndex == 1 && !sprite->data[7]))
+    {
+        ObjectEventGetLocalIdAndMap(objectEvent, &gFieldEffectArguments[0], &gFieldEffectArguments[1], &gFieldEffectArguments[2]);
+        objectEvent->fieldEffectSpriteId = FieldEffectStart(FLDEFF_SAND_DISGUISE);
+        objectEvent->directionSequenceIndex = 1;
+        sprite->data[7]++;
+    }
+    UpdateObjectEventCurrentMovement(&gObjectEvents[sprite->sObjEventId], sprite, MovementType_Disguise_Callback);
+}
+
 void MovementType_Buried(struct Sprite *sprite)
 {
     if (!sprite->data[7])
@@ -8647,7 +8669,7 @@ bool8 MovementAction_RevealTrainer_Step0(struct ObjectEvent *objectEvent, struct
         SetBuriedTrainerMovement(objectEvent);
         return FALSE;
     }
-    if (objectEvent->movementType != MOVEMENT_TYPE_TREE_DISGUISE && objectEvent->movementType != MOVEMENT_TYPE_MOUNTAIN_DISGUISE)
+    if (objectEvent->movementType != MOVEMENT_TYPE_TREE_DISGUISE && objectEvent->movementType != MOVEMENT_TYPE_MOUNTAIN_DISGUISE&& objectEvent->movementType != MOVEMENT_TYPE_SAND_DISGUISE)
     {
         sprite->sActionFuncId = 2;
         return TRUE;

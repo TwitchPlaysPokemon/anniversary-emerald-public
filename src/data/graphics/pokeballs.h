@@ -98,3 +98,15 @@ const u16 gBallPal_UltraSus[] = INCBIN_U16("graphics/balls/ultrasus.gbapal");
 
 const u32 gBallGfx_Stranger[] = INCBIN_U32("graphics/balls/strange.4bpp.smol");
 const u16 gBallPal_Stranger[] = INCBIN_U16("graphics/balls/strange.gbapal");
+
+const u32 gBallGfx_Easy[] = INCBIN_U32("graphics/balls/easy.4bpp.smol");
+const u16 gBallPal_Easy[] = INCBIN_U16("graphics/balls/easy.gbapal");
+
+const u32 gBallGfx_Normal[] = INCBIN_U32("graphics/balls/normal.4bpp.smol");
+const u16 gBallPal_Normal[] = INCBIN_U16("graphics/balls/normal.gbapal");
+
+const u32 gBallGfx_Lunatic[] = INCBIN_U32("graphics/balls/lunatic.4bpp.smol");
+const u16 gBallPal_Lunatic[] = INCBIN_U16("graphics/balls/lunatic.gbapal");
+
+const u32 gBallGfx_Moe[] = INCBIN_U32("graphics/balls/moe.4bpp.smol");
+const u16 gBallPal_Moe[] = INCBIN_U16("graphics/balls/moe.gbapal");

@@ -2,9 +2,9 @@
   "id": "MAP_ARTISAN_CAVE_1F",
   "name": "ArtisanCave_1F",
   "layout": "LAYOUT_ARTISAN_CAVE_1F",
-  "music": "MUS_PETALBURG_WOODS",
+  "music": "MUS_GSC_ROUTE38",
   "region_map_section": "MAPSEC_ARTISAN_CAVE",
-  "requires_flash": false,
+  "requires_flash": true,
   "weather": "WEATHER_NONE",
   "map_type": "MAP_TYPE_UNDERGROUND",
   "allow_cycling": true,
@@ -15,35 +15,562 @@
   "connections": null,
   "object_events": [
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
-      "x": 14,
-      "y": 5,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
-      "movement_range_x": 1,
-      "movement_range_y": 1,
+      "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
+      "x": 47,
+      "y": 26,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "ITEM_CARBOS",
+      "trainer_sight_or_berry_tree_id": "ITEM_CATCHING_CHARM",
       "script": "Common_EventScript_FindItem",
-      "flag": "FLAG_ITEM_ARTISAN_CAVE_1F_CARBOS"
+      "flag": "FLAG_ITEM_MADIO_CAVE_CATCHING_CHARM"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_RED",
+      "x": 4,
+      "y": 17,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "2",
+      "script": "MadioCave_EventScript_Ash",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_LEAF",
+      "x": 19,
+      "y": 45,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_SAND_DISGUISE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_BURIED",
+      "trainer_sight_or_berry_tree_id": "1",
+      "script": "MadioCave_EventScript_GHIIIOO",
+      "flag": "0"
     }
   ],
   "warp_events": [
     {
-      "x": 10,
-      "y": 17,
+      "x": 5,
+      "y": 27,
+      "elevation": 0,
+      "dest_map": "MAP_BATTLE_FRONTIER_OUTSIDE_WEST",
+      "dest_warp_id": "10"
+    },
+    {
+      "x": 45,
+      "y": 28,
       "elevation": 0,
       "dest_map": "MAP_BATTLE_FRONTIER_OUTSIDE_EAST",
       "dest_warp_id": "13"
     },
     {
-      "x": 6,
-      "y": 5,
+      "x": 8,
+      "y": 15,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 25,
+      "y": 3,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 25,
+      "y": 6,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "5"
+    },
+    {
+      "x": 22,
+      "y": 19,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "4"
+    },
+    {
+      "x": 19,
+      "y": 19,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "7"
+    },
+    {
+      "x": 10,
+      "y": 7,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "6"
+    },
+    {
+      "x": 14,
+      "y": 7,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "9"
+    },
+    {
+      "x": 5,
+      "y": 34,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "8"
+    },
+    {
+      "x": 5,
+      "y": 39,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "11"
+    },
+    {
+      "x": 24,
+      "y": 36,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "10"
+    },
+    {
+      "x": 24,
+      "y": 39,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "13"
+    },
+    {
+      "x": 12,
+      "y": 46,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "12"
+    },
+    {
+      "x": 24,
+      "y": 45,
+      "elevation": 0,
+      "dest_map": "MAP_DESERT_UNDERPASS",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 3,
+      "y": 45,
+      "elevation": 0,
+      "dest_map": "MAP_DESERT_UNDERPASS",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 7,
+      "y": 47,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "17"
+    },
+    {
+      "x": 45,
+      "y": 27,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "16"
+    },
+    {
+      "x": 25,
+      "y": 19,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "19"
+    },
+    {
+      "x": 45,
+      "y": 9,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "18"
+    },
+    {
+      "x": 28,
+      "y": 19,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "21"
+    },
+    {
+      "x": 13,
+      "y": 2,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "20"
+    },
+    {
+      "x": 28,
+      "y": 24,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "23"
+    },
+    {
+      "x": 36,
+      "y": 14,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "22"
+    },
+    {
+      "x": 25,
+      "y": 24,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "25"
+    },
+    {
+      "x": 7,
+      "y": 2,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "24"
+    },
+    {
+      "x": 22,
+      "y": 24,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "27"
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "26"
+    },
+    {
+      "x": 19,
+      "y": 24,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE118",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 18,
+      "y": 21,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "30"
+    },
+    {
+      "x": 27,
+      "y": 29,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "29"
+    },
+    {
+      "x": 24,
+      "y": 23,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "32"
+    },
+    {
+      "x": 26,
+      "y": 22,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "31"
+    },
+    {
+      "x": 29,
+      "y": 24,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "34"
+    },
+    {
+      "x": 43,
+      "y": 2,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "33"
+    },
+    {
+      "x": 36,
+      "y": 9,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "36"
+    },
+    {
+      "x": 10,
+      "y": 2,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "35"
+    },
+    {
+      "x": 39,
+      "y": 9,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "38"
+    },
+    {
+      "x": 13,
+      "y": 7,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 42,
+      "y": 9,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 39,
+      "y": 14,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "36"
+    },
+    {
+      "x": 42,
+      "y": 14,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "42"
+    },
+    {
+      "x": 45,
+      "y": 14,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "41"
+    },
+    {
+      "x": 35,
+      "y": 11,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "44"
+    },
+    {
+      "x": 34,
+      "y": 35,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "43"
+    },
+    {
+      "x": 41,
+      "y": 13,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "46"
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "45"
+    },
+    {
+      "x": 43,
+      "y": 12,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "48"
+    },
+    {
+      "x": 27,
+      "y": 32,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "47"
+    },
+    {
+      "x": 46,
+      "y": 14,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "29"
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "35"
+    },
+    {
+      "x": 9,
+      "y": 6,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "52"
+    },
+    {
+      "x": 24,
+      "y": 32,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "51"
+    },
+    {
+      "x": 7,
+      "y": 7,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "39"
+    },
+    {
+      "x": 34,
+      "y": 36,
+      "elevation": 0,
+      "dest_map": "MAP_FAROFF_RANCH",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 4,
+      "y": 36,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "56"
+    },
+    {
+      "x": 44,
+      "y": 33,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "55"
+    },
+    {
+      "x": 4,
+      "y": 38,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "58"
+    },
+    {
+      "x": 7,
+      "y": 19,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "57"
+    },
+    {
+      "x": 46,
+      "y": 32,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "60"
+    },
+    {
+      "x": 46,
+      "y": 48,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "59"
+    },
+    {
+      "x": 24,
+      "y": 29,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "62"
+    },
+    {
+      "x": 17,
+      "y": 35,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "61"
+    },
+    {
+      "x": 17,
+      "y": 36,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_HOST",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 27,
+      "y": 36,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "45"
+    },
+    {
+      "x": 27,
+      "y": 39,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "30"
+    },
+    {
+      "x": 46,
+      "y": 38,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_B1F",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 46,
+      "y": 42,
       "elevation": 0,
       "dest_map": "MAP_ARTISAN_CAVE_B1F",
       "dest_warp_id": "1"
+    },
+    {
+      "x": 2,
+      "y": 48,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_MAUSOLEUM",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 11,
+      "y": 5,
+      "elevation": 0,
+      "dest_map": "MAP_ARTISAN_CAVE_1F",
+      "dest_warp_id": "33"
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 23,
+      "y": 20,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MadioCave_EventScript_Sign"
+    },
+    {
+      "type": "sign",
+      "x": 8,
+      "y": 3,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MadioCave_EventScript_Sign"
+    },
+    {
+      "type": "sign",
+      "x": 40,
+      "y": 10,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MadioCave_EventScript_Sign"
+    }
+  ]
 }

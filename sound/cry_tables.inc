@@ -2429,6 +2429,39 @@ gCryTable::
 	cry Cry_Libabeel
 .endif @ P_FAMILY_LIBABEEL
 
+.if P_FAMILY_PHANCERO == TRUE
+	cry Cry_Phancero
+.endif @ P_FAMILY_PHANCERO
+
+.if P_FAMILY_SANAE == TRUE
+	cry Cry_Sanae
+.endif @ P_FAMILY_SANAE
+.if P_FAMILY_CIRNO == TRUE
+	cry Cry_Cirno
+.endif @ P_FAMILY_CIRNO
+.if P_FAMILY_MOMIJI == TRUE
+	cry Cry_Momiji
+.endif @ P_FAMILY_MOMIJI
+.if P_FAMILY_SATORI == TRUE
+	cry Cry_Satori
+.endif @ P_FAMILY_SATORI
+.if P_FAMILY_TOKIKO == TRUE
+	cry Cry_Tokiko
+.endif @ P_FAMILY_TOKIKO
+.if P_FAMILY_MIMA == TRUE
+	cry Cry_Mima
+.endif @ P_FAMILY_MIMA
+
+.if P_FAMILY_CHIQUIRTLE == TRUE
+	cry Cry_Megastoise
+.endif @ P_FAMILY_CHIQUIRTLE
+.if P_FAMILY_HOOTDUO == TRUE
+	cry Cry_Noctdrio
+.endif @ P_FAMILY_HOOTDUO
+.if P_FAMILY_ONIXTRET == TRUE
+	cry Cry_Steelurret
+.endif @ P_FAMILY_ONIXTRET
+
 .if P_FAMILY_PIKACHU == TRUE
 	cry Cry_Machu
 .endif @ P_FAMILY_PIKACHU
@@ -2466,18 +2499,60 @@ gCryTable::
 	cry Cry_MissingNo
 	cry Cry_MissingNoRocket
 .endif @ P_FAMILY_MISSINGNO
+
+.if P_FAMILY_KOTORA == TRUE
+	cry Cry_Gorotora
+.endif @ P_FAMILY_KOTORA
+.if P_FAMILY_BLOTTLE == TRUE
+	cry Cry_Pendraken
+.endif @ P_FAMILY_BLOTTLE
+.if P_FAMILY_RAMOOSE == TRUE
+	cry Cry_Ramoose
+.endif @ P_FAMILY_RAMOOSE
+.if P_FAMILY_DECILLA == TRUE
+	cry Cry_Gawarhed
+.endif @ P_FAMILY_DECILLA
+.if P_FAMILY_OMEGADGE == TRUE
+	cry Cry_Omegadge
+.endif @ P_FAMILY_OMEGADGE
+.if P_FAMILY_SQUEAMATA == TRUE
+	cry Cry_Iguanarch
+.endif @ P_FAMILY_SQUEAMATA
+
 .if P_EXTRA_FORMS == TRUE
 	cry Cry_Amogus
 	cry Cry_Amogos
 	cry Cry_Amogusmathias
 	cry Cry_Amogusatma
 .endif @ P_EXTRA_FORMS
+
+.if P_FAMILY_ZIGZAGOON == TRUE
+	cry Cry_Dragoone
+.endif @ P_FAMILY_ZIGZAGOON
+.if P_FAMILY_GHASTLIER == TRUE
+	cry Cry_Gengaze
+.endif @ P_FAMILY_GHASTLIER
+.if P_FAMILY_GRAVEIL == TRUE
+	cry Cry_Azombarill
+.endif @ P_FAMILY_GRAVEIL
+.if P_FAMILY_SCAR_LUGIA == TRUE
+	cry Cry_ScarLugia
+.endif @ P_FAMILY_SCAR_LUGIA
+.if P_FAMILY_TEA_BARQAN == TRUE
+	cry Cry_TeaBarqan
+.endif @ P_FAMILY_TEA_BARQAN
 .if P_FAMILY_MADIO == TRUE
 	cry Cry_Gluemadio
 	cry Cry_Earthmadio
 	cry Cry_Bonemadio
 	cry Cry_Crazymadio
 	cry Cry_Seamadio
+	cry Cry_Burstmadio
+	cry Cry_Blastmadio
+	cry Cry_Treemadio
+	cry Cry_Aeromadio
+	cry Cry_Normadio
+	cry Cry_Kingmadio
 .endif @ P_FAMILY_MADIO
 
 .endif @ P_CRIES_ENABLED
@@ -4913,6 +4988,39 @@ gCryTable_Reverse::
 	cry_reverse Cry_Libabeel
 .endif @ P_FAMILY_LIBABEEL
 
+.if P_FAMILY_PHANCERO == TRUE
+	cry_reverse Cry_Phancero
+.endif @ P_FAMILY_PHANCERO
+
+.if P_FAMILY_SANAE == TRUE
+	cry_reverse Cry_Sanae
+.endif @ P_FAMILY_SANAE
+.if P_FAMILY_CIRNO == TRUE
+	cry_reverse Cry_Cirno
+.endif @ P_FAMILY_CIRNO
+.if P_FAMILY_MOMIJI == TRUE
+	cry_reverse Cry_Momiji
+.endif @ P_FAMILY_MOMIJI
+.if P_FAMILY_SATORI == TRUE
+	cry_reverse Cry_Satori
+.endif @ P_FAMILY_SATORI
+.if P_FAMILY_TOKIKO == TRUE
+	cry_reverse Cry_Tokiko
+.endif @ P_FAMILY_TOKIKO
+.if P_FAMILY_MIMA == TRUE
+	cry_reverse Cry_Mima
+.endif @ P_FAMILY_MIMA
+
+.if P_FAMILY_CHIQUIRTLE == TRUE
+	cry_reverse Cry_Megastoise
+.endif @ P_FAMILY_CHIQUIRTLE
+.if P_FAMILY_HOOTDUO == TRUE
+	cry_reverse Cry_Noctdrio
+.endif @ P_FAMILY_HOOTDUO
+.if P_FAMILY_ONIXTRET == TRUE
+	cry_reverse Cry_Steelurret
+.endif @ P_FAMILY_ONIXTRET
+
 .if P_FAMILY_PIKACHU == TRUE
 	cry_reverse Cry_Machu
 .endif @ P_FAMILY_PIKACHU
@@ -4950,18 +5058,60 @@ gCryTable_Reverse::
 	cry_reverse Cry_MissingNo
 	cry_reverse Cry_MissingNoRocket
 .endif @ P_FAMILY_MISSINGNO
+
+.if P_FAMILY_KOTORA == TRUE
+	cry_reverse Cry_Gorotora
+.endif @ P_FAMILY_KOTORA
+.if P_FAMILY_BLOTTLE == TRUE
+	cry_reverse Cry_Pendraken
+.endif @ P_FAMILY_BLOTTLE
+.if P_FAMILY_RAMOOSE == TRUE
+	cry_reverse Cry_Ramoose
+.endif @ P_FAMILY_RAMOOSE
+.if P_FAMILY_DECILLA == TRUE
+	cry_reverse Cry_Gawarhed
+.endif @ P_FAMILY_DECILLA
+.if P_FAMILY_OMEGADGE == TRUE
+	cry_reverse Cry_Omegadge
+.endif @ P_FAMILY_OMEGADGE
+.if P_FAMILY_SQUEAMATA == TRUE
+	cry_reverse Cry_Iguanarch
+.endif @ P_FAMILY_SQUEAMATA
+
 .if P_EXTRA_FORMS == TRUE
 	cry_reverse Cry_Amogus
 	cry_reverse Cry_Amogos
 	cry_reverse Cry_Amogusmathias
 	cry_reverse Cry_Amogusatma
 .endif @ P_EXTRA_FORMS
+
+.if P_FAMILY_ZIGZAGOON == TRUE
+	cry_reverse Cry_Dragoone
+.endif @ P_FAMILY_ZIGZAGOON
+.if P_FAMILY_GHASTLIER == TRUE
+	cry_reverse Cry_Gengaze
+.endif @ P_FAMILY_GHASTLIER
+.if P_FAMILY_GRAVEIL == TRUE
+	cry_reverse Cry_Azombarill
+.endif @ P_FAMILY_GRAVEIL
+.if P_FAMILY_SCAR_LUGIA == TRUE
+	cry_reverse Cry_ScarLugia
+.endif @ P_FAMILY_SCAR_LUGIA
+.if P_FAMILY_TEA_BARQAN == TRUE
+	cry_reverse Cry_TeaBarqan
+.endif @ P_FAMILY_TEA_BARQAN
 .if P_FAMILY_MADIO == TRUE
 	cry_reverse Cry_Gluemadio
 	cry_reverse Cry_Earthmadio
 	cry_reverse Cry_Bonemadio
 	cry_reverse Cry_Crazymadio
 	cry_reverse Cry_Seamadio
+	cry_reverse Cry_Burstmadio
+	cry_reverse Cry_Blastmadio
+	cry_reverse Cry_Treemadio
+	cry_reverse Cry_Aeromadio
+	cry_reverse Cry_Normadio
+	cry_reverse Cry_Kingmadio
 .endif @ P_FAMILY_MADIO
 
 .endif @ P_CRIES_ENABLED

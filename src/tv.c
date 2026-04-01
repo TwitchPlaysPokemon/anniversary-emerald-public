@@ -34,6 +34,7 @@
 #include "tv.h"
 #include "pokeball.h"
 #include "data.h"
+#include "chatty.h"
 #include "constants/battle_frontier.h"
 #include "constants/contest.h"
 #include "constants/decorations.h"
@@ -5445,7 +5446,10 @@ void DoTVShowInSearchOfTrainers(void)
         TakeGabbyAndTyOffTheAir();
         break;
     }
+    EnableChattyQuick();
     ShowFieldMessage(sTVInSearchOfTrainersTextGroup[state]);
+    DisableChatty();
+	
 }
 
 static void DoTVShowPokemonAngler(void)

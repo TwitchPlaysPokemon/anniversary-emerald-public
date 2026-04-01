@@ -689,6 +689,9 @@ MossdeepCity_Gym_Text_GymStatueCertified:
 	.string "{PLAYER}$"
 
 MossdeepCity_Gym_Text_TateAndLizaPreRematch:
+	.string "a+b$"
+
+MossdeepCity_Gym_Text_TateAndLizaPreRematchOld:
 	.string "TATE: POKéMON…\n"
 	.string "LIZA: POKéMON…\p"
 	.string "TATE: By changing the party's mix…\n"
@@ -701,6 +704,9 @@ MossdeepCity_Gym_Text_TateAndLizaPreRematch:
 	.string "LIZA: We'll show you again and again!$"
 
 MossdeepCity_Gym_Text_TateAndLizaRematchDefeat:
+	.string "select$"
+
+MossdeepCity_Gym_Text_TateAndLizaRematchDefeatOld:
 	.string "TATE: You and your POKéMON…\n"
 	.string "LIZA: It's as if you were siblings!$"
 

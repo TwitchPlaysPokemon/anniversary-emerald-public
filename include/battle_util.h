@@ -157,8 +157,8 @@ struct DamageContext
 {
     u32 battlerAtk:3;
     u32 battlerDef:3;
-    u32 move:16;
-    enum Type moveType:5;
+    u32 move:14;
+    enum Type moveType:7;
     u32 isCrit:1;
     u32 randomFactor:1;
     u32 updateFlags:1;

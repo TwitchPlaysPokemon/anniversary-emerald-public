@@ -247,7 +247,7 @@ Route102_EventScript_LivRegisterMatchCallAfterBattle::
 	end
 
 Route102_EventScript_LivRematch::
-	chattybattle_rematch_double TRAINER_AMY_AND_LIV_1, Route103_Text_LivRematchIntro, Route103_Text_LivRematchDefeated, Route103_Text_LivRematchNotEnoughPokemon
+	chattybattle_rematch TRAINER_AMY_AND_LIV_1, Route103_Text_LivRematchIntro, Route103_Text_LivRematchDefeated
 	chattyenable
 	msgbox Route103_Text_LivRematchPostBattle, MSGBOX_AUTOCLOSE
 	end

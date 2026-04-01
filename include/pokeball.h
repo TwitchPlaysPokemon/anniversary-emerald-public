@@ -36,6 +36,10 @@ enum PokeBall
     BALL_GREAT_SUS = 30,
     BALL_ULTRA_SUS = 31,
     BALL_STRANGER = 32,
+    BALL_EASY = 33,
+    BALL_NORMAL = 34,
+    BALL_LUNATIC = 35,
+    BALL_MOE = 36,
     POKEBALL_COUNT
 };
 

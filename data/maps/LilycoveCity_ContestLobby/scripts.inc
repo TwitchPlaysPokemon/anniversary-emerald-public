@@ -981,6 +981,8 @@ LilycoveCity_ContestLobby_EventScript_LittleGirlHaveCase::
 	end
 	
 LilycoveCity_ContestLobby_EventScript_RancidPokeblockSeller::
+	lock
+	faceplayer
 	msgbox LilycoveCity_ContestLobby_Text_ThereWasThisGirl, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, LilycoveCity_ContestLobby_EventScript_GetRancidPokeblock
 	msgbox LilycoveCity_ContestLobby_Text_GoodCall, MSGBOX_DEFAULT

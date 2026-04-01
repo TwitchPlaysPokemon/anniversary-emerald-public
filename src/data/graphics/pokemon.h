@@ -26752,6 +26752,226 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_M
 
+// Extra Pokémon - Touhoumon
+
+#if P_FAMILY_SANAE
+    const u32 gMonFrontPic_Sanae[] = INCBIN_U32("graphics/pokemon/sanae/anim_front.4bpp.smol");
+    const u16 gMonPalette_Sanae[] = INCBIN_U16("graphics/pokemon/sanae/normal.gbapal");
+    const u32 gMonBackPic_Sanae[] = INCBIN_U32("graphics/pokemon/sanae/back.4bpp.smol");
+    const u16 gMonShinyPalette_Sanae[] = INCBIN_U16("graphics/pokemon/sanae/shiny.gbapal");
+    const u8 gMonIcon_Sanae[] = INCBIN_U8("graphics/pokemon/sanae/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Sanae[] = INCBIN_U8("graphics/pokemon/sanae/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Sanae[] = INCBIN_COMP("graphics/pokemon/sanae/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Sanae[] = INCBIN_U16("graphics/pokemon/sanae/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Sanae[] = INCBIN_U16("graphics/pokemon/sanae/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_SANAE
+
+#if P_FAMILY_CIRNO
+    const u32 gMonFrontPic_Cirno[] = INCBIN_U32("graphics/pokemon/cirno/anim_front.4bpp.smol");
+    const u16 gMonPalette_Cirno[] = INCBIN_U16("graphics/pokemon/cirno/normal.gbapal");
+    const u32 gMonBackPic_Cirno[] = INCBIN_U32("graphics/pokemon/cirno/back.4bpp.smol");
+    const u16 gMonShinyPalette_Cirno[] = INCBIN_U16("graphics/pokemon/cirno/shiny.gbapal");
+    const u8 gMonIcon_Cirno[] = INCBIN_U8("graphics/pokemon/cirno/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Cirno[] = INCBIN_U8("graphics/pokemon/cirno/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Cirno[] = INCBIN_COMP("graphics/pokemon/cirno/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Cirno[] = INCBIN_U16("graphics/pokemon/cirno/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Cirno[] = INCBIN_U16("graphics/pokemon/cirno/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_CIRNO
+
+#if P_FAMILY_MOMIJI
+    const u32 gMonFrontPic_Momiji[] = INCBIN_U32("graphics/pokemon/momiji/anim_front.4bpp.smol");
+    const u16 gMonPalette_Momiji[] = INCBIN_U16("graphics/pokemon/momiji/normal.gbapal");
+    const u32 gMonBackPic_Momiji[] = INCBIN_U32("graphics/pokemon/momiji/back.4bpp.smol");
+    const u16 gMonShinyPalette_Momiji[] = INCBIN_U16("graphics/pokemon/momiji/shiny.gbapal");
+    const u8 gMonIcon_Momiji[] = INCBIN_U8("graphics/pokemon/momiji/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Momiji[] = INCBIN_U8("graphics/pokemon/momiji/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Momiji[] = INCBIN_COMP("graphics/pokemon/momiji/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Momiji[] = INCBIN_U16("graphics/pokemon/momiji/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Momiji[] = INCBIN_U16("graphics/pokemon/momiji/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_MOMIJI
+
+#if P_FAMILY_SATORI
+    const u32 gMonFrontPic_Satori[] = INCBIN_U32("graphics/pokemon/satori/anim_front.4bpp.smol");
+    const u16 gMonPalette_Satori[] = INCBIN_U16("graphics/pokemon/satori/normal.gbapal");
+    const u32 gMonBackPic_Satori[] = INCBIN_U32("graphics/pokemon/satori/back.4bpp.smol");
+    const u16 gMonShinyPalette_Satori[] = INCBIN_U16("graphics/pokemon/satori/shiny.gbapal");
+    const u8 gMonIcon_Satori[] = INCBIN_U8("graphics/pokemon/satori/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Satori[] = INCBIN_U8("graphics/pokemon/satori/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Satori[] = INCBIN_COMP("graphics/pokemon/satori/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Satori[] = INCBIN_U16("graphics/pokemon/satori/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Satori[] = INCBIN_U16("graphics/pokemon/satori/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_SATORI
+
+#if P_FAMILY_TOKIKO
+    const u32 gMonFrontPic_Tokiko[] = INCBIN_U32("graphics/pokemon/tokiko/anim_front.4bpp.smol");
+    const u16 gMonPalette_Tokiko[] = INCBIN_U16("graphics/pokemon/tokiko/normal.gbapal");
+    const u32 gMonBackPic_Tokiko[] = INCBIN_U32("graphics/pokemon/tokiko/back.4bpp.smol");
+    const u16 gMonShinyPalette_Tokiko[] = INCBIN_U16("graphics/pokemon/tokiko/shiny.gbapal");
+    const u8 gMonIcon_Tokiko[] = INCBIN_U8("graphics/pokemon/tokiko/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Tokiko[] = INCBIN_U8("graphics/pokemon/tokiko/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Tokiko[] = INCBIN_COMP("graphics/pokemon/tokiko/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Tokiko[] = INCBIN_U16("graphics/pokemon/tokiko/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Tokiko[] = INCBIN_U16("graphics/pokemon/tokiko/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_TOKIKO
+
+#if P_FAMILY_MIMA
+    const u32 gMonFrontPic_Mima[] = INCBIN_U32("graphics/pokemon/mima/anim_front.4bpp.smol");
+    const u16 gMonPalette_Mima[] = INCBIN_U16("graphics/pokemon/mima/normal.gbapal");
+    const u32 gMonBackPic_Mima[] = INCBIN_U32("graphics/pokemon/mima/back.4bpp.smol");
+    const u16 gMonShinyPalette_Mima[] = INCBIN_U16("graphics/pokemon/mima/shiny.gbapal");
+    const u8 gMonIcon_Mima[] = INCBIN_U8("graphics/pokemon/mima/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Mima[] = INCBIN_U8("graphics/pokemon/mima/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Mima[] = INCBIN_COMP("graphics/pokemon/mima/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Mima[] = INCBIN_U16("graphics/pokemon/mima/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Mima[] = INCBIN_U16("graphics/pokemon/mima/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_MIMA
+
+// Extra Pokémon - Moémon
+
+#if P_FAMILY_CHARMANDER
+    const u32 gMonFrontPic_CharizardMoe[] = INCBIN_U32("graphics/pokemon/charizard/moe/anim_front.4bpp.smol");
+    const u16 gMonPalette_CharizardMoe[] = INCBIN_U16("graphics/pokemon/charizard/moe/normal.gbapal");
+    const u32 gMonBackPic_CharizardMoe[] = INCBIN_U32("graphics/pokemon/charizard/moe/back.4bpp.smol");
+    const u16 gMonShinyPalette_CharizardMoe[] = INCBIN_U16("graphics/pokemon/charizard/moe/shiny.gbapal");
+    const u8 gMonIcon_CharizardMoe[] = INCBIN_U8("graphics/pokemon/charizard/moe/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_CharizardMoe[] = INCBIN_U8("graphics/pokemon/charizard/moe/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_CharizardMoe[] = INCBIN_COMP("graphics/pokemon/charizard/moe/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_CharizardMoe[] = INCBIN_U16("graphics/pokemon/charizard/moe/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_CharizardMoe[] = INCBIN_U16("graphics/pokemon/charizard/moe/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_CHARMANDER
+
+#if P_FAMILY_CATERPIE
+    const u32 gMonFrontPic_ButterfreeMoe[] = INCBIN_U32("graphics/pokemon/butterfree/moe/anim_front.4bpp.smol");
+    const u16 gMonPalette_ButterfreeMoe[] = INCBIN_U16("graphics/pokemon/butterfree/moe/normal.gbapal");
+    const u32 gMonBackPic_ButterfreeMoe[] = INCBIN_U32("graphics/pokemon/butterfree/moe/back.4bpp.smol");
+    const u16 gMonShinyPalette_ButterfreeMoe[] = INCBIN_U16("graphics/pokemon/butterfree/moe/shiny.gbapal");
+    const u8 gMonIcon_ButterfreeMoe[] = INCBIN_U8("graphics/pokemon/butterfree/moe/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_ButterfreeMoe[] = INCBIN_U8("graphics/pokemon/butterfree/moe/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_ButterfreeMoe[] = INCBIN_COMP("graphics/pokemon/butterfree/moe/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_ButterfreeMoe[] = INCBIN_U16("graphics/pokemon/butterfree/moe/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_ButterfreeMoe[] = INCBIN_U16("graphics/pokemon/butterfree/moe/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_CATERPIE
+
+#if P_FAMILY_PIDGEY
+    const u32 gMonFrontPic_PidgeotMoe[] = INCBIN_U32("graphics/pokemon/pidgeot/moe/anim_front.4bpp.smol");
+    const u16 gMonPalette_PidgeotMoe[] = INCBIN_U16("graphics/pokemon/pidgeot/moe/normal.gbapal");
+    const u32 gMonBackPic_PidgeotMoe[] = INCBIN_U32("graphics/pokemon/pidgeot/moe/back.4bpp.smol");
+    const u16 gMonShinyPalette_PidgeotMoe[] = INCBIN_U16("graphics/pokemon/pidgeot/moe/shiny.gbapal");
+    const u8 gMonIcon_PidgeotMoe[] = INCBIN_U8("graphics/pokemon/pidgeot/moe/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_PidgeotMoe[] = INCBIN_U8("graphics/pokemon/pidgeot/moe/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_PidgeotMoe[] = INCBIN_COMP("graphics/pokemon/pidgeot/moe/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_PidgeotMoe[] = INCBIN_U16("graphics/pokemon/pidgeot/moe/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_PidgeotMoe[] = INCBIN_U16("graphics/pokemon/pidgeot/moe/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_PIDGEY
+
+#if P_FAMILY_DIGLETT
+    const u32 gMonFrontPic_DugtrioMoe[] = INCBIN_U32("graphics/pokemon/dugtrio/moe/anim_front.4bpp.smol");
+    const u16 gMonPalette_DugtrioMoe[] = INCBIN_U16("graphics/pokemon/dugtrio/moe/normal.gbapal");
+    const u32 gMonBackPic_DugtrioMoe[] = INCBIN_U32("graphics/pokemon/dugtrio/moe/back.4bpp.smol");
+    const u16 gMonShinyPalette_DugtrioMoe[] = INCBIN_U16("graphics/pokemon/dugtrio/moe/shiny.gbapal");
+    const u8 gMonIcon_DugtrioMoe[] = INCBIN_U8("graphics/pokemon/dugtrio/moe/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_DugtrioMoe[] = INCBIN_U8("graphics/pokemon/dugtrio/moe/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_DugtrioMoe[] = INCBIN_COMP("graphics/pokemon/dugtrio/moe/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_DugtrioMoe[] = INCBIN_U16("graphics/pokemon/dugtrio/moe/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_DugtrioMoe[] = INCBIN_U16("graphics/pokemon/dugtrio/moe/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_DIGLETT
+
+#if P_FAMILY_ELECTABUZZ
+    const u32 gMonFrontPic_ElectabuzzMoe[] = INCBIN_U32("graphics/pokemon/electabuzz/moe/anim_front.4bpp.smol");
+    const u16 gMonPalette_ElectabuzzMoe[] = INCBIN_U16("graphics/pokemon/electabuzz/moe/normal.gbapal");
+    const u32 gMonBackPic_ElectabuzzMoe[] = INCBIN_U32("graphics/pokemon/electabuzz/moe/back.4bpp.smol");
+    const u16 gMonShinyPalette_ElectabuzzMoe[] = INCBIN_U16("graphics/pokemon/electabuzz/moe/shiny.gbapal");
+    const u8 gMonIcon_ElectabuzzMoe[] = INCBIN_U8("graphics/pokemon/electabuzz/moe/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_ElectabuzzMoe[] = INCBIN_U8("graphics/pokemon/electabuzz/moe/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_ElectabuzzMoe[] = INCBIN_COMP("graphics/pokemon/electabuzz/moe/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_ElectabuzzMoe[] = INCBIN_U16("graphics/pokemon/electabuzz/moe/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_ElectabuzzMoe[] = INCBIN_U16("graphics/pokemon/electabuzz/moe/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_ELECTABUZZ
+
+#if P_FAMILY_EEVEE
+    const u32 gMonFrontPic_VaporeonMoe[] = INCBIN_U32("graphics/pokemon/vaporeon/moe/anim_front.4bpp.smol");
+    const u16 gMonPalette_VaporeonMoe[] = INCBIN_U16("graphics/pokemon/vaporeon/moe/normal.gbapal");
+    const u32 gMonBackPic_VaporeonMoe[] = INCBIN_U32("graphics/pokemon/vaporeon/moe/back.4bpp.smol");
+    const u16 gMonShinyPalette_VaporeonMoe[] = INCBIN_U16("graphics/pokemon/vaporeon/moe/shiny.gbapal");
+    const u8 gMonIcon_VaporeonMoe[] = INCBIN_U8("graphics/pokemon/vaporeon/moe/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_VaporeonMoe[] = INCBIN_U8("graphics/pokemon/vaporeon/moe/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_VaporeonMoe[] = INCBIN_COMP("graphics/pokemon/vaporeon/moe/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_VaporeonMoe[] = INCBIN_U16("graphics/pokemon/vaporeon/moe/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_VaporeonMoe[] = INCBIN_U16("graphics/pokemon/vaporeon/moe/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_EEVEE
+
 // Extra Pokémon - Prism
 
 #if P_FAMILY_LIBABEEL
@@ -26771,6 +26991,80 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_PKMN_OBJECTS_SHARE_PALETTES
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_LIBABEEL
+
+#if P_FAMILY_PHANCERO
+    const u32 gMonFrontPic_Phancero[] = INCBIN_U32("graphics/pokemon/phancero/anim_front.4bpp.smol");
+    const u16 gMonPalette_Phancero[] = INCBIN_U16("graphics/pokemon/phancero/normal.gbapal");
+    const u32 gMonBackPic_Phancero[] = INCBIN_U32("graphics/pokemon/phancero/back.4bpp.smol");
+    const u16 gMonShinyPalette_Phancero[] = INCBIN_U16("graphics/pokemon/phancero/shiny.gbapal");
+    const u8 gMonIcon_Phancero[] = INCBIN_U8("graphics/pokemon/phancero/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Phancero[] = INCBIN_U8("graphics/pokemon/phancero/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Phancero[] = INCBIN_COMP("graphics/pokemon/phancero/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Phancero[] = INCBIN_U16("graphics/pokemon/phancero/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Phancero[] = INCBIN_U16("graphics/pokemon/phancero/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_PHANCERO
+
+// Extra Pokémon - Fused Crystal
+
+#if P_FAMILY_CHIQUIRTLE
+    const u32 gMonFrontPic_Megastoise[] = INCBIN_U32("graphics/pokemon/megastoise/anim_front.4bpp.smol");
+    const u16 gMonPalette_Megastoise[] = INCBIN_U16("graphics/pokemon/megastoise/normal.gbapal");
+    const u32 gMonBackPic_Megastoise[] = INCBIN_U32("graphics/pokemon/megastoise/back.4bpp.smol");
+    const u16 gMonShinyPalette_Megastoise[] = INCBIN_U16("graphics/pokemon/megastoise/shiny.gbapal");
+    const u8 gMonIcon_Megastoise[] = INCBIN_U8("graphics/pokemon/megastoise/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Megastoise[] = INCBIN_U8("graphics/pokemon/megastoise/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Megastoise[] = INCBIN_COMP("graphics/pokemon/megastoise/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Megastoise[] = INCBIN_U16("graphics/pokemon/megastoise/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Megastoise[] = INCBIN_U16("graphics/pokemon/megastoise/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_CHIQUIRTLE
+
+#if P_FAMILY_HOOTDUO
+    const u32 gMonFrontPic_Noctdrio[] = INCBIN_U32("graphics/pokemon/noctdrio/anim_front.4bpp.smol");
+    const u16 gMonPalette_Noctdrio[] = INCBIN_U16("graphics/pokemon/noctdrio/normal.gbapal");
+    const u32 gMonBackPic_Noctdrio[] = INCBIN_U32("graphics/pokemon/noctdrio/back.4bpp.smol");
+    const u16 gMonShinyPalette_Noctdrio[] = INCBIN_U16("graphics/pokemon/noctdrio/shiny.gbapal");
+    const u8 gMonIcon_Noctdrio[] = INCBIN_U8("graphics/pokemon/noctdrio/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Noctdrio[] = INCBIN_U8("graphics/pokemon/noctdrio/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Noctdrio[] = INCBIN_COMP("graphics/pokemon/noctdrio/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Noctdrio[] = INCBIN_U16("graphics/pokemon/noctdrio/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Noctdrio[] = INCBIN_U16("graphics/pokemon/noctdrio/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_HOOTDUO
+
+#if P_FAMILY_ONIXTRET
+    const u32 gMonFrontPic_Steelurret[] = INCBIN_U32("graphics/pokemon/steelurret/anim_front.4bpp.smol");
+    const u16 gMonPalette_Steelurret[] = INCBIN_U16("graphics/pokemon/steelurret/normal.gbapal");
+    const u32 gMonBackPic_Steelurret[] = INCBIN_U32("graphics/pokemon/steelurret/back.4bpp.smol");
+    const u16 gMonShinyPalette_Steelurret[] = INCBIN_U16("graphics/pokemon/steelurret/shiny.gbapal");
+    const u8 gMonIcon_Steelurret[] = INCBIN_U8("graphics/pokemon/steelurret/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Steelurret[] = INCBIN_U8("graphics/pokemon/steelurret/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Steelurret[] = INCBIN_COMP("graphics/pokemon/steelurret/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Steelurret[] = INCBIN_U16("graphics/pokemon/steelurret/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Steelurret[] = INCBIN_U16("graphics/pokemon/steelurret/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_ONIXTRET
 
 // Extra Pokémon - Vega
 
@@ -26879,6 +27173,26 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_PKMN_OBJECTS_SHARE_PALETTES
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_LAQUAGON
+
+// Extra Pokémon - Chatty Crystal
+
+#if P_FAMILY_SNORLAX
+    const u32 gMonFrontPic_SnorlaxShoes[] = INCBIN_U32("graphics/pokemon/snorlax/shoes/anim_front.4bpp.smol");
+    const u16 gMonPalette_SnorlaxShoes[] = INCBIN_U16("graphics/pokemon/snorlax/shoes/normal.gbapal");
+    const u32 gMonBackPic_SnorlaxShoes[] = INCBIN_U32("graphics/pokemon/snorlax/shoes/back.4bpp.smol");
+    const u16 gMonShinyPalette_SnorlaxShoes[] = INCBIN_U16("graphics/pokemon/snorlax/shoes/shiny.gbapal");
+    const u8 gMonIcon_SnorlaxShoes[] = INCBIN_U8("graphics/pokemon/snorlax/shoes/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_SnorlaxShoes[] = INCBIN_U8("graphics/pokemon/snorlax/shoes/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    //const u32 gObjectEventPic_SnorlaxShoes[] = INCBIN_COMP("graphics/pokemon/snorlax/shoes/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    //const u16 gOverworldPalette_SnorlaxShoes[] = INCBIN_U16("graphics/pokemon/snorlax/shoes/overworld_normal.gbapal");
+    //const u16 gShinyOverworldPalette_SnorlaxShoes[] = INCBIN_U16("graphics/pokemon/snorlax/shoes/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_SNORLAX
 
 // Extra Pokémon - Blazing Emerald
 
@@ -27005,6 +27319,172 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_PKMN_OBJECTS_SHARE_PALETTES
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_SEVIPER
+
+// Extra Pokémon - Spheal Team Six
+
+#if P_FAMILY_COOLSPHEAL
+    const u32 gMonFrontPic_CoolSpheal[] = INCBIN_U32("graphics/pokemon/coolspheal/anim_front.4bpp.smol");
+    const u16 gMonPalette_CoolSpheal[] = INCBIN_U16("graphics/pokemon/coolspheal/normal.gbapal");
+    const u32 gMonBackPic_CoolSpheal[] = INCBIN_U32("graphics/pokemon/coolspheal/back.4bpp.smol");
+    const u16 gMonShinyPalette_CoolSpheal[] = INCBIN_U16("graphics/pokemon/coolspheal/shiny.gbapal");
+    const u8 gMonIcon_CoolSpheal[] = INCBIN_U8("graphics/pokemon/coolspheal/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_CoolSpheal[] = INCBIN_U8("graphics/pokemon/coolspheal/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_CoolSpheal[] = INCBIN_COMP("graphics/pokemon/coolspheal/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_CoolSpheal[] = INCBIN_U16("graphics/pokemon/coolspheal/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_CoolSpheal[] = INCBIN_U16("graphics/pokemon/coolspheal/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+
+    const u32 gMonFrontPic_WentSpheal[] = INCBIN_U32("graphics/pokemon/wentspheal/anim_front.4bpp.smol");
+    const u16 gMonPalette_WentSpheal[] = INCBIN_U16("graphics/pokemon/wentspheal/normal.gbapal");
+    const u32 gMonBackPic_WentSpheal[] = INCBIN_U32("graphics/pokemon/wentspheal/back.4bpp.smol");
+    const u16 gMonShinyPalette_WentSpheal[] = INCBIN_U16("graphics/pokemon/wentspheal/shiny.gbapal");
+    const u8 gMonIcon_WentSpheal[] = INCBIN_U8("graphics/pokemon/wentspheal/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_WentSpheal[] = INCBIN_U8("graphics/pokemon/wentspheal/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_WentSpheal[] = INCBIN_COMP("graphics/pokemon/wentspheal/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_WentSpheal[] = INCBIN_U16("graphics/pokemon/wentspheal/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_WentSpheal[] = INCBIN_U16("graphics/pokemon/wentspheal/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_COOLSPHEAL
+
+// Extra Pokémon - Star
+
+#if P_FAMILY_POPPLIO
+    const u32 gMonFrontPic_PrimarinaX[] = INCBIN_U32("graphics/pokemon/primarina_x/anim_front.4bpp.smol");
+    const u16 gMonPalette_PrimarinaX[] = INCBIN_U16("graphics/pokemon/primarina_x/normal.gbapal");
+    const u32 gMonBackPic_PrimarinaX[] = INCBIN_U32("graphics/pokemon/primarina_x/back.4bpp.smol");
+    const u16 gMonShinyPalette_PrimarinaX[] = INCBIN_U16("graphics/pokemon/primarina_x/shiny.gbapal");
+    const u8 gMonIcon_PrimarinaX[] = INCBIN_U8("graphics/pokemon/primarina_x/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_PrimarinaX[] = INCBIN_U8("graphics/pokemon/primarina_x/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_PrimarinaX[] = INCBIN_COMP("graphics/pokemon/primarina_x/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_PrimarinaX[] = INCBIN_U16("graphics/pokemon/primarina_x/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_PrimarinaX[] = INCBIN_U16("graphics/pokemon/primarina_x/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_POPPLIO
+
+// Extra Pokémon - KEP Anniversary
+
+#if P_FAMILY_KOTORA
+    const u32 gMonFrontPic_Gorotora[] = INCBIN_U32("graphics/pokemon/gorotora/anim_front.4bpp.smol");
+    const u16 gMonPalette_Gorotora[] = INCBIN_U16("graphics/pokemon/gorotora/normal.gbapal");
+    const u32 gMonBackPic_Gorotora[] = INCBIN_U32("graphics/pokemon/gorotora/back.4bpp.smol");
+    const u16 gMonShinyPalette_Gorotora[] = INCBIN_U16("graphics/pokemon/gorotora/shiny.gbapal");
+    const u8 gMonIcon_Gorotora[] = INCBIN_U8("graphics/pokemon/gorotora/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Gorotora[] = INCBIN_U8("graphics/pokemon/gorotora/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Gorotora[] = INCBIN_COMP("graphics/pokemon/gorotora/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Gorotora[] = INCBIN_U16("graphics/pokemon/gorotora/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Gorotora[] = INCBIN_U16("graphics/pokemon/gorotora/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_KOTORA
+
+#if P_FAMILY_BLOTTLE
+    const u32 gMonFrontPic_Pendraken[] = INCBIN_U32("graphics/pokemon/pendraken/anim_front.4bpp.smol");
+    const u16 gMonPalette_Pendraken[] = INCBIN_U16("graphics/pokemon/pendraken/normal.gbapal");
+    const u32 gMonBackPic_Pendraken[] = INCBIN_U32("graphics/pokemon/pendraken/back.4bpp.smol");
+    const u16 gMonShinyPalette_Pendraken[] = INCBIN_U16("graphics/pokemon/pendraken/shiny.gbapal");
+    const u8 gMonIcon_Pendraken[] = INCBIN_U8("graphics/pokemon/pendraken/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Pendraken[] = INCBIN_U8("graphics/pokemon/pendraken/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Pendraken[] = INCBIN_COMP("graphics/pokemon/pendraken/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Pendraken[] = INCBIN_U16("graphics/pokemon/pendraken/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Pendraken[] = INCBIN_U16("graphics/pokemon/pendraken/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_BLOTTLE
+
+#if P_FAMILY_RAMOOSE
+    const u32 gMonFrontPic_Ramoose[] = INCBIN_U32("graphics/pokemon/ramoose/anim_front.4bpp.smol");
+    const u16 gMonPalette_Ramoose[] = INCBIN_U16("graphics/pokemon/ramoose/normal.gbapal");
+    const u32 gMonBackPic_Ramoose[] = INCBIN_U32("graphics/pokemon/ramoose/back.4bpp.smol");
+    const u16 gMonShinyPalette_Ramoose[] = INCBIN_U16("graphics/pokemon/ramoose/shiny.gbapal");
+    const u8 gMonIcon_Ramoose[] = INCBIN_U8("graphics/pokemon/ramoose/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Ramoose[] = INCBIN_U8("graphics/pokemon/ramoose/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Ramoose[] = INCBIN_COMP("graphics/pokemon/ramoose/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Ramoose[] = INCBIN_U16("graphics/pokemon/ramoose/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Ramoose[] = INCBIN_U16("graphics/pokemon/ramoose/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_RAMOOSE
+
+#if P_FAMILY_DECILLA
+    const u32 gMonFrontPic_Gawarhed[] = INCBIN_U32("graphics/pokemon/gawarhed/anim_front.4bpp.smol");
+    const u16 gMonPalette_Gawarhed[] = INCBIN_U16("graphics/pokemon/gawarhed/normal.gbapal");
+    const u32 gMonBackPic_Gawarhed[] = INCBIN_U32("graphics/pokemon/gawarhed/back.4bpp.smol");
+    const u16 gMonShinyPalette_Gawarhed[] = INCBIN_U16("graphics/pokemon/gawarhed/shiny.gbapal");
+    const u8 gMonIcon_Gawarhed[] = INCBIN_U8("graphics/pokemon/gawarhed/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Gawarhed[] = INCBIN_U8("graphics/pokemon/gawarhed/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Gawarhed[] = INCBIN_COMP("graphics/pokemon/gawarhed/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Gawarhed[] = INCBIN_U16("graphics/pokemon/gawarhed/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Gawarhed[] = INCBIN_U16("graphics/pokemon/gawarhed/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_DECILLA
+
+#if P_FAMILY_OMEGADGE
+    const u32 gMonFrontPic_Omegadge[] = INCBIN_U32("graphics/pokemon/omegadge/anim_front.4bpp.smol");
+    const u16 gMonPalette_Omegadge[] = INCBIN_U16("graphics/pokemon/omegadge/normal.gbapal");
+    const u32 gMonBackPic_Omegadge[] = INCBIN_U32("graphics/pokemon/omegadge/back.4bpp.smol");
+    const u16 gMonShinyPalette_Omegadge[] = INCBIN_U16("graphics/pokemon/omegadge/shiny.gbapal");
+    const u8 gMonIcon_Omegadge[] = INCBIN_U8("graphics/pokemon/omegadge/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Omegadge[] = INCBIN_U8("graphics/pokemon/omegadge/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Omegadge[] = INCBIN_COMP("graphics/pokemon/omegadge/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Omegadge[] = INCBIN_U16("graphics/pokemon/omegadge/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Omegadge[] = INCBIN_U16("graphics/pokemon/omegadge/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_OMEGADGE
+
+#if P_FAMILY_SQUEAMATA
+    const u32 gMonFrontPic_Iguanarch[] = INCBIN_U32("graphics/pokemon/iguanarch/anim_front.4bpp.smol");
+    const u16 gMonPalette_Iguanarch[] = INCBIN_U16("graphics/pokemon/iguanarch/normal.gbapal");
+    const u32 gMonBackPic_Iguanarch[] = INCBIN_U32("graphics/pokemon/iguanarch/back.4bpp.smol");
+    const u16 gMonShinyPalette_Iguanarch[] = INCBIN_U16("graphics/pokemon/iguanarch/shiny.gbapal");
+    const u8 gMonIcon_Iguanarch[] = INCBIN_U8("graphics/pokemon/iguanarch/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Iguanarch[] = INCBIN_U8("graphics/pokemon/iguanarch/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Iguanarch[] = INCBIN_COMP("graphics/pokemon/iguanarch/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Iguanarch[] = INCBIN_U16("graphics/pokemon/iguanarch/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Iguanarch[] = INCBIN_U16("graphics/pokemon/iguanarch/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_SQUEAMATA
 
 // Extra Pokémon - PokéSus
 
@@ -27332,6 +27812,98 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 
 #endif //P_FAMILY_KECLEON
 
+// Extra Pokémon - Snakewood DX
+
+#if P_FAMILY_ZIGZAGOON
+    const u32 gMonFrontPic_Dragoone[] = INCBIN_U32("graphics/pokemon/dragoone/anim_front.4bpp.smol");
+    const u16 gMonPalette_Dragoone[] = INCBIN_U16("graphics/pokemon/dragoone/normal.gbapal");
+    const u32 gMonBackPic_Dragoone[] = INCBIN_U32("graphics/pokemon/dragoone/back.4bpp.smol");
+    const u16 gMonShinyPalette_Dragoone[] = INCBIN_U16("graphics/pokemon/dragoone/shiny.gbapal");
+    const u8 gMonIcon_Dragoone[] = INCBIN_U8("graphics/pokemon/dragoone/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Dragoone[] = INCBIN_U8("graphics/pokemon/dragoone/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Dragoone[] = INCBIN_COMP("graphics/pokemon/dragoone/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Dragoone[] = INCBIN_U16("graphics/pokemon/dragoone/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Dragoone[] = INCBIN_U16("graphics/pokemon/dragoone/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_ZIGZAGOON
+
+#if P_FAMILY_GHASTLIER
+    const u32 gMonFrontPic_Gengaze[] = INCBIN_U32("graphics/pokemon/gengaze/anim_front.4bpp.smol");
+    const u16 gMonPalette_Gengaze[] = INCBIN_U16("graphics/pokemon/gengaze/normal.gbapal");
+    const u32 gMonBackPic_Gengaze[] = INCBIN_U32("graphics/pokemon/gengaze/back.4bpp.smol");
+    const u16 gMonShinyPalette_Gengaze[] = INCBIN_U16("graphics/pokemon/gengaze/shiny.gbapal");
+    const u8 gMonIcon_Gengaze[] = INCBIN_U8("graphics/pokemon/gengaze/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Gengaze[] = INCBIN_U8("graphics/pokemon/gengaze/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Gengaze[] = INCBIN_COMP("graphics/pokemon/gengaze/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Gengaze[] = INCBIN_U16("graphics/pokemon/gengaze/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Gengaze[] = INCBIN_U16("graphics/pokemon/gengaze/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_GHASTLIER
+
+#if P_FAMILY_GRAVEIL
+    const u32 gMonFrontPic_Azombarill[] = INCBIN_U32("graphics/pokemon/azombarill/anim_front.4bpp.smol");
+    const u16 gMonPalette_Azombarill[] = INCBIN_U16("graphics/pokemon/azombarill/normal.gbapal");
+    const u32 gMonBackPic_Azombarill[] = INCBIN_U32("graphics/pokemon/azombarill/back.4bpp.smol");
+    const u16 gMonShinyPalette_Azombarill[] = INCBIN_U16("graphics/pokemon/azombarill/shiny.gbapal");
+    const u8 gMonIcon_Azombarill[] = INCBIN_U8("graphics/pokemon/azombarill/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Azombarill[] = INCBIN_U8("graphics/pokemon/azombarill/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Azombarill[] = INCBIN_COMP("graphics/pokemon/azombarill/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Azombarill[] = INCBIN_U16("graphics/pokemon/azombarill/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Azombarill[] = INCBIN_U16("graphics/pokemon/azombarill/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_GRAVEIL
+
+#if P_FAMILY_SCAR_LUGIA
+    const u32 gMonFrontPic_ScarLugia[] = INCBIN_U32("graphics/pokemon/scar_lugia/anim_front.4bpp.smol");
+    const u16 gMonPalette_ScarLugia[] = INCBIN_U16("graphics/pokemon/scar_lugia/normal.gbapal");
+    const u32 gMonBackPic_ScarLugia[] = INCBIN_U32("graphics/pokemon/scar_lugia/back.4bpp.smol");
+    const u16 gMonShinyPalette_ScarLugia[] = INCBIN_U16("graphics/pokemon/scar_lugia/shiny.gbapal");
+    const u8 gMonIcon_ScarLugia[] = INCBIN_U8("graphics/pokemon/scar_lugia/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_ScarLugia[] = INCBIN_U8("graphics/pokemon/scar_lugia/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_ScarLugia[] = INCBIN_COMP("graphics/pokemon/scar_lugia/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_ScarLugia[] = INCBIN_U16("graphics/pokemon/scar_lugia/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_ScarLugia[] = INCBIN_U16("graphics/pokemon/scar_lugia/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_SCAR_LUGIA
+
+#if P_FAMILY_TEA_BARQAN
+    const u32 gMonFrontPic_TeaBarqan[] = INCBIN_U32("graphics/pokemon/tea_barqan/anim_front.4bpp.smol");
+    const u16 gMonPalette_TeaBarqan[] = INCBIN_U16("graphics/pokemon/tea_barqan/normal.gbapal");
+    const u32 gMonBackPic_TeaBarqan[] = INCBIN_U32("graphics/pokemon/tea_barqan/back.4bpp.smol");
+    const u16 gMonShinyPalette_TeaBarqan[] = INCBIN_U16("graphics/pokemon/tea_barqan/shiny.gbapal");
+    const u8 gMonIcon_TeaBarqan[] = INCBIN_U8("graphics/pokemon/tea_barqan/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_TeaBarqan[] = INCBIN_U8("graphics/pokemon/tea_barqan/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_TeaBarqan[] = INCBIN_COMP("graphics/pokemon/tea_barqan/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_TeaBarqan[] = INCBIN_U16("graphics/pokemon/tea_barqan/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_TeaBarqan[] = INCBIN_U16("graphics/pokemon/tea_barqan/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_TEA_BARQAN
+
 #if P_FAMILY_MADIO
     const u32 gMonFrontPic_Gluemadio[] = INCBIN_U32("graphics/pokemon/gluemadio/anim_front.4bpp.smol");
     const u16 gMonPalette_Gluemadio[] = INCBIN_U16("graphics/pokemon/gluemadio/normal.gbapal");
@@ -27410,6 +27982,102 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Seamadio[] = INCBIN_U16("graphics/pokemon/seamadio/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Seamadio[] = INCBIN_U16("graphics/pokemon/seamadio/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+
+    const u32 gMonFrontPic_Burstmadio[] = INCBIN_U32("graphics/pokemon/burstmadio/anim_front.4bpp.smol");
+    const u16 gMonPalette_Burstmadio[] = INCBIN_U16("graphics/pokemon/burstmadio/normal.gbapal");
+    const u32 gMonBackPic_Burstmadio[] = INCBIN_U32("graphics/pokemon/burstmadio/back.4bpp.smol");
+    const u16 gMonShinyPalette_Burstmadio[] = INCBIN_U16("graphics/pokemon/burstmadio/shiny.gbapal");
+    const u8 gMonIcon_Burstmadio[] = INCBIN_U8("graphics/pokemon/burstmadio/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Burstmadio[] = INCBIN_U8("graphics/pokemon/burstmadio/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Burstmadio[] = INCBIN_COMP("graphics/pokemon/burstmadio/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Burstmadio[] = INCBIN_U16("graphics/pokemon/burstmadio/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Burstmadio[] = INCBIN_U16("graphics/pokemon/burstmadio/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+
+    const u32 gMonFrontPic_Blastmadio[] = INCBIN_U32("graphics/pokemon/blastmadio/anim_front.4bpp.smol");
+    const u16 gMonPalette_Blastmadio[] = INCBIN_U16("graphics/pokemon/blastmadio/normal.gbapal");
+    const u32 gMonBackPic_Blastmadio[] = INCBIN_U32("graphics/pokemon/blastmadio/back.4bpp.smol");
+    const u16 gMonShinyPalette_Blastmadio[] = INCBIN_U16("graphics/pokemon/blastmadio/shiny.gbapal");
+    const u8 gMonIcon_Blastmadio[] = INCBIN_U8("graphics/pokemon/blastmadio/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Blastmadio[] = INCBIN_U8("graphics/pokemon/blastmadio/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Blastmadio[] = INCBIN_COMP("graphics/pokemon/blastmadio/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Blastmadio[] = INCBIN_U16("graphics/pokemon/blastmadio/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Blastmadio[] = INCBIN_U16("graphics/pokemon/blastmadio/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+
+    const u32 gMonFrontPic_Treemadio[] = INCBIN_U32("graphics/pokemon/treemadio/anim_front.4bpp.smol");
+    const u16 gMonPalette_Treemadio[] = INCBIN_U16("graphics/pokemon/treemadio/normal.gbapal");
+    const u32 gMonBackPic_Treemadio[] = INCBIN_U32("graphics/pokemon/treemadio/back.4bpp.smol");
+    const u16 gMonShinyPalette_Treemadio[] = INCBIN_U16("graphics/pokemon/treemadio/shiny.gbapal");
+    const u8 gMonIcon_Treemadio[] = INCBIN_U8("graphics/pokemon/treemadio/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Treemadio[] = INCBIN_U8("graphics/pokemon/treemadio/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Treemadio[] = INCBIN_COMP("graphics/pokemon/treemadio/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Treemadio[] = INCBIN_U16("graphics/pokemon/treemadio/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Treemadio[] = INCBIN_U16("graphics/pokemon/treemadio/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+
+    const u32 gMonFrontPic_Aeromadio[] = INCBIN_U32("graphics/pokemon/aeromadio/anim_front.4bpp.smol");
+    const u16 gMonPalette_Aeromadio[] = INCBIN_U16("graphics/pokemon/aeromadio/normal.gbapal");
+    const u32 gMonBackPic_Aeromadio[] = INCBIN_U32("graphics/pokemon/aeromadio/back.4bpp.smol");
+    const u16 gMonShinyPalette_Aeromadio[] = INCBIN_U16("graphics/pokemon/aeromadio/shiny.gbapal");
+    const u8 gMonIcon_Aeromadio[] = INCBIN_U8("graphics/pokemon/aeromadio/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Aeromadio[] = INCBIN_U8("graphics/pokemon/aeromadio/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Aeromadio[] = INCBIN_COMP("graphics/pokemon/aeromadio/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Aeromadio[] = INCBIN_U16("graphics/pokemon/aeromadio/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Aeromadio[] = INCBIN_U16("graphics/pokemon/aeromadio/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+
+    const u32 gMonFrontPic_Normadio[] = INCBIN_U32("graphics/pokemon/normadio/anim_front.4bpp.smol");
+    const u16 gMonPalette_Normadio[] = INCBIN_U16("graphics/pokemon/normadio/normal.gbapal");
+    const u32 gMonBackPic_Normadio[] = INCBIN_U32("graphics/pokemon/normadio/back.4bpp.smol");
+    const u16 gMonShinyPalette_Normadio[] = INCBIN_U16("graphics/pokemon/normadio/shiny.gbapal");
+    const u8 gMonIcon_Normadio[] = INCBIN_U8("graphics/pokemon/normadio/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Normadio[] = INCBIN_U8("graphics/pokemon/normadio/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Normadio[] = INCBIN_COMP("graphics/pokemon/normadio/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Normadio[] = INCBIN_U16("graphics/pokemon/normadio/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Normadio[] = INCBIN_U16("graphics/pokemon/normadio/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+
+    const u32 gMonFrontPic_Kingmadio[] = INCBIN_U32("graphics/pokemon/kingmadio/anim_front.4bpp.smol");
+    const u16 gMonPalette_Kingmadio[] = INCBIN_U16("graphics/pokemon/kingmadio/normal.gbapal");
+    const u32 gMonBackPic_Kingmadio[] = INCBIN_U32("graphics/pokemon/kingmadio/back.4bpp.smol");
+    const u16 gMonShinyPalette_Kingmadio[] = INCBIN_U16("graphics/pokemon/kingmadio/shiny.gbapal");
+    const u8 gMonIcon_Kingmadio[] = INCBIN_U8("graphics/pokemon/kingmadio/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Kingmadio[] = INCBIN_U8("graphics/pokemon/kingmadio/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Kingmadio[] = INCBIN_COMP("graphics/pokemon/kingmadio/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Kingmadio[] = INCBIN_U16("graphics/pokemon/kingmadio/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Kingmadio[] = INCBIN_U16("graphics/pokemon/kingmadio/overworld_shiny.gbapal");
 #endif //OW_PKMN_OBJECTS_SHARE_PALETTES
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_MADIO

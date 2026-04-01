@@ -609,13 +609,34 @@
 #define P_FAMILY_PECHARUNT               P_GEN_9_POKEMON
 
 #define P_FAMILY_LIBABEEL                P_EXTRA_POKEMON
+#define P_FAMILY_CHIQUIRTLE              P_EXTRA_POKEMON
+#define P_FAMILY_HOOTDUO                 P_EXTRA_POKEMON
+#define P_FAMILY_ONIXTRET                P_EXTRA_POKEMON
 #define P_FAMILY_PSYCOLT                 P_EXTRA_POKEMON
 #define P_FAMILY_SNALO                   P_EXTRA_POKEMON
 #define P_FAMILY_GRINDON                 P_EXTRA_POKEMON
 #define P_FAMILY_LAQUAGON                P_EXTRA_POKEMON
+#define P_FAMILY_KOTORA                  P_EXTRA_POKEMON
+#define P_FAMILY_BLOTTLE                 P_EXTRA_POKEMON
+#define P_FAMILY_RAMOOSE                 P_EXTRA_POKEMON
+#define P_FAMILY_DECILLA                 P_EXTRA_POKEMON
+#define P_FAMILY_OMEGADGE                P_EXTRA_POKEMON
+#define P_FAMILY_SQUEAMATA               P_EXTRA_POKEMON
+#define P_FAMILY_COOLSPHEAL              P_EXTRA_POKEMON
 #define P_FAMILY_MISSINGNO               P_EXTRA_POKEMON
 #define P_FAMILY_M                       P_EXTRA_POKEMON
+#define P_FAMILY_GHASTLIER               P_EXTRA_POKEMON
+#define P_FAMILY_GRAVEIL                 P_EXTRA_POKEMON
+#define P_FAMILY_SCAR_LUGIA              P_EXTRA_POKEMON
+#define P_FAMILY_TEA_BARQAN              P_EXTRA_POKEMON
 #define P_FAMILY_MADIO                   P_EXTRA_POKEMON
+#define P_FAMILY_SANAE                   P_EXTRA_POKEMON
+#define P_FAMILY_CIRNO                   P_EXTRA_POKEMON
+#define P_FAMILY_MOMIJI                  P_EXTRA_POKEMON
+#define P_FAMILY_SATORI                  P_EXTRA_POKEMON
+#define P_FAMILY_TOKIKO                  P_EXTRA_POKEMON
+#define P_FAMILY_MIMA                    P_EXTRA_POKEMON
+#define P_FAMILY_PHANCERO                P_EXTRA_POKEMON
 
 #define P_EXTRA_FORMS                    TRUE
 

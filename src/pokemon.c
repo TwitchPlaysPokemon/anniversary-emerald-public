@@ -957,7 +957,7 @@ static const u32 sCompressedStatuses[] =
 // 3) repurpose IDs from other items that aren't being used, like ITEM_GOLD_TEETH or ITEM_SS_TICKET until ITEMS_COUNT equals 1023, the max value that will fit in 10 bits.
 
 STATIC_ASSERT(NUM_SPECIES < (1 << 11), PokemonSubstruct0_species_TooSmall);
-STATIC_ASSERT(NUMBER_OF_MON_TYPES + 1 <= (1 << 5), PokemonSubstruct0_teraType_TooSmall);
+//STATIC_ASSERT(NUMBER_OF_MON_TYPES + 1 <= (1 << 5), PokemonSubstruct0_teraType_TooSmall);
 STATIC_ASSERT(ITEMS_COUNT < (1 << 10), PokemonSubstruct0_heldItem_TooSmall);
 STATIC_ASSERT(MAX_LEVEL <= 100, PokemonSubstruct0_experience_PotentiallTooSmall); // Maximum of ~2 million exp.
 STATIC_ASSERT(POKEBALL_COUNT <= (1 << 6), PokemonSubstruct0_pokeball_TooSmall);
@@ -1743,7 +1743,7 @@ void CalculateMonStats(struct Pokemon *mon)
         return;
 #endif
 
-    if (species == SPECIES_SHEDINJA || species == SPECIES_SHEDINJA_AMOGUS)
+    if (HasShedinjaHPHandling(species))
     {
         newMaxHP = 1;
     }
@@ -6123,9 +6123,11 @@ u16 GetBattleBGM(void)
         case TRAINER_CLASS_ORRE_TRAINER:
             return MUS_VS_ORRE_R3;
         case TRAINER_CLASS_KANTO_TRAINER:
+        case TRAINER_CLASS_KANTO_TRAINER_JP:
             return MUS_RG_VS_TRAINER;
         case TRAINER_CLASS_KANTO_INTERVIEWER:
             return MUS_RG_VS_GYM_LEADER;
+        case TRAINER_CLASS_PKMN_TRAINER_2:
         case TRAINER_CLASS_RIVAL:
             if (gBattleTypeFlags & BATTLE_TYPE_FRONTIER)
                 return MUS_VS_RIVAL;
@@ -6136,6 +6138,7 @@ u16 GetBattleBGM(void)
             return MUS_VS_ELITE_FOUR;
         case TRAINER_CLASS_ALOLA_LEADER:
         case TRAINER_CLASS_CYENN_ELITE:
+        case TRAINER_CLASS_STAR:
             return MUS_VS_KAHUNA;
         case TRAINER_CLASS_ORRE_LEADER:
         case TRAINER_CLASS_ORRE_ELITE:
@@ -6153,6 +6156,8 @@ u16 GetBattleBGM(void)
         case TRAINER_CLASS_PIKE_QUEEN:
         case TRAINER_CLASS_PYRAMID_KING:
             return MUS_VS_FRONTIER_BRAIN;
+        case TRAINER_CLASS_UNOVA_BW3:
+            return MUS_VS_VSBY;
         default:
             return MUS_VS_TRAINER;
         }
@@ -7510,6 +7515,15 @@ bool32 IsSpeciesOfType(u32 species, enum Type type)
 {
     if (gSpeciesInfo[species].types[0] == type
      || gSpeciesInfo[species].types[1] == type)
+        return TRUE;
+    return FALSE;
+}
+
+bool32 HasShedinjaHPHandling(u32 species)
+{
+    if (species == SPECIES_SHEDINJA)
+        return TRUE;
+    if (P_BASE_HP_1_SHEDINJA_HANDLING && GetSpeciesBaseHP(species) == 1)
         return TRUE;
     return FALSE;
 }

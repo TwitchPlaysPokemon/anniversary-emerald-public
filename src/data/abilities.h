@@ -2491,4 +2491,12 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .aiRating = 3,
     },
 
+    [ABILITY_CACOPHONY] =
+    {
+        .name = _("Cacophony"),
+        .description = COMPOUND_STRING("Avoids sound-based moves."),
+        .aiRating = 4,
+        .breakable = TRUE,
+    },
+
 };

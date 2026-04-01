@@ -146,4 +146,7 @@
 // Trainer Rematches
 #define OW_REMATCH_BADGE_COUNT      5 // Number of badges necessary before the match call or vs seeker features allow rematches
 
+// Music
+#define OW_BIKE_PLAYS_MUSIC         GEN_LATEST              // In Gen 8+ (BD/SP aside) the bicycle no longer has its own music
+
 #endif // GUARD_CONFIG_OVERWORLD_H

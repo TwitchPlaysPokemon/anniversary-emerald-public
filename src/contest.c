@@ -6217,13 +6217,15 @@ static const u16 sNormalRankPrizes[] =
     ITEM_BLUE_SHARD,
     ITEM_RED_SHARD,
     ITEM_GREEN_SHARD,
-    ITEM_YELLOW_SHARD
+    ITEM_YELLOW_SHARD,
+    ITEM_HEAL_BALL
 };
 
 static const u16 sSuperRankPrizes[] =
 {
     ITEM_NUGGET,
     ITEM_BIG_PEARL,
+    ITEM_HEART_SCALE,
     ITEM_LUXURY_BALL,
     ITEM_FAST_BALL,
     ITEM_LEVEL_BALL,
@@ -6238,15 +6240,18 @@ static const u16 sSuperRankPrizes[] =
 static const u16 sHyperRankPrizes[] =
 {
     ITEM_BIG_NUGGET,
-    ITEM_HEART_SCALE,
     ITEM_DUSK_BALL,
-    ITEM_HEAL_BALL,
     ITEM_QUICK_BALL,
     ITEM_DREAM_BALL,
+    ITEM_KINGS_ROCK,
     ITEM_DEEP_SEA_SCALE,
     ITEM_DEEP_SEA_TOOTH,
     ITEM_BLACK_AUGURITE,
-    ITEM_PEAT_BLOCK
+    ITEM_PEAT_BLOCK,
+	ITEM_APICOT_BERRY,
+	ITEM_GANLON_BERRY,
+	ITEM_PETAYA_BERRY,
+	ITEM_SALAC_BERRY
 };
 
 static const u16 sMasterRankPrizes[] =
@@ -6255,9 +6260,9 @@ static const u16 sMasterRankPrizes[] =
     ITEM_CHOICE_BAND,
     ITEM_CHOICE_SCARF,
     ITEM_CHOICE_SPECS,
-    ITEM_MUSCLE_BAND,
-    ITEM_WISE_GLASSES,
-    ITEM_KINGS_ROCK,
+    ITEM_ASSAULT_VEST,
+    ITEM_COVERT_CLOAK,
+    ITEM_CLEAR_AMULET,
     ITEM_LUCKY_EGG,
     ITEM_STARF_BERRY,
     ITEM_ENIGMA_BERRY
@@ -6275,7 +6280,7 @@ u16 SuperRankGetPrize(void)
 {
     u16 prize;
 
-    prize = sNormalRankPrizes[Random() % ARRAY_COUNT(sSuperRankPrizes)];
+    prize = sSuperRankPrizes[Random() % ARRAY_COUNT(sSuperRankPrizes)];
     return prize;
 }
 
@@ -6283,7 +6288,7 @@ u16 HyperRankGetPrize(void)
 {
     u16 prize;
 
-    prize = sNormalRankPrizes[Random() % ARRAY_COUNT(sHyperRankPrizes)];
+    prize = sHyperRankPrizes[Random() % ARRAY_COUNT(sHyperRankPrizes)];
     return prize;
 }
 
@@ -6291,6 +6296,6 @@ u16 MasterRankGetPrize(void)
 {
     u16 prize;
 
-    prize = sNormalRankPrizes[Random() % ARRAY_COUNT(sMasterRankPrizes)];
+    prize = sMasterRankPrizes[Random() % ARRAY_COUNT(sMasterRankPrizes)];
     return prize;
 }

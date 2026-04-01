@@ -6161,6 +6161,61 @@ Cry_Libabeel::
 	.incbin "sound/direct_sound_samples/cries/libabeel.bin"
 .endif @ P_FAMILY_LIBABEEL
 
+.if P_FAMILY_PHANCERO == TRUE
+	.align 2
+Cry_Phancero::
+	.incbin "sound/direct_sound_samples/cries/phancero.bin"
+.endif @ P_FAMILY_PHANCERO
+
+.if P_FAMILY_SANAE == TRUE
+	.align 2
+Cry_Sanae::
+	.incbin "sound/direct_sound_samples/cries/sanae.bin"
+.endif @ P_FAMILY_SANAE
+.if P_FAMILY_CIRNO == TRUE
+	.align 2
+Cry_Cirno::
+	.incbin "sound/direct_sound_samples/cries/cirno.bin"
+.endif @ P_FAMILY_CIRNO
+.if P_FAMILY_MOMIJI == TRUE
+	.align 2
+Cry_Momiji::
+	.incbin "sound/direct_sound_samples/cries/momiji.bin"
+.endif @ P_FAMILY_MOMIJI
+.if P_FAMILY_SATORI == TRUE
+	.align 2
+Cry_Satori::
+	.incbin "sound/direct_sound_samples/cries/satori.bin"
+.endif @ P_FAMILY_SATORI
+.if P_FAMILY_TOKIKO == TRUE
+	.align 2
+Cry_Tokiko::
+	.incbin "sound/direct_sound_samples/cries/tokiko.bin"
+.endif @ P_FAMILY_TOKIKO
+.if P_FAMILY_MIMA == TRUE
+	.align 2
+Cry_Mima::
+	.incbin "sound/direct_sound_samples/cries/mima.bin"
+.endif @ P_FAMILY_MIMA
+
+.if P_FAMILY_CHIQUIRTLE == TRUE
+	.align 2
+Cry_Megastoise::
+	.incbin "sound/direct_sound_samples/cries/megastoise.bin"
+.endif @ P_FAMILY_CHIQUIRTLE
+
+.if P_FAMILY_HOOTDUO == TRUE
+	.align 2
+Cry_Noctdrio::
+	.incbin "sound/direct_sound_samples/cries/noctdrio.bin"
+.endif @ P_FAMILY_HOOTDUO
+
+.if P_FAMILY_ONIXTRET == TRUE
+	.align 2
+Cry_Steelurret::
+	.incbin "sound/direct_sound_samples/cries/steelurret.bin"
+.endif @ P_FAMILY_ONIXTRET
+
 .if P_FAMILY_PIKACHU == TRUE
 	.align 2
 Cry_Machu::
@@ -6238,6 +6293,42 @@ Cry_MissingNoRocket::
 	.incbin "sound/direct_sound_samples/cries/missingno_rocket.bin"
 .endif @ P_FAMILY_MISSINGNO
 
+.if P_FAMILY_KOTORA == TRUE
+	.align 2
+Cry_Gorotora::
+	.incbin "sound/direct_sound_samples/cries/gorotora.bin"
+.endif @ P_FAMILY_KOTORA
+
+.if P_FAMILY_BLOTTLE == TRUE
+	.align 2
+Cry_Pendraken::
+	.incbin "sound/direct_sound_samples/cries/pendraken.bin"
+.endif @ P_FAMILY_BLOTTLE
+
+.if P_FAMILY_RAMOOSE == TRUE
+	.align 2
+Cry_Ramoose::
+	.incbin "sound/direct_sound_samples/cries/ramoose.bin"
+.endif @ P_FAMILY_RAMOOSE
+
+.if P_FAMILY_DECILLA == TRUE
+	.align 2
+Cry_Gawarhed::
+	.incbin "sound/direct_sound_samples/cries/gawarhed.bin"
+.endif @ P_FAMILY_DECILLA
+
+.if P_FAMILY_OMEGADGE == TRUE
+	.align 2
+Cry_Omegadge::
+	.incbin "sound/direct_sound_samples/cries/omegadge.bin"
+.endif @ P_FAMILY_OMEGADGE
+
+.if P_FAMILY_SQUEAMATA == TRUE
+	.align 2
+Cry_Iguanarch::
+	.incbin "sound/direct_sound_samples/cries/iguanarch.bin"
+.endif @ P_FAMILY_SQUEAMATA
+
 .if P_EXTRA_FORMS == TRUE
 	.align 2
 Cry_Amogus::
@@ -6255,6 +6346,36 @@ Cry_Amogusmathias::
 Cry_Amogusatma::
 	.incbin "sound/direct_sound_samples/cries/amogusatma.bin"
 .endif @ P_EXTRA_FORMS
+
+.if P_FAMILY_ZIGZAGOON == TRUE
+	.align 2
+Cry_Dragoone::
+	.incbin "sound/direct_sound_samples/cries/dragoone.bin"
+.endif @ P_FAMILY_ZIGZAGOON
+
+.if P_FAMILY_GHASTLIER == TRUE
+	.align 2
+Cry_Gengaze::
+	.incbin "sound/direct_sound_samples/cries/gengaze.bin"
+.endif @ P_FAMILY_GHASTLIER
+
+.if P_FAMILY_GRAVEIL == TRUE
+	.align 2
+Cry_Azombarill::
+	.incbin "sound/direct_sound_samples/cries/azombarill.bin"
+.endif @ P_FAMILY_GRAVEIL
+
+.if P_FAMILY_SCAR_LUGIA == TRUE
+	.align 2
+Cry_ScarLugia::
+	.incbin "sound/direct_sound_samples/cries/scar_lugia.bin"
+.endif @ P_FAMILY_SCAR_LUGIA
+
+.if P_FAMILY_TEA_BARQAN == TRUE
+	.align 2
+Cry_TeaBarqan::
+	.incbin "sound/direct_sound_samples/cries/tea_barqan.bin"
+.endif @ P_FAMILY_TEA_BARQAN
 
 .if P_FAMILY_MADIO == TRUE
 	.align 2
@@ -6276,6 +6397,30 @@ Cry_Crazymadio::
 		.align 2
 Cry_Seamadio::
 	.incbin "sound/direct_sound_samples/cries/seamadio.bin"
+
+		.align 2
+Cry_Burstmadio::
+	.incbin "sound/direct_sound_samples/cries/burstmadio.bin"
+
+		.align 2
+Cry_Blastmadio::
+	.incbin "sound/direct_sound_samples/cries/blastmadio.bin"
+
+		.align 2
+Cry_Treemadio::
+	.incbin "sound/direct_sound_samples/cries/treemadio.bin"
+
+		.align 2
+Cry_Aeromadio::
+	.incbin "sound/direct_sound_samples/cries/aeromadio.bin"
+
+		.align 2
+Cry_Normadio::
+	.incbin "sound/direct_sound_samples/cries/normadio.bin"
+
+		.align 2
+Cry_Kingmadio::
+	.incbin "sound/direct_sound_samples/cries/kingmadio.bin"
 .endif @ P_FAMILY_MADIO
 
 .endif @ P_CRIES_ENABLED

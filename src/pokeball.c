@@ -81,7 +81,11 @@ static u16 GetBattlerPokeballItemId(u8 battler);
 #define GFX_TAG_SUS_BALL       55029
 #define GFX_TAG_GREAT_SUS_BALL 55030
 #define GFX_TAG_ULTRA_SUS_BALL 55031
-#define GFX_TAG_STRANGER_BALL 55032
+#define GFX_TAG_STRANGER_BALL  55032
+#define GFX_TAG_EASY_BALL      55033
+#define GFX_TAG_NORMAL_BALL    55034
+#define GFX_TAG_LUNATIC_BALL   55035
+#define GFX_TAG_MOE_BALL       55036
 
 const struct CompressedSpriteSheet gBallSpriteSheets[POKEBALL_COUNT] =
 {
@@ -114,10 +118,14 @@ const struct CompressedSpriteSheet gBallSpriteSheets[POKEBALL_COUNT] =
     [BALL_BEAST]   = {gBallGfx_Beast,   384, GFX_TAG_BEAST_BALL},
     [BALL_CHERISH] = {gBallGfx_Cherish, 384, GFX_TAG_CHERISH_BALL},
     [BALL_PARK_GS] = {gBallGfx_Park_GS, 384, GFX_TAG_PARK_BALL_GS},
-    [BALL_SUS]       = {gBallGfx_Sus,    384, GFX_TAG_SUS_BALL},
-    [BALL_GREAT_SUS] = {gBallGfx_GreatSus,   384, GFX_TAG_GREAT_SUS_BALL},
-    [BALL_ULTRA_SUS] = {gBallGfx_UltraSus,   384, GFX_TAG_ULTRA_SUS_BALL},
-    [BALL_STRANGER] = {gBallGfx_Stranger,   384, GFX_TAG_STRANGER_BALL},
+    [BALL_SUS]       = {gBallGfx_Sus,      384, GFX_TAG_SUS_BALL},
+    [BALL_GREAT_SUS] = {gBallGfx_GreatSus, 384, GFX_TAG_GREAT_SUS_BALL},
+    [BALL_ULTRA_SUS] = {gBallGfx_UltraSus, 384, GFX_TAG_ULTRA_SUS_BALL},
+    [BALL_STRANGER]  = {gBallGfx_Stranger, 384, GFX_TAG_STRANGER_BALL},
+    [BALL_EASY]      = {gBallGfx_Easy,     384, GFX_TAG_EASY_BALL},
+    [BALL_NORMAL]    = {gBallGfx_Normal,   384, GFX_TAG_NORMAL_BALL},
+    [BALL_LUNATIC]   = {gBallGfx_Lunatic,  384, GFX_TAG_LUNATIC_BALL},
+    [BALL_MOE]       = {gBallGfx_Moe,      384, GFX_TAG_MOE_BALL},
 };
 
 const struct SpritePalette gBallSpritePalettes[POKEBALL_COUNT] =
@@ -154,7 +162,11 @@ const struct SpritePalette gBallSpritePalettes[POKEBALL_COUNT] =
     [BALL_SUS]       = {gBallPal_Sus,      GFX_TAG_SUS_BALL},
     [BALL_GREAT_SUS] = {gBallPal_GreatSus, GFX_TAG_GREAT_SUS_BALL},
     [BALL_ULTRA_SUS] = {gBallPal_UltraSus, GFX_TAG_ULTRA_SUS_BALL},
-    [BALL_STRANGER] = {gBallPal_Stranger, GFX_TAG_STRANGER_BALL},
+    [BALL_STRANGER]  = {gBallPal_Stranger, GFX_TAG_STRANGER_BALL},
+    [BALL_EASY]      = {gBallPal_Easy,     GFX_TAG_EASY_BALL},
+    [BALL_NORMAL]    = {gBallPal_Normal,   GFX_TAG_NORMAL_BALL},
+    [BALL_LUNATIC]   = {gBallPal_Lunatic,  GFX_TAG_LUNATIC_BALL},
+    [BALL_MOE]       = {gBallPal_Moe,      GFX_TAG_MOE_BALL},
 };
 
 static const struct OamData sBallOamData =
@@ -603,6 +615,46 @@ const struct SpriteTemplate gBallSpriteTemplates[POKEBALL_COUNT] =
         .affineAnims = sAffineAnim_BallRotate,
         .callback = SpriteCB_BallThrow,
     },
+    [BALL_EASY] =
+    {
+        .tileTag = GFX_TAG_EASY_BALL,
+        .paletteTag = GFX_TAG_EASY_BALL,
+        .oam = &sBallOamData,
+        .anims = sBallAnimSequences,
+        .images = NULL,
+        .affineAnims = sAffineAnim_BallRotate,
+        .callback = SpriteCB_BallThrow,
+    },
+    [BALL_NORMAL] =
+    {
+        .tileTag = GFX_TAG_NORMAL_BALL,
+        .paletteTag = GFX_TAG_NORMAL_BALL,
+        .oam = &sBallOamData,
+        .anims = sBallAnimSequences,
+        .images = NULL,
+        .affineAnims = sAffineAnim_BallRotate,
+        .callback = SpriteCB_BallThrow,
+    },
+    [BALL_LUNATIC] =
+    {
+        .tileTag = GFX_TAG_LUNATIC_BALL,
+        .paletteTag = GFX_TAG_LUNATIC_BALL,
+        .oam = &sBallOamData,
+        .anims = sBallAnimSequences,
+        .images = NULL,
+        .affineAnims = sAffineAnim_BallRotate,
+        .callback = SpriteCB_BallThrow,
+    },
+    [BALL_MOE] =
+    {
+        .tileTag = GFX_TAG_MOE_BALL,
+        .paletteTag = GFX_TAG_MOE_BALL,
+        .oam = &sBallOamData,
+        .anims = sBallAnimSequences,
+        .images = NULL,
+        .affineAnims = sAffineAnim_BallRotate,
+        .callback = SpriteCB_BallThrow,
+    },
 };
 
 #define tFrames          data[0]
@@ -645,7 +697,11 @@ const u16 gBallItemIds[POKEBALL_COUNT] =
     [BALL_SUS]       = ITEM_SUS_BALL,
     [BALL_GREAT_SUS] = ITEM_GREAT_SUS_BALL,
     [BALL_ULTRA_SUS] = ITEM_ULTRA_SUS_BALL,
-    [BALL_STRANGER] = ITEM_STRANGER_BALL,
+    [BALL_STRANGER]  = ITEM_STRANGER_BALL,
+    [BALL_EASY]      = ITEM_EASY_ORB,
+    [BALL_NORMAL]    = ITEM_NORMAL_ORB,
+    [BALL_LUNATIC]   = ITEM_LUNATIC_ORB,
+    [BALL_MOE]       = ITEM_MOE_BALL,
 };
 
 u8 DoPokeballSendOutAnimation(u32 battler, s16 pan, u8 kindOfThrow)
@@ -1677,6 +1733,7 @@ void LoadBallGfx(u8 ballId)
     case BALL_NET ... BALL_NEST:
     case BALL_REPEAT:
     case BALL_SAFARI:
+    case BALL_MOE:
         var = GetSpriteTileStartByTag(gBallSpriteSheets[ballId].tag);
         DecompressDataWithHeaderVram(gOpenPokeballGfx, (void *)(OBJ_VRAM0 + 0x100 + var * 32));
         break;

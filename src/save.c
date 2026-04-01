@@ -12,6 +12,8 @@
 #include "trainer_hill.h"
 #include "link.h"
 #include "constants/game_stat.h"
+#include "constants/vars.h"
+#include "event_data.h"
 
 static u16 CalculateChecksum(void *, u16);
 static bool8 ReadFlashSector(u8, struct SaveSector *);
@@ -22,6 +24,7 @@ static u8 HandleWriteSector(u16, const struct SaveSectorLocation *);
 static u8 HandleReplaceSector(u16, const struct SaveSectorLocation *);
 static void CopyToSaveBlock3(u32, struct SaveSector *);
 static void CopyFromSaveBlock3(u32, struct SaveSector *);
+static void MigrateSaveVersion();
 
 // Divide save blocks into individual chunks to be written to flash sectors
 
@@ -897,6 +900,7 @@ u8 LoadGameSave(u8 saveType)
         CopyPartyAndObjectsFromSave();
         gSaveFileStatus = status;
         gGameContinueCallback = NULL;
+        MigrateSaveVersion();
         break;
     case SAVE_HALL_OF_FAME:
         if (gHoFSaveBuffer != NULL)
@@ -1086,4 +1090,25 @@ static void CopyFromSaveBlock3(u32 sectorId, struct SaveSector *sector)
 {
     u32 size = SaveBlock3Size(sectorId);
     memcpy(sector->saveBlock3Chunk, (u8 *)&gSaveblock3 + (sectorId * SAVE_BLOCK_3_CHUNK_SIZE), size);
+}
+
+#define member_size(type, member) (sizeof( ((type *)0)->member )) // https://stackoverflow.com/questions/3553296/sizeof-single-struct-member-in-c
+
+static void MigrateSaveVersion(void)
+{
+    if (gSaveFileStatus == SAVE_STATUS_OK)
+    {
+        if (*GetVarPointer(VAR_SAVE_VERSION) == 0)
+        {
+            // Wipe the new PC items location to make sure no Mystery Gift data is left
+            CpuFill32(0, (u8*)gSaveBlock1Ptr + offsetof(struct SaveBlock1, pcItems),  member_size(struct SaveBlock1, pcItems));
+            // Copy PC items to their new location
+            memcpy((u8*)gSaveBlock1Ptr + offsetof(struct SaveBlock1, pcItems), (u8*)gSaveBlock1Ptr + offsetof(struct SaveBlock1V0, pcItems), member_size(struct SaveBlock1V0, pcItems));
+            // Copy item pocket to its new location
+            memcpy((u8*)gSaveBlock1Ptr + offsetof(struct SaveBlock1, bag), (u8*)gSaveBlock1Ptr + offsetof(struct SaveBlock1V0, bag), sizeof(struct ItemSlot) * BAG_ITEMS_COUNT_V0);
+            // Wipe the rest of the item pocket, which will contain the rest of the original PC and item pocket.
+            CpuFill32(0, (u8*)gSaveBlock1Ptr + offsetof(struct SaveBlock1, bag) + BAG_ITEMS_COUNT_V0, sizeof(struct ItemSlot) * (BAG_ITEMS_COUNT - BAG_ITEMS_COUNT_V0));
+            *GetVarPointer(VAR_SAVE_VERSION) = 1;
+        }
+    }
 }

@@ -185,8 +185,8 @@ function ReadRomHeader(addr)
         pmAddresses[name] = memory.read_u32_le(addr + offset, 'ROM')
     end
     addr = addr + 0xA8
-    local pcItems = {id = -1, offset=memory.read_u32_le(addr, 'ROM'), length = memory.readbyte(addr + 0x4, 'ROM')}
-    local items = { id = 0, offset = pcItems["offset"] + (pcItems["length"] * 4), length = memory.readbyte(addr + 0x5, 'ROM') }
+    -- local pcItems = {id = -1, offset=memory.read_u32_le(addr, 'ROM'), length = memory.readbyte(addr + 0x4, 'ROM')}
+    local items = { id = 0, offset = memory.read_u32_le(addr, 'ROM'), length = memory.readbyte(addr + 0x5, 'ROM') }
     local key = { id = 4, offset = items["offset"] + (items["length"] * 4), length = memory.readbyte(addr + 0x6, 'ROM') }
     local balls = { id = 1, offset = key["offset"] + (key["length"] * 4), length = memory.readbyte(addr + 0x7, 'ROM') }
     local tmhm = { id = 2, offset = balls["offset"] + (balls["length"] * 4), length = memory.readbyte(addr + 0x8, 'ROM') }

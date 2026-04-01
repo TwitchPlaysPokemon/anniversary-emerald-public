@@ -516,12 +516,12 @@
 #define FLAG_DEFEATED_HO_OH                  0x1DC
 #define FLAG_DEFEATED_LUGIA                  0x1DD
 
-#define FLAG_UNUSED_0x1DE                    0x1DE // Unused Flag
-#define FLAG_UNUSED_0x1DF                    0x1DF // Unused Flag
-#define FLAG_UNUSED_0x1E0                    0x1E0 // Unused Flag
-#define FLAG_UNUSED_0x1E1                    0x1E1 // Unused Flag
-#define FLAG_UNUSED_0x1E2                    0x1E2 // Unused Flag
-#define FLAG_UNUSED_0x1E3                    0x1E3 // Unused Flag
+#define FLAG_ITEM_DESERT_UNDERPASS           0x1DE // New Rare Bone, linked to Madio Cave
+#define FLAG_ITEM_VICTORY_ROAD_1F_EXTRA      0x1DF // New XL EXP Candy, linked to Madio Cave
+#define FLAG_SNAKEWOOD_DOLL                  0x1E0 // Reward for fighting the Snakewood Host
+#define FLAG_RESPAWN_BMU                     0x1E1 // Respawn Flag for Bloodmoon Ursaluna
+#define FLAG_CAUGHT_BMU                      0x1E2 // Catch Flag for Bloodmoon Ursaluna
+#define FLAG_ITEM_RANCH                      0x1E3 // Oval Charm, for Far-off Ranch
 
 // Mystery Gift Flags (Unknown)
 #define FLAG_MYSTERY_GIFT_DONE               0x1E4
@@ -678,13 +678,13 @@
 #define FLAG_HIDE_SANCTUARY_TRAINER          0x271 // Previously Unused Flag
 #define FLAG_RECEIVED_DIPLOMA                0x272 // Previously Unused Flag
 #define FLAG_BATTLED_BIRCH                   0x273 // Previously Unused Flag
+#define FLAG_HIDE_LEAGUE_RED                 0x274 // Previously Unused Flag
+#define FLAG_HIDE_PHANCERO                   0x275 // Previously Unused Flag
+#define FLAG_DEFEATED_PHANCERO               0x276 // Previously Unused Flag
+#define FLAG_HIDE_LILYCOVE_SNORLAX           0x277 // Previously Unused Flag
+#define FLAG_DEFEATED_LILYCOVE_SNORLAX       0x278 // Previously Unused Flag
+#define FLAG_ITEM_SKY_PILLAR_THICK_CLUB      0x279 // Previously Unused Flag
 
-#define FLAG_UNUSED_0x274  0x274 // Unused Flag
-#define FLAG_UNUSED_0x275  0x275 // Unused Flag
-#define FLAG_UNUSED_0x276  0x276 // Unused Flag
-#define FLAG_UNUSED_0x277  0x277 // Unused Flag
-#define FLAG_UNUSED_0x278  0x278 // Unused Flag
-#define FLAG_UNUSED_0x279  0x279 // Unused Flag
 #define FLAG_UNUSED_0x27A  0x27A // Unused Flag
 #define FLAG_UNUSED_0x27B  0x27B // Unused Flag
 #define FLAG_UNUSED_0x27C  0x27C // Unused Flag
@@ -1219,8 +1219,8 @@
 #define FLAG_ITEM_ROUTE_134_STAR_PIECE                              0x487
 #define FLAG_ITEM_ROUTE_114_ENERGY_POWDER                           0x488
 #define FLAG_ITEM_ROUTE_115_PP_UP                                   0x489
-#define FLAG_ITEM_ARTISAN_CAVE_B1F_HP_UP                            0x48A
-#define FLAG_ITEM_ARTISAN_CAVE_1F_CARBOS                            0x48B
+#define FLAG_ITEM_MADIO_CAVE_CATCHING_CHARM                         0x48A
+#define FLAG_ITEM_ARTISAN_CAVE_B1F_HP_UP                            0x48B
 #define FLAG_ITEM_MAGMA_HIDEOUT_2F_2R_MAX_ELIXIR                    0x48C
 #define FLAG_ITEM_MAGMA_HIDEOUT_2F_2R_FULL_RESTORE                  0x48D
 #define FLAG_ITEM_MAGMA_HIDEOUT_3F_1R_NUGGET                        0x48E

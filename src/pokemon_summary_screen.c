@@ -802,6 +802,26 @@ static const union AnimCmd sSpriteAnim_TypeAbnormal[] = {
     ANIMCMD_FRAME(TYPE_ABNORMAL * 8, 0, FALSE, FALSE),
     ANIMCMD_END
 };
+static const union AnimCmd sSpriteAnim_TypeFaith[] = {
+    ANIMCMD_FRAME(TYPE_FAITH * 8, 0, FALSE, FALSE),
+    ANIMCMD_END
+};
+static const union AnimCmd sSpriteAnim_TypeWind[] = {
+    ANIMCMD_FRAME(TYPE_WIND * 8, 0, FALSE, FALSE),
+    ANIMCMD_END
+};
+static const union AnimCmd sSpriteAnim_TypeBeast[] = {
+    ANIMCMD_FRAME(TYPE_BEAST * 8, 0, FALSE, FALSE),
+    ANIMCMD_END
+};
+static const union AnimCmd sSpriteAnim_TypeHeart[] = {
+    ANIMCMD_FRAME(TYPE_HEART * 8, 0, FALSE, FALSE),
+    ANIMCMD_END
+};
+static const union AnimCmd sSpriteAnim_TypeReason[] = {
+    ANIMCMD_FRAME(TYPE_REASON * 8, 0, FALSE, FALSE),
+    ANIMCMD_END
+};
 static const union AnimCmd sSpriteAnim_CategoryCool[] = {
     ANIMCMD_FRAME((CONTEST_CATEGORY_COOL + NUMBER_OF_MON_TYPES) * 8, 0, FALSE, FALSE),
     ANIMCMD_END
@@ -851,6 +871,11 @@ static const union AnimCmd *const sSpriteAnimTable_MoveTypes[NUMBER_OF_MON_TYPES
     [TYPE_DISEASE] = sSpriteAnim_TypeDisease,
     [TYPE_SHADOW] = sSpriteAnim_TypeShadow,
     [TYPE_ABNORMAL] = sSpriteAnim_TypeAbnormal,
+    [TYPE_FAITH] = sSpriteAnim_TypeFaith,
+    [TYPE_WIND] = sSpriteAnim_TypeWind,
+    [TYPE_BEAST] = sSpriteAnim_TypeBeast,
+    [TYPE_HEART] = sSpriteAnim_TypeHeart,
+    [TYPE_REASON] = sSpriteAnim_TypeReason,
     [NUMBER_OF_MON_TYPES + CONTEST_CATEGORY_COOL] = sSpriteAnim_CategoryCool,
     [NUMBER_OF_MON_TYPES + CONTEST_CATEGORY_BEAUTY] = sSpriteAnim_CategoryBeauty,
     [NUMBER_OF_MON_TYPES + CONTEST_CATEGORY_CUTE] = sSpriteAnim_CategoryCute,

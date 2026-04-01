@@ -403,6 +403,9 @@ MauvilleCity_Gym_Text_GymStatueCertified:
 	.string "{PLAYER}$"
 
 MauvilleCity_Gym_Text_WattsonPreRematch:
+	.string "Wahahahaha!$"
+
+MauvilleCity_Gym_Text_WattsonPreRematchOld:
 	.string "WATTSON: Ah-ha! Here at last!\n"
 	.string "I know what you want.\l"
 	.string "You want to battle my POKéMON!\p"
@@ -411,6 +414,9 @@ MauvilleCity_Gym_Text_WattsonPreRematch:
 	.string "Don't say I didn't warn you!$"
 
 MauvilleCity_Gym_Text_WattsonRematchDefeat:
+	.string "Wahahahaha…$"
+
+MauvilleCity_Gym_Text_WattsonRematchDefeatOld:
 	.string "Oof…\n"
 	.string "Our batteries ran dry…$"
 

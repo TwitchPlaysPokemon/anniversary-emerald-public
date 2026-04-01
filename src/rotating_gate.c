@@ -199,6 +199,7 @@ static const struct RotatingGatePuzzle sRotatingGate_FortreePuzzleConfig[] =
     { 6, 23, GATE_SHAPE_T1, GATE_ORIENTATION_0},
     {12, 22, GATE_SHAPE_T1, GATE_ORIENTATION_0},
     { 6,  3, GATE_SHAPE_L4, GATE_ORIENTATION_180},
+    { 26, 5, GATE_SHAPE_T1, GATE_ORIENTATION_90}, // In the void for Phancero Quest
 };
 
 // Trickhouse

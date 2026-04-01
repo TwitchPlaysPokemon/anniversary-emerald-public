@@ -468,7 +468,7 @@ const u8 DecorDesc_LOTAD_DOLL[] = _(
         "or a desk.");
 
 const u8 DecorDesc_SEEDOT_DOLL[] = _(
-    "A SEEDOT doll.\n"
+    "A SEAMADIO doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 

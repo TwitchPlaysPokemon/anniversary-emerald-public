@@ -379,6 +379,7 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_TRICK_MASTER] = { _("TRICK"), 30 },
     [TRAINER_CLASS_ORRE_TRAINER] = { _("{PKMN} TRAINER"), 20 },
     [TRAINER_CLASS_KANTO_TRAINER] = { _("{PKMN} TRAINER"), 20 },
+    [TRAINER_CLASS_KANTO_TRAINER_JP] = { _("{PKMN}TORÊNÂ"), 20 },
     [TRAINER_CLASS_KANTO_INTERVIEWER] = { _("{PKMN} TRAINER"), 24 },
     [TRAINER_CLASS_KANTO_WINSTRATE] = { _("BREW"), 20 },
     [TRAINER_CLASS_UNOVA_WINSTRATE] = { _("BREW"), 20 },
@@ -398,6 +399,8 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_WORLD_ELITE] = { _("ELITE FOUR"), 25, BALL_ULTRA },
     [TRAINER_CLASS_UNOVA_CHAMPION] = { _("{PKMN} TRAINER"), 50 },
     [TRAINER_CLASS_PROF] = { _("PROF."), 15 },
+    [TRAINER_CLASS_UNOVA_BW3] = { _("{PKMN} TRAINER"), 20 },
+    [TRAINER_CLASS_STAR] = { _("{PKMN} TRAINER"), 20 },
 };
 
 static void (*const sTurnActionsFuncsTable[])(void) =

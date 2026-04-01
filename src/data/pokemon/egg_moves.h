@@ -547,6 +547,17 @@ static const u16 sGrowlitheEggMoveLearnset[] = {
     MOVE_BURN_UP,
     MOVE_UNAVAILABLE,
 };
+#if P_HISUIAN_FORMS
+static const u16 sGrowlitheHisuiEggMoveLearnset[] = {
+    MOVE_COVET,
+    MOVE_DOUBLE_KICK,
+    MOVE_DOUBLE_EDGE,
+    MOVE_HEAD_SMASH,
+    MOVE_MORNING_SUN,
+    MOVE_THRASH,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_HISUIAN_FORMS
 #endif //P_FAMILY_GROWLITHE
 
 #if P_FAMILY_POLIWAG

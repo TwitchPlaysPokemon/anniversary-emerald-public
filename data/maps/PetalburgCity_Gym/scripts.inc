@@ -1653,6 +1653,9 @@ PetalburgCity_Gym_Text_StarsPreRematch:
 	.string "Good luck! Have fun!$"
 	
 PetalburgCity_Gym_Text_NormanRematchDefeat:
+	.string "Magnificent!$"
+	
+PetalburgCity_Gym_Text_NormanRematchDefeatOld:
 	.string "Uh… Haha…\n"
 	.string "Maybe that was going too hard…$"
 

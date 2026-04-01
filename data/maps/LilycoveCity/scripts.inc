@@ -1,13 +1,19 @@
 LilycoveCity_MapScripts::
+	map_script MAP_SCRIPT_ON_RESUME, LilycoveCity_OnResume
 	map_script MAP_SCRIPT_ON_TRANSITION, LilycoveCity_OnTransition
 	map_script MAP_SCRIPT_ON_LOAD, LilycoveCity_OnLoad
 	.byte 0
+	
+LilycoveCity_OnResume:
+	call_if_set FLAG_SYS_CTRL_OBJ_DELETE, LilycoveCity_EventScript_TryRemoveSnorlax
+	end
 
 LilycoveCity_OnTransition:
 	setflag FLAG_VISITED_LILYCOVE_CITY
 	setvar VAR_CONTEST_HALL_STATE, 0
 	setflag FLAG_HIDE_LILYCOVE_CONTEST_HALL_REPORTER
 	call_if_set FLAG_SYS_WEATHER_CTRL, Common_EventScript_SetAbnormalWeather
+	call_if_unset FLAG_DEFEATED_LILYCOVE_SNORLAX, LilycoveCity_EventScript_ShowSnorlax
 	call Common_EventScript_SetupRivalGfxId
 	end
 
@@ -335,11 +341,22 @@ LilycoveCity_EventScript_DefeatedMay::
 	call_if_set FLAG_BADGE06_GET, LilycoveCity_EventScript_CheckFinalBadge
 	call_if_eq VAR_RESULT, FALSE, LilycoveCity_EventScript_MayCollectBadges
 	call_if_eq VAR_RESULT, TRUE, LilycoveCity_EventScript_MayPokemonLeague
-	clearflag FLAG_HIDE_LITTLEROOT_TOWN_MAYS_HOUSE_RIVAL_BEDROOM
-	clearflag FLAG_HIDE_LITTLEROOT_TOWN_MAYS_HOUSE_2F_PICHU_DOLL
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, LilycoveCity_EventScript_SendMayBack
+	call_if_eq VAR_RESULT, FEMALE, LilycoveCity_EventScript_SendBrendanBack
 	goto LilycoveCity_EventScript_RivalFlyAway
 	end
-
+	
+LilycoveCity_EventScript_SendBrendanBack::
+	clearflag FLAG_HIDE_LITTLEROOT_TOWN_BRENDANS_HOUSE_RIVAL_BEDROOM
+	clearflag FLAG_HIDE_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F_SWABLU_DOLL
+	return
+	
+LilycoveCity_EventScript_SendMayBack::
+	clearflag FLAG_HIDE_LITTLEROOT_TOWN_MAYS_HOUSE_RIVAL_BEDROOM
+	clearflag FLAG_HIDE_LITTLEROOT_TOWN_MAYS_HOUSE_2F_PICHU_DOLL
+	return
+	
 LilycoveCity_EventScript_CheckFinalBadge::
 	goto_if_set FLAG_BADGE08_GET, LilycoveCity_EventScript_HasFinalBadge
 	return
@@ -420,6 +437,63 @@ LilycoveCity_EventScript_KnowAboutBerryBlender::
 LilycoveCity_EventScript_DontKnowAboutBerryBlender::
 	msgbox LilycoveCity_Text_ExplainBerryBlender, MSGBOX_DEFAULT
 	return
+
+LilycoveCity_EventScript_TryRemoveSnorlax::
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Common_EventScript_NopReturn
+	removeobject LOCALID_LILYCOVE_SNORLAX
+	return
+
+LilycoveCity_EventScript_ShowSnorlax::
+	clearflag FLAG_HIDE_LILYCOVE_SNORLAX
+	setvar VAR_TEMP_1, 1
+	return
+	
+LilycoveCity_EventScript_Snorlax::
+	addvar VAR_TEMP_3, 1
+	goto_if_ge VAR_TEMP_3, 3, LilycoveCity_EventScript_Snorlax3
+	goto_if_ge VAR_TEMP_3, 2, LilycoveCity_EventScript_Snorlax2
+	goto LilycoveCity_EventScript_Snorlax1
+	end	
+	
+LilycoveCity_EventScript_Snorlax1::
+	msgbox LilycoveCity_Text_Snorlax1, MSGBOX_DEFAULT
+	release
+	end
+	
+LilycoveCity_EventScript_Snorlax2::
+	msgbox LilycoveCity_Text_Snorlax2, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_EventScript_Snorlax3::
+	msgbox LilycoveCity_Text_Snorlax3, MSGBOX_DEFAULT
+	closemessage
+	playmoncry SPECIES_SNORLAX, CRY_MODE_ENCOUNTER
+	delay 40
+	waitmoncry
+	setvar VAR_LAST_TALKED, LOCALID_LILYCOVE_SNORLAX
+	setwildbattle SPECIES_SNORLAX_SHOES, 50
+	setflag FLAG_SYS_CTRL_OBJ_DELETE
+	dowildbattle
+	clearflag FLAG_SYS_CTRL_OBJ_DELETE
+	setvar VAR_TEMP_1, 0
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, LilycoveCity_EventScript_DefeatedSnorlax
+	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, LilycoveCity_EventScript_RanFromSnorlax
+	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, LilycoveCity_EventScript_RanFromSnorlax
+	setflag FLAG_DEFEATED_LILYCOVE_SNORLAX
+	releaseall
+	end
+
+LilycoveCity_EventScript_DefeatedSnorlax::
+	setflag FLAG_DEFEATED_LILYCOVE_SNORLAX
+	goto Common_EventScript_RemoveStaticPokemon
+	end
+
+LilycoveCity_EventScript_RanFromSnorlax::
+	release
+	end
 
 LilycoveCity_Text_MayShoppingLetsBattle:
 	.string "MAY: Oh, hey?\n"
@@ -767,4 +841,19 @@ LilycoveCity_Text_HoneymoonVowToSeeRarePokemon:
 	.string "So we were delighted to see a rare\n"
 	.string "POKéMON as soon as we arrived.\p"
 	.string "I mean, we are totally happy!$"
+
+LilycoveCity_Text_Snorlax1:
+	.string "There is a SNORLAX here, trying to\n"
+	.string "tie its shoelaces…\p"
+	.string "Looks like it won't budge.$"
+
+LilycoveCity_Text_Snorlax2:
+	.string "It's still trying to tie its\n"
+	.string "shoelaces…\p"
+	.string "Seems you're disturbing it.$"
+
+LilycoveCity_Text_Snorlax3:
+	.string "SNORLAX is getting really angry\n"
+	.string "that you keep distracting it…\p"
+	.string "SNORLAX attacks!$"
 

@@ -9967,7 +9967,7 @@ static void Cmd_unused_0x83(void)
 bool8 UproarWakeUpCheck(u8 battler)
 {
     s32 i;
-    bool32 hasSoundproof = (B_UPROAR_IGNORE_SOUNDPROOF < GEN_5 && GetBattlerAbility(battler) == ABILITY_SOUNDPROOF);
+    bool32 hasSoundproof = (B_UPROAR_IGNORE_SOUNDPROOF < GEN_5 && (GetBattlerAbility(battler) == ABILITY_SOUNDPROOF || GetBattlerAbility(battler) == ABILITY_CACOPHONY));
 
     for (i = 0; i < gBattlersCount; i++)
     {
@@ -11832,7 +11832,7 @@ static void Cmd_healpartystatus(void)
 
     if (GetGenConfig(GEN_CONFIG_HEAL_BELL_SOUNDPROOF) == GEN_5
      || GetGenConfig(GEN_CONFIG_HEAL_BELL_SOUNDPROOF) >= GEN_8
-     || !(isSoundMove && GetBattlerAbility(gBattlerAttacker) == ABILITY_SOUNDPROOF))
+     || !(isSoundMove && (GetBattlerAbility(gBattlerAttacker) == ABILITY_SOUNDPROOF || GetBattlerAbility(gBattlerAttacker) == ABILITY_CACOPHONY)))
     {
         if (isSoundMove)
             gBattleCommunication[MULTISTRING_CHOOSER] = B_MSG_BELL;
@@ -11852,7 +11852,7 @@ static void Cmd_healpartystatus(void)
     if (IsBattlerAlive(partner))
     {
         if (GetGenConfig(GEN_CONFIG_HEAL_BELL_SOUNDPROOF) == GEN_5
-         || !(isSoundMove && GetBattlerAbility(partner) == ABILITY_SOUNDPROOF))
+         || !(isSoundMove && (GetBattlerAbility(partner) == ABILITY_SOUNDPROOF || GetBattlerAbility(partner) == ABILITY_CACOPHONY)))
         {
             gBattleMons[partner].status1 = 0;
             gBattleMons[partner].volatiles.nightmare = FALSE;
@@ -11899,7 +11899,7 @@ static void Cmd_healpartystatus(void)
                 #endif
             }
 
-            if (!(isSoundMove && ability == ABILITY_SOUNDPROOF))
+            if (!(isSoundMove && (ability == ABILITY_SOUNDPROOF || ability == ABILITY_SOUNDPROOF)))
             {
                 toHeal |= (1 << i);
                 TryDeactivateSleepClause(GetBattlerSide(gBattlerAttacker), i);
@@ -11970,6 +11970,7 @@ static void Cmd_trysetperishsong(void)
     {
         if (gBattleMons[i].volatiles.perishSong
             || GetBattlerAbility(i) == ABILITY_SOUNDPROOF
+            || GetBattlerAbility(i) == ABILITY_CACOPHONY
             || BlocksPrankster(gCurrentMove, gBattlerAttacker, i, TRUE)
             || gBattleMons[i].volatiles.semiInvulnerable == STATE_COMMANDER)
         {
@@ -13610,6 +13611,7 @@ static void Cmd_handleballthrow(void)
                     ballMultiplier = 150;
                 break;
             case BALL_GREAT:
+            case BALL_NORMAL:
                 ballMultiplier = 150;
                 break;
             case BALL_SAFARI:
@@ -13821,7 +13823,7 @@ static void Cmd_handleballthrow(void)
                 maxShakes = BALL_3_SHAKES_SUCCESS;
             }
 
-            if (ballId == BALL_MASTER)
+            if (ballId == BALL_MASTER || ballId == BALL_LUNATIC)
             {
                 shakes = maxShakes;
             }
@@ -15779,9 +15781,16 @@ void BS_JumpIfBlockedBySoundproof(void)
 {
     NATIVE_ARGS(u8 battler, const u8 *jumpInstr);
     u32 battler = GetBattlerForBattleScript(cmd->battler);
-    if (IsSoundMove(gCurrentMove) && GetBattlerAbility(battler) == ABILITY_SOUNDPROOF)
+    if (IsSoundMove(gCurrentMove) && (GetBattlerAbility(battler) == ABILITY_SOUNDPROOF))
     {
         gLastUsedAbility = ABILITY_SOUNDPROOF;
+        gBattlescriptCurrInstr = cmd->jumpInstr;
+        RecordAbilityBattle(battler, gLastUsedAbility);
+        gBattlerAbility = battler;
+    }
+	else if (IsSoundMove(gCurrentMove) && (GetBattlerAbility(battler) == ABILITY_CACOPHONY))
+    {
+        gLastUsedAbility = ABILITY_CACOPHONY;
         gBattlescriptCurrInstr = cmd->jumpInstr;
         RecordAbilityBattle(battler, gLastUsedAbility);
         gBattlerAbility = battler;
@@ -15961,7 +15970,8 @@ static void UpdatePokeFlutePartyStatus(struct Pokemon* party, u8 position)
         if (species != SPECIES_NONE
             && species != SPECIES_EGG
             && status & AILMENT_FNT
-            && GetAbilityBySpecies(species, abilityNum) != ABILITY_SOUNDPROOF)
+            && GetAbilityBySpecies(species, abilityNum) != ABILITY_SOUNDPROOF
+            && GetAbilityBySpecies(species, abilityNum) != ABILITY_CACOPHONY)
             monToCheck |= (1 << i);
     }
     if (monToCheck)
@@ -15982,7 +15992,7 @@ void BS_CheckPokeFlute(void)
     s32 i;
     for (i = 0; i < gBattlersCount; i++)
     {
-        if (GetBattlerAbility(i) != ABILITY_SOUNDPROOF)
+        if (GetBattlerAbility(i) != ABILITY_SOUNDPROOF && GetBattlerAbility(i) != ABILITY_CACOPHONY)
         {
             gBattleMons[i].status1 &= ~STATUS1_SLEEP;
             gBattleMons[i].volatiles.nightmare = FALSE;

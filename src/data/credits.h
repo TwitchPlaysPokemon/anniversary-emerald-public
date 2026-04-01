@@ -413,6 +413,7 @@ static const u8 sCreditsText_TPPFCrys[]                    = _("TPP Fused Crysta
 static const u8 sCreditsText_Legtendga[]                    = _("Legtendga");
 static const u8 sCreditsText_PKMNGrandColo[]                    = _("POKéMON Grand Colosseum");
 static const u8 sCreditsText_Kya[]                    = _("Kya");
+static const u8 sCreditsText_GDO[]                    = _("A Grand Day Out");
 static const u8 sCreditsText_HypnosLullaby[]                    = _("Hypno’s Lullaby");
 static const u8 sCreditsText_Moemon[]                    = _("Moemon Fire Red Revival");
 static const u8 sCreditsText_Moetal[]                    = _("Moetal");
@@ -439,6 +440,8 @@ static const u8 sCreditsText_SamTheSalmon[]                    = _("Sam the Salm
 static const u8 sCreditsText_Nuuk[]                    = _("Nuuk");
 static const u8 sCreditsText_Bencc[]                    = _("Bencc");
 static const u8 sCreditsText_Scarlax[]                    = _("Scarlax");
+static const u8 sCreditsText_Spheal[]                    = _("Spheal Team Six");
+static const u8 sCreditsText_Christos[]                    = _("Christos");
 static const u8 sCreditsText_PKMNTEEX[]                    = _("POKéMON Theta Emerald EX");
 static const u8 sCreditsText_LCCoolJ95[]                    = _("LCCoolJ95");
 static const u8 sCreditsText_PKMNWaningMoon[]                    = _("POKéMON Waning Moon");
@@ -771,6 +774,7 @@ static const struct CreditsEntry sCreditsEntry_TPPFCrys   = { 0,  TRUE, sCredits
 static const struct CreditsEntry sCreditsEntry_Legtendga   = { 11,  FALSE, sCreditsText_Legtendga};
 static const struct CreditsEntry sCreditsEntry_PKMNGrandColo   = { 0,  TRUE, sCreditsText_PKMNGrandColo};
 static const struct CreditsEntry sCreditsEntry_Kya   = { 11,  FALSE, sCreditsText_Kya};
+static const struct CreditsEntry sCreditsEntry_GDO   = { 0,  TRUE, sCreditsText_GDO};
 static const struct CreditsEntry sCreditsEntry_HypnosLullaby   = { 0,  TRUE, sCreditsText_HypnosLullaby};
 static const struct CreditsEntry sCreditsEntry_Moemon   = { 0,  TRUE, sCreditsText_Moemon};
 static const struct CreditsEntry sCreditsEntry_Moetal   = { 11,  FALSE, sCreditsText_Moetal};
@@ -797,6 +801,8 @@ static const struct CreditsEntry sCreditsEntry_SamTheSalmon   = { 11,  FALSE, sC
 static const struct CreditsEntry sCreditsEntry_Nuuk   = { 11,  FALSE, sCreditsText_Nuuk};
 static const struct CreditsEntry sCreditsEntry_Bencc   = { 11,  FALSE, sCreditsText_Bencc};
 static const struct CreditsEntry sCreditsEntry_Scarlax   = { 11,  FALSE, sCreditsText_Scarlax};
+static const struct CreditsEntry sCreditsEntry_Spheal   = { 0,  TRUE, sCreditsText_Spheal};
+static const struct CreditsEntry sCreditsEntry_Christos   = { 11,  FALSE, sCreditsText_Christos};
 static const struct CreditsEntry sCreditsEntry_PKMNTEEX   = { 0,  TRUE, sCreditsText_PKMNTEEX};
 static const struct CreditsEntry sCreditsEntry_LCCoolJ95   = { 11,  FALSE, sCreditsText_LCCoolJ95};
 static const struct CreditsEntry sCreditsEntry_PKMNWaningMoon   = { 0,  TRUE, sCreditsText_PKMNWaningMoon};
@@ -1347,16 +1353,17 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
     [PAGE_HACKS6] = {
         &sCreditsEntry_PKMNGrandColo,
         &sCreditsEntry_Kya,
-        _,
-        &sCreditsEntry_HarvestCraft,
-        &sCreditsEntry_RuFF 
+        _, 
+        &sCreditsEntry_GDO,
+        &sCreditsEntry_TheCutlerine
+
     },
     [PAGE_HACKS7] = {
+        &sCreditsEntry_HarvestCraft,
+        &sCreditsEntry_RuFF,
+        _,
         &sCreditsEntry_HypnosLullaby,
-        &sCreditsEntry_Unk,
-        _,
-        _,
-        _ 
+        &sCreditsEntry_Unk
     },
     [PAGE_KEP1] = {
         &sCreditsEntry_KEP,
@@ -1439,8 +1446,8 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
         &sCreditsEntry_PKMNSW97R,
         &sCreditsEntry_Bencc,
         &sCreditsEntry_Scarlax,
-        _,
-        _ 
+        &sCreditsEntry_Spheal,
+        &sCreditsEntry_Christos
     },
     [PAGE_HACKS14] = {
         &sCreditsEntry_PKMNStar,

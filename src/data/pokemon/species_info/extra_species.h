@@ -157,6 +157,895 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_M
 
+// Touhoumon
+
+#if P_FAMILY_SANAE
+    [SPECIES_SANAE] =
+    {
+        .baseHP        = 90,
+        .baseAttack    = 60,
+        .baseDefense   = 115,
+        .baseSpeed     = 70,
+        .baseSpAttack  = 80,
+        .baseSpDefense = 115,
+        .types = MON_TYPES(TYPE_FAITH, TYPE_WIND),
+        .catchRate = 45,
+        .expYield = 210,
+        .evYield_SpDefense = 3,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE),
+        .abilities = { ABILITY_SERENE_GRACE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("Sanae"),
+        .cryId = CRY_SANAE,
+        .natDexNum = NATIONAL_DEX_SANAE,
+        .categoryName = _("Miko"),
+        .height = 6,
+        .weight = 1000,
+        .description = COMPOUND_STRING(
+			"She used to live in the\n"
+			"outside world, making her\n"
+			"common sense better. Her main\n"
+			"objective is gathering faith."),
+        .pokemonScale = 332,
+        .pokemonOffset = 11,
+        .trainerScale = 256,
+        .trainerOffset = -2,
+        .frontPic = gMonFrontPic_Sanae,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 1,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 1),
+            ANIMCMD_FRAME(1, 36),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_H_SLIDE,
+        .backPic = gMonBackPic_Sanae,
+        .backPicSize = MON_COORDS_SIZE(56, 56),
+        .backPicYOffset = 2,
+        .backAnimId = BACK_ANIM_DIP_RIGHT_SIDE,
+        .palette = gMonPalette_Sanae,
+        .shinyPalette = gMonShinyPalette_Sanae,
+        .iconSprite = gMonIcon_Sanae,
+        .iconPalIndex = 0, // Bad palette
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(6, 12, SHADOW_SIZE_M)
+        FOOTPRINT(Sanae)
+        /*OVERWORLD(
+            sPicTable_Sanae,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Sanae,
+            gShinyOverworldPalette_Sanae
+        )*/
+        .levelUpLearnset = sSanaeLevelUpLearnset,
+        .teachableLearnset = sSanaeTeachableLearnset, // Incomplete
+    },
+#endif //P_FAMILY_SANAE
+
+#if P_FAMILY_CIRNO
+    [SPECIES_CIRNO] =
+    {
+        .baseHP        = 70,
+        .baseAttack    = 105,
+        .baseDefense   = 65,
+        .baseSpeed     = 105,
+        .baseSpAttack  = 125,
+        .baseSpDefense = 30,
+        .types = MON_TYPES(TYPE_ICE, TYPE_FLYING),
+        .catchRate = 45,
+        .expYield = 180,
+        .evYield_SpAttack = 3,
+        .itemCommon = ITEM_ASPEAR_BERRY,
+        .itemRare = ITEM_PETAYA_BERRY,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE, EGG_GROUP_FAIRY),
+        .abilities = { ABILITY_SPEED_BOOST, ABILITY_GUTS, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_YELLOW,
+        .speciesName = _("Cirno"),
+        .cryId = CRY_CIRNO,
+        .natDexNum = NATIONAL_DEX_CIRNO,
+        .categoryName = _("Ice Fairy"),
+        .height = 5,
+        .weight = 500,
+        .description = COMPOUND_STRING(
+			"She can usually be seen while\n"
+			"playing in Misty Lake. She is\n"
+			"the perfect baka."),
+        .pokemonScale = 426,
+        .pokemonOffset = 10,
+        .trainerScale = 256,
+        .trainerOffset = -2,
+        .frontPic = gMonFrontPic_Cirno,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 2,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_RISING_WOBBLE,
+        .backPic = gMonBackPic_Cirno,
+        .backPicSize = MON_COORDS_SIZE(56, 56),
+        .backPicYOffset = 1,
+        .backAnimId = BACK_ANIM_SHAKE_GLOW_BLUE,
+        .palette = gMonPalette_Cirno,
+        .shinyPalette = gMonShinyPalette_Cirno,
+        .iconSprite = gMonIcon_Cirno,
+        .iconPalIndex = 1, // Bad palette
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(1, 10, SHADOW_SIZE_M)
+        FOOTPRINT(Cirno)
+        /*OVERWORLD(
+            sPicTable_Cirno,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Cirno,
+            gShinyOverworldPalette_Cirno
+        )*/
+        .levelUpLearnset = sCirnoLevelUpLearnset,
+        .teachableLearnset = sCirnoTeachableLearnset, // Incomplete
+    },
+#endif //P_FAMILY_CIRNO
+
+#if P_FAMILY_MOMIJI
+    [SPECIES_MOMIJI] =
+    {
+        .baseHP        = 80,
+        .baseAttack    = 130,
+        .baseDefense   = 80,
+        .baseSpeed     = 90,
+        .baseSpAttack  = 50,
+        .baseSpDefense = 50,
+        .types = MON_TYPES(TYPE_BEAST, TYPE_STEEL),
+        .catchRate = 45,
+        .expYield = 160,
+        .evYield_Attack = 2,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE, EGG_GROUP_FIELD),
+        .abilities = { ABILITY_INTIMIDATE, ABILITY_GUTS, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_WHITE,
+        .speciesName = _("Momiji"),
+        .cryId = CRY_MOMIJI,
+        .natDexNum = NATIONAL_DEX_MOMIJI,
+        .categoryName = _("Wolf Tengu"),
+        .height = 5,
+        .weight = 250,
+        .description = COMPOUND_STRING(
+			"While she has free time, she enjoys\n"
+			"playing a rather time-consuming game\n"
+			"called Dai Shogi."),
+        .pokemonScale = 312,
+        .pokemonOffset = 2,
+        .trainerScale = 256,
+        .trainerOffset = -2,
+        .frontPic = gMonFrontPic_Momiji,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 27),
+            ANIMCMD_FRAME(1, 6),
+            ANIMCMD_FRAME(0, 6),
+            ANIMCMD_FRAME(1, 6),
+            ANIMCMD_FRAME(0, 6),
+        ),
+        .frontAnimId = ANIM_RAPID_H_HOPS,
+        .backPic = gMonBackPic_Momiji,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 1,
+        .backAnimId = BACK_ANIM_JOLT_RIGHT,
+        .palette = gMonPalette_Momiji,
+        .shinyPalette = gMonShinyPalette_Momiji,
+        .iconSprite = gMonIcon_Momiji,
+        .iconPalIndex = 1, // Bad palette
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(5, 11, SHADOW_SIZE_L)
+        FOOTPRINT(Momiji)
+        /*OVERWORLD(
+            sPicTable_Momiji,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Momiji,
+            gShinyOverworldPalette_Momiji
+        )*/
+        .levelUpLearnset = sMomijiLevelUpLearnset,
+        .teachableLearnset = sMomijiTeachableLearnset, // Incomplete
+    },
+#endif //P_FAMILY_MOMIJI
+
+#if P_FAMILY_SATORI
+    [SPECIES_SATORI] =
+    {
+        .baseHP        = 95,
+        .baseAttack    = 60,
+        .baseDefense   = 80,
+        .baseSpeed     = 90,
+        .baseSpAttack  = 120,
+        .baseSpDefense = 85,
+        .types = MON_TYPES(TYPE_HEART),
+        .catchRate = 45,
+        .expYield = 210,
+        .evYield_SpAttack = 3,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_FLUCTUATING,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE),
+        .abilities = { ABILITY_TRACE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_PINK,
+        .speciesName = _("Satori"),
+        .cryId = CRY_SATORI, // CSatori cry
+        .natDexNum = NATIONAL_DEX_SATORI,
+        .categoryName = _("Satori"),
+        .height = 5,
+        .weight = 1500,
+        .description = COMPOUND_STRING(
+			"Her ability to read people's hearts\n"
+			"allows her to use other people's\n"
+			"danmaku."),
+        .pokemonScale = 271,
+        .pokemonOffset = 10,
+        .trainerScale = 272,
+        .trainerOffset = -2,
+        .frontPic = gMonFrontPic_Satori,
+        .frontPicSize = MON_COORDS_SIZE(64, 56),
+        .frontPicYOffset = 2,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 12),
+            ANIMCMD_FRAME(1, 45),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_GROW_VIBRATE,
+        .backPic = gMonBackPic_Satori,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 48) : MON_COORDS_SIZE(64, 48),
+        .backPicYOffset = 1,
+        .backAnimId = BACK_ANIM_SHRINK_GROW_VIBRATE,
+        .palette = gMonPalette_Satori, // Bad palette
+        .shinyPalette = gMonShinyPalette_Satori,
+        .iconSprite = gMonIcon_Satori,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(2, 10, SHADOW_SIZE_S)
+        FOOTPRINT(Satori)
+        /*OVERWORLD(
+            sPicTable_Satori,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+            gOverworldPalette_Satori,
+            gShinyOverworldPalette_Satori
+        )*/
+        .levelUpLearnset = sSatoriLevelUpLearnset,
+        .teachableLearnset = sSatoriTeachableLearnset, // Incomplete
+    },
+#endif //P_FAMILY_SATORI
+
+#if P_FAMILY_TOKIKO
+    [SPECIES_TOKIKO] =
+    {
+        .baseHP        = 100,
+        .baseAttack    = 80,
+        .baseDefense   = 100,
+        .baseSpeed     = 70,
+        .baseSpAttack  = 40,
+        .baseSpDefense = 90,
+        .types = MON_TYPES(TYPE_FLYING),
+        .catchRate = 45,
+        .expYield = 120,
+        .evYield_HP = 2,
+        .itemRare = ITEM_STARF_BERRY,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE, EGG_GROUP_FLYING),
+        .abilities = { ABILITY_LIMBER, ABILITY_EARLY_BIRD, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_RED,
+        .speciesName = _("Tokiko"),
+        .cryId = CRY_TOKIKO,
+        .natDexNum = NATIONAL_DEX_TOKIKO,
+        .categoryName = _("Book Reader"),
+        .height = 5,
+        .weight = 250,
+        .description = COMPOUND_STRING(
+			"Even though her power is not so great,\n"
+			"she is brilliant enough to explain\n"
+			"what she learned from books."),
+        .pokemonScale = 282,
+        .pokemonOffset = -1,
+        .trainerScale = 272,
+        .trainerOffset = -2,
+        .frontPic = gMonFrontPic_Tokiko,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 1,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 7),
+            ANIMCMD_FRAME(0, 7),
+            ANIMCMD_FRAME(1, 7),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 7),
+            ANIMCMD_FRAME(0, 7),
+            ANIMCMD_FRAME(1, 7),
+            ANIMCMD_FRAME(0, 7),
+        ),
+        .frontAnimId = ANIM_V_JUMPS_SMALL,
+        .frontAnimDelay = 2,
+        .backPic = gMonBackPic_Tokiko,
+        .backPicSize = MON_COORDS_SIZE(64, 56),
+        .backPicYOffset = 1,
+        .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
+        .palette = gMonPalette_Tokiko,
+        .shinyPalette = gMonShinyPalette_Tokiko,
+        .iconSprite = gMonIcon_Tokiko,
+        .iconPalIndex = 1, // Bad palette 
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(9, 10, SHADOW_SIZE_S)
+        FOOTPRINT(Tokiko)
+        /*OVERWORLD(
+            sPicTable_Tokiko,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Tokiko,
+            gShinyOverworldPalette_Tokiko
+        )*/
+        .levelUpLearnset = sTokikoLevelUpLearnset,
+        .teachableLearnset = sTokikoTeachableLearnset, // Incomplete
+    },
+#endif //P_FAMILY_TOKIKO
+
+#if P_FAMILY_MIMA
+    [SPECIES_MIMA] =
+    {
+        .baseHP        = 90,
+        .baseAttack    = 80,
+        .baseDefense   = 90,
+        .baseSpeed     = 65,
+        .baseSpAttack  = 145,
+        .baseSpDefense = 90,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_DARK),
+        .catchRate = 3,
+        .expYield = 220,
+        .evYield_SpAttack = 3,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 120,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE, EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_PRESSURE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_PINK,
+        .speciesName = _("Mima"),
+        .cryId = CRY_MIMA,
+        .natDexNum = NATIONAL_DEX_MIMA,
+        .categoryName = _("Evil Spirit"),
+        .height = 7,
+        .weight = 2100,
+        .description = COMPOUND_STRING(
+			"An evil spirit that has been living for\n"
+			"a very long time. It seems like she is\n"
+			"the one who taught magic to Marisa."),
+        .pokemonScale = 283,
+        .pokemonOffset = 0,
+        .trainerScale = 620,
+        .trainerOffset = 16,
+        .frontPic = gMonFrontPic_Mima,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 20),
+        ),
+        .frontAnimId = ANIM_GROW_VIBRATE,
+        .enemyMonElevation = 6,
+        .backPic = gMonBackPic_Mima,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 1,
+        .backAnimId = BACK_ANIM_GROW_STUTTER,
+        .palette = gMonPalette_Mima,
+        .shinyPalette = gMonShinyPalette_Mima,
+        .iconSprite = gMonIcon_Mima,
+        .iconPalIndex = 0, // Bad palette
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(1, 19, SHADOW_SIZE_L)
+        FOOTPRINT(Mima)
+        /*OVERWORLD(
+            sPicTable_Mima,
+            SIZE_64x64,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+            gOverworldPalette_Mima,
+            gShinyOverworldPalette_Mima
+        )*/
+        .isLegendary = TRUE,
+        .isFrontierBanned = TRUE,
+        .perfectIVCount = LEGENDARY_PERFECT_IV_COUNT,
+        .levelUpLearnset = sMimaLevelUpLearnset,
+        .teachableLearnset = sMimaTeachableLearnset, // Incomplete
+    },
+#endif //P_FAMILY_MIMA
+
+// Moemon
+
+#if P_FAMILY_CHARMANDER
+    [SPECIES_CHARIZARD_MOE] =
+    {
+        .baseHP        = 78,
+        .baseAttack    = 84,
+        .baseDefense   = 78,
+        .baseSpeed     = 100,
+        .baseSpAttack  = P_UPDATED_STATS >= GEN_2 ? 109 : 85,
+        .baseSpDefense = 85,
+        .types = MON_TYPES(TYPE_FIRE, TYPE_FLYING),
+        .catchRate = 45,
+    #if P_UPDATED_EXP_YIELDS >= GEN_8
+        .expYield = 267,
+    #elif P_UPDATED_EXP_YIELDS >= GEN_5
+        .expYield = 240,
+    #else
+        .expYield = 209,
+    #endif
+        .evYield_SpAttack = 3,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_DRAGON),
+        .abilities = { ABILITY_BLAZE, ABILITY_NONE, ABILITY_SOLAR_POWER },
+        .bodyColor = BODY_COLOR_RED,
+        .speciesName = _("Charizard"),
+        .cryId = CRY_CHARIZARD,
+        .natDexNum = NATIONAL_DEX_CHARIZARD,
+        .categoryName = _("Flame"),
+        .height = 17,
+        .weight = 905,
+        .description = COMPOUND_STRING(
+            "A Charizard flies about in search of\n"
+            "strong opponents. It breathes intense\n"
+            "flames that can melt any material. However,\n"
+            "it will never torch a weaker foe."),
+        .pokemonScale = 256,
+        .pokemonOffset = 1,
+        .trainerScale = 302,
+        .trainerOffset = 3,
+        .frontPic = gMonFrontPic_CharizardMoe,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_V_SHAKE,
+        .backPic = gMonBackPic_CharizardMoe,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(64, 56) : MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 5,
+        .backAnimId = BACK_ANIM_SHAKE_GLOW_RED,
+        .palette = gMonPalette_CharizardMoe,
+        .shinyPalette = gMonShinyPalette_CharizardMoe,
+        .iconSprite = gMonIcon_CharizardMoe,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 13, SHADOW_SIZE_L)
+        FOOTPRINT(Charizard)
+        /*OVERWORLD(
+            sPicTable_Charizard,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Charizard,
+            gShinyOverworldPalette_Charizard
+        )*/
+        .levelUpLearnset = sCharizardLevelUpLearnset,
+        .teachableLearnset = sCharizardTeachableLearnset,
+        .formSpeciesIdTable = sCharizardFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_CHARMANDER
+
+#if P_FAMILY_CATERPIE
+    [SPECIES_BUTTERFREE_MOE] =
+    {
+        .baseHP        = 60,
+        .baseAttack    = 45,
+        .baseDefense   = 50,
+        .baseSpeed     = 70,
+        .baseSpAttack  = P_UPDATED_STATS >= GEN_6 ? 90 : 80,
+        .baseSpDefense = 80,
+        .types = MON_TYPES(TYPE_BUG, TYPE_FLYING),
+        .catchRate = 45,
+        .expYield = BUTTERFREE_EXP_YIELD,
+        .evYield_SpAttack = 2,
+        .evYield_SpDefense = 1,
+        .itemRare = ITEM_SILVER_POWDER,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 15,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
+        .abilities = { ABILITY_COMPOUND_EYES, ABILITY_NONE, ABILITY_TINTED_LENS },
+        .bodyColor = BODY_COLOR_WHITE,
+        .speciesName = _("Butterfree"),
+        .cryId = CRY_BUTTERFREE,
+        .natDexNum = NATIONAL_DEX_BUTTERFREE,
+        .categoryName = _("Butterfly"),
+        .height = 11,
+        .weight = 320,
+        .description = COMPOUND_STRING(
+            "It has a superior ability to search for\n"
+            "delicious honey from flowers. It can seek,\n"
+            "extract, and carry honey from flowers\n"
+            "blooming over six miles away."),
+        .pokemonScale = 312,
+        .pokemonOffset = 2,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_ButterfreeMoe,
+        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 48) : MON_COORDS_SIZE(64, 56),
+        .frontPicYOffset = 15,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 25),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+        ),
+        .frontAnimId = P_GBA_STYLE_SPECIES_GFX ? ANIM_H_SLIDE_WOBBLE : ANIM_V_SLIDE_WOBBLE,
+        .enemyMonElevation = 11,
+        .backPic = gMonBackPic_ButterfreeMoe,
+        .backPicSize = MON_COORDS_SIZE(64, 56),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_CONVEX_DOUBLE_ARC,
+        .palette = gMonPalette_ButterfreeMoe,
+        .shinyPalette = gMonShinyPalette_ButterfreeMoe,
+        .iconSprite = gMonIcon_ButterfreeMoe,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-2, 12, SHADOW_SIZE_M)
+        FOOTPRINT(Butterfree)
+        /*OVERWORLD(
+            sPicTable_Butterfree,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Butterfree,
+            gShinyOverworldPalette_Butterfree
+        )*/
+        .levelUpLearnset = sButterfreeLevelUpLearnset,
+        .teachableLearnset = sButterfreeTeachableLearnset,
+        .formSpeciesIdTable = sButterfreeFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_CATERPIE
+
+#if P_FAMILY_PIDGEY
+    [SPECIES_PIDGEOT_MOE] =
+    {
+        .baseHP        = 83,
+        .baseAttack    = 80,
+        .baseDefense   = 75,
+        .baseSpeed     = PIDGEOT_SPEED,
+        .baseSpAttack  = 70,
+        .baseSpDefense = 70,
+        .types = MON_TYPES(TYPE_NORMAL, TYPE_FLYING),
+        .catchRate = 45,
+    #if P_UPDATED_EXP_YIELDS >= GEN_8
+        .expYield = 240,
+    #elif P_UPDATED_EXP_YIELDS >= GEN_7
+        .expYield = 216,
+    #elif P_UPDATED_EXP_YIELDS >= GEN_5
+        .expYield = 211,
+    #else
+        .expYield = 172,
+    #endif
+        .evYield_Speed = 3,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 15,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
+    #if P_UPDATED_ABILITIES >= GEN_4
+        .abilities = { ABILITY_KEEN_EYE, ABILITY_TANGLED_FEET, ABILITY_BIG_PECKS },
+    #else
+        .abilities = { ABILITY_KEEN_EYE, ABILITY_NONE, ABILITY_BIG_PECKS },
+    #endif
+        .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Pidgeot"),
+        .cryId = CRY_PIDGEOT,
+        .natDexNum = NATIONAL_DEX_PIDGEOT,
+        .categoryName = _("Bird"),
+        .height = 15,
+        .weight = 395,
+        .description = COMPOUND_STRING(
+            "This Pokémon has gorgeous, glossy\n"
+            "feathers. Many Trainers are so captivated\n"
+            "by the beautiful feathers on its head that\n"
+            "they choose Pidgeot as their Pokémon."),
+        .pokemonScale = 269,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_PidgeotMoe,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 10,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = P_GBA_STYLE_SPECIES_GFX ? ANIM_FRONT_FLIP : ANIM_GROW_VIBRATE,
+        .enemyMonElevation = 10,
+        .backPic = gMonBackPic_PidgeotMoe,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 64) : MON_COORDS_SIZE(64, 56),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_TRIANGLE_DOWN,
+        .palette = gMonPalette_PidgeotMoe,
+        .shinyPalette = gMonShinyPalette_PidgeotMoe,
+        .iconSprite = gMonIcon_PidgeotMoe,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-1, 13, SHADOW_SIZE_L)
+        FOOTPRINT(Pidgeot)
+        /*OVERWORLD(
+            sPicTable_Pidgeot,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Pidgeot,
+            gShinyOverworldPalette_Pidgeot
+        )*/
+        .levelUpLearnset = sPidgeotLevelUpLearnset,
+        .teachableLearnset = sPidgeotTeachableLearnset,
+        .formSpeciesIdTable = sPidgeotFormSpeciesIdTable,
+        .formChangeTable = sPidgeotFormChangeTable,
+    },
+#endif //P_FAMILY_PIDGEY
+
+#if P_FAMILY_DIGLETT
+    [SPECIES_DUGTRIO_MOE] =
+    {
+        .baseHP        = 35,
+        .baseAttack    = P_UPDATED_STATS >= GEN_7 ? 100 : 80,
+        .baseDefense   = 50,
+        .baseSpeed     = 120,
+        .baseSpAttack  = P_UPDATED_STATS >= GEN_2 ? 50 : 70,
+        .baseSpDefense = 70,
+        .types = MON_TYPES(TYPE_GROUND),
+        .catchRate = 50,
+        .expYield = DUGTRIO_EXP_YIELD,
+        .evYield_Speed = 2,
+        .itemRare = ITEM_SOFT_SAND,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_SAND_VEIL, ABILITY_ARENA_TRAP, ABILITY_SAND_FORCE },
+        .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Dugtrio"),
+        .cryId = CRY_DUGTRIO,
+        .natDexNum = NATIONAL_DEX_DUGTRIO,
+        .categoryName = _("Mole"),
+        .height = 7,
+        .weight = 333,
+        .description = COMPOUND_STRING(
+            "Because the triplets originally split from\n"
+            "one body, they think exactly alike.\n"
+            "They work cooperatively to burrow\n"
+            "endlessly through the ground."),
+        .pokemonScale = 406,
+        .pokemonOffset = 18,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_DugtrioMoe,
+        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 40) : MON_COORDS_SIZE(48, 48),
+        .frontPicYOffset = 12,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 35),
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_H_SHAKE_SLOW,
+        .frontAnimDelay = 35,
+        .backPic = gMonBackPic_DugtrioMoe,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(48, 48) : MON_COORDS_SIZE(48, 32),
+        .backPicYOffset = 11,
+        .backAnimId = BACK_ANIM_V_SHAKE,
+        .palette = gMonPalette_DugtrioMoe,
+        .shinyPalette = gMonShinyPalette_DugtrioMoe,
+        .iconSprite = gMonIcon_DugtrioMoe,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        NO_SHADOW
+        FOOTPRINT(Dugtrio)
+        /*OVERWORLD(
+            sPicTable_Dugtrio,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+            gOverworldPalette_Dugtrio,
+            gShinyOverworldPalette_Dugtrio
+        )*/
+        .levelUpLearnset = sDugtrioLevelUpLearnset,
+        .teachableLearnset = sDugtrioTeachableLearnset,
+        .formSpeciesIdTable = sDugtrioFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_DIGLETT
+
+#if P_FAMILY_ELECTABUZZ
+    [SPECIES_ELECTABUZZ_MOE] =
+    {
+        .baseHP        = 65,
+        .baseAttack    = 83,
+        .baseDefense   = 57,
+        .baseSpeed     = 105,
+        .baseSpAttack  = P_UPDATED_STATS >= GEN_2 ? 95 : 85,
+        .baseSpDefense = 85,
+        .types = MON_TYPES(TYPE_ELECTRIC),
+        .catchRate = 45,
+        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 172 : 156,
+        .evYield_Speed = 2,
+        .itemRare = ITEM_ELECTIRIZER,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 25,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE),
+        .abilities = { ABILITY_STATIC, ABILITY_NONE, ABILITY_VITAL_SPIRIT },
+        .bodyColor = BODY_COLOR_YELLOW,
+        .noFlip = TRUE,
+        .speciesName = _("Electabuzz"),
+        .cryId = CRY_ELECTABUZZ,
+        .natDexNum = NATIONAL_DEX_ELECTABUZZ,
+        .categoryName = _("Electric"),
+        .height = 11,
+        .weight = 300,
+        .description = COMPOUND_STRING(
+            "When a storm approaches, it competes with\n"
+            "others to scale heights that are likely to\n"
+            "be stricken by lightning. Some towns use\n"
+            "Electabuzz in place of lightning rods."),
+        .pokemonScale = 351,
+        .pokemonOffset = 8,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_ElectabuzzMoe,
+        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 64) : MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 2,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 22),
+            ANIMCMD_FRAME(1, 22),
+            ANIMCMD_FRAME(0, 22),
+            ANIMCMD_FRAME(1, 22),
+            ANIMCMD_FRAME(0, 11),
+        ),
+        .frontAnimId = P_GBA_STYLE_SPECIES_GFX ? ANIM_FLASH_YELLOW : ANIM_BOUNCE_ROTATE_TO_SIDES_SMALL_SLOW,
+        .backPic = gMonBackPic_ElectabuzzMoe,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(48, 48) : MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 7,
+        .backAnimId = BACK_ANIM_SHAKE_FLASH_YELLOW,
+        .palette = gMonPalette_ElectabuzzMoe,
+        .shinyPalette = gMonShinyPalette_ElectabuzzMoe,
+        .iconSprite = gMonIcon_ElectabuzzMoe,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-1, 10, SHADOW_SIZE_S)
+        FOOTPRINT(Electabuzz)
+        /*OVERWORLD(
+            sPicTable_Electabuzz,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Electabuzz,
+            gShinyOverworldPalette_Electabuzz
+        )*/
+        .levelUpLearnset = sElectabuzzLevelUpLearnset,
+        .teachableLearnset = sElectabuzzTeachableLearnset,
+		.formSpeciesIdTable = sElectabuzzFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_ELECTABUZZ
+
+#if P_FAMILY_EEVEE
+    [SPECIES_VAPOREON_MOE] =
+    {
+        .baseHP        = 130,
+        .baseAttack    = 65,
+        .baseDefense   = 60,
+        .baseSpeed     = 65,
+        .baseSpAttack  = 110,
+        .baseSpDefense = P_UPDATED_STATS >= GEN_2 ? 95 : 110,
+        .types = MON_TYPES(TYPE_WATER),
+        .catchRate = 45,
+        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 184 : 196,
+        .evYield_HP = 2,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 35,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_WATER_ABSORB, ABILITY_WATER_ABSORB, ABILITY_HYDRATION },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Vaporeon"),
+        .cryId = CRY_VAPOREON,
+        .natDexNum = NATIONAL_DEX_VAPOREON,
+        .categoryName = _("Bubble Jet"),
+        .height = 10,
+        .weight = 290,
+        .description = COMPOUND_STRING(
+            "Vaporeon underwent a spontaneous\n"
+            "mutation and grew fins and gills that\n"
+            "allow them to live underwater. They have\n"
+            "the ability to freely control water."),
+        .pokemonScale = 316,
+        .pokemonOffset = 8,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_VaporeonMoe,
+        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(48, 56) : MON_COORDS_SIZE(48, 48),
+        .frontPicYOffset = 1,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 40),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = P_GBA_STYLE_SPECIES_GFX ? ANIM_V_STRETCH : ANIM_GLOW_BLUE,
+        .backPic = gMonBackPic_VaporeonMoe,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(48, 48) : MON_COORDS_SIZE(64, 56),
+        .backPicYOffset = 8,
+        .backAnimId = BACK_ANIM_SHAKE_GLOW_BLUE,
+        .palette = gMonPalette_VaporeonMoe,
+        .shinyPalette = gMonShinyPalette_VaporeonMoe,
+        .iconSprite = gMonIcon_VaporeonMoe,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(2, 11, SHADOW_SIZE_M)
+        FOOTPRINT(Vaporeon)
+        /* OVERWORLD(
+            sPicTable_Vaporeon,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Vaporeon,
+            gShinyOverworldPalette_Vaporeon
+        )*/
+        .levelUpLearnset = sVaporeonLevelUpLearnset,
+        .teachableLearnset = sVaporeonTeachableLearnset,
+        .formSpeciesIdTable = sVaporeonFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_EEVEE
+
 // Brown
 
 #if P_FAMILY_PORYGON
@@ -384,6 +1273,82 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .teachableLearnset = sLibabeelTeachableLearnset,
     },
 #endif //P_FAMILY_LIBABEEL
+
+#if P_FAMILY_PHANCERO
+    [SPECIES_PHANCERO] =
+    {
+        .baseHP        = 178,
+        .baseAttack    = 137,
+        .baseDefense   = 57,
+        .baseSpeed     = 128,
+        .baseSpAttack  = 85,
+        .baseSpDefense = 128,
+        .types = MON_TYPES(TYPE_FLYING, TYPE_GHOST),
+        .catchRate = 3,
+        .expYield = 216,
+        .evYield_HP = 0,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 20,
+        .friendship = 70,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_CACOPHONY, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_PURPLE,
+        .speciesName = _("Phancero"),
+        .cryId = CRY_PHANCERO,
+        .natDexNum = NATIONAL_DEX_PHANCERO,
+        .categoryName = _("Glitchbird"),
+        .height = 15,
+        .weight = 468,
+        .description = COMPOUND_STRING(
+            "A lost bird that creates illusions to\n"
+			"protect itself. It has rarely been seen\n"
+			"in reality."),
+        .pokemonScale = 269,
+        .pokemonOffset = -2,
+        .trainerScale = 256,
+        .trainerOffset = -2,
+        .frontPic = gMonFrontPic_Phancero,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 50),
+        ),
+        .enemyMonElevation = 6,
+        .frontAnimId = ANIM_CIRCULAR_VIBRATE,
+        .backPic = gMonBackPic_Phancero,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_H_VIBRATE,
+        .palette = gMonPalette_Phancero,
+        .shinyPalette = gMonShinyPalette_Phancero,
+        .iconSprite = gMonIcon_Phancero,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(1, 17, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Phancero)
+        OVERWORLD(
+            sPicTable_Phancero,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+            gOverworldPalette_Phancero,
+            gShinyOverworldPalette_Phancero
+        )
+        .isLegendary = TRUE,
+        .isFrontierBanned = TRUE,
+        .perfectIVCount = LEGENDARY_PERFECT_IV_COUNT,
+        .levelUpLearnset = sPhanceroLevelUpLearnset,
+        .teachableLearnset = sPhanceroTeachableLearnset,
+    },
+#endif //P_FAMILY_PHANCERO
 
 // Bronze
 
@@ -627,6 +1592,215 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .formChangeTable = sShayminFormChangeTable,
     },
 #endif //P_FAMILY_SHAYMIN
+
+// Fused Crystal
+
+#if P_FAMILY_CHIQUIRTLE
+    [SPECIES_MEGASTOISE] =
+    {
+        .baseHP        = 80,
+        .baseAttack    = 83,
+        .baseDefense   = 100,
+        .baseSpeed     = 79,
+        .baseSpAttack  = 84,
+        .baseSpDefense = 103,
+        .types = MON_TYPES(TYPE_GRASS, TYPE_WATER),
+        .catchRate = 45,
+        .expYield = 209,
+        .evYield_Defense = 1,
+        .evYield_SpDefense = 2,
+        .genderRatio = PERCENT_FEMALE(12.5),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_GRASS),
+        .abilities = { ABILITY_OVERGROW, ABILITY_TORRENT, ABILITY_LEAF_GUARD },
+        .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("Megastoise"),
+        .cryId = CRY_MEGASTOISE,
+        .natDexNum = NATIONAL_DEX_MEGASTOISE,
+        .categoryName = _("Herb"),
+        .height = 18,
+        .weight = 1005,
+        .description = COMPOUND_STRING(
+			"Anyone who stands besides it becomes\n"
+			"refreshed, just as if they were\n"
+			"relaxing in a sunny forest."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 277,
+        .trainerOffset = 1,
+        .frontPic = gMonFrontPic_Megastoise,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 40),
+            ANIMCMD_FRAME(0, 5),
+        ),
+        .frontAnimId = ANIM_GROW_VIBRATE,
+        .backPic = gMonBackPic_Megastoise, // Placeholder
+        .backPicSize = MON_COORDS_SIZE(56, 64),
+        .backPicYOffset = 2,
+        .backAnimId = BACK_ANIM_V_SHAKE,
+        .palette = gMonPalette_Megastoise,
+        .shinyPalette = gMonShinyPalette_Megastoise, // Placeholder
+        .iconSprite = gMonIcon_Megastoise, // Placeholder
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 12, SHADOW_SIZE_L)
+        FOOTPRINT(Megastoise)
+        /*OVERWORLD(
+            sPicTable_Meganium,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Meganium,
+            gShinyOverworldPalette_Meganium
+        )*/
+        .levelUpLearnset = sMegastoiseLevelUpLearnset,
+        .teachableLearnset = sMegastoiseTeachableLearnset,
+    },
+#endif //P_FAMILY_CHIQUIRTLE
+
+#if P_FAMILY_HOOTDUO
+    [SPECIES_NOCTDRIO] =
+    {
+        .baseHP        = 80,
+        .baseAttack    = 80,
+        .baseDefense   = 60,
+        .baseSpeed     = 85,
+        .baseSpAttack  = 68,
+        .baseSpDefense = 78,
+        .types = MON_TYPES(TYPE_FLYING, TYPE_NORMAL),
+        .catchRate = 64,
+        .expYield = 160,
+        .evYield_HP = 2,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 17,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
+        .abilities = { ABILITY_INSOMNIA, ABILITY_EARLY_BIRD, ABILITY_TINTED_LENS },
+        .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Noctdrio"),
+        .cryId = CRY_NOCTDRIO,
+        .natDexNum = NATIONAL_DEX_NOCTDRIO,
+        .categoryName = _("Owl"),
+        .height = 16,
+        .weight = 408,
+        .description = COMPOUND_STRING(
+			"Its extremely soft feathers make no\n"
+			"sound in flight. It silently sneaks\n"
+			"up on prey without being detected."),
+        .pokemonScale = 278,
+        .pokemonOffset = 3,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Noctdrio,
+        .frontPicSize = MON_COORDS_SIZE(40, 64),
+        .frontPicYOffset = 2,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 40),
+            ANIMCMD_FRAME(0, 20),
+        ),
+        .frontAnimId = ANIM_V_STRETCH,
+        .backPic = gMonBackPic_Noctdrio, // Placeholder
+        .backPicSize = MON_COORDS_SIZE(48, 64),
+        .backPicYOffset = 3,
+        .backAnimId = BACK_ANIM_TRIANGLE_DOWN,
+        .palette = gMonPalette_Noctdrio,
+        .shinyPalette = gMonShinyPalette_Noctdrio, // Placeholder
+        .iconSprite = gMonIcon_Noctdrio, // Placeholder
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(6, 11, SHADOW_SIZE_M)
+        FOOTPRINT(Noctdrio)
+        /*OVERWORLD(
+            sPicTable_Noctdrio,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+            gOverworldPalette_Noctdrio,
+            gShinyOverworldPalette_Noctdrio
+        )*/
+        .levelUpLearnset = sNoctdrioLevelUpLearnset,
+        .teachableLearnset = sNoctdrioTeachableLearnset,
+    },
+#endif //P_FAMILY_HOOTDUO
+
+#if P_FAMILY_ONIXTRET
+    [SPECIES_STEELURRET] =
+    {
+        .baseHP        = 80,
+        .baseAttack    = 81,
+        .baseDefense   = 132,
+        .baseSpeed     = 60,
+        .baseSpAttack  = 50,
+        .baseSpDefense = 60,
+        .types = MON_TYPES(TYPE_STEEL, TYPE_NORMAL),
+        .catchRate = 47,
+        .expYield = 156,
+        .evYield_Defense = 2,
+        .itemRare = ITEM_METAL_COAT,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL, EGG_GROUP_FIELD),
+        .abilities = { ABILITY_ROCK_HEAD, ABILITY_KEEN_EYE, ABILITY_SHEER_FORCE },
+        .bodyColor = BODY_COLOR_GRAY,
+        .speciesName = _("Steelurret"),
+        .cryId = CRY_STEELURRET,
+        .natDexNum = NATIONAL_DEX_STEELURRET,
+        .categoryName = _("Iron Snake"),
+        .height = 92,
+        .weight = 4000,
+        .description = COMPOUND_STRING(
+			"The many small metal particles that\n"
+			"cover this Pokémon's body reflect\n"
+			"bright light well."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 516,
+        .trainerOffset = 13,
+        .frontPic = gMonFrontPic_Steelurret,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 7),
+            ANIMCMD_FRAME(1, 21),
+            ANIMCMD_FRAME(0, 13),
+            ANIMCMD_FRAME(1, 21),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_V_SHAKE,
+        .frontAnimDelay = 45,
+        .backPic = gMonBackPic_Steelurret, // Placeholder
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 2,
+        .backAnimId = BACK_ANIM_V_SHAKE,
+        .palette = gMonPalette_Steelurret,
+        .shinyPalette = gMonShinyPalette_Steelurret, // Placeholder
+        .iconSprite = gMonIcon_Steelurret, // Placeholder
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(3, 11, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Steelurret)
+        /*OVERWORLD(
+            sPicTable_Steelurret,
+            SIZE_64x64,
+            SHADOW_SIZE_M,
+            TRACKS_SLITHER,
+            sAnimTable_Following,
+            gOverworldPalette_Steelurret,
+            gShinyOverworldPalette_Steelurret
+        )*/
+        .levelUpLearnset = sSteelurretLevelUpLearnset,
+        .teachableLearnset = sSteelurretTeachableLearnset,
+    },
+#endif //P_FAMILY_ONIXTRET
 
 // XG
 
@@ -1510,6 +2684,81 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_LAQUAGON
 
+// Chatty Crystal
+
+#if P_FAMILY_SNORLAX
+    [SPECIES_SNORLAX_SHOES] =
+    {
+        .baseHP        = 160,
+        .baseAttack    = 110,
+        .baseDefense   = 65,
+        .baseSpeed     = 30,
+        .baseSpAttack  = 65,
+        .baseSpDefense = P_UPDATED_STATS >= GEN_2 ? 110 : 65,
+        .types = MON_TYPES(TYPE_NORMAL),
+        .catchRate = 25,
+        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 189 : 154,
+        .evYield_HP = 2,
+        .itemCommon = ITEM_LEFTOVERS,
+        .itemRare = ITEM_LEFTOVERS,
+        .genderRatio = PERCENT_FEMALE(12.5),
+        .eggCycles = 40,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER),
+        .abilities = { ABILITY_IMMUNITY, ABILITY_THICK_FAT, ABILITY_GLUTTONY },
+        .bodyColor = BODY_COLOR_BLACK,
+        .speciesName = _("Snorlax"),
+        .cryId = CRY_SNORLAX,
+        .natDexNum = NATIONAL_DEX_SNORLAX,
+        .categoryName = _("Sleeping"),
+        .height = 21,
+        .weight = 4600,
+        .description = COMPOUND_STRING(
+            "Snorlax's typical day consists of nothing\n"
+            "more than eating and sleeping. It is such\n"
+            "a docile Pokémon that there are children\n"
+            "who use its big belly as a place to play."),
+        .pokemonScale = 256,
+        .pokemonOffset = 4,
+        .trainerScale = 423,
+        .trainerOffset = 11,
+        .frontPic = gMonFrontPic_SnorlaxShoes,
+        .frontPicSize = MON_COORDS_SIZE(64, 56),
+        .frontPicYOffset = 5,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 50),
+            ANIMCMD_FRAME(1, 50),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_SWING_CONCAVE,
+        .backPic = gMonBackPic_SnorlaxShoes,
+        .backPicSize = MON_COORDS_SIZE(64, 48),
+        .backPicYOffset = 13,
+        .backAnimId = BACK_ANIM_DIP_RIGHT_SIDE,
+        .palette = gMonPalette_SnorlaxShoes,
+        .shinyPalette = gMonShinyPalette_SnorlaxShoes,
+        .iconSprite = gMonIcon_SnorlaxShoes,
+        .iconPalIndex = 3,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 9, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(SnorlaxShoes)
+        /*OVERWORLD(
+            sPicTable_Snorlax,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Snorlax,
+            gShinyOverworldPalette_Snorlax
+        )*/
+        .levelUpLearnset = sSnorlaxLevelUpLearnset,
+        .teachableLearnset = sSnorlaxTeachableLearnset,
+        .eggMoveLearnset = sSnorlaxEggMoveLearnset,
+        .formSpeciesIdTable = sSnorlaxFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_SNORLAX
+
 // Renegade Platinum
 
 #if P_FAMILY_CHIKORITA
@@ -2245,6 +3494,221 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_SEVIPER
 
+// Spheal Team Six
+
+#if P_FAMILY_COOLSPHEAL
+    [SPECIES_COOLSPHEAL] =
+    {
+        .baseHP        = 70,
+        .baseAttack    = 40,
+        .baseDefense   = 50,
+        .baseSpeed     = 25,
+        .baseSpAttack  = 55,
+        .baseSpDefense = 50,
+        .types = MON_TYPES(TYPE_ICE, TYPE_WATER),
+        .catchRate = 255,
+        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 58 : 75,
+        .evYield_HP = 1,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1, EGG_GROUP_FIELD),
+        .abilities = { ABILITY_THICK_FAT, ABILITY_NONE, ABILITY_OBLIVIOUS },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("CoolSpheal"),
+        .cryId = CRY_SPHEAL,
+        .natDexNum = NATIONAL_DEX_SPHEAL,
+        .categoryName = _("Clap"),
+        .height = 8,
+        .weight = 395,
+        .description = COMPOUND_STRING(
+            "It is completely covered with plushy fur.\n"
+            "As a result, it never feels the cold even\n"
+            "when it is rolling about on ice floes or\n"
+            "diving in the sea."),
+        .pokemonScale = 315,
+        .pokemonOffset = 16,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_CoolSpheal,
+        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(48, 40) : MON_COORDS_SIZE(40, 48),
+        .frontPicYOffset = 16,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 43),
+            ANIMCMD_FRAME(1, 60),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = P_GBA_STYLE_SPECIES_GFX ? ANIM_SPIN : ANIM_SPIN_LONG,
+        .frontAnimDelay = 15,
+        .backPic = gMonBackPic_CoolSpheal,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(48, 32) : MON_COORDS_SIZE(48, 40),
+        .backPicYOffset = 18,
+        .backAnimId = BACK_ANIM_DIP_RIGHT_SIDE,
+        .palette = gMonPalette_CoolSpheal,
+        .shinyPalette = gMonShinyPalette_CoolSpheal,
+        .iconSprite = gMonIcon_CoolSpheal,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(3, -3, SHADOW_SIZE_S)
+        FOOTPRINT(CoolSpheal)
+        /*OVERWORLD(
+            sPicTable_Spheal,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Spheal,
+            gShinyOverworldPalette_Spheal
+        )*/
+        .levelUpLearnset = sSphealLevelUpLearnset,
+        .teachableLearnset = sSphealTeachableLearnset,
+        .eggMoveLearnset = sSphealEggMoveLearnset,
+    },
+	
+	    [SPECIES_WENTSPHEAL] =
+    {
+        .baseHP        = 80,
+        .baseAttack    = 82,
+        .baseDefense   = 83,
+        .baseSpeed     = 80,
+        .baseSpAttack  = 100,
+        .baseSpDefense = 100,
+        .types = MON_TYPES(TYPE_GRASS, TYPE_POISON),
+        .catchRate = 45,
+        .expYield = 208,
+        .evYield_SpAttack = 2,
+        .evYield_SpDefense = 1,
+        .genderRatio = PERCENT_FEMALE(12.5),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_GRASS),
+        .abilities = { ABILITY_OVERGROW, ABILITY_NONE, ABILITY_CHLOROPHYLL },
+        .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("WentSpheal"),
+        .cryId = CRY_VENUSAUR,
+        .natDexNum = NATIONAL_DEX_VENUSAUR,
+        .categoryName = _("Seed"),
+        .height = 20,
+        .weight = 1000,
+        .description = COMPOUND_STRING(
+            "Itss flower is said to take on vivid\n"
+            "colors if it gets plenty of nutrition and\n"
+            "sunlight. The flower's aroma soothes the\n"
+            "emotions of people."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 388,
+        .trainerOffset = 6,
+        .frontPic = gMonFrontPic_WentSpheal,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 6,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 25),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_ROTATE_UP_SLAM_DOWN,
+        .backPic = gMonBackPic_WentSpheal,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(64, 56) : MON_COORDS_SIZE(64, 48),
+        .backPicYOffset = 10,
+        .backAnimId = BACK_ANIM_H_SHAKE,
+        .palette = gMonPalette_WentSpheal,
+        .shinyPalette = gMonShinyPalette_WentSpheal,
+        .iconSprite = gMonIcon_WentSpheal,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(1, 5, SHADOW_SIZE_M)
+        FOOTPRINT(WentSpheal)
+        /*OVERWORLD(
+            sPicTable_Venusaur,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Venusaur,
+            gShinyOverworldPalette_Venusaur
+        )*/
+        .levelUpLearnset = sVenusaurLevelUpLearnset,
+        .teachableLearnset = sVenusaurTeachableLearnset,
+        .formSpeciesIdTable = sVenusaurFormSpeciesIdTable,
+        .formChangeTable = sVenusaurFormChangeTable,
+    },
+	
+    [SPECIES_DUMBSPHEAL] =
+    {
+        .baseHP        = 70,
+        .baseAttack    = 75,
+        .baseDefense   = 60,
+        .baseSpeed     = 105,
+        .baseSpAttack  = 105,
+        .baseSpDefense = 60,
+        .types = MON_TYPES(TYPE_ELECTRIC),
+        .catchRate = 45,
+        .expYield = 166,
+        .evYield_Speed = 2,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_STATIC, ABILITY_LIGHTNING_ROD, ABILITY_MINUS },
+        .bodyColor = BODY_COLOR_YELLOW,
+        .speciesName = _("DumbSpheal"),
+        .cryId = CRY_MANECTRIC,
+        .natDexNum = NATIONAL_DEX_MANECTRIC,
+        .categoryName = _("Discharge"),
+        .height = 15,
+        .weight = 402,
+        .description = COMPOUND_STRING(
+            "Because lightning falls in their vicinities,\n"
+            "they were thought to have been born\n"
+            "from lightning. In battle, they create\n"
+            "thunderclouds."),
+        .pokemonScale = 432,
+        .pokemonOffset = 17,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Shinx,
+        .frontPicSize = MON_COORDS_SIZE(48, 40),
+        .frontPicYOffset = 13,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 20),
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_Shinx,
+        .backPicSize = MON_COORDS_SIZE(64, 48),
+        .backPicYOffset = 8,
+        .backAnimId = BACK_ANIM_JOLT_RIGHT,
+        .palette = gMonPalette_Shinx,
+        .shinyPalette = gMonShinyPalette_Shinx,
+        .iconSprite = gMonIcon_Shinx,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
+        SHADOW(-1, 1, SHADOW_SIZE_S)
+        FOOTPRINT(Shinx)
+        /*OVERWORLD(
+            sPicTable_Shinx,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Shinx,
+            gShinyOverworldPalette_Shinx
+        )*/
+        .levelUpLearnset = sManectricLevelUpLearnset,
+        .teachableLearnset = sManectricTeachableLearnset,
+    },
+#endif //P_FAMILY_COOLSPHEAL
+
 // Grand Colosseum
 
 #if P_FAMILY_CYNDAQUIL
@@ -2625,6 +4089,72 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_MEGA_EVOLUTIONS
 #endif //P_FAMILY_MAWILE
+
+// Star
+
+#if P_FAMILY_POPPLIO
+    [SPECIES_PRIMARINA_X] =
+    {
+        .baseHP        = 100,
+        .baseAttack    = 34,
+        .baseDefense   = 74,
+        .baseSpeed     = 80,
+        .baseSpAttack  = 126,
+        .baseSpDefense = 116,
+        .types = MON_TYPES(TYPE_WATER, TYPE_ELECTRIC),
+        .catchRate = 45,
+        .expYield = 265,
+        .evYield_Attack = 1,
+        .genderRatio = PERCENT_FEMALE(12.5),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_FAIRY),
+        .abilities = { ABILITY_VOLT_ABSORB, ABILITY_LIGHTNING_ROD, ABILITY_LIQUID_VOICE },
+        .bodyColor = BODY_COLOR_PINK,
+        .speciesName = _("Primarina-X"),
+        .cryId = CRY_PRIMARINA,
+        .natDexNum = NATIONAL_DEX_PRIMARINA, // Out of Pokédex
+        .categoryName = _("Raika Style"),
+        .height = 6,
+        .weight = 78,
+        .description = COMPOUND_STRING(
+            "This Primarina is powered by its\n"
+            "Trainer's bond with Captain Raika,\n"
+            "the Electric-type expert."),
+        .pokemonScale = 267,
+        .pokemonOffset = 2,
+        .trainerScale = 286,
+        .trainerOffset = 1,
+        .frontPic = gMonFrontPic_PrimarinaX,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .frontAnimId = ANIM_SHAKE_FLASH_YELLOW_SLOW,
+        .backPic = gMonBackPic_PrimarinaX,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_SHAKE_FLASH_YELLOW,
+        .palette = gMonPalette_PrimarinaX,
+        .shinyPalette = gMonShinyPalette_PrimarinaX,
+        .iconSprite = gMonIcon_PrimarinaX,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-1, 12, SHADOW_SIZE_L)
+        FOOTPRINT(PrimarinaX)
+        /*OVERWORLD(
+            sPicTable_Primarina,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Primarina,
+            gShinyOverworldPalette_Primarina
+        )*/
+        .levelUpLearnset = sPrimarinaXLevelUpLearnset,
+        .teachableLearnset = sPrimarinaXTeachableLearnset, // Incomplete
+    },
+#endif //P_FAMILY_POPPLIO
 
 // Volt White 2 Redux
 
@@ -5186,7 +6716,794 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_MISSINGNO
 
+// KEP Anniversary
+
+#if P_FAMILY_KOTORA
+    [SPECIES_GOROTORA] =
+    {
+        .baseHP        = 90,
+        .baseAttack    = 105,
+        .baseDefense   = 85,
+        .baseSpeed     = 80,
+        .baseSpAttack  = 95,
+        .baseSpDefense = 95,
+        .types = MON_TYPES(TYPE_ELECTRIC),
+        .catchRate = 60,
+        .expYield = 197,
+        .evYield_Speed = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 10,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_FAIRY),
+        .abilities = { ABILITY_LIGHTNING_ROD, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_YELLOW,
+        .speciesName = _("Gorotora"),
+        .cryId = CRY_GOROTORA, // Placeholder
+        .natDexNum = NATIONAL_DEX_GOROTORA,
+        .categoryName = _("Shock Cat"),
+        .height = 18,
+        .weight = 1755,
+        .description = COMPOUND_STRING(
+			"It is said that only the bravest\n"
+			"Pokemon Trainers can tame it. Its\n"
+			"growls sound like rolling thunder."),
+        .pokemonScale = 426,
+        .pokemonOffset = 13,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Gorotora,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_H_SHAKE,
+        .backPic = gMonBackPic_Gorotora, // Placeholder
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_SHAKE_FLASH_YELLOW,
+        .palette = gMonPalette_Gorotora,
+        .shinyPalette = gMonShinyPalette_Gorotora, // Placeholder
+        .iconSprite = gMonIcon_Gorotora, // Placeholder
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(6, 13, SHADOW_SIZE_L)
+        FOOTPRINT(Gorotora) // Placeholder
+        /*OVERWORLD(
+            sPicTable_Gorotora,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Gorotora,
+            gShinyOverworldPalette_Gorotora
+        )*/
+        .levelUpLearnset = sGorotoraLevelUpLearnset,
+        .teachableLearnset = sGorotoraTeachableLearnset,
+    },
+#endif //P_FAMILY_KOTORA
+
+#if P_FAMILY_BLOTTLE
+    [SPECIES_PENDRAKEN] =
+    {
+        .baseHP        = 80,
+        .baseAttack    = 60,
+        .baseDefense   = 85,
+        .baseSpeed     = 90,
+        .baseSpAttack  = 95,
+        .baseSpDefense = 95,
+        .types = MON_TYPES(TYPE_WATER, TYPE_FAIRY),
+        .catchRate = 45,
+        .expYield = 180,
+        .evYield_SpDefense = 2,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 120,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1, EGG_GROUP_WATER_3),
+        .abilities = { ABILITY_SWIFT_SWIM, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_WHITE,
+        .speciesName = _("Pendraken"),
+        .cryId = CRY_PENDRAKEN, // Placeholder
+        .natDexNum = NATIONAL_DEX_PENDRAKEN,
+        .categoryName = _("Ink"),
+        .height = 23,
+        .weight = 1170,
+        .description = COMPOUND_STRING(
+			"It often clashes with Tentacruel. It\n"
+			"sprays ink in its foe's face, disorienting\n"
+			"it before attacking."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Pendraken,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 19),
+            ANIMCMD_FRAME(1, 35),
+            ANIMCMD_FRAME(0, 19),
+            ANIMCMD_FRAME(1, 19),
+            ANIMCMD_FRAME(0, 8),
+        ),
+        //.enemyMonElevation = 6,
+        .frontAnimId = ANIM_V_STRETCH,
+        .backPic = gMonBackPic_Pendraken, // Placeholder
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_V_STRETCH,
+        .palette = gMonPalette_Pendraken,
+        .shinyPalette = gMonShinyPalette_Pendraken, // Placeholder
+        .iconSprite = gMonIcon_Pendraken, // Placeholder
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(5, 9, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Pendraken) // Placeholder
+        /*OVERWORLD(
+            sPicTable_Kabutops,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Kabutops,
+            gShinyOverworldPalette_Kabutops
+        )*/
+        .levelUpLearnset = sPendrakenLevelUpLearnset,
+        .teachableLearnset = sPendrakenTeachableLearnset,
+    },
+#endif //P_FAMILY_BLOTTLE
+
+#if P_FAMILY_RAMOOSE
+    [SPECIES_RAMOOSE] =
+    {
+        .baseHP        = 85,
+        .baseAttack    = 110,
+        .baseDefense   = 85,
+        .baseSpeed     = 60,
+        .baseSpAttack  = 90,
+        .baseSpDefense = 90,
+        .types = MON_TYPES(TYPE_NORMAL, TYPE_GRASS),
+        .catchRate = 45,
+        .expYield = 165,
+        .evYield_Attack = 2,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_SAP_SIPPER, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Ramoose"),
+        .cryId = CRY_RAMOOSE, // Placeholder
+        .natDexNum = NATIONAL_DEX_RAMOOSE,
+        .categoryName = _("Big Horn"),
+        .height = 15,
+        .weight = 558,
+        .description = COMPOUND_STRING(
+			"It wildly swings its huge antlers to\n"
+			"deter threats. However, these antlers\n"
+			"are highly prized by hunters."),
+        .pokemonScale = 256,
+        .pokemonOffset = 1,
+        .trainerScale = 326,
+        .trainerOffset = 4,
+        .frontPic = gMonFrontPic_Ramoose,
+        .frontPicSize = MON_COORDS_SIZE(56, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_BACK_AND_LUNGE,
+        .backPic = gMonBackPic_Ramoose, // Placeholder
+        .backPicSize = MON_COORDS_SIZE(48, 64),
+        .backPicYOffset = 5,
+        .backAnimId = BACK_ANIM_JOLT_RIGHT,
+        .palette = gMonPalette_Ramoose,
+        .shinyPalette = gMonShinyPalette_Ramoose, // Placeholder
+        .iconSprite = gMonIcon_Ramoose, // Placeholder
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(7, 12, SHADOW_SIZE_L)
+        FOOTPRINT(Ramoose) // Placeholder
+        /*OVERWORLD(
+            sPicTable_RamooseSpring,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_RamooseSpring,
+            gShinyOverworldPalette_RamooseSpring
+        )*/
+        .levelUpLearnset = sRamooseLevelUpLearnset,
+        .teachableLearnset = sRamooseTeachableLearnset,
+    },
+#endif //P_FAMILY_RAMOOSE
+
+#if P_FAMILY_DECILLA
+    [SPECIES_GAWARHED] =
+    {
+        .baseHP        = 101,
+        .baseAttack    = 124,
+        .baseDefense   = 100,
+        .baseSpeed     = 30,
+        .baseSpAttack  = 95,
+        .baseSpDefense = 95,
+        .types = MON_TYPES(TYPE_ROCK),
+        .catchRate = 45,
+        .expYield = 204,
+        .evYield_Attack = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 40,
+        .friendship = 35,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER),
+        .abilities = { ABILITY_UNNERVE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("Gawarhed"),
+        .cryId = CRY_GAWARHED, // Placeholder
+        .natDexNum = NATIONAL_DEX_GAWARHED,
+        .categoryName = _("Calamity"),
+        .height = 25,
+        .weight = 3129,
+        .description = COMPOUND_STRING(
+			"This extinct Pokémon was very\n"
+			"dangerous and frequently rampaged\n"
+			"wildly. Its jaws could even\n"
+			"demolish huge boulders."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 345,
+        .trainerOffset = 7,
+        .frontPic = gMonFrontPic_Gawarhed,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 40),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_H_SHAKE,
+        .frontAnimDelay = 10,
+        .backPic = gMonBackPic_Gawarhed, // Placeholder
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 0 : 1,
+        .backAnimId = BACK_ANIM_V_SHAKE_LOW,
+        .palette = gMonPalette_Gawarhed,
+        .shinyPalette = gMonShinyPalette_Gawarhed, // Placeholder
+        .iconSprite = gMonIcon_Gawarhed, // Placeholder
+        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 1 : 4,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(2, 13, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Gawarhed) // Placeholder
+        /*OVERWORLD(
+            sPicTable_Gawarhed,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Gawarhed,
+            gShinyOverworldPalette_Gawarhed
+        )*/
+        .levelUpLearnset = sGawarhedLevelUpLearnset,
+        .teachableLearnset = sGawarhedTeachableLearnset,
+    },
+#endif //P_FAMILY_DECILLA
+
+#if P_FAMILY_OMEGADGE
+    [SPECIES_OMEGADGE] =
+    {
+        .baseHP        = 101,
+        .baseAttack    = 106,
+        .baseDefense   = 120,
+        .baseSpeed     = 25,
+        .baseSpAttack  = 95,
+        .baseSpDefense = 95,
+        .types = MON_TYPES(TYPE_STEEL),
+        .catchRate = 25,
+        .expYield = 204,
+        .evYield_Attack = 3,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 50,
+        .friendship = 0,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_CLEAR_BODY, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GRAY,
+        .speciesName = _("Omegadge"),
+        .cryId = CRY_OMEGADGE, // Placeholder
+        .natDexNum = NATIONAL_DEX_OMEGADGE,
+        .categoryName = _("Artificial"),
+        .height = 26,
+        .weight = 3746,
+        .description = COMPOUND_STRING(
+			"Modeled after the extinct Gawarhed,\n"
+			"this recent Silph invention is said\n"
+			"to pack truly devastating power."),
+        .pokemonScale = 356,
+        .pokemonOffset = 17,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Omegadge,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 40),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 10),
+		),
+        .frontAnimId = ANIM_GROW_STUTTER_SLOW,
+        .backPic = gMonBackPic_Omegadge, // Placeholder
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 1,
+        .backAnimId = BACK_ANIM_V_SHAKE,
+        .palette = gMonPalette_Omegadge,
+        .shinyPalette = gMonShinyPalette_Omegadge, // Placeholder
+        .iconSprite = gMonIcon_Omegadge, // Placeholder
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 12, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Omegadge) // Placeholder
+        /*OVERWORLD(
+            sPicTable_IronThorns,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_IronThorns,
+            gShinyOverworldPalette_IronThorns
+        )*/
+        .levelUpLearnset = sOmegadgeLevelUpLearnset,
+        .teachableLearnset = sOmegadgeTeachableLearnset,
+    },
+#endif //P_FAMILY_OMEGADGE
+
+#if P_FAMILY_SQUEAMATA
+    [SPECIES_IGUANARCH] =
+    {
+        .baseHP        = 102,
+        .baseAttack    = 93,
+        .baseDefense   = 76,
+        .baseSpeed     = 108,
+        .baseSpAttack  = 121,
+        .baseSpDefense = 121,
+        .types = MON_TYPES(TYPE_DRAGON),
+        .catchRate = 9,
+        .expYield = 210,
+        .evYield_Attack = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 40,
+        .friendship = 35,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_DRAGON),
+        .abilities = { ABILITY_MOXIE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("Iguanarch"),
+        .cryId = CRY_IGUANARCH, // Placeholder
+        .natDexNum = NATIONAL_DEX_IGUANARCH,
+        .categoryName = _("Hostile"),
+        .height = 26,
+        .weight = 1419,
+        .description = COMPOUND_STRING(
+			"This highly aggressive species drives\n"
+			"other Pokémon away with its strong tail\n"
+			"before finishing them with a slash."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 345,
+        .trainerOffset = 7,
+        .frontPic = gMonFrontPic_Iguanarch,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 50),
+            ANIMCMD_FRAME(1, 30),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId =  ANIM_GROW_STUTTER,
+        .frontAnimDelay = 10,
+        .backPic = gMonBackPic_Iguanarch, // Placeholder
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 0 : 1,
+        .backAnimId = BACK_ANIM_JOLT_RIGHT,
+        .palette = gMonPalette_Iguanarch,
+        .shinyPalette = gMonShinyPalette_Iguanarch, // Placeholder
+        .iconSprite = gMonIcon_Iguanarch, // Placeholder
+        .iconPalIndex = 4,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(1, 11, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Iguanarch) // Placeholder
+        /*OVERWORLD(
+            sPicTable_Iguanarch,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Iguanarch,
+            gShinyOverworldPalette_Iguanarch
+        )*/
+        .levelUpLearnset = sIguanarchLevelUpLearnset,
+        .teachableLearnset = sIguanarchTeachableLearnset,
+    },
+#endif //P_FAMILY_SQUEAMATA
+
 // Snakewood (DX)
+
+#if P_FAMILY_ZIGZAGOON
+    [SPECIES_DRAGOONE] =
+    {
+        .baseHP        = 88,
+        .baseAttack    = 97,
+        .baseDefense   = 50,
+        .baseSpeed     = 78,
+        .baseSpAttack  = 78,
+        .baseSpDefense = 175,
+        .types = MON_TYPES(TYPE_NORMAL, TYPE_DRAGON),
+        .catchRate = 3,
+        .expYield = 221,
+        .evYield_SpDefense = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING, EGG_GROUP_FIELD),
+        .abilities = { ABILITY_PICKUP, ABILITY_BULLETPROOF, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Dragoone"),
+        .cryId = CRY_DRAGOONE,
+        .natDexNum = NATIONAL_DEX_DRAGOONE,
+        .categoryName = _("Ultimate HM"),
+        .height = 80,
+        .weight = 1500,
+        .description = COMPOUND_STRING(
+			"DRAGOONE is like an idea: bullet-proof.\n"
+			"It also has very large Special Defence,\n"
+			"for no reason other than that it's\n"
+			"sensible. Yeah, you heard me."),
+        .pokemonScale = 256,
+        .pokemonOffset = 2,
+        .trainerScale = 403,
+        .trainerOffset = 2,
+        .frontPic = gMonFrontPic_Dragoone,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 7,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 1),
+            ANIMCMD_FRAME(1, 8),
+            ANIMCMD_FRAME(0, 22),
+            ANIMCMD_FRAME(1, 6),
+            ANIMCMD_FRAME(0, 6),
+        ),
+        .frontAnimId = ANIM_H_SHAKE,
+        .frontAnimDelay = 60,
+        .enemyMonElevation = 8,
+        .backPic = gMonBackPic_Dragoone,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 64) : MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_GROW_STUTTER,
+        .palette = gMonPalette_Dragoone,
+        .shinyPalette = gMonShinyPalette_Dragoone,
+        .iconSprite = gMonIcon_Dragoone,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 17, SHADOW_SIZE_L)
+        FOOTPRINT(Dragoone)
+        /*OVERWORLD(
+            sPicTable_Dragoone,
+            SIZE_64x64,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+            gOverworldPalette_Dragoone,
+            gShinyOverworldPalette_Dragoone
+        )*/
+        .levelUpLearnset = sDragooneLevelUpLearnset,
+        .teachableLearnset = sDragooneTeachableLearnset,
+    },
+#endif //P_FAMILY_ZIGZAGOON
+
+#if P_FAMILY_GHASTLIER
+    [SPECIES_GENGAZE] =
+    {
+        .baseHP        = 70,
+        .baseAttack    = 75,
+        .baseDefense   = 70,
+        .baseSpeed     = 120,
+        .baseSpAttack  = 140,
+        .baseSpDefense = 75,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_POISON),
+        .catchRate = 45,
+        .expYield = 200,
+        .evYield_SpAttack = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_LEVITATE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_PURPLE,
+        .speciesName = _("Gengaze"),
+        .cryId = CRY_GENGAZE,
+        .natDexNum = NATIONAL_DEX_GENGAZE,
+        .categoryName = _("Eyeswarm"),
+        .height = 15,
+        .weight = 405,
+        .description = COMPOUND_STRING(
+			"The final stage of its undeath, Gengaze\n"
+			"consumes what's brought to feed the many\n"
+			"Ghastlier within it. It can see through\n"
+			"every of the eyes under its control."),
+        .pokemonScale = 256,
+        .pokemonOffset = 2,
+        .trainerScale = 302,
+        .trainerOffset = 2,
+        .frontPic = gMonFrontPic_Gengaze,
+        .frontPicSize = MON_COORDS_SIZE(56, 56),
+        .frontPicYOffset = 5,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 50),
+            ANIMCMD_FRAME(1, 40),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_GROW_IN_STAGES,
+        .backPic = gMonBackPic_Gengaze,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 48) : MON_COORDS_SIZE(64, 48),
+        .backPicYOffset = 9,
+        .backAnimId = BACK_ANIM_SHRINK_GROW_VIBRATE,
+        .palette = gMonPalette_Gengaze,
+        .shinyPalette = gMonShinyPalette_Gengaze,
+        .iconSprite = gMonIcon_Gengaze,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 9, SHADOW_SIZE_L)
+        FOOTPRINT(Gengaze)
+        /*OVERWORLD(
+            sPicTable_Gengaze,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Gengaze,
+            gShinyOverworldPalette_Gengaze
+        )*/
+        .levelUpLearnset = sGengazeLevelUpLearnset,
+        .teachableLearnset = sGengazeTeachableLearnset,
+    },
+#endif //P_FAMILY_GHASTLIER
+
+#if P_FAMILY_GRAVEIL
+    [SPECIES_AZOMBARILL] =
+    {
+        .baseHP        = 120,
+        .baseAttack    = 70,
+        .baseDefense   = 100,
+        .baseSpeed     = 70,
+        .baseSpAttack  = 60,
+        .baseSpDefense = 100,
+        .types = MON_TYPES(TYPE_WATER, TYPE_DISEASE),
+        .catchRate = 75,
+        .expYield = 163,
+        .evYield_HP = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 10,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_THICK_FAT, ABILITY_HUGE_POWER, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_RED,
+        .speciesName = _("Azombarill"),
+        .cryId = CRY_AZOMBARILL,
+        .natDexNum = NATIONAL_DEX_AZOMBARILL,
+        .categoryName = _("Dead Rabbit"),
+        .height = 8,
+        .weight = 285,
+        .description = COMPOUND_STRING(
+			"Azombarill was so far decayed that its\n" 
+			"brain broke and it thought it was a\n"
+			"chicken. An angry, murderous chicken."),
+        .pokemonScale = 448,
+        .pokemonOffset = 16,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Azombarill,
+        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 48) : MON_COORDS_SIZE(56, 64),
+        .frontPicYOffset = 9,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_BOUNCE_ROTATE_TO_SIDES_SMALL_SLOW,
+        .backPic = gMonBackPic_Azombarill,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(64, 48) : MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 8,
+        .backAnimId = BACK_ANIM_DIP_RIGHT_SIDE,
+        .palette = gMonPalette_Azombarill,
+        .shinyPalette = gMonShinyPalette_Azombarill,
+        .iconSprite = gMonIcon_Azombarill,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-5, 4, SHADOW_SIZE_S)
+        FOOTPRINT(Azombarill)
+        /*OVERWORLD(
+            sPicTable_Azombarill,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Azombarill,
+            gShinyOverworldPalette_Azombarill
+        )*/
+        .levelUpLearnset = sAzombarillLevelUpLearnset,
+        .teachableLearnset = sAzombarillTeachableLearnset,
+    },
+#endif //P_FAMILY_GRAVEIL
+
+#if P_FAMILY_SCAR_LUGIA
+    [SPECIES_SCAR_LUGIA] =
+    {
+        .baseHP        = 106,
+        .baseAttack    = 90,
+        .baseDefense   = 130,
+        .baseSpeed     = 110,
+        .baseSpAttack  = 90,
+        .baseSpDefense = 154,
+        .types = MON_TYPES(TYPE_PSYCHIC, TYPE_FLYING),
+        .catchRate = 3,
+        .expYield = 220,
+        .evYield_SpDefense = 3,
+        .genderRatio = MON_GENDERLESS,
+        .eggCycles = 120,
+        .friendship = 0,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_PRESSURE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_WHITE,
+        .speciesName = _("Scar Lugia"),
+        .cryId = CRY_SCAR_LUGIA,
+        .natDexNum = NATIONAL_DEX_SCAR_LUGIA,
+        .categoryName = _("Scar Master"),
+        .height = 52,
+        .weight = 2160,
+        .description = COMPOUND_STRING(
+			"You know, this SCAR LUGIA is quite\n"
+			"similar to the one they have at CIPHER.\n"
+			"Hohoho, no! Patented Zombie. Old SENEX\n"
+			"recipe!"),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 721,
+        .trainerOffset = 19,
+        .frontPic = gMonFrontPic_ScarLugia,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_GROW_IN_STAGES,
+        .frontAnimDelay = 20,
+        .enemyMonElevation = 5,
+        .backPic = gMonBackPic_ScarLugia,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 1,
+        .backAnimId = BACK_ANIM_SHAKE_GLOW_RED,
+        .palette = gMonPalette_ScarLugia,
+        .shinyPalette = gMonShinyPalette_ScarLugia,
+        .iconSprite = gMonIcon_ScarLugia,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 18, SHADOW_SIZE_L)
+        FOOTPRINT(ScarLugia)
+        /*OVERWORLD(
+            sPicTable_Lugia,
+            SIZE_64x64,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+            gOverworldPalette_Lugia,
+            gShinyOverworldPalette_Lugia
+        )*/
+        .isLegendary = TRUE,
+        .isFrontierBanned = TRUE,
+        .perfectIVCount = LEGENDARY_PERFECT_IV_COUNT,
+        .levelUpLearnset = sScarLugiaLevelUpLearnset,
+        .teachableLearnset = sScarLugiaTeachableLearnset,
+    },
+#endif //P_FAMILY_SCAR_LUGIA
+
+#if P_FAMILY_TEA_BARQAN
+    [SPECIES_TEA_BARQAN] =
+    {
+        .baseHP        = 112,
+        .baseAttack    = 80,
+        .baseDefense   = 112,
+        .baseSpeed     = 112,
+        .baseSpAttack  = 80,
+        .baseSpDefense = 112,
+        .types = MON_TYPES(TYPE_DRAGON, TYPE_ROCK),
+        .catchRate = 3,
+        .expYield = 211,
+        .evYield_Defense = 1,
+        .evYield_SpDefense = 1,
+        .evYield_Speed = 1,
+        .genderRatio = MON_MALE,
+        .eggCycles = 120,
+        .friendship = 90,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_MARVEL_SCALE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Téa Barqán"),
+        .cryId = CRY_TEA_BARQAN,
+        .natDexNum = NATIONAL_DEX_TEA_BARQAN,
+        .categoryName = _("Peace Bring"),
+        .height = 20,
+        .weight = 600,
+        .description = COMPOUND_STRING(
+			"Téa Barqán brings peace in its wake.\n"
+			"Legend has it that, on seeing one,\n"
+			"Nobunaga called off one of his\n"
+			"notoriously bloody military campaigns."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 294,
+        .trainerOffset = 3,
+        .frontPic = gMonFrontPic_TeaBarqan,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 6,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_V_SHAKE,
+        .backPic = gMonBackPic_TeaBarqan,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 13,
+        .backAnimId = BACK_ANIM_H_SHAKE,
+        .palette = gMonPalette_TeaBarqan,
+        .shinyPalette = gMonShinyPalette_TeaBarqan,
+        .iconSprite = gMonIcon_TeaBarqan,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 7, SHADOW_SIZE_L)
+        FOOTPRINT(TeaBarqan)
+        /*OVERWORLD(
+            sPicTable_TeaBarqan,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+            gOverworldPalette_TeaBarqan,
+            gShinyOverworldPalette_TeaBarqan
+        )*/
+        .isLegendary = TRUE,
+        .perfectIVCount = LEGENDARY_PERFECT_IV_COUNT,
+        .levelUpLearnset = sTeaBarqanLevelUpLearnset,
+        .teachableLearnset = sTeaBarqanTeachableLearnset,
+    },
+#endif //P_FAMILY_TEA_BARQAN
 
 #if P_FAMILY_MADIO
     [SPECIES_GLUEMADIO] =
@@ -5531,12 +7848,12 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .natDexNum = NATIONAL_DEX_SEAMADIO,
         .categoryName = _("Water"),
         .height = 12,
-        .weight = 1500,
+        .weight = 1150,
         .description = COMPOUND_STRING(
 			"Seamadio is part of the MADIO family.\n" 
             "It is by no means the strongest,\n"
             "or even the most lovable, but\n"
-            "it's much better than KINGMADIO."),
+            "it's much better than Kingmadio."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5546,7 +7863,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .frontPicYOffset = 12,
         .frontAnimFrames = ANIM_FRAMES(
             ANIMCMD_FRAME(0, 2),
-            ANIMCMD_FRAME(1, 38),
+            ANIMCMD_FRAME(1, 32),
             ANIMCMD_FRAME(0, 10),
         ),
         .enemyMonElevation = 21,
@@ -5562,75 +7879,86 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 17, SHADOW_SIZE_M)
         FOOTPRINT(Seamadio)
-        /*OVERWORLD(
-            sPicTable_Voltorb,
+        OVERWORLD(
+            sPicTable_Seamadio,
             SIZE_32x32,
             SHADOW_SIZE_M,
             TRACKS_SPOT,
             sAnimTable_Following,
-            gOverworldPalette_Voltorb,
+            gOverworldPalette_Seamadio,
             gShinyOverworldPalette_Voltorb
-        )*/
+        )
         .levelUpLearnset = sSeamadioLevelUpLearnset,
         .teachableLearnset = sSeamadioTeachableLearnset,
     },
     
     [SPECIES_BURSTMADIO] =
     {
-        .baseHP        = 55,
-        .baseAttack    = 40,
-        .baseDefense   = 55,
-        .baseSpeed     = 85,
-        .baseSpAttack  = 70,
-        .baseSpDefense = 55,
-        .types = MON_TYPES(TYPE_GHOST, TYPE_WATER),
+        .baseHP        = 30,
+        .baseAttack    = 50,
+        .baseDefense   = 30,
+        .baseSpeed     = 60,
+        .baseSpAttack  = 67,
+        .baseSpDefense = 48,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_FIRE),
         .catchRate = 45,
-        .expYield = 94,
-        .evYield_Speed = 1,
-        .itemRare = ITEM_WATER_STONE,
+        .expYield = 52,
+        .evYield_SpAttack = 1,
+        .itemRare = ITEM_FIRE_STONE,
         .genderRatio = MON_GENDERLESS,
         .eggCycles = 20,
         .friendship = 70,
         .growthRate = GROWTH_FAST,
-        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2, EGG_GROUP_AMORPHOUS),
-        .abilities = { ABILITY_RUN_AWAY, ABILITY_ARENA_TRAP, ABILITY_WATER_BUBBLE },
-        .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("Seamadio"),
-        .cryId = CRY_SEAMADIO,
-        .natDexNum = NATIONAL_DEX_SEAMADIO,
-        .categoryName = _("Water"),
-        .height = 12,
-        .weight = 1500,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FAIRY, EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_MAGMA_ARMOR, ABILITY_FLAME_BODY, ABILITY_AFTERMATH },
+        .bodyColor = BODY_COLOR_RED,
+        .speciesName = _("Burstmadio"),
+        .cryId = CRY_BURSTMADIO,
+        .natDexNum = NATIONAL_DEX_BURSTMADIO,
+        .categoryName = _("Explosion"),
+        .height = 11,
+        .weight = 18,
         .description = COMPOUND_STRING(
-			"Seamadio is part of the MADIO family.\n" 
-            "It is by no means the strongest,\n"
-            "or even the most lovable, but\n"
-            "it's much better than KINGMADIO."),
+			"One of the MADIO family, Burstmadio\n" 
+            "can explode with lethal force.\n"
+            "It can then reform, as each of its\n"
+            "fragments possesses it's own limbs."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
-        .frontPic = gMonFrontPic_Seamadio,
+        .frontPic = gMonFrontPic_Burstmadio,
         .frontPicSize = MON_COORDS_SIZE(38, 37),
         .frontPicYOffset = 12,
         .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 24),
+            ANIMCMD_FRAME(1, 8),
+            ANIMCMD_FRAME(0, 16),
+            ANIMCMD_FRAME(1, 6),
+            ANIMCMD_FRAME(0, 8),
+            ANIMCMD_FRAME(1, 4),
+            ANIMCMD_FRAME(0, 4),
+            ANIMCMD_FRAME(1, 2),
             ANIMCMD_FRAME(0, 2),
-            ANIMCMD_FRAME(1, 38),
-            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 2),
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 2),
+            ANIMCMD_FRAME(0, 2),
         ),
         .enemyMonElevation = 21,
-        .frontAnimId = ANIM_BACK_AND_LUNGE,
-        .backPic = gMonBackPic_Seamadio,
+        .frontAnimId = ANIM_GROW_IN_STAGES,
+        .backPic = gMonBackPic_Burstmadio,
         .backPicSize = MON_COORDS_SIZE(39, 27),
         .backPicYOffset = 3,
-        .backAnimId = BACK_ANIM_JOLT_RIGHT,
-        .palette = gMonPalette_Seamadio,
-        .shinyPalette = gMonShinyPalette_Seamadio,
-        .iconSprite = gMonIcon_Seamadio,
+        .backAnimId = BACK_ANIM_GROW_STUTTER,
+        .palette = gMonPalette_Burstmadio,
+        .shinyPalette = gMonShinyPalette_Burstmadio,
+        .iconSprite = gMonIcon_Burstmadio,
         .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 17, SHADOW_SIZE_M)
-        FOOTPRINT(Seamadio)
+        FOOTPRINT(Burstmadio)
         /*OVERWORLD(
             sPicTable_Voltorb,
             SIZE_32x32,
@@ -5640,66 +7968,71 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
             gOverworldPalette_Voltorb,
             gShinyOverworldPalette_Voltorb
         )*/
-        .levelUpLearnset = sSeamadioLevelUpLearnset,
-        .teachableLearnset = sSeamadioTeachableLearnset,
+        .levelUpLearnset = sBurstmadioLevelUpLearnset,
+        .teachableLearnset = sBurstmadioTeachableLearnset,
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_FIRE_STONE, SPECIES_BLASTMADIO}),
     },
     
     [SPECIES_BLASTMADIO] =
     {
-        .baseHP        = 55,
-        .baseAttack    = 40,
+        .baseHP        = 50,
+        .baseAttack    = 75,
         .baseDefense   = 55,
-        .baseSpeed     = 85,
-        .baseSpAttack  = 70,
-        .baseSpDefense = 55,
-        .types = MON_TYPES(TYPE_GHOST, TYPE_WATER),
-        .catchRate = 45,
-        .expYield = 94,
-        .evYield_Speed = 1,
-        .itemRare = ITEM_WATER_STONE,
+        .baseSpeed     = 90,
+        .baseSpAttack  = 105,
+        .baseSpDefense = 85,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_FIRE),
+        .catchRate = 2,
+        .expYield = 156,
+        .evYield_SpAttack = 2,
         .genderRatio = MON_GENDERLESS,
         .eggCycles = 20,
         .friendship = 70,
         .growthRate = GROWTH_FAST,
-        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2, EGG_GROUP_AMORPHOUS),
-        .abilities = { ABILITY_RUN_AWAY, ABILITY_ARENA_TRAP, ABILITY_WATER_BUBBLE },
-        .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("Seamadio"),
-        .cryId = CRY_SEAMADIO,
-        .natDexNum = NATIONAL_DEX_SEAMADIO,
-        .categoryName = _("Water"),
-        .height = 12,
-        .weight = 1500,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FAIRY, EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_MAGMA_ARMOR, ABILITY_DROUGHT, ABILITY_ORICHALCUM_PULSE },
+        .bodyColor = BODY_COLOR_RED,
+        .speciesName = _("Blastmadio"),
+        .cryId = CRY_BLASTMADIO,
+        .natDexNum = NATIONAL_DEX_BLASTMADIO,
+        .categoryName = _("Giga Explode"),
+        .height = 20,
+        .weight = 85,
         .description = COMPOUND_STRING(
-			"Seamadio is part of the MADIO family.\n" 
-            "It is by no means the strongest,\n"
-            "or even the most lovable, but\n"
-            "it's much better than KINGMADIO."),
+			"Blastmadio is one of the secret MADIOs.\n" 
+            "It is rarely seen and usually\n"
+            "hides from humans, preferring\n"
+            "to explode alone."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
-        .frontPic = gMonFrontPic_Seamadio,
+        .frontPic = gMonFrontPic_Blastmadio,
         .frontPicSize = MON_COORDS_SIZE(38, 37),
         .frontPicYOffset = 12,
         .frontAnimFrames = ANIM_FRAMES(
-            ANIMCMD_FRAME(0, 2),
-            ANIMCMD_FRAME(1, 38),
-            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 8),
+            ANIMCMD_FRAME(0, 8),
+            ANIMCMD_FRAME(1, 8),
+            ANIMCMD_FRAME(0, 8),
+            ANIMCMD_FRAME(1, 8),
+            ANIMCMD_FRAME(0, 8),
+            ANIMCMD_FRAME(1, 8),
+            ANIMCMD_FRAME(0, 8),
         ),
         .enemyMonElevation = 21,
-        .frontAnimId = ANIM_BACK_AND_LUNGE,
-        .backPic = gMonBackPic_Seamadio,
+        .frontAnimId = ANIM_GROW_TWICE,
+        .backPic = gMonBackPic_Blastmadio,
         .backPicSize = MON_COORDS_SIZE(39, 27),
-        .backPicYOffset = 3,
-        .backAnimId = BACK_ANIM_JOLT_RIGHT,
-        .palette = gMonPalette_Seamadio,
-        .shinyPalette = gMonShinyPalette_Seamadio,
-        .iconSprite = gMonIcon_Seamadio,
+        .backPicYOffset = 17,
+        .backAnimId = BACK_ANIM_SHAKE_GLOW_RED,
+        .palette = gMonPalette_Blastmadio,
+        .shinyPalette = gMonShinyPalette_Blastmadio,
+        .iconSprite = gMonIcon_Blastmadio,
         .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 17, SHADOW_SIZE_M)
-        FOOTPRINT(Seamadio)
+        FOOTPRINT(Blastmadio)
         /*OVERWORLD(
             sPicTable_Voltorb,
             SIZE_32x32,
@@ -5709,66 +8042,66 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
             gOverworldPalette_Voltorb,
             gShinyOverworldPalette_Voltorb
         )*/
-        .levelUpLearnset = sSeamadioLevelUpLearnset,
-        .teachableLearnset = sSeamadioTeachableLearnset,
+        .levelUpLearnset = sBlastmadioLevelUpLearnset,
+        .teachableLearnset = sBlastmadioTeachableLearnset,
     },
     
     [SPECIES_TREEMADIO] =
     {
-        .baseHP        = 55,
-        .baseAttack    = 40,
-        .baseDefense   = 55,
-        .baseSpeed     = 85,
-        .baseSpAttack  = 70,
-        .baseSpDefense = 55,
-        .types = MON_TYPES(TYPE_GHOST, TYPE_WATER),
+        .baseHP        = 255,
+        .baseAttack    = 15,
+        .baseDefense   = 75,
+        .baseSpeed     = 45,
+        .baseSpAttack  = 15,
+        .baseSpDefense = 15,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_GRASS),
         .catchRate = 45,
         .expYield = 94,
         .evYield_Speed = 1,
-        .itemRare = ITEM_WATER_STONE,
+        .itemRare = ITEM_LEAF_STONE,
         .genderRatio = MON_GENDERLESS,
         .eggCycles = 20,
         .friendship = 70,
-        .growthRate = GROWTH_FAST,
-        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2, EGG_GROUP_AMORPHOUS),
-        .abilities = { ABILITY_RUN_AWAY, ABILITY_ARENA_TRAP, ABILITY_WATER_BUBBLE },
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_GRASS, EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_CHLOROPHYLL, ABILITY_EFFECT_SPORE, ABILITY_HARVEST },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("Seamadio"),
-        .cryId = CRY_SEAMADIO,
-        .natDexNum = NATIONAL_DEX_SEAMADIO,
-        .categoryName = _("Water"),
-        .height = 12,
-        .weight = 1500,
+        .speciesName = _("Treemadio"),
+        .cryId = CRY_TREEMADIO,
+        .natDexNum = NATIONAL_DEX_TREEMADIO,
+        .categoryName = _("Grass"),
+        .height = 160,
+        .weight = 1000,
         .description = COMPOUND_STRING(
-			"Seamadio is part of the MADIO family.\n" 
-            "It is by no means the strongest,\n"
-            "or even the most lovable, but\n"
-            "it's much better than KINGMADIO."),
+			"Treemadio is the largest of the MADIOs.\n" 
+            "It feeds mostly on Wailord.\n"
+            "However, it is very light."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
-        .frontPic = gMonFrontPic_Seamadio,
+        .frontPic = gMonFrontPic_Treemadio,
         .frontPicSize = MON_COORDS_SIZE(38, 37),
         .frontPicYOffset = 12,
         .frontAnimFrames = ANIM_FRAMES(
             ANIMCMD_FRAME(0, 2),
-            ANIMCMD_FRAME(1, 38),
-            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 63),
+            ANIMCMD_FRAME(1, 32),
+            ANIMCMD_FRAME(0, 2),
         ),
         .enemyMonElevation = 21,
-        .frontAnimId = ANIM_BACK_AND_LUNGE,
-        .backPic = gMonBackPic_Seamadio,
+        .frontAnimId = ANIM_RISING_WOBBLE,
+        .backPic = gMonBackPic_Treemadio,
         .backPicSize = MON_COORDS_SIZE(39, 27),
         .backPicYOffset = 3,
-        .backAnimId = BACK_ANIM_JOLT_RIGHT,
-        .palette = gMonPalette_Seamadio,
-        .shinyPalette = gMonShinyPalette_Seamadio,
-        .iconSprite = gMonIcon_Seamadio,
-        .iconPalIndex = 2,
+        .backAnimId = BACK_ANIM_SHAKE_GLOW_GREEN,
+        .palette = gMonPalette_Treemadio,
+        .shinyPalette = gMonShinyPalette_Treemadio,
+        .iconSprite = gMonIcon_Treemadio,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 17, SHADOW_SIZE_M)
-        FOOTPRINT(Seamadio)
+        FOOTPRINT(Treemadio)
         /*OVERWORLD(
             sPicTable_Voltorb,
             SIZE_32x32,
@@ -5778,66 +8111,64 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
             gOverworldPalette_Voltorb,
             gShinyOverworldPalette_Voltorb
         )*/
-        .levelUpLearnset = sSeamadioLevelUpLearnset,
-        .teachableLearnset = sSeamadioTeachableLearnset,
+        .levelUpLearnset = sTreemadioLevelUpLearnset,
+        .teachableLearnset = sTreemadioTeachableLearnset,
     },
     
     [SPECIES_AEROMADIO] =
     {
-        .baseHP        = 55,
-        .baseAttack    = 40,
-        .baseDefense   = 55,
-        .baseSpeed     = 85,
-        .baseSpAttack  = 70,
-        .baseSpDefense = 55,
-        .types = MON_TYPES(TYPE_GHOST, TYPE_WATER),
+        .baseHP        = 40,
+        .baseAttack    = 95,
+        .baseDefense   = 25,
+        .baseSpeed     = 220,
+        .baseSpAttack  = 4,
+        .baseSpDefense = 60,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_FLYING),
         .catchRate = 45,
-        .expYield = 94,
+        .expYield = 149,
         .evYield_Speed = 1,
-        .itemRare = ITEM_WATER_STONE,
         .genderRatio = MON_GENDERLESS,
         .eggCycles = 20,
         .friendship = 70,
         .growthRate = GROWTH_FAST,
-        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2, EGG_GROUP_AMORPHOUS),
-        .abilities = { ABILITY_RUN_AWAY, ABILITY_ARENA_TRAP, ABILITY_WATER_BUBBLE },
-        .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("Seamadio"),
-        .cryId = CRY_SEAMADIO,
-        .natDexNum = NATIONAL_DEX_SEAMADIO,
-        .categoryName = _("Water"),
-        .height = 12,
-        .weight = 1500,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING, EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_EARLY_BIRD, ABILITY_KEEN_EYE, ABILITY_GALE_WINGS },
+        .bodyColor = BODY_COLOR_GRAY,
+        .speciesName = _("Aeromadio"),
+        .cryId = CRY_AEROMADIO,
+        .natDexNum = NATIONAL_DEX_AEROMADIO,
+        .categoryName = _("Blitz"),
+        .height = 15,
+        .weight = 415,
         .description = COMPOUND_STRING(
-			"Seamadio is part of the MADIO family.\n" 
-            "It is by no means the strongest,\n"
-            "or even the most lovable, but\n"
-            "it's much better than KINGMADIO."),
+			"Aeromadio is the fastest MADIO before\n" 
+            "Kingmadio. It can outfly a fighter\n"
+            "jet pilot."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
-        .frontPic = gMonFrontPic_Seamadio,
+        .frontPic = gMonFrontPic_Aeromadio,
         .frontPicSize = MON_COORDS_SIZE(38, 37),
         .frontPicYOffset = 12,
         .frontAnimFrames = ANIM_FRAMES(
             ANIMCMD_FRAME(0, 2),
-            ANIMCMD_FRAME(1, 38),
+            ANIMCMD_FRAME(1, 48),
             ANIMCMD_FRAME(0, 10),
         ),
         .enemyMonElevation = 21,
-        .frontAnimId = ANIM_BACK_AND_LUNGE,
-        .backPic = gMonBackPic_Seamadio,
+        .frontAnimId = ANIM_SWING_CONVEX_FAST_SHORT,
+        .backPic = gMonBackPic_Aeromadio,
         .backPicSize = MON_COORDS_SIZE(39, 27),
-        .backPicYOffset = 3,
-        .backAnimId = BACK_ANIM_JOLT_RIGHT,
-        .palette = gMonPalette_Seamadio,
-        .shinyPalette = gMonShinyPalette_Seamadio,
-        .iconSprite = gMonIcon_Seamadio,
-        .iconPalIndex = 2,
+        .backPicYOffset = 19,
+        .backAnimId = BACK_ANIM_CIRCLE_COUNTERCLOCKWISE,
+        .palette = gMonPalette_Aeromadio,
+        .shinyPalette = gMonShinyPalette_Aeromadio,
+        .iconSprite = gMonIcon_Aeromadio,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 17, SHADOW_SIZE_M)
-        FOOTPRINT(Seamadio)
+        FOOTPRINT(Aeromadio)
         /*OVERWORLD(
             sPicTable_Voltorb,
             SIZE_32x32,
@@ -5847,66 +8178,67 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
             gOverworldPalette_Voltorb,
             gShinyOverworldPalette_Voltorb
         )*/
-        .levelUpLearnset = sSeamadioLevelUpLearnset,
-        .teachableLearnset = sSeamadioTeachableLearnset,
+        .levelUpLearnset = sAeromadioLevelUpLearnset,
+        .teachableLearnset = sAeromadioTeachableLearnset,
     },
     
     [SPECIES_NORMADIO] =
     {
-        .baseHP        = 55,
-        .baseAttack    = 40,
-        .baseDefense   = 55,
-        .baseSpeed     = 85,
-        .baseSpAttack  = 70,
-        .baseSpDefense = 55,
-        .types = MON_TYPES(TYPE_GHOST, TYPE_WATER),
-        .catchRate = 45,
-        .expYield = 94,
+        .baseHP        = 200,
+        .baseAttack    = 60,
+        .baseDefense   = 65,
+        .baseSpeed     = 100,
+        .baseSpAttack  = 40,
+        .baseSpDefense = 65,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_NORMAL),
+        .catchRate = 200,
+        .expYield = 108,
         .evYield_Speed = 1,
-        .itemRare = ITEM_WATER_STONE,
         .genderRatio = MON_GENDERLESS,
         .eggCycles = 20,
         .friendship = 70,
-        .growthRate = GROWTH_FAST,
-        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2, EGG_GROUP_AMORPHOUS),
-        .abilities = { ABILITY_RUN_AWAY, ABILITY_ARENA_TRAP, ABILITY_WATER_BUBBLE },
-        .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("Seamadio"),
-        .cryId = CRY_SEAMADIO,
-        .natDexNum = NATIONAL_DEX_SEAMADIO,
-        .categoryName = _("Water"),
-        .height = 12,
-        .weight = 1500,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG, EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_HUSTLE, ABILITY_CLEAR_BODY, ABILITY_BALL_FETCH },
+        .bodyColor = BODY_COLOR_PINK,
+        .speciesName = _("Normadio"),
+        .cryId = CRY_NORMADIO,
+        .natDexNum = NATIONAL_DEX_NORMADIO,
+        .categoryName = _("Normal Ball"),
+        .height = 11,
+        .weight = 648,
         .description = COMPOUND_STRING(
-			"Seamadio is part of the MADIO family.\n" 
-            "It is by no means the strongest,\n"
-            "or even the most lovable, but\n"
-            "it's much better than KINGMADIO."),
+			"It looks a lot like a ping pong ball.\n" 
+            "\n"
+            "\n"
+            "With a nose."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
-        .frontPic = gMonFrontPic_Seamadio,
+        .frontPic = gMonFrontPic_Normadio,
         .frontPicSize = MON_COORDS_SIZE(38, 37),
         .frontPicYOffset = 12,
         .frontAnimFrames = ANIM_FRAMES(
             ANIMCMD_FRAME(0, 2),
-            ANIMCMD_FRAME(1, 38),
-            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 60),
+            ANIMCMD_FRAME(1, 60),
+            ANIMCMD_FRAME(1, 60),
+            ANIMCMD_FRAME(0, 1),
         ),
         .enemyMonElevation = 21,
-        .frontAnimId = ANIM_BACK_AND_LUNGE,
-        .backPic = gMonBackPic_Seamadio,
+        .frontAnimId = ANIM_CONVEX_DOUBLE_ARC_SLOW,
+        .backPic = gMonBackPic_Normadio,
         .backPicSize = MON_COORDS_SIZE(39, 27),
         .backPicYOffset = 3,
-        .backAnimId = BACK_ANIM_JOLT_RIGHT,
-        .palette = gMonPalette_Seamadio,
-        .shinyPalette = gMonShinyPalette_Seamadio,
-        .iconSprite = gMonIcon_Seamadio,
-        .iconPalIndex = 2,
+        .backAnimId = BACK_ANIM_CONVEX_DOUBLE_ARC,
+        .palette = gMonPalette_Normadio,
+        .shinyPalette = gMonShinyPalette_Normadio,
+        .iconSprite = gMonIcon_Normadio,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 17, SHADOW_SIZE_M)
-        FOOTPRINT(Seamadio)
+        FOOTPRINT(Normadio)
         /*OVERWORLD(
             sPicTable_Voltorb,
             SIZE_32x32,
@@ -5916,66 +8248,97 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
             gOverworldPalette_Voltorb,
             gShinyOverworldPalette_Voltorb
         )*/
-        .levelUpLearnset = sSeamadioLevelUpLearnset,
-        .teachableLearnset = sSeamadioTeachableLearnset,
+        .levelUpLearnset = sNormadioLevelUpLearnset,
+        .teachableLearnset = sNormadioTeachableLearnset,
     },
     
     [SPECIES_KINGMADIO] =
     {
-        .baseHP        = 55,
-        .baseAttack    = 40,
-        .baseDefense   = 55,
-        .baseSpeed     = 85,
-        .baseSpAttack  = 70,
-        .baseSpDefense = 55,
-        .types = MON_TYPES(TYPE_GHOST, TYPE_WATER),
-        .catchRate = 45,
-        .expYield = 94,
-        .evYield_Speed = 1,
-        .itemRare = ITEM_WATER_STONE,
+        .baseHP        = 1,
+        .baseAttack    = 1,
+        .baseDefense   = 1,
+        .baseSpeed     = 255,
+        .baseSpAttack  = 1,
+        .baseSpDefense = 1,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_DARK),
+        .catchRate = 1,
+        .expYield = 999,
+        .evYield_Speed = 3,
+        .itemCommon = ITEM_LUM_BERRY,
+        .itemRare = ITEM_MOON_STONE,
         .genderRatio = MON_GENDERLESS,
         .eggCycles = 20,
         .friendship = 70,
-        .growthRate = GROWTH_FAST,
-        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2, EGG_GROUP_AMORPHOUS),
-        .abilities = { ABILITY_RUN_AWAY, ABILITY_ARENA_TRAP, ABILITY_WATER_BUBBLE },
+        .growthRate = GROWTH_FLUCTUATING,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS, EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_WONDER_GUARD, ABILITY_NONE, ABILITY_SUPREME_OVERLORD },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("Seamadio"),
-        .cryId = CRY_SEAMADIO,
-        .natDexNum = NATIONAL_DEX_SEAMADIO,
-        .categoryName = _("Water"),
+        .speciesName = _("Kingmadio"),
+        .cryId = CRY_KINGMADIO,
+        .natDexNum = NATIONAL_DEX_KINGMADIO,
+        .categoryName = _("Deathless"),
         .height = 12,
         .weight = 1500,
         .description = COMPOUND_STRING(
-			"Seamadio is part of the MADIO family.\n" 
-            "It is by no means the strongest,\n"
-            "or even the most lovable, but\n"
-            "it's much better than KINGMADIO."),
+			"Kingmadio cannot die. When its body\n" 
+            "becomes old, a new Kingmadio forms around\n"
+            "the old one's brain at its core, and so\n"
+            "it grows a new body and lives forever."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
-        .frontPic = gMonFrontPic_Seamadio,
+        .frontPic = gMonFrontPic_Kingmadio,
         .frontPicSize = MON_COORDS_SIZE(38, 37),
         .frontPicYOffset = 12,
         .frontAnimFrames = ANIM_FRAMES(
             ANIMCMD_FRAME(0, 2),
-            ANIMCMD_FRAME(1, 38),
-            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 2),
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 2),
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 2),
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 2),
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 2),
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 2),
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 2),
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 2),
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 2),
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 2),
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 2),
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 2),
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 2),
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 2),
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 2),
+            ANIMCMD_FRAME(0, 2),
+            ANIMCMD_FRAME(1, 2),
+            ANIMCMD_FRAME(0, 2),
         ),
         .enemyMonElevation = 21,
-        .frontAnimId = ANIM_BACK_AND_LUNGE,
-        .backPic = gMonBackPic_Seamadio,
+        .frontAnimId = ANIM_FIGURE_8,
+        .backPic = gMonBackPic_Kingmadio,
         .backPicSize = MON_COORDS_SIZE(39, 27),
         .backPicYOffset = 3,
-        .backAnimId = BACK_ANIM_JOLT_RIGHT,
-        .palette = gMonPalette_Seamadio,
-        .shinyPalette = gMonShinyPalette_Seamadio,
-        .iconSprite = gMonIcon_Seamadio,
+        .backAnimId = BACK_ANIM_CONVEX_DOUBLE_ARC,
+        .palette = gMonPalette_Kingmadio,
+        .shinyPalette = gMonShinyPalette_Kingmadio,
+        .iconSprite = gMonIcon_Kingmadio,
         .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 17, SHADOW_SIZE_M)
-        FOOTPRINT(Seamadio)
+        FOOTPRINT(Kingmadio)
         /*OVERWORLD(
             sPicTable_Voltorb,
             SIZE_32x32,
@@ -5985,8 +8348,8 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
             gOverworldPalette_Voltorb,
             gShinyOverworldPalette_Voltorb
         )*/
-        .levelUpLearnset = sSeamadioLevelUpLearnset,
-        .teachableLearnset = sSeamadioTeachableLearnset,
+        .levelUpLearnset = sKingmadioLevelUpLearnset,
+        .teachableLearnset = sKingmadioTeachableLearnset,
     },
 
 #endif //P_FAMILY_MADIO

@@ -264,6 +264,9 @@ RustboroCity_Gym_Text_RegisteredRoxanne:
 	.string "in the POKéNAV.$"
 
 RustboroCity_Gym_Text_RoxannePreRematch:
+	.string "A$"
+	
+RustboroCity_Gym_Text_RoxannePreRematchOld:
 	.string "ROXANNE: I'm so glad to see you again.\n"
 	.string "I'm ROXANNE, the GYM LEADER here.\p"
 	.string "I'm sure we've both experienced many\n"
@@ -272,6 +275,9 @@ RustboroCity_Gym_Text_RoxannePreRematch:
 	.string "we've become. Let us battle!$"
 
 RustboroCity_Gym_Text_RoxanneRematchDefeat:
+	.string "b$"
+
+RustboroCity_Gym_Text_RoxanneRematchDefeatOld:
 	.string "Grr…\n"
 	.string "Again, I have lost…$"
 

@@ -21,6 +21,9 @@ static const u16 sCharizardFormSpeciesIdTable[] = {
 #if P_GIGANTAMAX_FORMS
     SPECIES_CHARIZARD_GMAX,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_CHARIZARD_MOE,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_CHARMANDER
@@ -47,6 +50,9 @@ static const u16 sButterfreeFormSpeciesIdTable[] = {
 #if P_GIGANTAMAX_FORMS
     SPECIES_BUTTERFREE_GMAX,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_BUTTERFREE_MOE,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_CATERPIE
@@ -66,6 +72,9 @@ static const u16 sPidgeotFormSpeciesIdTable[] = {
     SPECIES_PIDGEOT,
 #if P_MEGA_EVOLUTIONS
     SPECIES_PIDGEOT_MEGA,
+#endif
+#if P_EXTRA_FORMS
+    SPECIES_PIDGEOT_MOE,
 #endif
     FORM_SPECIES_END,
 };
@@ -200,6 +209,9 @@ static const u16 sDugtrioFormSpeciesIdTable[] = {
     SPECIES_DUGTRIO,
 #if P_ALOLAN_FORMS
     SPECIES_DUGTRIO_ALOLA,
+#endif
+#if P_EXTRA_FORMS
+    SPECIES_DUGTRIO_MOE,
 #endif
     FORM_SPECIES_END,
 };
@@ -586,6 +598,9 @@ static const u16 sSnorlaxFormSpeciesIdTable[] = {
     SPECIES_SNORLAX,
 #if P_GIGANTAMAX_FORMS
     SPECIES_SNORLAX_GMAX,
+#endif
+#if P_EXTRA_FORMS
+    SPECIES_SNORLAX_SHOES,
 #endif
     FORM_SPECIES_END,
 };
@@ -2859,6 +2874,18 @@ static const u16 sMissingNoFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_MISSINGNO
 
+// Extra forms - Moémon
+
+#if P_FAMILY_ELECTABUZZ
+static const u16 sElectabuzzFormSpeciesIdTable[] = {
+    SPECIES_ELECTABUZZ,
+#if P_EXTRA_FORMS
+    SPECIES_ELECTABUZZ_MOE,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_ELECTABUZZ
+
 // Extra forms - Prism
 
 #if P_FAMILY_PORYGON
@@ -2890,6 +2917,7 @@ static const u16 sVaporeonFormSpeciesIdTable[] = {
     SPECIES_VAPOREON,
 #if P_EXTRA_FORMS
     SPECIES_VAPOREON_XG,
+    SPECIES_VAPOREON_MOE,
 #endif
     FORM_SPECIES_END,
 };

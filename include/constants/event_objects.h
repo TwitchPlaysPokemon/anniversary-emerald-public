@@ -314,24 +314,28 @@
 #define OBJ_EVENT_GFX_ETHAN_HGSS                 306
 #define OBJ_EVENT_GFX_GREEN_RED                  307
 #define OBJ_EVENT_GFX_ROBORED                    308
+#define OBJ_EVENT_GFX_GHOST                      309
+#define OBJ_EVENT_GFX_JENNA                      310
+#define OBJ_EVENT_GFX_ANON                       311
 // Extra NPCs
-#define OBJ_EVENT_GFX_LISIA                      309
-#define OBJ_EVENT_GFX_JASMINE                    310
-#define OBJ_EVENT_GFX_DAISY                      311
-#define OBJ_EVENT_GFX_FANTINA                    312
-#define OBJ_EVENT_GFX_NAOMI                      313
-#define OBJ_EVENT_GFX_JOHANNA                    314
-#define OBJ_EVENT_GFX_CASEY                      315
-#define OBJ_EVENT_GFX_LYDIA                      316
-#define OBJ_EVENT_GFX_PUMBLOOM                   317
-#define OBJ_EVENT_GFX_LOGAN                      318
-#define OBJ_EVENT_GFX_TRICK_MASTER               319
-#define OBJ_EVENT_GFX_COTTONBUN                  320
+#define OBJ_EVENT_GFX_LISIA                      312
+#define OBJ_EVENT_GFX_JASMINE                    313
+#define OBJ_EVENT_GFX_DAISY                      314
+#define OBJ_EVENT_GFX_FANTINA                    315
+#define OBJ_EVENT_GFX_NAOMI                      316
+#define OBJ_EVENT_GFX_JOHANNA                    317
+#define OBJ_EVENT_GFX_CASEY                      318
+#define OBJ_EVENT_GFX_LYDIA                      319
+#define OBJ_EVENT_GFX_PUMBLOOM                   320
+#define OBJ_EVENT_GFX_LOGAN                      321
+#define OBJ_EVENT_GFX_TRICK_MASTER               322
+#define OBJ_EVENT_GFX_COTTONBUN                  323
+#define OBJ_EVENT_GFX_SNORLAX_SHOES              324
 
 // NOTE: The maximum amount of object events has been expanded from 255 to 65535.
 // Since dynamic graphics ids still require at least 16 free values, the actual limit
 // is 65519, but even considering follower Pokémon, this should be more than enough :)
-#define NUM_OBJ_EVENT_GFX                        321
+#define NUM_OBJ_EVENT_GFX                        325
 
 
 // These are dynamic object gfx ids.
@@ -524,6 +528,9 @@
 #define OBJ_EVENT_PAL_TAG_ETHAN_HGSS              0x1160
 #define OBJ_EVENT_PAL_TAG_GREEN_RED               0x1161
 #define OBJ_EVENT_PAL_TAG_ROBORED                 0x1162
+#define OBJ_EVENT_PAL_TAG_GHOST                   0x1163
+#define OBJ_EVENT_PAL_TAG_JENNA                   0x1164
+#define OBJ_EVENT_PAL_TAG_ANON                    0x1165
 // Extra NPCs
 #define OBJ_EVENT_PAL_TAG_LISIA                   0x1180
 #define OBJ_EVENT_PAL_TAG_JASMINE                 0x1181
@@ -535,6 +542,8 @@
 #define OBJ_EVENT_PAL_TAG_PUMBLOOM                0x1187
 #define OBJ_EVENT_PAL_TAG_TRICK_MASTER            0x1188
 #define OBJ_EVENT_PAL_TAG_COTTONBUN               0x1189
+//Extra Field Event
+#define OBJ_EVENT_PAL_TAG_DISGUISE                0x1190
 
 #if OW_FOLLOWERS_POKEBALLS
 // Vanilla

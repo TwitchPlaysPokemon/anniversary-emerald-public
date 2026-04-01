@@ -295,6 +295,9 @@ FortreeCity_Gym_Text_GymStatueCertified:
 	.string "{PLAYER}$"
 
 FortreeCity_Gym_Text_WinonaPreRematch:
+	.string "up$"
+
+FortreeCity_Gym_Text_WinonaPreRematchOld:
 	.string "WINONA: We humans can never escape\n"
 	.string "gravity's pull on the ground.\p"
 	.string "But by striving for excellence,\n"
@@ -305,6 +308,9 @@ FortreeCity_Gym_Text_WinonaPreRematch:
 	.string "at full flight!$"
 
 FortreeCity_Gym_Text_WinonaRematchDefeat:
+	.string "down$"
+
+FortreeCity_Gym_Text_WinonaRematchDefeatOld:
 	.string "I failed to reach your height again…$"
 
 FortreeCity_Gym_Text_WinonaPostRematch:

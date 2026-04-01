@@ -1627,6 +1627,18 @@ static const struct SpriteFrameImage sPicTable_Robored[] = {
     overworld_ascending_frames(gObjectEventPic_Robored, 2, 4),
 };
 
+static const struct SpriteFrameImage sPicTable_Ghost[] = {
+    overworld_ascending_frames(gObjectEventPic_Ghost, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Jenna[] = {
+    overworld_ascending_frames(gObjectEventPic_Jenna, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Anon[] = {
+    overworld_ascending_frames(gObjectEventPic_Anon, 2, 4),
+};
+
 // Extra NPCs
 
 static const struct SpriteFrameImage sPicTable_Lisia[] = {
@@ -1686,4 +1698,16 @@ static const struct SpriteFrameImage sPicTable_TrickMaster[] = {
 
 static const struct SpriteFrameImage sPicTable_Cottonbun[] = {
     overworld_ascending_frames(gObjectEventPic_Cottonbun, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SnorlaxShoes[] = {
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
+    obj_frame_tiles(gObjectEventPic_SnorlaxShoes),
 };

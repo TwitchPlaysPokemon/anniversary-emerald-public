@@ -381,6 +381,9 @@ SootopolisCity_Gym_1F_Text_GymStatueCertified:
 	.string "{PLAYER}$"
 
 SootopolisCity_Gym_1F_Text_JuanPreRematch:
+	.string "ZL+ZR$"
+
+SootopolisCity_Gym_1F_Text_JuanPreRematchOld:
 	.string "JUAN: Ah, this GYM had returned to its\n"
 	.string "usual state of serenity…\p"
 	.string "But our young typhoon has returned\n"
@@ -390,6 +393,9 @@ SootopolisCity_Gym_1F_Text_JuanPreRematch:
 	.string "as often as you wish!$"
 
 SootopolisCity_Gym_1F_Text_JuanRematchDefeat:
+	.string "y+cdown$"
+
+SootopolisCity_Gym_1F_Text_JuanRematchDefeatOld:
 	.string "Ahahaha, you are the winner!\n"
 	.string "You have defeated me again!$"
 

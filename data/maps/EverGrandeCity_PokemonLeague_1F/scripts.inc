@@ -4,15 +4,31 @@ EverGrandeCity_PokemonLeague_1F_MapScripts::
 	.byte 0
 
 EverGrandeCity_PokemonLeague_1F_OnTransition:
-	setrespawn HEAL_LOCATION_EVER_GRANDE_CITY_POKEMON_LEAGUE
-	setflag FLAG_LANDMARK_POKEMON_LEAGUE
+	call_if_set FLAG_HIDE_LEAGUE_RED, EverGrandeCity_PokemonLeague_1F_EventScript_SetRespawn
 	call_if_unset FLAG_ENTERED_ELITE_FOUR, EverGrandeCity_PokemonLeague_1F_EventScript_GuardsBlockDoor
 	end
+	
+EverGrandeCity_PokemonLeague_1F_EventScript_SetRespawn::
+	setrespawn HEAL_LOCATION_EVER_GRANDE_CITY_POKEMON_LEAGUE
+	setflag FLAG_LANDMARK_POKEMON_LEAGUE
+	return
 
 EverGrandeCity_PokemonLeague_1F_EventScript_GuardsBlockDoor::
 	setobjectxyperm LOCALID_LEAGUE_GUARD_1, 9, 2
 	setobjectxyperm LOCALID_LEAGUE_GUARD_2, 10, 2
 	return
+	
+EverGrandeCity_PokemonLeague_1F_EventScript_LeagueRed::
+	chattybattle_single TRAINER_RED_LEAGUE, VictoryRoad_1F_Text_RedIntro, VictoryRoad_1F_Text_RedDefeat, EverGrandeCity_PokemonLeague_1F_EventScript_RemoveRed
+	end
+	
+EverGrandeCity_PokemonLeague_1F_EventScript_RemoveRed::
+	fadescreen FADE_TO_BLACK
+	setflag FLAG_HIDE_LEAGUE_RED
+	call EverGrandeCity_PokemonLeague_1F_EventScript_SetRespawn
+	removeobject LOCALID_LEAGUE_RED
+	fadescreen FADE_FROM_BLACK
+	end
 
 EverGrandeCity_PokemonLeague_1F_EventScript_Nurse::
 	setvar VAR_0x800B, LOCALID_LEAGUE_NURSE
@@ -41,6 +57,7 @@ EverGrandeCity_PokemonLeague_1F_Pokemart:
 	.2byte ITEM_FULL_HEAL
 	.2byte ITEM_REVIVE
 	.2byte ITEM_MAX_REPEL
+	.2byte ITEM_ABILITY_PATCH
 	pokemartlistend
 
 @ The door guards only check for FLAG_BADGE06_GET because Winonas badge is the only one that can be skipped
@@ -134,4 +151,10 @@ EverGrandeCity_PokemonLeague_1F_Text_HaventObtainedAllBadges:
 EverGrandeCity_PokemonLeague_1F_Text_GoForth:
 	.string "TRAINER! Believe in yourself and your\n"
 	.string "POKéMON, and go forth!$"
+
+VictoryRoad_1F_Text_RedIntro:
+	.string "…$"
+	
+VictoryRoad_1F_Text_RedDefeat:
+	.string "…$"
 

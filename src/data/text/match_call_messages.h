@@ -23,10 +23,10 @@ const u8 gText_MatchCallTuber_Ricky_Pokemon[] = _("WATER POKéMON are buddies.")
 const u8 gText_MatchCallTuber_Ricky_Intro1[] = _("It's not like I can't swim.");
 const u8 gText_MatchCallTuber_Ricky_Intro2[] = _("I just like my inner tube.");
 
-const u8 gText_MatchCallSisAndBro_LilaAndRoy_Strategy[] = _("We split our duties.");
-const u8 gText_MatchCallSisAndBro_LilaAndRoy_Pokemon[] = _("We like friendly POKéMON.");
-const u8 gText_MatchCallSisAndBro_LilaAndRoy_Intro1[] = _("We enjoy POKéMON together");
-const u8 gText_MatchCallSisAndBro_LilaAndRoy_Intro2[] = _("as sister and brother.");
+const u8 gText_MatchCallSisAndBro_LilaAndRoy_Strategy[] = _("I split duties.");
+const u8 gText_MatchCallSisAndBro_LilaAndRoy_Pokemon[] = _("I like friendly POKéMON.");
+const u8 gText_MatchCallSisAndBro_LilaAndRoy_Intro1[] = _("I enjoy POKéMON together");
+const u8 gText_MatchCallSisAndBro_LilaAndRoy_Intro2[] = _("with my whole family.");
 
 const u8 gText_MatchCallCooltrainer_Cristin_Strategy[] = _("I finish with power moves!");
 const u8 gText_MatchCallCooltrainer_Cristin_Pokemon[] = _("A mix of different types.");

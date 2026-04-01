@@ -374,6 +374,9 @@ LavaridgeTown_Gym_1F_Text_GymStatueCertified:
 	.string "{PLAYER}$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryPreRematch:
+	.string "left$"
+
+LavaridgeTown_Gym_1F_Text_FlanneryPreRematchOld:
 	.string "FLANNERY: Losing a battle isn't going\n"
 	.string "to deflate me.\p"
 	.string "I love POKéMON.\n"
@@ -383,6 +386,9 @@ LavaridgeTown_Gym_1F_Text_FlanneryPreRematch:
 	.string "in another battle!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryRematchDefeat:
+	.string "B+LEFT$"
+
+LavaridgeTown_Gym_1F_Text_FlanneryRematchDefeatOld:
 	.string "Whew!\n"
 	.string "On the verge of eruption!$"
 

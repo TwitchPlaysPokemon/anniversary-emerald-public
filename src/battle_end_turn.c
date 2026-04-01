@@ -1230,7 +1230,8 @@ static bool32 HandleEndTurnThirdEventBlock(u32 battler)
             for (gEffectBattler = 0; gEffectBattler < gBattlersCount; gEffectBattler++)
             {
                 if ((gBattleMons[gEffectBattler].status1 & STATUS1_SLEEP)
-                 && GetBattlerAbility(gEffectBattler) != ABILITY_SOUNDPROOF)
+                 && GetBattlerAbility(gEffectBattler) != ABILITY_SOUNDPROOF
+                 && GetBattlerAbility(gEffectBattler) != ABILITY_CACOPHONY)
                 {
                     gBattleMons[gEffectBattler].status1 &= ~STATUS1_SLEEP;
                     gBattleMons[gEffectBattler].volatiles.nightmare = FALSE;

@@ -6732,4 +6732,16 @@ static const struct SpriteFrameImage sPicTable_Pecharunt[] = {
 };
 #endif //P_FAMILY_PECHARUNT
 
+#if P_FAMILY_PHANCERO
+static const struct SpriteFrameImage sPicTable_Phancero[] = {
+    overworld_ascending_frames(gObjectEventPic_Phancero, 4, 4),
+};
+#endif //P_FAMILY_PHANCERO
+
+#if P_FAMILY_MADIO
+static const struct SpriteFrameImage sPicTable_Seamadio[] = {
+    overworld_ascending_frames(gObjectEventPic_Seamadio, 4, 4),
+};
+#endif //P_FAMILY_PECHARUNT
+
 #endif //OW_POKEMON_OBJECT_EVENTS

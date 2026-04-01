@@ -2120,6 +2120,18 @@ const u16 gItemIconPalette_UltraSusBall[] = INCBIN_U16("graphics/items/icon_pale
 const u32 gItemIcon_StrangerBall[] = INCBIN_U32("graphics/items/icons/strange_ball.4bpp.smol");
 const u16 gItemIconPalette_StrangerBall[] = INCBIN_U16("graphics/items/icon_palettes/strange_ball.gbapal");
 
+const u32 gItemIcon_EasyOrb[] = INCBIN_U32("graphics/items/icons/easy_orb.4bpp.smol");
+const u16 gItemIconPalette_EasyOrb[] = INCBIN_U16("graphics/items/icon_palettes/easy_orb.gbapal");
+
+const u32 gItemIcon_NormalOrb[] = INCBIN_U32("graphics/items/icons/normal_orb.4bpp.smol");
+const u16 gItemIconPalette_NormalOrb[] = INCBIN_U16("graphics/items/icon_palettes/normal_orb.gbapal");
+
+const u32 gItemIcon_LunaticOrb[] = INCBIN_U32("graphics/items/icons/lunatic_orb.4bpp.smol");
+const u16 gItemIconPalette_LunaticOrb[] = INCBIN_U16("graphics/items/icon_palettes/lunatic_orb.gbapal");
+
+const u32 gItemIcon_MoeBall[] = INCBIN_U32("graphics/items/icons/moe_ball.4bpp.smol");
+const u16 gItemIconPalette_MoeBall[] = INCBIN_U16("graphics/items/icon_palettes/poke_ball.gbapal");
+
 const u32 gItemIcon_PinkBow[] = INCBIN_U32("graphics/items/icons/pink_bow.4bpp.smol");
 const u16 gItemIconPalette_PinkBow[] = INCBIN_U16("graphics/items/icon_palettes/pink_bow.gbapal");
 
@@ -2140,6 +2152,9 @@ const u16 gItemIconPalette_SlowpokeTail[] = INCBIN_U16("graphics/items/icon_pale
 
 const u32 gItemIcon_GoldDust[] = INCBIN_U32("graphics/items/icons/gold_dust.4bpp.smol");
 const u16 gItemIconPalette_GoldDust[] = INCBIN_U16("graphics/items/icon_palettes/gold_dust.gbapal");
+
+const u32 gItemIcon_Blazer[] = INCBIN_U32("graphics/items/icons/blazer.4bpp.smol");
+const u16 gItemIconPalette_Blazer[] = INCBIN_U16("graphics/items/icon_palettes/blazer.gbapal");
 
 const u32 gItemIcon_RancidPokeblock[] = INCBIN_U32("graphics/items/icons/rancid_pokeblock.4bpp.smol");
 const u16 gItemIconPalette_RancidPokeblock[] = INCBIN_U16("graphics/items/icon_palettes/rancid_pokeblock.gbapal");

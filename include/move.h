@@ -64,9 +64,9 @@ struct MoveInfo
 {
     const u8 *name;
     const u8 *description;
-    enum BattleMoveEffects effect;
-    enum Type type:5;     // Up to 32
+    enum BattleMoveEffects effect:14;
     enum DamageCategory category:2;
+    enum Type type:7;     // Up to 128
     u16 power:9;    // up to 511
     // end of word
     u16 accuracy:7;

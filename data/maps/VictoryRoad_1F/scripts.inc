@@ -188,6 +188,12 @@ VictoryRoad_1F_EventScript_Katelynn::
 	trainerbattle_single TRAINER_KATELYNN, VictoryRoad_1F_Text_KatelynnIntro, VictoryRoad_1F_Text_KatelynnDefeat
 	msgbox VictoryRoad_1F_Text_KatelynnPostBattle, MSGBOX_AUTOCLOSE
 	end
+	
+VictoryRoad_1F_EventScript_Extra::
+	chattybattle_single TRAINER_JENNA, VictoryRoad_1F_Text_JennaIntro, VictoryRoad_1F_Text_JennaDefeat
+	chattyenable
+	msgbox VictoryRoad_1F_Text_JennaPostBattle, MSGBOX_AUTOCLOSE
+	end
 
 VictoryRoad_1F_Text_WallyNotGoingToLoseAnymore:
 	.string "WALLY: Hi! {PLAYER}!\p"
@@ -303,3 +309,12 @@ VictoryRoad_1F_Text_KatelynnDefeat:
 VictoryRoad_1F_Text_KatelynnPostBattle:
 	.string "Humph, go right on ahead.\n"
 	.string "See if I care.$"
+
+VictoryRoad_1F_Text_JennaIntro:
+	.string "DOWN$"
+
+VictoryRoad_1F_Text_JennaDefeat:
+	.string "UP$"
+
+VictoryRoad_1F_Text_JennaPostBattle:
+	.string "SELECT$"

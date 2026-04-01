@@ -1,9 +1,15 @@
 DewfordTown_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_RESUME, DewfordTown_Gym_OnResume
 	map_script MAP_SCRIPT_ON_TRANSITION, DewfordTown_Gym_OnTransition
 	.byte 0
+	
+DewfordTown_Gym_OnResume:
+	call_if_set FLAG_SYS_CTRL_OBJ_DELETE, DewfordTown_Gym_EventScript_TryRemovePhancero
+	end
 
 DewfordTown_Gym_OnTransition:
 	call DewfordTown_Gym_EventScript_SetFlashLevel
+	call_if_unset FLAG_DEFEATED_PHANCERO, DewfordTown_Gym_EventScript_ShowPhancero
 	end
 
 DewfordTown_Gym_EventScript_SetFlashLevel::
@@ -291,6 +297,47 @@ DewfordTown_Gym_EventScript_GymStatue::
 	releaseall
 	end
 
+DewfordTown_Gym_EventScript_TryRemovePhancero::
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Common_EventScript_NopReturn
+	removeobject LOCALID_DEWFORD_PHANCERO
+	return
+
+DewfordTown_Gym_EventScript_ShowPhancero::
+	clearflag FLAG_HIDE_PHANCERO
+	setvar VAR_TEMP_1, 1
+	return
+	
+DewfordTown_Gym_EventScript_Phancero::
+	lockall
+	playmoncry SPECIES_PHANCERO, CRY_MODE_ENCOUNTER
+	delay 40
+	waitmoncry
+	setvar VAR_LAST_TALKED, LOCALID_DEWFORD_PHANCERO
+	setwildbattle SPECIES_PHANCERO, 70
+	setflag FLAG_SYS_CTRL_OBJ_DELETE
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_CTRL_OBJ_DELETE
+	setvar VAR_TEMP_1, 0
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, DewfordTown_Gym_EventScript_DefeatedPhancero
+	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, DewfordTown_Gym_EventScript_RanFromPhancero
+	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, DewfordTown_Gym_EventScript_RanFromPhancero
+	setflag FLAG_DEFEATED_PHANCERO
+	releaseall
+	end
+
+DewfordTown_Gym_EventScript_DefeatedPhancero::
+	setflag FLAG_DEFEATED_PHANCERO
+	goto Common_EventScript_RemoveStaticPokemon
+	end
+
+DewfordTown_Gym_EventScript_RanFromPhancero::
+	setvar VAR_0x8004, SPECIES_PHANCERO
+	goto Common_EventScript_LegendaryFlewAway
+	end
+
 DewfordTown_Gym_Text_GymGuideAdvice:
 	.string "Hey, how's it going, CHAMPION-\n"
 	.string "bound {PLAYER}?\p"
@@ -442,6 +489,9 @@ DewfordTown_Gym_Text_GymStatueCertified:
 	.string "{PLAYER}$"
 
 DewfordTown_Gym_Text_BrawlyPreRematch:
+	.string "anarchy$"
+
+DewfordTown_Gym_Text_BrawlyPreRematchOld:
 	.string "BRAWLY: A wave may draw back, but it\n"
 	.string "always returns to the shore.\p"
 	.string "A giant wave of a talent like you…\n"
@@ -450,6 +500,9 @@ DewfordTown_Gym_Text_BrawlyPreRematch:
 	.string "you've gone!$"
 
 DewfordTown_Gym_Text_BrawlyRematchDefeat:
+	.string "democracy$"
+
+DewfordTown_Gym_Text_BrawlyRematchDefeatOld:
 	.string "Wow!\n"
 	.string "Swamped again!$"
 
