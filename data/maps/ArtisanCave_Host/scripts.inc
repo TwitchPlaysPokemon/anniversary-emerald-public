@@ -2,13 +2,22 @@ ArtisanCave_Host_MapScripts::
 	.byte 0
 
 MadioCave_EventScript_1::
-	chattybattle_single TRAINER_GHOST, MadioCave_Text_GhostIntro, MadioCave_Text_GhostDefeat
+	goto_if_set FLAG_TEMP_B, MadioCave_EventScript_1Doll
+	playbgm MUS_ENCOUNTER_COOL, FALSE
+	msgbox MadioCave_Text_GhostIntro, MSGBOX_NPC
+	chattybattle_no_intro TRAINER_GHOST, MadioCave_Text_GhostDefeat
 	chattyenable
 	msgbox MadioCave_Text_GhostPostBattle, MSGBOX_DEFAULT
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, MadioCave_EventScript_1Gift
+	msgbox MadioCave_Text_GhostPostBattle, MSGBOX_DEFAULT
+	
+MadioCave_EventScript_1Gift::
 	goto_if_set FLAG_SNAKEWOOD_DOLL, MadioCave_EventScript_1Doll
 	givedecoration DECOR_SEEDOT_DOLL
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowNoRoomForDecor
 	setflag FLAG_SNAKEWOOD_DOLL
+	setflag FLAG_TEMP_B
 	release
 	end
 	

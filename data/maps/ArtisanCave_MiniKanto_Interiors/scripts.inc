@@ -38,4 +38,3 @@ MiniKanto_Text_SSSDefeat:
 	
 MiniKanto_Text_SSSPostBattle:
 	.string "START+SELECT$"
-	
