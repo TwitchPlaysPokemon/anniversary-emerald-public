@@ -55,8 +55,9 @@
 #define GAME_STAT_PLAYED_BERRY_CRUSH          51
 #define GAME_STAT_DEXNAV_SCANNED              52
 #define GAME_STAT_HOSTS_BATTLED               53
+#define GAME_STAT_HUGS_RECEIVED               54
 
-#define NUM_USED_GAME_STATS                   54
+#define NUM_USED_GAME_STATS                   55
 #define NUM_GAME_STATS                        64
 
 #endif // GUARD_CONSTANTS_GAME_STAT_H
