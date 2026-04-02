@@ -179,9 +179,10 @@
 #define TRAINER_PIC_GHOST                161
 #define TRAINER_PIC_JENNA                162
 #define TRAINER_PIC_ANON                 163
-#define TRAINER_PIC_BIRCH                164
+#define TRAINER_PIC_PINK                 164
+#define TRAINER_PIC_BIRCH                165
 // End Hosts
-#define TRAINER_PIC_COUNT                165
+#define TRAINER_PIC_COUNT                166
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0

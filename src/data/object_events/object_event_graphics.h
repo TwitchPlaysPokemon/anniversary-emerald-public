@@ -497,6 +497,10 @@ const u32 gObjectEventPic_Jenna[] = INCBIN_U32("graphics/object_events/pics/peop
 const u16 gObjectEventPal_Jenna[] = INCBIN_U16("graphics/object_events/palettes/jenna.gbapal");
 const u32 gObjectEventPic_Anon[] = INCBIN_U32("graphics/object_events/pics/people/hosts/anon.4bpp");
 const u16 gObjectEventPal_Anon[] = INCBIN_U16("graphics/object_events/palettes/anon.gbapal");
+const u32 gObjectEventPic_Pink[] = INCBIN_U32("graphics/object_events/pics/people/hosts/pink.4bpp");
+const u16 gObjectEventPal_Pink[] = INCBIN_U16("graphics/object_events/palettes/pink.gbapal");
+const u32 gObjectEventPic_Hug[] = INCBIN_U32("graphics/object_events/pics/people/hosts/hug.4bpp");
+const u16 gObjectEventPal_Hug[] = INCBIN_U16("graphics/object_events/palettes/hug.gbapal");
 // Extra NPCs
 const u32 gObjectEventPic_Lisia[] = INCBIN_U32("graphics/object_events/pics/people/contestants/lisia.4bpp");
 const u16 gObjectEventPal_Lisia[] = INCBIN_U16("graphics/object_events/palettes/lisia.gbapal");

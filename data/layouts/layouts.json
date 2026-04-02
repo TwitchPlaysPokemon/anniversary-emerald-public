@@ -4475,7 +4475,7 @@
       "id": "LAYOUT_ARTISAN_CAVE_MINI_KANTO",
       "name": "ArtisanCave_MiniKanto_Layout",
       "width": 62,
-      "height": 59,
+      "height": 62,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Rustboro",
       "border_filepath": "data/layouts/ArtisanCave_MiniKanto/border.bin",
