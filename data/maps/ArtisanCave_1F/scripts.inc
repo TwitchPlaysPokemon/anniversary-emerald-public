@@ -35,10 +35,11 @@ MadioCave_EventScript_GHIIIOO::
 	end
 	
 MadioCave_EventScript_RandSanq::
-	call_if_unset FLAG_TEMP_C, MadioCave_EventScript_RandSanqBattle
+	goto_if_unset FLAG_TEMP_C, MadioCave_EventScript_RandSanqBattle
 	chattyenable
 	msgbox MadioCave_Text_AshPostBattle, MSGBOX_AUTOCLOSE
 	chattydisable
+	release
 	end
 
 MadioCave_EventScript_RandSanqBattle::	
@@ -47,6 +48,9 @@ MadioCave_EventScript_RandSanqBattle::
 	msgbox MadioCave_Text_AshIntro, MSGBOX_AUTOCLOSE
 	chattybattle_two_trainers TRAINER_RSR, MadioCave_Text_AshDefeat, TRAINER_RSB, MadioCave_Text_AshDefeat
 	chattydisable
+	setflag FLAG_TEMP_C
+	release
+	end
 
 MadioCave_Text_Sign:
 	.string "It's blank, apart from a pair of\n"
