@@ -1639,6 +1639,14 @@ static const struct SpriteFrameImage sPicTable_Anon[] = {
     overworld_ascending_frames(gObjectEventPic_Anon, 2, 4),
 };
 
+static const struct SpriteFrameImage sPicTable_Pink[] = {
+    overworld_ascending_frames(gObjectEventPic_Pink, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Hug[] = {
+    overworld_ascending_frames(gObjectEventPic_Hug, 2, 4),
+};
+
 // Extra NPCs
 
 static const struct SpriteFrameImage sPicTable_Lisia[] = {

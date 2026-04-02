@@ -17,7 +17,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_WOMAN_5",
       "x": 38,
-      "y": 26,
+      "y": 28,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
@@ -30,7 +30,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_MAN_3",
       "x": 39,
-      "y": 26,
+      "y": 28,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 0,
@@ -43,7 +43,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
       "x": 32,
-      "y": 46,
+      "y": 48,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_NONE",
       "movement_range_x": 0,
@@ -56,7 +56,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
       "x": 16,
-      "y": 5,
+      "y": 7,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_NONE",
       "movement_range_x": 0,
@@ -70,42 +70,42 @@
   "warp_events": [
     {
       "x": 53,
-      "y": 9,
+      "y": 11,
       "elevation": 0,
       "dest_map": "MAP_ARTISAN_CAVE_B1F",
       "dest_warp_id": "13"
     },
     {
       "x": 14,
-      "y": 6,
+      "y": 8,
       "elevation": 0,
       "dest_map": "MAP_ARTISAN_CAVE_MINI_KANTO_INTERIORS",
       "dest_warp_id": "0"
     },
     {
       "x": 50,
-      "y": 32,
+      "y": 34,
       "elevation": 0,
       "dest_map": "MAP_ARTISAN_CAVE_MINI_KANTO_INTERIORS",
       "dest_warp_id": "1"
     },
     {
       "x": 5,
-      "y": 40,
+      "y": 42,
       "elevation": 0,
       "dest_map": "MAP_ARTISAN_CAVE_MINI_KANTO_INTERIORS",
       "dest_warp_id": "2"
     },
     {
       "x": 3,
-      "y": 20,
+      "y": 22,
       "elevation": 0,
       "dest_map": "MAP_ARTISAN_CAVE_MINI_KANTO_INTERIORS",
       "dest_warp_id": "6"
     },
     {
       "x": 5,
-      "y": 7,
+      "y": 9,
       "elevation": 0,
       "dest_map": "MAP_ARTISAN_CAVE_MINI_KANTO_GYM",
       "dest_warp_id": "0"
@@ -116,7 +116,7 @@
     {
       "type": "sign",
       "x": 26,
-      "y": 21,
+      "y": 23,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "MiniKanto_EventScript_Sign"
