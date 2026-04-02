@@ -49,6 +49,15 @@ Route111_WinstrateFamilysHouse_EventScript_Vicky::
 	setflag FLAG_TEMP_4
 	goto Route111_WinstrateFamilysHouse_EventScript_FaceOriginalDirection
 	end
+	
+Route111_WinstrateFamilysHouse_EventScript_Vito::
+	lock
+	faceplayer
+	setvar VAR_0x8008, LOCALID_WINSTRATE_HOUSE_VITO
+	chattyenable
+	msgbox Route111_WinstrateFamilysHouse_Text_EverGrandeCity, MSGBOX_DEFAULT
+	goto Route111_WinstrateFamilysHouse_EventScript_FaceOriginalDirection
+	end
 
 Route111_WinstrateFamilysHouse_EventScript_AlreadySpokenTo::
 	chattyenable
@@ -107,3 +116,7 @@ Route111_WinstrateFamilysHouse_Text_GrandsonStrongShort:
 	.string "Knowing him, he could be the\n"
 	.string "CHAMPION already!$"
 
+Route111_WinstrateFamilysHouse_Text_EverGrandeCity:
+	.string "Our battle… It will forever\n" 
+	.string "commemorate my visit to Ever\l"
+	.string "Grande City!$"
