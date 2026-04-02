@@ -22820,6 +22820,23 @@ static const struct LevelUpMove sSilviperLevelUpLearnset[] = {
 };
 #endif //P_FAMILY_SEVIPER
 
+#if P_FAMILY_CUBBURN
+static const struct LevelUpMove sBruinusLevelUpLearnset[] = {
+    LEVEL_UP_MOVE(  1, MOVE_SCRATCH),
+    LEVEL_UP_MOVE(  1, MOVE_LEER),
+    LEVEL_UP_MOVE(  1, MOVE_EMBER),
+    LEVEL_UP_MOVE(  1, MOVE_SAND_ATTACK),
+    LEVEL_UP_MOVE( 18, MOVE_BITE),
+    LEVEL_UP_MOVE( 24, MOVE_SCARY_FACE),
+    LEVEL_UP_MOVE( 29, MOVE_FLAME_WHEEL),
+    LEVEL_UP_MOVE( 35, MOVE_FURY_SWIPES),
+    LEVEL_UP_MOVE( 42, MOVE_REST),
+    LEVEL_UP_MOVE( 50, MOVE_SLASH),
+    LEVEL_UP_MOVE( 58, MOVE_FLAMETHROWER),
+    LEVEL_UP_END
+};
+#endif //P_FAMILY_CUBBURN
+
 #if P_FAMILY_KOTORA
 static const struct LevelUpMove sRaitoraLevelUpLearnset[] = {
     LEVEL_UP_MOVE(  1, MOVE_TACKLE),

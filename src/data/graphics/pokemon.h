@@ -27322,6 +27322,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 
 // Extra Pokémon - SpaceWorld Gold
 
+#if P_FAMILY_CUBBURN
+    const u32 gMonFrontPic_Bruinus[] = INCBIN_U32("graphics/pokemon/bruinus/anim_front.4bpp.smol");
+    const u16 gMonPalette_Bruinus[] = INCBIN_U16("graphics/pokemon/bruinus/normal.gbapal");
+    const u32 gMonBackPic_Bruinus[] = INCBIN_U32("graphics/pokemon/bruinus/back.4bpp.smol");
+    const u16 gMonShinyPalette_Bruinus[] = INCBIN_U16("graphics/pokemon/bruinus/shiny.gbapal");
+    const u8 gMonIcon_Bruinus[] = INCBIN_U8("graphics/pokemon/bruinus/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Bruinus[] = INCBIN_U8("graphics/pokemon/bruinus/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Bruinus[] = INCBIN_COMP("graphics/pokemon/bruinus/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Bruinus[] = INCBIN_U16("graphics/pokemon/bruinus/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Bruinus[] = INCBIN_U16("graphics/pokemon/bruinus/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_CUBBURN
+
 #if P_FAMILY_KOTORA
     const u32 gMonFrontPic_Raitora[] = INCBIN_U32("graphics/pokemon/raitora/anim_front.4bpp.smol");
     const u16 gMonPalette_Raitora[] = INCBIN_U16("graphics/pokemon/raitora/normal.gbapal");

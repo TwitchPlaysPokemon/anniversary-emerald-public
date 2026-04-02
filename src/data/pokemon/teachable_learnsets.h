@@ -42377,6 +42377,37 @@ static const u16 sPrimarinaXTeachableLearnset[] = {
 };
 #endif //P_FAMILY_POPPLIO
 
+#if P_FAMILY_CUBBURN
+static const u16 sBruinusTeachableLearnset[] = {
+    MOVE_CUT,
+    MOVE_DEFENSE_CURL,
+    MOVE_DIG,
+    MOVE_DOUBLE_TEAM,
+    MOVE_EARTHQUAKE,
+    MOVE_ENDURE,
+    MOVE_FIRE_BLAST,
+    MOVE_FIRE_PUNCH,
+    MOVE_FLAMETHROWER,
+    MOVE_FURY_CUTTER,
+    MOVE_HYPER_BEAM,
+    MOVE_IRON_TAIL,
+    MOVE_MUD_SLAP,
+    MOVE_PROTECT,
+    MOVE_REST,
+    MOVE_ROAR,
+    MOVE_ROCK_SMASH,
+    MOVE_ROLLOUT,
+    MOVE_SHADOW_BALL,
+    MOVE_SLEEP_TALK,
+    MOVE_STRENGTH,
+    MOVE_SUNNY_DAY,
+    MOVE_SWAGGER,
+    MOVE_SWIFT,
+    MOVE_TOXIC,
+    MOVE_UNAVAILABLE,
+};
+#endif //P_FAMILY_CUBBURN
+
 #if P_FAMILY_KOTORA
 static const u16 sRaitoraTeachableLearnset[] = {
     MOVE_CUT,

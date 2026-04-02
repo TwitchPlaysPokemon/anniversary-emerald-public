@@ -3496,6 +3496,76 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 
 // SpaceWorld Gold
 
+#if P_FAMILY_CUBBURN
+    [SPECIES_BRUINUS] =
+    {
+        .baseHP        = 85,
+        .baseAttack    = 103,
+        .baseDefense   = 85,
+        .baseSpeed     = 96,
+        .baseSpAttack  = 95,
+        .baseSpDefense = 70,
+        .types = MON_TYPES(TYPE_FIRE),
+        .catchRate = 45,
+        .expYield = 209,
+        .evYield_SpAttack = 3,
+		//.itemRare = ITEM_FIRE_TAIL,
+        .genderRatio = PERCENT_FEMALE(12.5),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_BLAZE, ABILITY_NONE, ABILITY_FLASH_FIRE },
+        .bodyColor = BODY_COLOR_RED,
+        .speciesName = _("Bruinus"),
+        .cryId = CRY_BRUINUS, // Placeholder
+        .natDexNum = NATIONAL_DEX_BRUINUS,
+        .categoryName = _("Deep Flame"),
+        .height = 18,
+        .weight = 989,
+        .description = COMPOUND_STRING(
+			"Its body heat causes the air around it to\n" 
+			"become incredibly hot. The fibres of its\n"
+			"mane are infused with explosive material,\n"
+			"so it can explode its whole neck at will."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 268,
+        .trainerOffset = 1,
+        .frontPic = gMonFrontPic_Bruinus,
+        .frontPicSize = MON_COORDS_SIZE(56, 64),
+        .frontPicYOffset = 2,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 40),
+            ANIMCMD_FRAME(0, 5),
+        ),
+        .frontAnimId = ANIM_GROW_STUTTER,
+        .frontAnimDelay = 10,
+        .backPic = gMonBackPic_Bruinus,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_SHAKE_GLOW_RED,
+        .palette = gMonPalette_Bruinus,
+        .shinyPalette = gMonShinyPalette_Bruinus,
+        .iconSprite = gMonIcon_Bruinus,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(7, 8, SHADOW_SIZE_L)
+        FOOTPRINT(Bruinus)
+        /*OVERWORLD(
+            sPicTable_Bruinus,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Bruinus,
+            gShinyOverworldPalette_Bruinus
+        )*/
+        .levelUpLearnset = sBruinusLevelUpLearnset,
+        .teachableLearnset = sBruinusTeachableLearnset,
+    },
+#endif //P_FAMILY_CUBBURN
+
 #if P_FAMILY_KOTORA
     [SPECIES_RAITORA] =
     {
@@ -3519,7 +3589,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .abilities = { ABILITY_STATIC, ABILITY_NONE, ABILITY_LIGHTNING_ROD },
         .bodyColor = BODY_COLOR_YELLOW,
         .speciesName = _("Raitora"),
-        .cryId = CRY_RAITORA,
+        .cryId = CRY_RAITORA, // Placeholder
         .natDexNum = NATIONAL_DEX_RAITORA,
         .categoryName = _("Prowler"),
         .height = 15,
