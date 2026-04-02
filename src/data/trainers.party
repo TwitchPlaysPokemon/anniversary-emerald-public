@@ -25134,17 +25134,17 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_NOLAND ===
-Name: NOLAND
+Name: AZURE
 Class: Factory Head
-Pic: Factory Head Noland
-Gender: Male
+Pic: Azure
+Gender: Female
 Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Beldum
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Phancero
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_LUCY ===
 Name: LUCY
