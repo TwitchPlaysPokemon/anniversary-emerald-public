@@ -2275,7 +2275,7 @@
       "MOVE_HYPER_BEAM",
       "MOVE_PROTECT",
       "MOVE_RAIN_DANCE",
-      "MOVE_ ENDURE",
+      "MOVE_ENDURE",
       "MOVE_THUNDER",
       "MOVE_RETURN",
       "MOVE_MEGAPHONE",
@@ -2297,6 +2297,93 @@
       "MOVE_LIGHT_SCREEN",
       "MOVE_PAY_DAY",
       "MOVE_ROAR"
+	]
+  },
+  "LURREEL": {
+    "LevelMoves": [
+      {
+        "Level": "1",
+        "Move": "MOVE_TACKLE"
+      },
+      {
+        "Level": "1",
+        "Move": "MOVE_GROWL"
+      },
+      {
+        "Level": " 1",
+        "Move": "MOVE_BUBBLE"
+      },
+      {
+        "Level": " 6",
+        "Move": "MOVE_DEFENSE_CURL"
+      },
+      {
+        "Level": "10",
+        "Move": "MOVE_RAGE"
+      },
+      {
+        "Level": "15",
+        "Move": "MOVE_SUPERSONIC"
+      },
+      {
+        "Level": "19",
+        "Move": "MOVE_BUBBLEBEAM"
+      },
+      {
+        "Level": "24",
+        "Move": "MOVE_SCREECH"
+      },
+      {
+        "Level": "28",
+        "Move": "MOVE_IRON_TAIL"
+      },
+      {
+        "Level": "34",
+        "Move": "MOVE_ACID_ARMOR"
+      },
+      {
+        "Level": "39",
+        "Move": "MOVE_SCARY_FACE"
+      },
+      {
+        "Level": "46",
+        "Move": "MOVE_CRUNCH"
+      },
+      {
+        "Level": "52",
+        "Move": "MOVE_HYDRO_PUMP"
+      }
+    ],
+    "PreEvoMoves": [
+	],
+    "TMMoves": [
+      "MOVE_TOXIC",
+      "MOVE_HIDDEN_POWER",
+      "MOVE_BLIZZARD",
+      "MOVE_HYPER_BEAM",
+      "MOVE_PROTECT",
+      "MOVE_RAIN_DANCE",
+      "MOVE_ENDURE",
+      "MOVE_IRON_TAIL",
+      "MOVE_RETURN",
+      "MOVE_MEGAPHONE",
+      "MOVE_MUD_SLAP",
+      "MOVE_DOUBLE_TEAM",
+      "MOVE_SWIFT",
+      "MOVE_DEFENSE_CURL",
+      "MOVE_ROCK_HEAD",
+      "MOVE_REST",
+      "MOVE_SURF",
+      "MOVE_WATERFALL",
+      "MOVE_WHIRLPOOL"
+    ],
+    "TutorMoves": [
+	],
+    "EggMoves": [
+      "MOVE_RAIN_DANCE",
+      "MOVE_FAINT_ATTACK",
+      "MOVE_HAZE",
+      "MOVE_SWAGGER"
 	]
   },
   "ANEDEPAMI": {

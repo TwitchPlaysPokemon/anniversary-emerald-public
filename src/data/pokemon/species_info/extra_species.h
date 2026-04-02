@@ -3639,6 +3639,80 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_KOTORA
 
+#if P_FAMILY_MOLAMBINO
+    [SPECIES_LURREEL] =
+    {
+        .baseHP        = 75,
+        .baseAttack    = 75,
+        .baseDefense   = 115,
+        .baseSpeed     = 75,
+        .baseSpAttack  = 80,
+        .baseSpDefense = 115,
+        .types = MON_TYPES(TYPE_WATER, TYPE_STEEL),
+        .catchRate = 45,
+        .expYield = 189,
+        .evYield_Attack = 1,
+        .evYield_Defense = 1,
+        //.itemCommon = ITEM_STEEL_SHELL,
+        .itemRare = ITEM_METAL_COAT,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2, EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_STRONG_JAW, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLACK,
+        .speciesName = _("Lurreel"),
+        .cryId = CRY_LURREEL,
+        .natDexNum = NATIONAL_DEX_LURREEL,
+        .categoryName = _("Jaw Fish"),
+        .height = 8,
+        .weight = 327,
+        .description = COMPOUND_STRING(
+			"It has incredibly strong jaws that can tear\n"
+			"through rocks, metals, and other materials\n" 
+			"with ease. Any swallowed sand and other\n"
+			"minerals add to its metallic hide."),
+        .pokemonScale = 307,
+        .pokemonOffset = 1,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Lurreel,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 1,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_H_SLIDE_WOBBLE,
+        .backPic = gMonBackPic_Lurreel,
+        .backPicSize = MON_COORDS_SIZE(64, 56),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_CONVEX_DOUBLE_ARC,
+        .palette = gMonPalette_Lurreel,
+        .shinyPalette = gMonShinyPalette_Lurreel,
+        .iconSprite = gMonIcon_Lurreel,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(8, 10, SHADOW_SIZE_L)
+        FOOTPRINT(Lurreel)
+        /*OVERWORLD(
+            sPicTable_Lurreel,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_SLITHER,
+            sAnimTable_Following,
+            gOverworldPalette_Lurreel,
+            gShinyOverworldPalette_Lurreel
+        )*/
+        .levelUpLearnset = sLurreelLevelUpLearnset,
+        .teachableLearnset = sLurreelTeachableLearnset,
+    },
+#endif //P_FAMILY_MOLAMBINO
+
 // Spheal Team Six
 
 #if P_FAMILY_COOLSPHEAL

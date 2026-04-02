@@ -22855,6 +22855,25 @@ static const struct LevelUpMove sRaitoraLevelUpLearnset[] = {
 };
 #endif //P_FAMILY_KOTORA
 
+#if P_FAMILY_MOLAMBINO
+static const struct LevelUpMove sLurreelLevelUpLearnset[] = {
+    LEVEL_UP_MOVE(  1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(  1, MOVE_GROWL),
+    LEVEL_UP_MOVE(  1, MOVE_BUBBLE),
+    LEVEL_UP_MOVE(  6, MOVE_DEFENSE_CURL),
+    LEVEL_UP_MOVE( 10, MOVE_RAGE),
+    LEVEL_UP_MOVE( 15, MOVE_SUPERSONIC),
+    LEVEL_UP_MOVE( 19, MOVE_BUBBLEBEAM),
+    LEVEL_UP_MOVE( 24, MOVE_SCREECH),
+    LEVEL_UP_MOVE( 28, MOVE_IRON_TAIL),
+    LEVEL_UP_MOVE( 34, MOVE_ACID_ARMOR),
+    LEVEL_UP_MOVE( 39, MOVE_SCARY_FACE),
+    LEVEL_UP_MOVE( 46, MOVE_CRUNCH),
+    LEVEL_UP_MOVE( 52, MOVE_HYDRO_PUMP),
+    LEVEL_UP_END
+};
+#endif //P_FAMILY_MOLAMBINO
+
 #if P_FAMILY_MISSINGNO
 static const struct LevelUpMove sMissingNoLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_WATER_GUN),
