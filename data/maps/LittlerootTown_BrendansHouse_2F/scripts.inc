@@ -281,7 +281,105 @@ PlayersHouse_2F_EventScript_GameCube_Game1::
 PlayersHouse_2F_EventScript_GameCube_Game2::
 	msgbox PlayersHouse_2F_Text_GameCube_Game2, MSGBOX_SIGN
 	end
-
+	
+PlayersHouse_2F_EventScript_Bed::
+	lockall
+	msgbox PlayersHouse_2F_Text_TakeRestOnBed, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	special HealPlayerParty
+	call_if_set FLAG_SYS_GAME_CLEAR, PlayersHouse_2F_EventScript_RespawnLegends
+	fadescreen FADE_FROM_BLACK
+	msgbox PlayersHouse_2F_Text_TimeToGo, MSGBOX_DEFAULT
+	releaseall
+	end
+	
+PlayersHouse_2F_EventScript_RespawnLegends::
+	setvar VAR_0x8006, 0
+	getcaughtmon SPECIES_REGIROCK
+	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnRegirock
+	getcaughtmon SPECIES_REGICE
+	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnRegice
+	getcaughtmon SPECIES_REGISTEEL
+	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnRegisteel
+	getcaughtmon SPECIES_KYOGRE
+	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnKyogre
+	getcaughtmon SPECIES_GROUDON
+	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnGroudon
+	getcaughtmon SPECIES_RAYQUAZA
+	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnRayquaza
+	getcaughtmon SPECIES_DEOXYS
+	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnDeoxys
+	getcaughtmon SPECIES_MEW
+	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnMew
+	getcaughtmon SPECIES_LUGIA
+	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnLugia
+	getcaughtmon SPECIES_HO_OH
+	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnHoOh
+	getcaughtmon SPECIES_PHANCERO
+	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnPhancero
+	call_if_ge VAR_0x8006, 1, PlayersHouse_2F_EventScript_DreamsOfLegends
+	return
+	
+PlayersHouse_2F_EventScript_DreamsOfLegends::
+	msgbox PlayersHouse_2F_Text_DreamsOfLegends, MSGBOX_DEFAULT
+	return
+	
+PlayersHouse_2F_EventScript_RespawnRegirock::
+	clearflag FLAG_DEFEATED_REGIROCK
+	addvar VAR_0x8006, 1
+	return
+	
+PlayersHouse_2F_EventScript_RespawnRegice::
+	clearflag FLAG_DEFEATED_REGICE
+	addvar VAR_0x8006, 1
+	return
+	
+PlayersHouse_2F_EventScript_RespawnRegisteel::
+	clearflag FLAG_DEFEATED_REGISTEEL
+	addvar VAR_0x8006, 1
+	return
+	
+PlayersHouse_2F_EventScript_RespawnKyogre::
+	clearflag FLAG_DEFEATED_KYOGRE
+	addvar VAR_0x8006, 1
+	return
+	
+PlayersHouse_2F_EventScript_RespawnGroudon::
+	clearflag FLAG_DEFEATED_GROUDON
+	addvar VAR_0x8006, 1
+	return
+	
+PlayersHouse_2F_EventScript_RespawnRayquaza::
+	clearflag FLAG_DEFEATED_RAYQUAZA
+	addvar VAR_0x8006, 1
+	return
+	
+PlayersHouse_2F_EventScript_RespawnDeoxys::
+	clearflag FLAG_DEFEATED_DEOXYS
+	addvar VAR_0x8006, 1
+	return
+	
+PlayersHouse_2F_EventScript_RespawnMew::
+	clearflag FLAG_DEFEATED_MEW
+	addvar VAR_0x8006, 1
+	return
+	
+PlayersHouse_2F_EventScript_RespawnLugia::
+	clearflag FLAG_DEFEATED_LUGIA
+	addvar VAR_0x8006, 1
+	return
+	
+PlayersHouse_2F_EventScript_RespawnHoOh::
+	clearflag FLAG_DEFEATED_HO_OH
+	addvar VAR_0x8006, 1
+	return
+	
+PlayersHouse_2F_EventScript_RespawnPhancero::
+	clearflag FLAG_DEFEATED_PHANCERO
+	addvar VAR_0x8006, 1
+	return
+	
 PlayersHouse_2F_Text_ClockIsStopped:
 	.string "The clock is stopped…\p"
 	.string "Better set it and start it!$"
@@ -329,4 +427,24 @@ PlayersHouse_2F_Text_GameCube_Game3:
 	.string "{PLAYER} played a game in which\n"
 	.string "a hero in green has to save\l"
 	.string "a kingdom…\p"
+	.string "Alright, time to go!$"
+
+PlayersHouse_2F_Text_TakeRestOnBed:
+	.string "Let's take a rest.$"
+
+PlayersHouse_2F_Text_DreamsOfLegends:
+	.string "{PLAYER} dreams of creatures of\n"
+	.string "legend, coming awake…$"
+
+PlayersHouse_2F_Text_Kyogre:
+	.string "Kyogre respawned.$"
+	
+PlayersHouse_2F_Text_Groudon:
+	.string "Groudon respawned.$"
+	
+PlayersHouse_2F_Text_Rayquaza:
+	.string "Rayquaza respawned.$"
+
+PlayersHouse_2F_Text_TimeToGo:
+	.string "Ugh, five more minutes…\p"
 	.string "Alright, time to go!$"

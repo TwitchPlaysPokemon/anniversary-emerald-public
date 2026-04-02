@@ -12,6 +12,7 @@ LilycoveCity_OnTransition:
 	setflag FLAG_VISITED_LILYCOVE_CITY
 	setvar VAR_CONTEST_HALL_STATE, 0
 	setflag FLAG_HIDE_LILYCOVE_CONTEST_HALL_REPORTER
+	call LilycoveCity_ContestLobby_EventScript_HideAllFans
 	call_if_set FLAG_SYS_WEATHER_CTRL, Common_EventScript_SetAbnormalWeather
 	call_if_unset FLAG_DEFEATED_LILYCOVE_SNORLAX, LilycoveCity_EventScript_ShowSnorlax
 	call Common_EventScript_SetupRivalGfxId

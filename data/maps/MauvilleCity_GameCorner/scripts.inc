@@ -629,6 +629,78 @@ MauvilleCity_GameCorner_EventScript_NoCoinCase::
 MauvilleCity_GameCorner_EventScript_PBRMan::
 	msgbox MauvilleCity_GameCorner_Text_NPCPBR, MSGBOX_NPC
 	end
+	
+MauvilleCity_GameCorner_EventScript_DiceGambler::
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_LOADED_DICE, MauvilleCity_GameCorner_EventScript_DiceGamblerGoAway
+	showcoinsbox 1, 1
+	msgbox MauvilleCity_GameCorner_Text_WannaPlay, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MauvilleCity_GameCorner_EventScript_DiceGamblerCancel
+	goto MauvilleCity_GameCorner_EventScript_DiceGamblerConfirm
+	end
+	
+MauvilleCity_GameCorner_EventScript_DiceGamblerConfirm::
+	checkcoins VAR_TEMP_4
+	goto_if_lt VAR_TEMP_4, 200, MauvilleCity_GameCorner_EventScript_DiceGamblerNotEnough
+	removecoins 200
+	playse SE_SHOP
+	goto MauvilleCity_GameCorner_EventScript_DiceGamblerThrow
+	end
+	
+MauvilleCity_GameCorner_EventScript_DiceGamblerThrow::
+	hidecoinsbox 0, 0
+	random 2
+	goto_if_eq VAR_RESULT, 1, MauvilleCity_GameCorner_EventScript_LosingDice
+	goto MauvilleCity_GameCorner_EventScript_ChanceDice
+	end
+	
+MauvilleCity_GameCorner_EventScript_LosingDice::
+	msgbox MauvilleCity_GameCorner_Text_HereWeGo, MSGBOX_NPC
+	random 5
+	addvar VAR_RESULT, 1
+	buffernumberstring STR_VAR_3, VAR_RESULT
+	msgbox MauvilleCity_GameCorner_Text_TooBad, MSGBOX_NPC
+	end
+	
+MauvilleCity_GameCorner_EventScript_ChanceDice::
+	msgbox MauvilleCity_GameCorner_Text_HereWeGo, MSGBOX_NPC
+	random 6
+	addvar VAR_RESULT, 1
+	buffernumberstring STR_VAR_3, VAR_RESULT
+	goto_if_eq VAR_RESULT, 6, MauvilleCity_GameCorner_EventScript_WonDice
+	msgbox MauvilleCity_GameCorner_Text_TooBad, MSGBOX_NPC
+	end
+	
+MauvilleCity_GameCorner_EventScript_WonDice::
+	msgbox MauvilleCity_GameCorner_Text_GuessYouWon, MSGBOX_NPC
+	giveitem ITEM_LOADED_DICE
+	goto_if_eq VAR_RESULT, FALSE, MauvilleCity_GameCorner_EventScript_NotRoomForDice
+	setflag FLAG_RECEIVED_LOADED_DICE
+	release
+	end
+	
+MauvilleCity_GameCorner_EventScript_DiceGamblerCancel::
+	hidecoinsbox 0, 0
+	msgbox MauvilleCity_GameCorner_Text_OkayThen, MSGBOX_NPC
+	release
+	end
+
+MauvilleCity_GameCorner_EventScript_DiceGamblerNotEnough::
+	hidecoinsbox 0, 0
+	msgbox MauvilleCity_GameCorner_Text_GamblerNotEnough, MSGBOX_NPC
+	release
+	end
+
+MauvilleCity_GameCorner_EventScript_DiceGamblerGoAway::
+	msgbox MauvilleCity_GameCorner_Text_GoAway, MSGBOX_NPC
+	release
+	end
+
+MauvilleCity_GameCorner_EventScript_NotRoomForDice::
+	msgbox MauvilleCity_GameCorner_Text_NoRoomForDice, MSGBOX_NPC
+	release
+	end
 
 MauvilleCity_GameCorner_Text_ThisIsMauvilleGameCorner:
 	.string "This is MAUVILLE GAME CORNER.$"
@@ -788,3 +860,38 @@ MauvilleCity_GameCorner_Text_NPCPBR:
 	.string "Backing a team, winning big…\p"
 	.string "It would be a revolution!$"
 
+MauvilleCity_GameCorner_Text_WannaPlay:
+	.string "Wanna play a game?\p"
+	.string "I'll throw this dice, and if it lands\n"
+	.string "a six, you get a prize.\p"
+	.string "Only 200 coins per try.\n"
+	.string "Ready?$"
+
+MauvilleCity_GameCorner_Text_OkayThen:
+	.string "Okay then.$"
+
+MauvilleCity_GameCorner_Text_GamblerNotEnough:
+	.string "You don't have enough coins.$"
+
+MauvilleCity_GameCorner_Text_HereWeGo:
+	.string "Here we go!\p"
+	.string "…$"
+
+MauvilleCity_GameCorner_Text_TooBad:
+	.string "Too bad! It landed on {STR_VAR_3}.\p"
+	.string "Come back and try again sometime.$"
+
+MauvilleCity_GameCorner_Text_GuessYouWon:
+	.string "…Huh?!\p"
+	.string "…How…?!\p"
+	.string "I… I guess you won.\p"
+	.string "…\p"
+	.string "Take this and go away.$"
+
+MauvilleCity_GameCorner_Text_GoAway:
+	.string "Go away. You're bad luck.$"
+	
+MauvilleCity_GameCorner_Text_NoRoomForDice:
+	.string "Oh? No room for it?\p"
+	.string "I'm keeping it then. Heh.$"
+	
