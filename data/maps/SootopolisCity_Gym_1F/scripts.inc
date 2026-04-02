@@ -16,6 +16,7 @@ SootopolisCity_Gym_1F_OnResume:
 SootopolisCity_Gym_1F_OnLoad:
 	call SootopolisCity_Gym_1F_EventScript_CheckSetStairMetatiles
 	call_if_unset FLAG_BADGE08_GET, SootopolisCity_Gym_1F_ResetJuanAndWallace
+	call_if_set FLAG_DEFEATED_PHANCERO, SootopolisCity_Gym_1F_EventScript_TryRespawnPhancero
 	special SetSootopolisGymCrackedIceMetatiles
 	end
 	
@@ -96,6 +97,15 @@ SootopolisCity_Gym_1F_EventScript_Juan::
 	msgbox SootopolisCity_Gym_1F_Text_JuanPostBattle, MSGBOX_DEFAULT
 	release
 	end
+	
+SootopolisCity_Gym_1F_EventScript_TryRespawnPhancero::
+	getcaughtmon SPECIES_PHANCERO
+	call_if_eq VAR_RESULT, FALSE, SootopolisCity_Gym_1F_EventScript_RespawnPhancero
+	return
+	
+SootopolisCity_Gym_1F_EventScript_RespawnPhancero::
+	clearflag FLAG_DEFEATED_PHANCERO
+	return
 
 SootopolisCity_Gym_1F_EventScript_PlayerStepDown::
 	switch VAR_FACING
