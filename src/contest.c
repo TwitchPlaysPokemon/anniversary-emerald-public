@@ -6268,6 +6268,47 @@ static const u16 sMasterRankPrizes[] =
     ITEM_ENIGMA_BERRY
 };
 
+static const u16 sBerryFanGifts[] =
+{
+    ITEM_CHERI_BERRY,
+    ITEM_CHESTO_BERRY,
+    ITEM_PECHA_BERRY,
+    ITEM_RAWST_BERRY,
+    ITEM_ASPEAR_BERRY,
+    ITEM_ORAN_BERRY,
+    ITEM_KEE_BERRY,
+    ITEM_MARANGA_BERRY
+};
+
+static const u16 sRichFanGifts[] =
+{
+    ITEM_NUGGET,
+    ITEM_BIG_NUGGET,
+    ITEM_PEARL,
+    ITEM_BIG_PEARL,
+    ITEM_STAR_PIECE,
+    ITEM_COMET_SHARD,
+    ITEM_SILVER_LEAF,
+    ITEM_GOLD_LEAF,
+    ITEM_STARDUST,
+    ITEM_GOLD_DUST,
+    ITEM_SLOWPOKE_TAIL
+};
+
+static const u16 sVitaminFanGifts[] =
+{
+    ITEM_FULL_RESTORE,
+    ITEM_MAX_ELIXIR,
+    ITEM_RARE_CANDY,
+    ITEM_HP_UP,
+    ITEM_PP_UP,
+    ITEM_PROTEIN,
+    ITEM_IRON,
+    ITEM_CALCIUM,
+    ITEM_ZINC,
+    ITEM_CARBOS
+};
+
 u16 NormalRankGetPrize(void)
 {
     u16 prize;
@@ -6297,5 +6338,29 @@ u16 MasterRankGetPrize(void)
     u16 prize;
 
     prize = sMasterRankPrizes[Random() % ARRAY_COUNT(sMasterRankPrizes)];
+    return prize;
+}
+
+u16 BerryFanGetGift(void)
+{
+    u16 prize;
+
+    prize = sBerryFanGifts[Random() % ARRAY_COUNT(sBerryFanGifts)];
+    return prize;
+}
+
+u16 RichFanGetGift(void)
+{
+    u16 prize;
+
+    prize = sRichFanGifts[Random() % ARRAY_COUNT(sRichFanGifts)];
+    return prize;
+}
+
+u16 VitaminFanGetGift(void)
+{
+    u16 prize;
+
+    prize = sVitaminFanGifts[Random() % ARRAY_COUNT(sVitaminFanGifts)];
     return prize;
 }

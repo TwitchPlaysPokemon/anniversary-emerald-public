@@ -86,7 +86,7 @@ LilycoveCity_ContestLobby_EventScript_CancelEnterContest::
 LilycoveCity_ContestLobby_EventScript_ChooseContestMon::
 	msgbox LilycoveCity_ContestLobby_Text_EnterWhichPokemon1, MSGBOX_DEFAULT
 	choosecontestmon
-	goto_if_eq VAR_0x8004, PARTY_NOTHING_CHOSEN, LilycoveCity_ContestLobby_EventScript_CancelEnterContest
+	goto_if_eq VAR_0x8004, PARTY_NOTHING_CHOSEN, LilycoveCity_ContestLobby_EventScript_ChooseContestType
 	special TryEnterContestMon
 	goto_if_eq VAR_RESULT, CANT_ENTER_CONTEST, LilycoveCity_ContestLobby_EventScript_CantEnterLowRank
 	goto_if_eq VAR_RESULT, CAN_ENTER_CONTEST_EQUAL_RANK, LilycoveCity_ContestLobby_EventScript_EnterMon
@@ -136,7 +136,7 @@ LilycoveCity_ContestLobby_EventScript_ChooseContestType::
 	multichoice 0, 0, MULTI_CONTEST_TYPE, FALSE
 	switch VAR_RESULT
 	case 5, LilycoveCity_ContestLobby_EventScript_CancelEnterContest
-	case MULTI_B_PRESSED, LilycoveCity_ContestLobby_EventScript_CancelEnterContest
+	case MULTI_B_PRESSED, LilycoveCity_ContestLobby_EventScript_ChooseContestRank
 	copyvar VAR_CONTEST_CATEGORY, VAR_RESULT
 	goto LilycoveCity_ContestLobby_EventScript_ChooseContestMon
 	end
@@ -1012,6 +1012,9 @@ ContestHall_EventScript_GiveWinnerPrize::
 	playse SE_M_ENCORE2
 	setvar VAR_TEMP_1, 0
 	call ContestHall_EventScript_AudienceLookAround
+	call_if_eq VAR_CONTEST_RANK, CONTEST_RANK_SUPER, ContestHall_EventScript_TryShowSuperRankFans 
+	call_if_eq VAR_CONTEST_RANK, CONTEST_RANK_HYPER, ContestHall_EventScript_TryShowHyperRankFans 
+	call_if_eq VAR_CONTEST_RANK, CONTEST_RANK_MASTER, ContestHall_EventScript_TryShowMasterRankFans 
 	delay 30
 	special ShouldReadyContestArtist
 	goto_if_eq VAR_0x8004, TRUE, ContestHall_EventScript_SetReadyForContestArtist
@@ -1210,6 +1213,57 @@ ContestHall_EventScript_TrySetLisiaVisible::
 
 ContestHall_EventScript_SetLisiaVisible::
 	clearflag FLAG_HIDE_CONTEST_HALL_LISIA
+	return
+	
+ContestHall_EventScript_TryShowSuperRankFans::
+	random 2
+	call_if_eq VAR_RESULT, 1, ContestHall_EventScript_SetBerryFanVisible
+	random 3
+	call_if_eq VAR_RESULT, 1, ContestHall_EventScript_SetNormalFanVisible
+	return
+	
+ContestHall_EventScript_TryShowHyperRankFans::
+	random 2
+	call_if_eq VAR_RESULT, 1, ContestHall_EventScript_SetBerryFanVisible
+	random 2
+	call_if_eq VAR_RESULT, 1, ContestHall_EventScript_SetNormalFanVisible
+	random 3
+	call_if_eq VAR_RESULT, 1, ContestHall_EventScript_SetSuperFanVisible
+	random 5
+	call_if_eq VAR_RESULT, 1, ContestHall_EventScript_SetRichFanVisible
+	return
+	
+ContestHall_EventScript_TryShowMasterRankFans::
+	random 2
+	call_if_eq VAR_RESULT, 1, ContestHall_EventScript_SetBerryFanVisible
+	random 2
+	call_if_eq VAR_RESULT, 1, ContestHall_EventScript_SetNormalFanVisible
+	random 3
+	call_if_eq VAR_RESULT, 1, ContestHall_EventScript_SetSuperFanVisible
+	random 4
+	call_if_eq VAR_RESULT, 1, ContestHall_EventScript_SetRichFanVisible
+	random 5
+	call_if_eq VAR_RESULT, 1, ContestHall_EventScript_SetVitaminFanVisible
+	return
+	
+ContestHall_EventScript_SetNormalFanVisible::
+	clearflag FLAG_HIDE_LILYCOVE_CONTEST_HALL_NORMAL_FAN
+	return
+	
+ContestHall_EventScript_SetSuperFanVisible::
+	clearflag FLAG_HIDE_LILYCOVE_CONTEST_HALL_SUPER_FAN
+	return
+	
+ContestHall_EventScript_SetBerryFanVisible::
+	clearflag FLAG_HIDE_LILYCOVE_CONTEST_HALL_BERRY_FAN
+	return
+	
+ContestHall_EventScript_SetRichFanVisible::
+	clearflag FLAG_HIDE_LILYCOVE_CONTEST_HALL_RICH_FAN
+	return
+	
+ContestHall_EventScript_SetVitaminFanVisible::
+	clearflag FLAG_HIDE_LILYCOVE_CONTEST_HALL_VITAMIN_FAN
 	return
 	
 ContestHall_Movement_MCWalkDown:

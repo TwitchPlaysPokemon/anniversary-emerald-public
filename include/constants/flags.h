@@ -686,11 +686,12 @@
 #define FLAG_ITEM_SKY_PILLAR_THICK_CLUB      0x279 // Previously Unused Flag
 #define FLAG_RECEIVED_LOADED_DICE            0x27A // Previously Unused Flag
 
-#define FLAG_UNUSED_0x27B  0x27B // Unused Flag
-#define FLAG_UNUSED_0x27C  0x27C // Unused Flag
-#define FLAG_UNUSED_0x27D  0x27D // Unused Flag
-#define FLAG_UNUSED_0x27E  0x27E // Unused Flag
-#define FLAG_UNUSED_0x27F  0x27F // Unused Flag
+#define FLAG_HIDE_LILYCOVE_CONTEST_HALL_NORMAL_FAN   0x27B // Previously Unused Flag
+#define FLAG_HIDE_LILYCOVE_CONTEST_HALL_SUPER_FAN    0x27C // Previously Unused Flag
+#define FLAG_HIDE_LILYCOVE_CONTEST_HALL_RICH_FAN     0x27D // Previously Unused Flag
+#define FLAG_HIDE_LILYCOVE_CONTEST_HALL_BERRY_FAN    0x27E // Previously Unused Flag
+#define FLAG_HIDE_LILYCOVE_CONTEST_HALL_VITAMIN_FAN  0x27F // Previously Unused Flag
+
 #define FLAG_UNUSED_0x280  0x280 // Unused Flag
 #define FLAG_UNUSED_0x281  0x281 // Unused Flag
 #define FLAG_UNUSED_0x282  0x282 // Unused Flag
@@ -1182,10 +1183,10 @@
 #define FLAG_ITEM_NEW_MAUVILLE_FULL_HEAL                            0x462
 #define FLAG_ITEM_NEW_MAUVILLE_PARALYZE_HEAL                        0x463
 #define FLAG_ITEM_AQUA_HIDEOUT_B1F_MASTER_BALL                      0x464
-#define FLAG_ITEM_OLD_MAGMA_HIDEOUT_B1F_MASTER_BALL                 0x465 // Unused Flag, leftover from the Ruby Magma hideout
-#define FLAG_ITEM_OLD_MAGMA_HIDEOUT_B1F_MAX_ELIXIR                  0x466 // Unused Flag, leftover from the Ruby Magma hideout
-#define FLAG_ITEM_OLD_MAGMA_HIDEOUT_B2F_NEST_BALL                   0x467 // Unused Flag, leftover from the Ruby Magma hideout
-#define FLAG_UNUSED_0x468                                           0x468 // Unused Flag
+#define FLAG_ITEM_MINIKANTO_SACRED_ASH                              0x465 // In the out-of-the-way heal house of the two
+#define FLAG_ITEM_MINIKANTO_PEWTER_CRUNCHIES                        0x466 // On the floor by Mini Pewter
+#define FLAG_ITEM_MINIKANTO_BERSERK_GENE                            0x467 // On the small ledge by the water
+#define FLAG_ITEM_MINIKANTO_SHINY_CHARM                             0x468 // In the building that was Red's House
 #define FLAG_ITEM_MT_PYRE_2F_ULTRA_BALL                             0x469
 #define FLAG_ITEM_MT_PYRE_4F_SEA_INCENSE                            0x46A
 #define FLAG_ITEM_SAFARI_ZONE_SOUTH_WEST_MAX_REVIVE                 0x46B

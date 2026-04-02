@@ -574,3 +574,6 @@ gSpecials::
 	def_special HyperRankGetPrize
 	def_special MasterRankGetPrize
 	def_special CottonbunGetItem
+	def_special BerryFanGetGift
+	def_special RichFanGetGift
+	def_special VitaminFanGetGift
