@@ -23110,7 +23110,7 @@ static const struct LevelUpMove sGluemadioLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 24, MOVE_ACID),
     LEVEL_UP_MOVE( 32, MOVE_SHADOW_BALL),
     LEVEL_UP_MOVE( 41, MOVE_POISON_GAS),
-    LEVEL_UP_MOVE( 50, MOVE_CROSS_POISON), // filling in for Poison Slash currently. Only difference is PP
+    LEVEL_UP_MOVE( 50, MOVE_CROSS_POISON),
     LEVEL_UP_MOVE( 61, MOVE_MEMENTO),
     LEVEL_UP_END
 };
@@ -23125,7 +23125,7 @@ static const struct LevelUpMove sEarthmadioLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 38, MOVE_DOUBLE_EDGE),
     LEVEL_UP_MOVE( 42, MOVE_PETAL_DANCE),
     LEVEL_UP_MOVE( 56, MOVE_DOUBLE_EDGE),
-    LEVEL_UP_MOVE( 98, MOVE_LOCK_ON), // To be replaced by Data Stream- actual distinct move, shares animation
+    LEVEL_UP_MOVE( 98, MOVE_DATA_STREAM),
     LEVEL_UP_END
 };
 static const struct LevelUpMove sBonemadioLevelUpLearnset[] = {
@@ -23168,7 +23168,7 @@ static const struct LevelUpMove sSeamadioLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 32, MOVE_SWIFT),
     LEVEL_UP_MOVE( 44, MOVE_SURF),
     LEVEL_UP_MOVE( 50, MOVE_MEAN_LOOK),
-//    LEVEL_UP_MOVE( 60, MOVE_SHADOW_SWIPE),
+    LEVEL_UP_MOVE( 60, MOVE_SHADOW_SWIPE),
     LEVEL_UP_END
 };
 static const struct LevelUpMove sBurstmadioLevelUpLearnset[] = {

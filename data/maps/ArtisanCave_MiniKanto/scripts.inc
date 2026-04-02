@@ -17,9 +17,9 @@ MiniKanto_EventScript_Sign::
 	
 MiniKanto_Text_CoolDiscussion1:
 	.string "So, we finally got out of that cave, but\n"
-	.string "now we're in KANTO?\n"
-	.string "And there's nobody here? What's happening?$"
-	
+	.string "now we're in KANTO?\p"
+	.string "And there's nobody here? What the heck\n"
+	.string "is happening?$"
 MiniKanto_Text_CoolDiscussion2:
 	.string "Listen, I've been to KANTO before,\n"
 	.string "and it's much bigger than this.\p"
@@ -30,5 +30,5 @@ MiniKanto_Text_Sign:
 	.string "Project DONPONGON has begun!\n"
 	.string "Pre-order today at SILPH CO.!\p"
 	.string "…\p"
-	.string "There's no way that's the final product name,\n"
-	.string "right?$"
+	.string "There's no way that's the final product\n"
+	.string "name, right?$"

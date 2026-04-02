@@ -5,6 +5,7 @@ MadioCave_EventScript_ASRY::
 	chattybattle_single TRAINER_GDO, MadioCave_Text_ASRYIntro, MadioCave_Text_ASRYDefeat
 	chattyenable
 	msgbox MadioCave_Text_ASRYPostBattle, MSGBOX_AUTOCLOSE
+	chattydisable
 	end
 	
 MadioCave_EventScript_Grave::
