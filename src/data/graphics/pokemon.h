@@ -27320,6 +27320,26 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_SEVIPER
 
+// Extra Pokémon - SpaceWorld Gold
+
+#if P_FAMILY_KOTORA
+    const u32 gMonFrontPic_Raitora[] = INCBIN_U32("graphics/pokemon/raitora/anim_front.4bpp.smol");
+    const u16 gMonPalette_Raitora[] = INCBIN_U16("graphics/pokemon/raitora/normal.gbapal");
+    const u32 gMonBackPic_Raitora[] = INCBIN_U32("graphics/pokemon/raitora/back.4bpp.smol");
+    const u16 gMonShinyPalette_Raitora[] = INCBIN_U16("graphics/pokemon/raitora/shiny.gbapal");
+    const u8 gMonIcon_Raitora[] = INCBIN_U8("graphics/pokemon/raitora/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Raitora[] = INCBIN_U8("graphics/pokemon/raitora/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Raitora[] = INCBIN_COMP("graphics/pokemon/raitora/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Raitora[] = INCBIN_U16("graphics/pokemon/raitora/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Raitora[] = INCBIN_U16("graphics/pokemon/raitora/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_KOTORA
+
 // Extra Pokémon - Spheal Team Six
 
 #if P_FAMILY_COOLSPHEAL

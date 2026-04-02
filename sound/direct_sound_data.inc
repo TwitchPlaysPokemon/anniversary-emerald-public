@@ -6295,6 +6295,10 @@ Cry_MissingNoRocket::
 
 .if P_FAMILY_KOTORA == TRUE
 	.align 2
+Cry_Raitora::
+	.incbin "sound/direct_sound_samples/cries/raitora.bin"
+	
+	.align 2
 Cry_Gorotora::
 	.incbin "sound/direct_sound_samples/cries/gorotora.bin"
 .endif @ P_FAMILY_KOTORA

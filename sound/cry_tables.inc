@@ -2501,6 +2501,7 @@ gCryTable::
 .endif @ P_FAMILY_MISSINGNO
 
 .if P_FAMILY_KOTORA == TRUE
+	cry Cry_Raitora
 	cry Cry_Gorotora
 .endif @ P_FAMILY_KOTORA
 .if P_FAMILY_BLOTTLE == TRUE
@@ -5060,6 +5061,7 @@ gCryTable_Reverse::
 .endif @ P_FAMILY_MISSINGNO
 
 .if P_FAMILY_KOTORA == TRUE
+	cry_reverse Cry_Raitora
 	cry_reverse Cry_Gorotora
 .endif @ P_FAMILY_KOTORA
 .if P_FAMILY_BLOTTLE == TRUE

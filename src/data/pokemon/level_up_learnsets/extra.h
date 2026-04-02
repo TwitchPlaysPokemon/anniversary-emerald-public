@@ -22820,6 +22820,24 @@ static const struct LevelUpMove sSilviperLevelUpLearnset[] = {
 };
 #endif //P_FAMILY_SEVIPER
 
+#if P_FAMILY_KOTORA
+static const struct LevelUpMove sRaitoraLevelUpLearnset[] = {
+    LEVEL_UP_MOVE(  1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(  1, MOVE_TAIL_WHIP),
+    LEVEL_UP_MOVE(  6, MOVE_THUNDER_SHOCK),
+    LEVEL_UP_MOVE( 10, MOVE_BITE),
+    LEVEL_UP_MOVE( 15, MOVE_THUNDER_WAVE),
+    LEVEL_UP_MOVE( 19, MOVE_ROAR),
+    LEVEL_UP_MOVE( 24, MOVE_SPARK),
+    LEVEL_UP_MOVE( 28, MOVE_TAKE_DOWN),
+    LEVEL_UP_MOVE( 35, MOVE_AGILITY),
+    LEVEL_UP_MOVE( 42, MOVE_CRUNCH),
+    LEVEL_UP_MOVE( 49, MOVE_THUNDERBOLT),
+    LEVEL_UP_MOVE( 56, MOVE_SLASH),
+    LEVEL_UP_END
+};
+#endif //P_FAMILY_KOTORA
+
 #if P_FAMILY_MISSINGNO
 static const struct LevelUpMove sMissingNoLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_WATER_GUN),

@@ -3494,6 +3494,81 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_SEVIPER
 
+// SpaceWorld Gold
+
+#if P_FAMILY_KOTORA
+    [SPECIES_RAITORA] =
+    {
+        .baseHP        = 115,
+        .baseAttack    = 85,
+        .baseDefense   = 65,
+        .baseSpeed     = 70,
+        .baseSpAttack  = 85,
+        .baseSpDefense = 80,
+        .types = MON_TYPES(TYPE_ELECTRIC),
+        .catchRate = 45,
+        .expYield = 179,
+        .evYield_Speed = 3,
+        .itemCommon = ITEM_CHERI_BERRY,
+        //.itemRare = ITEM_THUNDER_TAIL,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_STATIC, ABILITY_NONE, ABILITY_LIGHTNING_ROD },
+        .bodyColor = BODY_COLOR_YELLOW,
+        .speciesName = _("Raitora"),
+        .cryId = CRY_RAITORA,
+        .natDexNum = NATIONAL_DEX_RAITORA,
+        .categoryName = _("Prowler"),
+        .height = 15,
+        .weight = 689,
+        .description = COMPOUND_STRING(
+			"Itss skin seems to give off a glow, even\n"
+			"in darker areas. Its golden color and\n"
+			"splendidly rotund shape made it a symbol\n"
+			"of royal superiority in ancient Nihon."),
+        .pokemonScale = 426,
+        .pokemonOffset = 13,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Raitora,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 4,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_SHAKE_FLASH_YELLOW,
+        .backPic = gMonBackPic_Raitora,
+        .backPicSize = MON_COORDS_SIZE(64, 56),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_SHAKE_FLASH_YELLOW,
+        .palette = gMonPalette_Raitora,
+        .shinyPalette = gMonShinyPalette_Raitora,
+        .iconSprite = gMonIcon_Raitora,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(3, 7, SHADOW_SIZE_L)
+        FOOTPRINT(Raitora)
+        /*OVERWORLD(
+            sPicTable_Raitora,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Raitora,
+            gShinyOverworldPalette_Raitora
+        )*/
+        .levelUpLearnset = sRaitoraLevelUpLearnset,
+        .teachableLearnset = sRaitoraTeachableLearnset,
+    },
+#endif //P_FAMILY_KOTORA
+
 // Spheal Team Six
 
 #if P_FAMILY_COOLSPHEAL
@@ -3571,7 +3646,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .eggMoveLearnset = sSphealEggMoveLearnset,
     },
 	
-	    [SPECIES_WENTSPHEAL] =
+	[SPECIES_WENTSPHEAL] =
     {
         .baseHP        = 80,
         .baseAttack    = 82,
