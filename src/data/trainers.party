@@ -18923,7 +18923,7 @@ IVs: 6 HP / 12 Atk / 28 Def / 2 SpA / 2 SpD / 6 Spe
 EVs: 154 HP / 160 Atk / 159 Def / 152 SpA / 152 SpD / 164 Spe
 Ability: Static
 -Thunder Wave
--Head Smash
+-Rock Head
 -Thunderbolt
 -Crunch
 
@@ -19692,55 +19692,84 @@ Machop
 Level: 23
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_TRENT_2 ===
-Name: TRENT
-Class: Hiker
-Pic: Hiker
+=== TRAINER_RSB ===
+Name: -??((
+Class: Kanto Trainer
+Pic: Red Blue
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Smart Switching / Prediction
 
-Geodude
-Level: 24
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+$ (Rampardos) (M) @ Persim Berry
+Level: 77
+IVs: 20 HP / 18 Atk / 28 Def / 20 SpA / 20 SpD / 30 Spe
+EVs: 84 HP / 85 Atk / 89 Def / 85 SpA / 85 SpD / 78 Spe
+Ability: Sheer Force
+-High Jump Kick
+-Thunder
+-Rock Blast
+-Recover
 
-Geodude
-Level: 24
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+LIFE (Xerneas) @ Persim Berry
+Level: 75
+IVs: 28 HP / 30 Atk / 10 Def / 0 SpA / 0 SpD / 18 Spe
+EVs: 74 HP / 80 Atk / 82 Def / 75 SpA / 75 SpD / 70 Spe
+Ability: Fairy Aura
+-Blizzard
+-Aerial Ace
+-Rolling Kick
+-Seed Bomb
 
-Geodude
-Level: 24
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+YXOXYIP{PK}, (Reshiram) @ Bright Powder
+Level: 75
+IVs: 16 HP / 6 Atk / 24 Def / 20 SpA / 20 SpD / 12 Spe
+EVs: 83 HP / 86 Atk / 85 Def / 85 SpA / 85 SpD / 80 Spe
+Ability: Turboblaze
+-Moonblast
+-Bug Buzz
+-Rock Tomb
+-Bone Club
 
-Graveler
-Level: 24
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-
-=== TRAINER_TRENT_3 ===
-Name: TRENT
-Class: Hiker
-Pic: Hiker
+=== TRAINER_RSR ===
+Name: AMOGUS
+Class: Kanto Trainer
+Pic: Red Red
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Smart Switching / Prediction
 
-Geodude
-Level: 27
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+SUSGIA (Lugia) @ Bright Powder
+Level: 75
+IVs: 14 HP / 24 Atk / 14 Def / 14 SpA / 14 SpD / 2 Spe
+EVs: 106 HP / 116 Atk / 110 Def / 110 SpA / 110 SpD / 106 Spe
+Ability: Multiscale
+-Fly
+-Flamethrower
+-Substitute
+-Swords Dance
 
-Geodude
-Level: 27
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+CREWROCK (Regirock) @ Bright Powder
+Level: 75
+IVs: 14 HP / 24 Atk / 14 Def / 14 SpA / 14 SpD / 2 Spe
+EVs: 106 HP / 116 Atk / 110 Def / 110 SpA / 110 SpD / 106 Spe
+Ability: Sturdy
+-Rock Slide
+-Megahorn
+-Bite
+-Poison Powder
 
-Graveler
-Level: 27
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+IMPOSTCIE (Diancie) @ Bright Powder
+Level: 75
+IVs: 28 HP / 22 Atk / 14 Def / 4 SpA / 4 SpD / 2 Spe
+EVs: 64 HP / 68 Atk / 68 Def / 66 SpA / 66 SpD / 58 Spe
+Ability: Clear Body
+-Energy Ball
+-Bonemerang
+-Confusion
+-Ice Beam
 
-Graveler
-Level: 27
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_TRENT_4 ===
 Name: TRENT

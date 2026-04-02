@@ -17,6 +17,7 @@ MiniKanto_EventScript_SSS::
 	chattybattle_single TRAINER_SSS, MiniKanto_Text_SSSIntro, MiniKanto_Text_SSSDefeat
 	chattyenable
 	msgbox MiniKanto_Text_SSSPostBattle, MSGBOX_AUTOCLOSE
+	chattydisable
 	end
 
 MiniKanto_Text_TakeRestInBed:

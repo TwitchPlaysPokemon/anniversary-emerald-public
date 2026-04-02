@@ -26,6 +26,7 @@ FaroffRanch_EventScript_Anon::
 	chattybattle_single TRAINER_ANON, FaroffRanch_Text_AnonIntro, FaroffRanch_Text_AnonDefeat
 	chattyenable
 	msgbox FaroffRanch_Text_AnonPostBattle, MSGBOX_AUTOCLOSE
+	chattydisable
 	end
 	
 FaroffRanch_OutsideWest_Text_Zigzagoon:

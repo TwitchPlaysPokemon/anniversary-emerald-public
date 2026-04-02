@@ -639,8 +639,8 @@
 #define TRAINER_LUCAS_2                     633
 #define TRAINER_MIKE_1                      634
 #define TRAINER_MIKE_2                      635
-#define TRAINER_TRENT_2                     636
-#define TRAINER_TRENT_3                     637
+#define TRAINER_RSB                         636
+#define TRAINER_RSR                         637
 #define TRAINER_TRENT_4                     638
 #define TRAINER_TRENT_5                     639
 #define TRAINER_DEZ_AND_LUKE                640
