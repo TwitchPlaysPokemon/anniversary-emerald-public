@@ -1183,3 +1183,5 @@ EventScript_VsSeekerChargingDone::
 	.include "data/maps/UnknownDungeon/scripts.inc"
 
 	.include "data/maps/ArtisanCave_MiniKanto_Interiors/scripts.inc"
+
+	.include "data/maps/ArtisanCave_MiniKanto_Gym/scripts.inc"

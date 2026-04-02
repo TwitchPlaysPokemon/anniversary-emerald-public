@@ -49,7 +49,7 @@ BattleFrontier_BattleFactoryBattleRoom_OnFrame:
 	.2byte 0
 
 BattleFrontier_BattleFactoryBattleRoom_EventScript_EnterRoomFactoryHeadBattle::
-	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_GetAMoveOn, MSGBOX_DEFAULT
+	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_Silence, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_FACTORY_BATTLE_OPPONENT, BattleFrontier_BattleFactoryBattleRoom_Movement_NolandMoveToBattle
 	applymovement LOCALID_FACTORY_BATTLE_PLAYER, BattleFrontier_BattleFactoryBattleRoom_Movement_PlayerEnterRoom
@@ -118,10 +118,10 @@ BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleNoland::
 	case FRONTIER_BRAIN_STREAK_LONG, BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleNolandGold
 	frontier_get FRONTIER_DATA_HEARD_BRAIN_SPEECH
 	goto_if_ne VAR_RESULT, FALSE, BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleNolandSilver
-	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_NolandImFactoryHead, MSGBOX_DEFAULT
+	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_WereYouExpectingSomeoneElse, MSGBOX_DEFAULT
 	frontier_set FRONTIER_DATA_HEARD_BRAIN_SPEECH
 BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleNolandSilver::
-	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_ShakeOutKnowledgeBringItOn, MSGBOX_DEFAULT
+	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_IKeptOnTraining, MSGBOX_DEFAULT
 	call BattleFrontier_BattleFactoryBattleRoom_EventScript_DoNolandBattle
 	goto_if_eq VAR_RESULT, 1, BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedNolandSilver
 	goto BattleFrontier_BattleFactoryBattleRoom_EventScript_WarpToLobbyLost
@@ -129,7 +129,7 @@ BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleNolandSilver::
 BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedNolandSilver::
 	frontier_getsymbols
 	goto_if_ne VAR_RESULT, 0, BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedNoland
-	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_NolandLetsSeeFrontierPass, MSGBOX_DEFAULT
+	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_IGuessIMustConcede, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_FACTORY_BATTLE_PLAYER, BattleFrontier_BattleFactoryBattleRoom_Movement_PlayerApproachNoland
 	waitmovement 0
@@ -138,16 +138,16 @@ BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedNolandSilver::
 	waitmessage
 	waitfanfare
 	frontier_givesymbol
-	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_NextTimeNoHoldsBarred, MSGBOX_DEFAULT
+	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_YouRemindMe, MSGBOX_DEFAULT
 	goto BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedNoland
 
 BattleFrontier_BattleFactoryBattleRoom_EventScript_IntroNolandGold::
 	frontier_get FRONTIER_DATA_HEARD_BRAIN_SPEECH
 	goto_if_ne VAR_RESULT, FALSE, BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleNolandGold
-	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_HarderLookThanLastTime, MSGBOX_DEFAULT
+	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_Silence, MSGBOX_DEFAULT
 	frontier_set FRONTIER_DATA_HEARD_BRAIN_SPEECH
 BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleNolandGold::
-	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_AllRightBringItOn, MSGBOX_DEFAULT
+	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_IKeptOnTraining, MSGBOX_DEFAULT
 	call BattleFrontier_BattleFactoryBattleRoom_EventScript_DoNolandBattle
 	goto_if_eq VAR_RESULT, 1, BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedNolandGold
 	goto BattleFrontier_BattleFactoryBattleRoom_EventScript_WarpToLobbyLost
@@ -155,7 +155,7 @@ BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleNolandGold::
 BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedNolandGold::
 	frontier_getsymbols
 	goto_if_eq VAR_RESULT, 2, BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedNoland
-	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_OutOfMyLeagueLetsSeePass, MSGBOX_DEFAULT
+	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_IGuessIMustConcede, MSGBOX_DEFAULT
 	waitmessage
 	applymovement LOCALID_FACTORY_BATTLE_PLAYER, BattleFrontier_BattleFactoryBattleRoom_Movement_PlayerApproachNoland
 	waitmovement 0
@@ -164,7 +164,7 @@ BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedNolandGold::
 	waitmessage
 	waitfanfare
 	frontier_givesymbol
-	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_LastTimeILoseToYou, MSGBOX_DEFAULT
+	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_YouRemindMe, MSGBOX_DEFAULT
 	goto BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedNoland
 
 BattleFrontier_BattleFactoryBattleRoom_EventScript_DoNolandBattle::
@@ -243,9 +243,34 @@ BattleFrontier_BattleFactoryBattleRoom_EventScript_ScientistsFaceBattle::
 	waitmovement 0
 	return
 
+BattleFrontier_BattleFactoryBattleRoom_Text_Silence:
+	.string "…$"
+
+BattleFrontier_BattleFactoryBattleRoom_Text_WereYouExpectingSomeoneElse:
+	.string "Were you expecting someone else?$"
+
+BattleFrontier_BattleFactoryBattleRoom_Text_IKeptOnTraining:
+	.string "I've been training and taking care of my\n"
+	.string "POKéMON for a long time…\p"
+	.string "And now…\p"
+	.string "Here I am!\p"
+	.string "I have risen over those who called\n"
+	.string "themselves the elite of TRAINERS!\p"
+	.string "I challenge you as the FACTORY HEAD\n"
+	.string "of the BATTLE FACTORY!$"
+	
 BattleFrontier_BattleFactoryBattleRoom_Text_GetAMoveOn:
 	.string "Hey, hey!\n"
 	.string "Get a move on!$"
+	
+BattleFrontier_BattleFactoryBattleRoom_Text_IGuessIMustConcede:
+	.string "…I guess I must concede…\p"
+	.string "You are a better TRAINER than I am.$"
+	
+BattleFrontier_BattleFactoryBattleRoom_Text_YouRemindMe:
+	.string "You remind me of a dear friend of mine.\p"
+	.string "I'll get stronger and challenge both\n"
+	.string "of you again!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_NolandImFactoryHead:
 	.string "Hey, my name's NOLAND!\n"

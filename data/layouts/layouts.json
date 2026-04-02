@@ -4500,6 +4500,16 @@
       "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/ArtisanCave_MiniKanto_Interiors/border.bin",
       "blockdata_filepath": "data/layouts/ArtisanCave_MiniKanto_Interiors/map.bin"
+    },
+    {
+      "id": "LAYOUT_ARTISAN_CAVE_MINI_KANTO_GYM",
+      "name": "ArtisanCave_MiniKanto_Gym_Layout",
+      "width": 26,
+      "height": 33,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_TrainerHill",
+      "border_filepath": "data/layouts/ArtisanCave_MiniKanto_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/ArtisanCave_MiniKanto_Gym/map.bin"
     }
   ]
 }
