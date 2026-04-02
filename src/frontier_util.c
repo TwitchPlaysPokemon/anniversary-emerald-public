@@ -143,23 +143,19 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
     [FRONTIER_FACILITY_PALACE] =
     {
         .trainerId = TRAINER_SPENSER,
-        .objEventGfx = OBJ_EVENT_GFX_SPENSER,
+        .objEventGfx = OBJ_EVENT_GFX_KRIS,
         .isFemale = FALSE,
         .lostTexts = {
             COMPOUND_STRING(
-                "Ah…\n"
-                "Now this is something else…"), //Silver
+                "up"), //Silver
             COMPOUND_STRING(
-                "Gwah!\n"
-                "Hahahaha!")                    //Gold
+                "left") //Gold
         },
         .wonTexts = {
             COMPOUND_STRING(
-                "Your POKéMON are wimpy because\n"
-                "you're wimpy as a TRAINER!"),           //Silver
+                "select"), //Silver
             COMPOUND_STRING(
-                "Gwahahaha!\n"
-                "My brethren, we have nothing to fear!") //Gold
+                "select") //Gold
         },
         .battledBit = {1 << 4, 1 << 5},
         .streakAppearances = {21, 42, 21, 1},
@@ -372,28 +368,28 @@ static const struct FrontierBrainMon sFrontierBrainsMons[][2][FRONTIER_PARTY_SIZ
         // Silver Symbol.
         {
             {
-                .species = SPECIES_CROBAT,
-                .heldItem = ITEM_BRIGHT_POWDER,
+                .species = SPECIES_CHATOT,
+                .heldItem = ITEM_FOCUS_BAND,
                 .fixedIV = 16,
-                .nature = NATURE_ADAMANT,
-                .evs = {152, 0, 0, 152, 100, 106},
-                .moves = {MOVE_CONFUSE_RAY, MOVE_DOUBLE_TEAM, MOVE_TOXIC, MOVE_FLY},
+                .nature = NATURE_LAX,
+                .evs = {248, 8, 252, 0, 0, 0},
+                .moves = {MOVE_CHATTER_CHATTY, MOVE_FLY, MOVE_SING, MOVE_ROOST},
             },
             {
-                .species = SPECIES_SLAKING,
-                .heldItem = ITEM_SCOPE_LENS,
+                .species = SPECIES_UNOWN_T,
+                .heldItem = ITEM_FOCUS_BAND,
                 .fixedIV = 16,
-                .nature = NATURE_HARDY,
-                .evs = {152, 152, 0, 106, 100, 0},
-                .moves = {MOVE_EARTHQUAKE, MOVE_SWAGGER, MOVE_SHADOW_BALL, MOVE_BRICK_BREAK},
+                .nature = NATURE_TIMID,
+                .evs = {0, 0, 0, 252, 4, 252},
+                .moves = {MOVE_HIDDEN_POWER_CHATTY, MOVE_NONE, MOVE_NONE, MOVE_NONE},
             },
             {
-                .species = SPECIES_LAPRAS,
-                .heldItem = ITEM_QUICK_CLAW,
+                .species = SPECIES_GOODRA,
+                .heldItem = ITEM_LEFTOVERS,
                 .fixedIV = 16,
-                .nature = NATURE_QUIET,
-                .evs = {0, 0, 252, 0, 106, 152},
-                .moves = {MOVE_ICE_BEAM, MOVE_HORN_DRILL, MOVE_CONFUSE_RAY, MOVE_PROTECT},
+                .nature = NATURE_HASTY,
+                .evs = {0, 4, 0, 252, 0, 252},
+                .moves = {MOVE_DRAGON_PULSE, MOVE_OUTRAGE, MOVE_SLUDGE_BOMB, MOVE_EARTHQUAKE},
             },
         },
         // Gold Symbol.
