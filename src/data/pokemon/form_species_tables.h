@@ -2874,6 +2874,18 @@ static const u16 sMissingNoFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_MISSINGNO
 
+// Extra forms - Red Anniversary
+
+#if P_FAMILY_PARAS
+static const u16 sParasectFormSpeciesIdTable[] = {
+    SPECIES_PARASECT,
+#if P_EXTRA_FORMS
+    SPECIES_PARASECT_ANNIRED,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_PARAS
+
 // Extra forms - Moémon
 
 #if P_FAMILY_ELECTABUZZ

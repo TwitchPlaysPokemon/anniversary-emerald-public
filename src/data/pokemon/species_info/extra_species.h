@@ -157,6 +157,89 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_M
 
+// Red Anniversary
+
+#if P_FAMILY_PARAS
+    [SPECIES_PARASECT_ANNIRED] =
+    {
+        .baseHP        = 100,
+        .baseAttack    = 115,
+        .baseDefense   = 115,
+        .baseSpeed     = 100,
+        .baseSpAttack  = 100,
+        .baseSpDefense = 100,
+        .types = MON_TYPES(TYPE_BUG, TYPE_GRASS),
+        .catchRate = 75,
+        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 142 : 128,
+        .evYield_Attack = 2,
+        .evYield_Defense = 1,
+        .itemCommon = ITEM_TINY_MUSHROOM,
+        .itemRare = ITEM_BIG_MUSHROOM,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG, EGG_GROUP_GRASS),
+    #if P_UPDATED_ABILITIES >= GEN_4
+        .abilities = { ABILITY_EFFECT_SPORE, ABILITY_DRY_SKIN, ABILITY_DAMP },
+    #else
+        .abilities = { ABILITY_EFFECT_SPORE, ABILITY_NONE, ABILITY_DAMP },
+    #endif
+        .bodyColor = BODY_COLOR_RED,
+        .speciesName = _("Parasect"),
+        .cryId = CRY_PARASECT,
+        .natDexNum = NATIONAL_DEX_PARASECT,
+        .categoryName = _("Mushroom"),
+        .height = 10,
+        .weight = 295,
+        .description = COMPOUND_STRING(
+            "Parasect are known to infest the roots of\n"
+            "large trees en masse and drain nutrients.\n"
+            "When an infested tree dies, they move\n"
+            "onto another tree all at once."),
+        .pokemonScale = 307,
+        .pokemonOffset = 8,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Parasect,
+        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(64, 48) : MON_COORDS_SIZE(56, 56),
+        .frontPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 8 : 7,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 35),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_H_SHAKE,
+        .frontAnimDelay = 45,
+        .backPic = gMonBackPic_Parasect,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(64, 56) : MON_COORDS_SIZE(64, 40),
+        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 7 : 13,
+        .backAnimId = BACK_ANIM_H_SHAKE,
+        .palette = gMonPalette_Parasect,
+        .shinyPalette = gMonShinyPalette_Parasect,
+        .iconSprite = gMonIcon_Parasect,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(5, 2, SHADOW_SIZE_L)
+        FOOTPRINT(Parasect)
+        OVERWORLD(
+            sPicTable_Parasect,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_BUG,
+            sAnimTable_Following,
+            gOverworldPalette_Parasect,
+            gShinyOverworldPalette_Parasect
+        )
+        .levelUpLearnset = sParasectLevelUpLearnset,
+        .teachableLearnset = sParasectTeachableLearnset,
+        .formSpeciesIdTable = sParasectFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_PARAS
+
 // Touhoumon
 
 #if P_FAMILY_SANAE
