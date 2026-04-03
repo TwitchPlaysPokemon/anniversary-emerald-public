@@ -43,11 +43,16 @@
 struct FrontierBrainMon
 {
     u16 species;
+    u8 nickname[POKEMON_NAME_LENGTH+1];
     u16 heldItem;
     u8 fixedIV;
     u8 nature;
     u8 evs[NUM_STATS];
     u16 moves[MAX_MON_MOVES];
+	u16 pokeball;
+    u8 gender;
+    u8 abilityNum;
+    u8 isShiny;
 };
 
 struct FrontierBrain
@@ -369,54 +374,84 @@ static const struct FrontierBrainMon sFrontierBrainsMons[][2][FRONTIER_PARTY_SIZ
         {
             {
                 .species = SPECIES_CHATOT,
+				.nickname = _("KENYA"),
+				.gender = MON_MALE,
+				.abilityNum = 2,
                 .heldItem = ITEM_FOCUS_BAND,
+				.pokeball = BALL_POKE,
+				.isShiny = FALSE,
                 .fixedIV = 16,
                 .nature = NATURE_LAX,
                 .evs = {248, 8, 252, 0, 0, 0},
-                .moves = {MOVE_CHATTER_CHATTY, MOVE_FLY, MOVE_SING, MOVE_ROOST},
+                .moves = {MOVE_CHATTY_CHATTER, MOVE_FLY, MOVE_SING, MOVE_ROOST},
             },
             {
                 .species = SPECIES_UNOWN_T,
+				.nickname = _("PPPPss"),
+				.gender = MON_GENDERLESS,
+				.abilityNum = 0,
                 .heldItem = ITEM_FOCUS_BAND,
+				.pokeball = BALL_POKE,
+				.isShiny = FALSE,
                 .fixedIV = 16,
                 .nature = NATURE_TIMID,
-                .evs = {0, 0, 0, 252, 4, 252},
-                .moves = {MOVE_HIDDEN_POWER_CHATTY, MOVE_NONE, MOVE_NONE, MOVE_NONE},
+                .evs = {0, 0, 0, 252, 252, 4},
+                .moves = {MOVE_CHATTY_HIDDEN_POWER, MOVE_NONE, MOVE_NONE, MOVE_NONE},
             },
             {
                 .species = SPECIES_GOODRA,
+				.nickname = _("YPG"),
+				.gender = MON_FEMALE,
+				.abilityNum = 2,
                 .heldItem = ITEM_LEFTOVERS,
+				.pokeball = BALL_POKE,
+				.isShiny = FALSE,
                 .fixedIV = 16,
                 .nature = NATURE_HASTY,
-                .evs = {0, 4, 0, 252, 0, 252},
+                .evs = {0, 4, 0, 252, 252, 0},
                 .moves = {MOVE_DRAGON_PULSE, MOVE_OUTRAGE, MOVE_SLUDGE_BOMB, MOVE_EARTHQUAKE},
             },
         },
         // Gold Symbol.
         {
             {
-                .species = SPECIES_ARCANINE,
-                .heldItem = ITEM_WHITE_HERB,
+                .species = SPECIES_CHATOT,
+				.nickname = _("KENYA"),
+				.gender = MON_MALE,
+				.abilityNum = 2,
+                .heldItem = ITEM_FOCUS_BAND,
+				.pokeball = BALL_POKE,
+				.isShiny = FALSE,
                 .fixedIV = MAX_PER_STAT_IVS,
-                .nature = NATURE_HASTY,
-                .evs = {6, 252, 252, 0, 0, 0},
-                .moves = {MOVE_OVERHEAT, MOVE_EXTREME_SPEED, MOVE_ROAR, MOVE_PROTECT},
+                .nature = NATURE_LAX,
+                .evs = {248, 8, 252, 0, 0, 0},
+                .moves = {MOVE_CHATTY_CHATTER, MOVE_FLY, MOVE_SING, MOVE_ROOST},
             },
             {
-                .species = SPECIES_SLAKING,
-                .heldItem = ITEM_SCOPE_LENS,
+                .species = SPECIES_UNOWN_T,
+				.nickname = _("PPPPss"),
+				.gender = MON_GENDERLESS,
+				.abilityNum = 0,
+                .heldItem = ITEM_FOCUS_BAND,
+				.pokeball = BALL_POKE,
+				.isShiny = FALSE,
                 .fixedIV = MAX_PER_STAT_IVS,
-                .nature = NATURE_HARDY,
-                .evs = {6, 252, 0, 252, 0, 0},
-                .moves = {MOVE_HYPER_BEAM, MOVE_EARTHQUAKE, MOVE_SHADOW_BALL, MOVE_YAWN},
+                .nature = NATURE_TIMID,
+                .evs = {0, 0, 0, 252, 252, 4},
+                .moves = {MOVE_CHATTY_HIDDEN_POWER, MOVE_NONE, MOVE_NONE, MOVE_NONE},
             },
             {
-                .species = SPECIES_SUICUNE,
-                .heldItem = ITEM_KINGS_ROCK,
+                .species = SPECIES_GOODRA,
+				.nickname = _("YPG"),
+				.gender = MON_FEMALE,
+				.abilityNum = 2,
+                .heldItem = ITEM_LEFTOVERS,
+				.pokeball = BALL_POKE,
+				.isShiny = FALSE,
                 .fixedIV = MAX_PER_STAT_IVS,
                 .nature = NATURE_HASTY,
-                .evs = {252, 0, 252, 6, 0, 0},
-                .moves = {MOVE_BLIZZARD, MOVE_SURF, MOVE_BITE, MOVE_CALM_MIND},
+                .evs = {0, 4, 0, 252, 252, 0},
+                .moves = {MOVE_DRAGON_PULSE, MOVE_OUTRAGE, MOVE_SLUDGE_BOMB, MOVE_EARTHQUAKE},
             },
         },
     },
@@ -2590,13 +2625,22 @@ void CreateFrontierBrainPokemon(void)
         {
             j = Random32(); //should just be one while loop, but that doesn't match
         } while (sFrontierBrainsMons[facility][symbol][i].nature != GetNatureFromPersonality(j));
-        CreateMon(&gEnemyParty[monPartyId],
+        /*CreateMon(&gEnemyParty[monPartyId],
                   sFrontierBrainsMons[facility][symbol][i].species,
                   monLevel,
                   sFrontierBrainsMons[facility][symbol][i].fixedIV,
                   TRUE, j,
-                  OT_ID_PRESET, FRONTIER_BRAIN_OTID);
+                  OT_ID_PRESET, FRONTIER_BRAIN_OTID);*/
+		CreateMonWithGenderNatureLetterOT(&gEnemyParty[monPartyId],
+										sFrontierBrainsMons[facility][symbol][i].species,
+										 monLevel,
+										 sFrontierBrainsMons[facility][symbol][i].fixedIV,
+										 sFrontierBrainsMons[facility][symbol][i].gender,
+										 sFrontierBrainsMons[facility][symbol][i].nature,
+										 0, OT_ID_PRESET, FRONTIER_BRAIN_OTID);
         SetMonData(&gEnemyParty[monPartyId], MON_DATA_HELD_ITEM, &sFrontierBrainsMons[facility][symbol][i].heldItem);
+        SetMonData(&gEnemyParty[monPartyId], MON_DATA_ABILITY_NUM, &sFrontierBrainsMons[facility][symbol][i].abilityNum);
+        SetMonData(&gEnemyParty[monPartyId], MON_DATA_NICKNAME, sFrontierBrainsMons[facility][symbol][i].nickname);
         for (j = 0; j < NUM_STATS; j++)
             SetMonData(&gEnemyParty[monPartyId], MON_DATA_HP_EV + j, &sFrontierBrainsMons[facility][symbol][i].evs[j]);
         friendship = MAX_FRIENDSHIP;
@@ -2607,6 +2651,8 @@ void CreateFrontierBrainPokemon(void)
                 friendship = 0;
         }
         SetMonData(&gEnemyParty[monPartyId], MON_DATA_FRIENDSHIP, &friendship);
+        SetMonData(&gEnemyParty[monPartyId], MON_DATA_POKEBALL, &sFrontierBrainsMons[facility][symbol][i].pokeball);
+		SetMonData(&gEnemyParty[monPartyId], MON_DATA_IS_SHINY, &sFrontierBrainsMons[facility][symbol][i].isShiny);
         j = FALSE;
         SetMonData(&gPlayerParty[MULTI_PARTY_SIZE + i], MON_DATA_IS_SHINY, &j);
         CalculateMonStats(&gEnemyParty[monPartyId]);

@@ -276,20 +276,20 @@ BattleFrontier_Lounge2_Text_PalaceMavenIsThere::
 BattleFrontier_Lounge2_Text_PalaceMavenSilverMons::
 	.string "Have you battled the PALACE MAVEN\n"
 	.string "before?\p"
-	.string "When he's testing the opponent's\n"
-	.string "spirit, he's said to use these POKéMON:\p"
-	.string "A POISON & FLYING-type BAT POKéMON,\n"
-	.string "a NORMAL-type LAZY POKéMON, and a\l"
-	.string "WATER- & ICE-type TRANSPORT POKéMON.$"
+	.string "When she's testing the opponent's\n"
+	.string "spirit, she's said to use these POKéMON:\p"
+	.string "A NORMAL & FLYING-type POKéMON,\n"
+	.string "a PSYCHIC-type POKéMON, and a\l"
+	.string "DRAGON-type POKéMON.$"
 
 BattleFrontier_Lounge2_Text_PalaceMavenGoldMons::
 	.string "Have you battled the PALACE MAVEN\n"
-	.string "when he's serious?\p"
-	.string "When he throws his entire might into\n"
-	.string "battle, he's said to use these POKéMON:\p"
-	.string "A FIRE-type LEGENDARY POKéMON,\n"
-	.string "a NORMAL-type LAZY POKéMON,\l"
-	.string "and a WATER-type AURORA POKéMON.$"
+	.string "when she's serious?\p"
+	.string "When she throws his entire might into\n"
+	.string "battle, she's said to use these POKéMON:\p"
+	.string "A NORMAL & FLYING-type POKéMON,\n"
+	.string "a PSYCHIC-type POKéMON, and a\l"
+	.string "DRAGON-type POKéMON.$"
 
 BattleFrontier_Lounge2_Text_PyramidKingIsThere::
 	.string "Bet you didn't know this!\p"
