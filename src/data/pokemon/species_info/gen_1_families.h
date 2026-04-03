@@ -6426,6 +6426,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         )
         .levelUpLearnset = sParasectLevelUpLearnset,
         .teachableLearnset = sParasectTeachableLearnset,
+        .formSpeciesIdTable = sParasectFormSpeciesIdTable,
     },
 #endif //P_FAMILY_PARAS
 
