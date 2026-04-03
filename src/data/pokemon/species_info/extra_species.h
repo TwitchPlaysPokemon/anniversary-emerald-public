@@ -3494,6 +3494,10 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_SEVIPER
 
+// SpaceWorld Gold
+
+
+
 // Spheal Team Six
 
 #if P_FAMILY_COOLSPHEAL
@@ -3571,7 +3575,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .eggMoveLearnset = sSphealEggMoveLearnset,
     },
 	
-	    [SPECIES_WENTSPHEAL] =
+	[SPECIES_WENTSPHEAL] =
     {
         .baseHP        = 80,
         .baseAttack    = 82,

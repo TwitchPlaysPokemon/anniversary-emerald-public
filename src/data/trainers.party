@@ -2442,63 +2442,75 @@ Pic: Michael
 Gender: Male
 Music: Rich
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Smart Mon Choices / Prediction
+AI: Basic Trainer / Smart Switching / Prediction
 
 BIDE (Snorlax) (M) @ Lum Berry
-Level: 90
+Level: 95
 Ability: Thick Fat
 Ball: Timer Ball
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 21 Atk / 29 Def / 2 SpA / 11 SpD / 9 Spe
+EVs: 236 HP / 28 Atk / 246 Def / 0 SpA / 0 SpD / 0 Spe
+Nature: Relaxed
 - Body Slam
 - Shadow Ball
 - Self-Destruct
 - Curse
 
 WingG (Dusclops) (F) @ Focus Band
-Level: 90
+Level: 95
 Ability: Pressure
 Ball: Poke Ball
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 8 HP / 3 Atk / 17 Def / 0 SpA / 9 SpD / 1 Spe
+EVs: 81 HP / 76 Atk / 66 Def / 74 SpA / 106 SpD / 107 Spe
+Nature: Adamant
 - Shadow Ball
 - Icy Wind
 - Will-O-Wisp
 - Helping Hand
 
 ARYYYYYYYY (Latios) (M) @ Quick Claw
-Level: 90
+Level: 95
 Ability: Levitate
 Ball: Ultra Ball
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 11 HP / 5 Atk / 17 Def / 13 SpA / 12 SpD / 3 Spe
+EVs: 4 HP / 5 Atk / 0 Def / 250 SpA / 1 SpD / 250 Spe
+Nature: Bashful
 - Psychic
 - Dragon Claw
 - Thunderbolt
 - Protect
 
 Fh  Ddcy/o (Metagross) @ Choice Band
-Level: 90
+Level: 95
 Ability: Clear Body
 Ball: Master Ball
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 25 HP / 26 Atk / 26 Def / 24 SpA / 2 SpD / 24 Spe
+EVs: 4 HP / 252 Atk / 2 Def / 0 SpA / 0 SpD / 252 Spe
+Nature: Sassy
 - Meteor Mash
 - Sludge Bomb
 - Shadow Ball
 - Brick Break
 
 vvvjj (Latias) (F) @ Bright Powder
-Level: 90
+Level: 95
 Ability: Levitate
 Ball: Ultra Ball
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 14 HP / 12 Atk / 1 Def / 15 SpA / 28 SpD / 24 Spe
+EVs: 97 HP / 1 Atk / 0 Def / 255 SpA / 0 SpD / 157 Spe
+Nature: Rash
 - Psychic
 - Thunderbolt
 - Ice Beam
 - Recover
 
 LMCXXX  $ (Suicune) @ Leftovers
-Level: 90
+Level: 95
 Ability: Pressure
 Ball: Ultra Ball
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 30 HP / 2 Atk / 20 Def / 14 SpA / 1 SpD / 4 Spe
+EVs: 85 HP / 108 Atk / 72 Def / 86 SpA / 69 SpD / 90 Spe
+Nature: Hardy
 - Hydro Pump
 - Ice Beam
 - Reflect
@@ -18906,7 +18918,7 @@ Double Battle: No
 AI: Basic Trainer / Smart Switching / Prediction
 
 TACO (Typhlosion) (M) @ Amulet Coin
-Level: 92
+Level: 95
 Ball: Poke Ball
 IVs: 2 HP / 8 Atk / 16 Def / 18 SpA / 18 SpD / 12 Spe
 EVs: 252 HP / 252 Atk / 252 Def / 252 SpA / 252 SpD / 252 Spe
@@ -18917,7 +18929,7 @@ Ability: Blaze
 -Dynamic Punch
 
 KLUUUUUUUU (GOROTORA) (F) @ Hard Stone 
-Level: 58
+Level: 93
 Ball: Great Ball
 IVs: 6 HP / 12 Atk / 28 Def / 2 SpA / 2 SpD / 6 Spe
 EVs: 154 HP / 160 Atk / 159 Def / 152 SpA / 152 SpD / 164 Spe
@@ -18928,7 +18940,7 @@ Ability: Static
 -Crunch
 
 EATSMARILL (Huntail) (M) @ Mystic Water
-Level: 72
+Level: 94
 Ball: Poke Ball
 IVs: 26 HP / 22 Atk / 10 Def / 22 SpA / 22 SpD / 0 Spe
 EVs: 193 HP / 209 Atk / 212 Def / 185 SpA / 185 SpD / 191 Spe
@@ -18939,7 +18951,7 @@ Ability: Strong Jaw
 -Whirlpool
 
 AAAAAA (Lugia) @ Amulet Coin
-Level: 71
+Level: 94
 Ball: Great Ball
 IVs: 24 HP / 30 Atk / 18 Def / 20 SpA / 20 SpD / 20 Spe
 EVs: 29 HP / 31 Atk / 27 Def / 30 SpA / 30 SpD / 31 Spe
@@ -18950,7 +18962,7 @@ Ability: Multiscale
 -Aeroblast
 
 STITCHES (Pangoro) (M) @ Leftovers
-Level: 100
+Level: 96
 Ball: Poke Ball
 IVs: 16 HP / 18 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 EVs: 252 HP / 252 Atk / 252 Def / 252 SpA / 252 SpD / 252 Spe
@@ -18961,7 +18973,7 @@ Ability: Cursed Body
 -Thief
 
 AMMNNNQ (Ho-Oh) @ Charcoal
-Level: 50
+Level: 93
 Ball: Master Ball
 IVs: 26 HP / 26 Atk / 18 Def / 22 SpA / 22 SpD / 16 Spe
 EVs: 61 HP / 64 Atk / 81 Def / 79 SpA / 79 SpD / 82 Spe
@@ -19702,7 +19714,7 @@ Double Battle: No
 AI: Basic Trainer / Smart Switching / Prediction
 
 $ (Rampardos) (M) @ Persim Berry
-Level: 77
+Level: 95
 IVs: 20 HP / 18 Atk / 28 Def / 20 SpA / 20 SpD / 30 Spe
 EVs: 84 HP / 85 Atk / 89 Def / 85 SpA / 85 SpD / 78 Spe
 Ability: Sheer Force
@@ -19712,7 +19724,7 @@ Ability: Sheer Force
 -Recover
 
 LIFE (Xerneas) @ Persim Berry
-Level: 75
+Level: 92
 IVs: 28 HP / 30 Atk / 10 Def / 0 SpA / 0 SpD / 18 Spe
 EVs: 74 HP / 80 Atk / 82 Def / 75 SpA / 75 SpD / 70 Spe
 Ability: Fairy Aura
@@ -19722,7 +19734,7 @@ Ability: Fairy Aura
 -Seed Bomb
 
 YXOXYIP{PK}, (Reshiram) @ Bright Powder
-Level: 75
+Level: 92
 IVs: 16 HP / 6 Atk / 24 Def / 20 SpA / 20 SpD / 12 Spe
 EVs: 83 HP / 86 Atk / 85 Def / 85 SpA / 85 SpD / 80 Spe
 Ability: Turboblaze
@@ -19741,7 +19753,7 @@ Double Battle: No
 AI: Basic Trainer / Smart Switching / Prediction
 
 SUSGIA (Lugia) @ Bright Powder
-Level: 75
+Level: 92
 IVs: 14 HP / 24 Atk / 14 Def / 14 SpA / 14 SpD / 2 Spe
 EVs: 106 HP / 116 Atk / 110 Def / 110 SpA / 110 SpD / 106 Spe
 Ability: Multiscale
@@ -19751,7 +19763,7 @@ Ability: Multiscale
 -Swords Dance
 
 CREWROCK (Regirock) @ Bright Powder
-Level: 75
+Level: 92
 IVs: 14 HP / 24 Atk / 14 Def / 14 SpA / 14 SpD / 2 Spe
 EVs: 106 HP / 116 Atk / 110 Def / 110 SpA / 110 SpD / 106 Spe
 Ability: Sturdy
@@ -19761,7 +19773,7 @@ Ability: Sturdy
 -Poison Powder
 
 IMPOSTCIE (Diancie) @ Bright Powder
-Level: 75
+Level: 92
 IVs: 28 HP / 22 Atk / 14 Def / 4 SpA / 4 SpD / 2 Spe
 EVs: 64 HP / 68 Atk / 68 Def / 66 SpA / 66 SpD / 58 Spe
 Ability: Clear Body

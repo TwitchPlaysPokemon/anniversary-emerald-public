@@ -494,6 +494,9 @@ const u16 gTrainerPalette_Jenna[] = INCBIN_U16("graphics/trainers/front_pics/jen
 const u32 gTrainerFrontPic_Anon[] = INCBIN_U32("graphics/trainers/front_pics/anon.4bpp.smol");
 const u16 gTrainerPalette_Anon[] = INCBIN_U16("graphics/trainers/front_pics/anon.gbapal");
 
+const u32 gTrainerFrontPic_Pink[] = INCBIN_U32("graphics/trainers/front_pics/pink.4bpp.smol");
+const u16 gTrainerPalette_Pink[] = INCBIN_U16("graphics/trainers/front_pics/pink.gbapal");
+
 const u32 gTrainerFrontPic_Birch[] = INCBIN_U32("graphics/trainers/front_pics/birch.4bpp.smol");
 const u16 gTrainerPalette_Birch[] = INCBIN_U16("graphics/trainers/front_pics/birch.gbapal");
 
@@ -694,6 +697,7 @@ const struct TrainerSprite gTrainerSprites[] =
     TRAINER_SPRITE(TRAINER_PIC_GHOST, gTrainerFrontPic_Ghost, gTrainerPalette_Ghost),
     TRAINER_SPRITE(TRAINER_PIC_JENNA, gTrainerFrontPic_Jenna, gTrainerPalette_Jenna),
     TRAINER_SPRITE(TRAINER_PIC_ANON, gTrainerFrontPic_Anon, gTrainerPalette_Anon),
+    TRAINER_SPRITE(TRAINER_PIC_PINK, gTrainerFrontPic_Pink, gTrainerPalette_Pink),
     TRAINER_SPRITE(TRAINER_PIC_BIRCH, gTrainerFrontPic_Birch, gTrainerPalette_Birch),
 };
 

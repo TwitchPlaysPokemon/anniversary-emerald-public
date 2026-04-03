@@ -1295,7 +1295,7 @@ LilycoveCity_ContestLobby_Text_BerryFanGift:
 	.string "Here, let me give you this.$"
 
 LilycoveCity_ContestLobby_Text_BerryFan:
-	.string "Thak you for doing your best!$"
+	.string "Thank you for doing your best!$"
 
 LilycoveCity_ContestLobby_Text_RichFanGift:
 	.string "{PLAYER}, is it? Your performance\n"

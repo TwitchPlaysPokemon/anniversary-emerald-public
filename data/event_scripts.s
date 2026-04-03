@@ -1185,3 +1185,5 @@ EventScript_VsSeekerChargingDone::
 	.include "data/maps/ArtisanCave_MiniKanto_Interiors/scripts.inc"
 
 	.include "data/maps/ArtisanCave_MiniKanto_Gym/scripts.inc"
+
+	.include "data/maps/Gensokyo/scripts.inc"

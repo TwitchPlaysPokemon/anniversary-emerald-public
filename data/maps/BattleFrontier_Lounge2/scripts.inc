@@ -201,17 +201,17 @@ BattleFrontier_Lounge2_Text_FactoryHeadIsThere::
 BattleFrontier_Lounge2_Text_FactoryHeadSilverMons::
 	.string "Have you battled the FACTORY HEAD\n"
 	.string "already?\p"
-	.string "Let me think… When he goes to battle,\n"
-	.string "he just gets three rental POKéMON.\p"
-	.string "He battles under pretty much the same\n"
+	.string "Let me think… When she goes to battle,\n"
+	.string "she just gets three rental POKéMON.\p"
+	.string "She battles under pretty much the same\n"
 	.string "conditions as you.$"
 
 BattleFrontier_Lounge2_Text_FactoryHeadGoldMons::
 	.string "Have you battled the FACTORY HEAD\n"
-	.string "when he's serious?\p"
-	.string "When he goes seriously to battle,\n"
-	.string "he still gets three rental POKéMON.\p"
-	.string "He battles under virtually the same\n"
+	.string "when she's serious?\p"
+	.string "When she goes seriously to battle,\n"
+	.string "she still gets three rental POKéMON.\p"
+	.string "She battles under virtually the same\n"
 	.string "conditions as you.$"
 
 BattleFrontier_Lounge2_Text_PikeQueenIsThere::
