@@ -30,7 +30,7 @@ PetalburgSanctuary_EventScript_ShrineLeft::
 PetalburgSanctuary_EventScript_CelebiLeft::
 	applymovement LOCALID_CELEBI, PetalburgSanctuary_Movement_CelebiLeft
 	setobjectmovementtype LOCALID_CELEBI, MOVEMENT_TYPE_FACE_LEFT
-	applymovement LOCALID_CELEBI, Movement_Appears
+	applymovement LOCALID_CELEBI, PetalburgSanctuary_Movement_Appears
 	goto PetalburgSanctuary_EventScript_CelebiBattle
 	end
 	
@@ -45,7 +45,7 @@ PetalburgSanctuary_EventScript_ShrineRight::
 PetalburgSanctuary_EventScript_CelebiRight::
 	applymovement LOCALID_CELEBI, PetalburgSanctuary_Movement_CelebiRight
 	setobjectmovementtype LOCALID_CELEBI, MOVEMENT_TYPE_FACE_RIGHT
-	applymovement LOCALID_CELEBI, Movement_Appears
+	applymovement LOCALID_CELEBI, PetalburgSanctuary_Movement_Appears
 	goto PetalburgSanctuary_EventScript_CelebiBattle
 	end
 
@@ -131,7 +131,7 @@ PetalburgSanctuary_Movement_CelebiRight:
 	walk_down
 	step_end
 		
-Movement_Appears:
+PetalburgSanctuary_Movement_Appears:
 	set_visible
 	delay_4
 	set_invisible
