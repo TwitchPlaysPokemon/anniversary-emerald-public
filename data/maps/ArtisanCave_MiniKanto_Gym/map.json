@@ -28,17 +28,18 @@
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_MEWTWO",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(MEWTWO)",
       "x": 16,
       "y": 9,
       "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_type": "MOVEMENT_TYPE_WALK_IN_PLACE_DOWN",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "NULL",
-      "flag": "0"
+      "script": "MiniKanto_Gym_EventScript_Mewtwo",
+      "flag": "FLAG_RESPAWN_MEWTWO"
     }
   ],
   "warp_events": [
