@@ -516,17 +516,17 @@ static const struct FrontierBrainMon sFrontierBrainsMons[][2][FRONTIER_PARTY_SIZ
         // Silver Symbol.
         {
             {
-                .species = SPECIES_HERACROSS,
-				.nickname = _("Heracross"),
-				.gender = MON_MALE,
-				.abilityNum = 0,
-                .heldItem = ITEM_SALAC_BERRY,
+                .species = SPECIES_NOCTDRIO,
+				.nickname = _("T  SS     $"),
+				.gender = MON_FEMALE,
+				.abilityNum = 2,
+                .heldItem = ITEM_BUBBLE_MAIL,
 				.pokeball = BALL_POKE,
 				.isShiny = FALSE,
                 .fixedIV = 20,
                 .nature = NATURE_JOLLY,
                 .evs = {106, 152, 0, 152, 0, 100},
-                .moves = {MOVE_MEGAHORN, MOVE_ROCK_TOMB, MOVE_ENDURE, MOVE_REVERSAL},
+                .moves = {MOVE_RETURN, MOVE_ROCK_SMASH, MOVE_PECK, MOVE_FLY},
             },
             {
                 .species = SPECIES_UMBREON,
