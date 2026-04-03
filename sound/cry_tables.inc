@@ -2500,7 +2500,18 @@ gCryTable::
 	cry Cry_MissingNoRocket
 .endif @ P_FAMILY_MISSINGNO
 
+.if P_FAMILY_CUBBURN == TRUE
+	cry Cry_Bruinus
+.endif @ P_FAMILY_CUBBURN
+.if P_FAMILY_MOLAMBINO == TRUE
+	cry Cry_Lurreel
+.endif @ P_FAMILY_MOLAMBINO
+.if P_FAMILY_STROMEN == TRUE
+	cry Cry_Phandarin
+.endif @ P_FAMILY_STROMEN
+
 .if P_FAMILY_KOTORA == TRUE
+	cry Cry_Raitora
 	cry Cry_Gorotora
 .endif @ P_FAMILY_KOTORA
 .if P_FAMILY_BLOTTLE == TRUE
@@ -5059,7 +5070,18 @@ gCryTable_Reverse::
 	cry_reverse Cry_MissingNoRocket
 .endif @ P_FAMILY_MISSINGNO
 
+.if P_FAMILY_CUBBURN == TRUE
+	cry_reverse Cry_Bruinus
+.endif @ P_FAMILY_CUBBURN
+.if P_FAMILY_MOLAMBINO == TRUE
+	cry_reverse Cry_Lurreel
+.endif @ P_FAMILY_MOLAMBINO
+.if P_FAMILY_STROMEN == TRUE
+	cry_reverse Cry_Phandarin
+.endif @ P_FAMILY_STROMEN
+
 .if P_FAMILY_KOTORA == TRUE
+	cry_reverse Cry_Raitora
 	cry_reverse Cry_Gorotora
 .endif @ P_FAMILY_KOTORA
 .if P_FAMILY_BLOTTLE == TRUE

@@ -1905,7 +1905,13 @@
 // Extra - Star
 #define SPECIES_PRIMARINA_X                             1728
 
-#define SPECIES_EGG                                     (SPECIES_PRIMARINA_X + 1)
+// Extra - SpaceWorld Gold
+#define SPECIES_BRUINUS                                 1729
+#define SPECIES_RAITORA                                 1730
+#define SPECIES_LURREEL                                 1731
+#define SPECIES_PHANDARIN                               1732
+
+#define SPECIES_EGG                                     (SPECIES_PHANDARIN + 1)
 
 #define NUM_SPECIES SPECIES_EGG
 

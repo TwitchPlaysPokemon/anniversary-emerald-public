@@ -6293,7 +6293,27 @@ Cry_MissingNoRocket::
 	.incbin "sound/direct_sound_samples/cries/missingno_rocket.bin"
 .endif @ P_FAMILY_MISSINGNO
 
+.if P_FAMILY_CUBBURN == TRUE
+	.align 2
+Cry_Bruinus::
+	.incbin "sound/direct_sound_samples/cries/bruinus.bin"
+.endif @ P_FAMILY_CUBBURN
+.if P_FAMILY_MOLAMBINO == TRUE
+	.align 2
+Cry_Lurreel::
+	.incbin "sound/direct_sound_samples/cries/lurreel.bin"
+.endif @ P_FAMILY_MOLAMBINO
+.if P_FAMILY_STROMEN == TRUE
+	.align 2
+Cry_Phandarin::
+	.incbin "sound/direct_sound_samples/cries/phandarin.bin"
+.endif @ P_FAMILY_STROMEN
+
 .if P_FAMILY_KOTORA == TRUE
+	.align 2
+Cry_Raitora::
+	.incbin "sound/direct_sound_samples/cries/raitora.bin"
+	
 	.align 2
 Cry_Gorotora::
 	.incbin "sound/direct_sound_samples/cries/gorotora.bin"
