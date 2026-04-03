@@ -3738,7 +3738,7 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .cryId = CRY_PHANDARIN,
         .natDexNum = NATIONAL_DEX_PHANDARIN,
         .categoryName = _("Talisman"),
-        .height = 8,
+        .height = 9,
         .weight = 109,
         .description = COMPOUND_STRING(
 			"Beware when this POKéMON leaps; despite\n"
