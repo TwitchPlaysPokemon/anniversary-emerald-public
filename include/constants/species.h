@@ -1911,6 +1911,12 @@
 #define SPECIES_LURREEL                                 1731
 #define SPECIES_PHANDARIN                               1732
 
+// Extra - Red Anniversary
+#define SPECIES_PARASECT_BUFFED                         1733
+
+// Extra - Photonic Sun
+#define SPECIES_SUNFLORA_FIRE                           1734
+
 #define SPECIES_EGG                                     (SPECIES_PHANDARIN + 1)
 
 #define NUM_SPECIES SPECIES_EGG
