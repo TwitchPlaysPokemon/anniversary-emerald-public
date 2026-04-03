@@ -6,9 +6,9 @@ MadioCave_EventScript_1::
 	faceplayer
 	goto_if_set FLAG_TEMP_B, MadioCave_EventScript_1Doll
 	playbgm MUS_ENCOUNTER_COOL, FALSE
+	chattyenable
 	msgbox MadioCave_Text_GhostIntro, MSGBOX_NPC
 	chattybattle_no_intro TRAINER_GHOST, MadioCave_Text_GhostDefeat
-	chattyenable
 	msgbox MadioCave_Text_GhostPostBattle, MSGBOX_DEFAULT
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, MadioCave_EventScript_1Gift
