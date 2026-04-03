@@ -587,7 +587,7 @@ static const struct FrontierBrainMon sFrontierBrainsMons[][2][FRONTIER_PARTY_SIZ
                 .species = SPECIES_STEELURRET,
 				.nickname = _("IIIRRRJJS"),
 				.gender = MON_MALE,
-				.abilityNum = 0,
+				.abilityNum = 2,
                 .heldItem = ITEM_BUBBLE_MAIL, // Should be Surf Mail
 				.pokeball = BALL_POKE,
 				.isShiny = FALSE,
