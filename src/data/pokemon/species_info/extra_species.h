@@ -3669,8 +3669,8 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
         .height = 8,
         .weight = 327,
         .description = COMPOUND_STRING(
-			"It has incredibly strong jaws that can tear\n"
-			"through rocks, metals, and other materials\n" 
+			"Its incredibly strong jaws let it tear\n"
+			"through rock, metal, and other materials\n" 
 			"with ease. Any swallowed sand and other\n"
 			"minerals add to its metallic hide."),
         .pokemonScale = 307,

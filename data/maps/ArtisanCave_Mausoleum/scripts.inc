@@ -15,7 +15,7 @@ MadioCave_EventScript_Grave::
 	goto_if_set FLAG_CAUGHT_BMU, MadioCave_EventScript_SilentGrave
 	goto_if_set FLAG_RESPAWN_BMU, MadioCave_EventScript_FeelPresence
 	msgbox MadioCave_Text_Suddenly, MSGBOX_AUTOCLOSE
-	applymovement LOCALID_BMU, Movement_Appears
+	applymovement LOCALID_BMU, MadioCave_Movement_Appears
 	waitmovement 0
 	playmoncry SPECIES_URSALUNA_BLOODMOON, CRY_MODE_ENCOUNTER
 	delay 40
@@ -32,7 +32,7 @@ MadioCave_EventScript_Grave::
 	release
 	end
 	
-Movement_Appears:
+MadioCave_Movement_Appears:
 	set_visible
 	delay_4
 	set_invisible

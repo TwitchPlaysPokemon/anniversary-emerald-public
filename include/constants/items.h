@@ -1063,7 +1063,10 @@
 #define ITEM_FAVORED_MAIL 889
 #define ITEM_THANKS_MAIL 890
 
-#define ITEMS_COUNT 891
+// Extra Key Items
+#define ITEM_GS_BALL 891
+
+#define ITEMS_COUNT 892
 #define ITEM_FIELD_ARROW ITEMS_COUNT
 
 // A special item id associated with "Cancel"/"Exit" etc. in a list of items or decorations

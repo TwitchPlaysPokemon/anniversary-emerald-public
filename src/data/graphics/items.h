@@ -2205,3 +2205,5 @@ const u16 gItemIconPalette_FavoredMail[] = INCBIN_U16("graphics/items/icon_palet
 const u32 gItemIcon_ThanksMail[] = INCBIN_U32("graphics/items/icons/thanks_mail.4bpp.smol");
 const u16 gItemIconPalette_ThanksMail[] = INCBIN_U16("graphics/items/icon_palettes/thanks_mail.gbapal");
 
+const u32 gItemIcon_GSBall[] = INCBIN_U32("graphics/items/icons/gs_ball.4bpp.smol");
+const u16 gItemIconPalette_GSBall[] = INCBIN_U16("graphics/items/icon_palettes/gs_ball.gbapal");

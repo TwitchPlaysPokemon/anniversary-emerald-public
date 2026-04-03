@@ -422,4 +422,3 @@ RivalsHouse_2F_Text_WishICouldHaveIt:
 	.string "What a cute doll!\p"
 	.string "…It's tempting, but it's probably a bad\n"
 	.string "idea to take it.$"
-	

@@ -1833,6 +1833,8 @@ extern const u32 gItemIcon_Gobstopper[];
 extern const u16 gItemIconPalette_Gobstopper[];
 extern const u32 gItemIcon_Toblerone[];
 extern const u16 gItemIconPalette_Toblerone[];
+extern const u32 gItemIcon_GSBall[];
+extern const u16 gItemIconPalette_GSBall[];
 
 //menu graphics
 extern const u16 gMenuInfoElements1_Pal[16];
