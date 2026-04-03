@@ -612,7 +612,7 @@
 #define TRAINER_VIVI                        606
 #define TRAINER_ANON                        607
 #define TRAINER_SSS                         608
-#define TRAINER_HALEY_4                     609
+#define TRAINER_PINK                        609
 #define TRAINER_HALEY_5                     610
 #define TRAINER_SALLY                       611
 #define TRAINER_ROBIN                       612

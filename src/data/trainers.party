@@ -17467,11 +17467,12 @@ Pic: Jenna
 Gender: Female
 Music: Cool
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Basic Trainer / Smart Switching / Prediction / Force Setup First Turn
 
-ZTKBFCC (Heatmor) (F) @ Choice Specs 
-Level: 81
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+ZTKBFCC (Heatmor) (F) @ Air Balloon
+Level: 95
+IVs: 2 HP / 8 Atk / 24 Def / 26 SpA / 6 SpD / 16 Spe
+EVs: 145 HP / 160 Atk / 163 Def / 161 SpA / 161 SpD / 139 Spe
 Ability: White Smoke
 -Flamethrower
 -Dig
@@ -17479,8 +17480,9 @@ Ability: White Smoke
 -Giga Drain
 
 SOULCASKET (Spiritomb) (M) @ Leftovers
-Level: 78
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Level: 94
+IVs: 16 HP / 18 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+EVs: 132 HP / 138 Atk / 142 Def / 141 SpA / 141 SpD / 117 Spe
 Ability: Infiltrator
 -Shadow Ball
 -Dark Pulse
@@ -17488,8 +17490,9 @@ Ability: Infiltrator
 -Hypnosis
 
 AACDF (Unfezant) (M) @ Choice Band
-Level: 78
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Level: 94
+IVs: 31 HP / 18 Atk / 2 Def / 10 SpA / 10 SpD / 22 Spe
+EVs: 156 HP / 174 Atk / 152 Def / 148 SpA / 148 SpD / 151 Spe
 Ability: Rivalry
 -Return
 -Giga Impact
@@ -17497,8 +17500,9 @@ Ability: Rivalry
 -Steel Wing
 
 MAN (Jellicent) (M) @ Shell Bell
-Level: 75
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Level: 94
+IVs: 12 HP / 24 Atk / 14 Def / 14 SpA / 30 SpD / 30 Spe
+EVs: 147 HP / 161 Atk / 154 Def / 160 SpA / 160 SpD / 142 Spe
 Ability: Damp
 -Surf
 -Shadow Ball
@@ -17506,17 +17510,19 @@ Ability: Damp
 -Giga Drain
 
 MLcdDMGx    (Durant) (F) @ Expert Belt
-Level: 76
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-Ability: Truant
+Level: 94
+IVs: 2 HP / 8 Atk / 16 Def / 22 SpA / 22 SpD / 4 Spe
+EVs: 155 HP / 173 Atk / 174 Def / 137 SpA / 137 SpD / 147 Spe
+Ability: Swarm
 -Meteor Mash
 -X-Scissor
 -Dig
 -Giga Drain
 
 Frostbyt (Cryogonal) @ Life Orb
-Level: 76
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Level: 94
+IVs: 12 HP / 4 Atk / 18 Def / 12 SpA / 12 SpD / 6 Spe
+EVs: 139 HP / 152 Atk / 145 Def / 137 SpA / 137 SpD / 151 Spe
 Ability: Levitate
 -Ice Beam
 -Flash Cannon
@@ -17607,7 +17613,7 @@ Ball: Poke Ball
 
 === TRAINER_GHOST ===
 Name: 1
-Class: PkMn Trainer 2
+Class: Snakewood
 Pic: Ghost
 Gender: Female
 Music: Suspicious
@@ -18910,7 +18916,7 @@ Nature: Careful
 
 === TRAINER_SSS ===
 Name: SSS
-Class: PkMn Trainer 1
+Class: SWDX
 Pic: Ethan
 Gender: Male
 Music: Intense
@@ -18983,22 +18989,74 @@ Ability: Regenerator
 -Rock Smash
 -Psychic
 
-=== TRAINER_HALEY_4 ===
-Name: HALEY
-Class: Lass
-Pic: Lass
+=== TRAINER_PINK ===
+Name: AR{MN}{MN}-
+Class: KEP
+Pic: Pink
 Gender: Female
-Music: Female
+Music: Elite Four
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Smart Switching / Prediction
 
-Lombre
-Level: 32
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+AAAAJKA (SPECIES_IGUANARCH) (M) @ Antidote
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 221 HP / 233 Atk / 238 Def / 237 SpA / 237 SpD / 224 Spe
+Ball: Poke Ball
+- Surf
+- Rock Slide
+- Slash
+- Glare
 
-Breloom
-Level: 32
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+AAAC (SPECIES_RAMOOSE) (M) @ Persim Berry
+Level: 95
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 204 HP / 210 Atk / 209 Def / 205 SpA / 205 SpD / 202 Spe
+Ball: Great Ball
+- Body Slam
+- Razor Leaf
+- Psychic
+- Growth
+
+IRRJJJRRAA (SPECIES_GOROTORA) (M) @ Silver Leaf
+Level: 95
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 248 HP / 255 Atk / 253 Def / 251 SpA / 251 SpD / 255 Spe
+Ball: Poke Ball
+- Thunder
+- Thunderbolt
+- Earthquake
+- Hyper Beam
+
+X{RIGHT_PAREN}{RIGHT_PAREN}{RIGHT_PAREN}OWWW;♀ (SPECIES_GAWARHED) (M) @ Persim Berry
+Level: 95
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 204 HP / 226 Atk / 208 Def / 206 SpA / 206 SpD / 205 Spe
+Ball: Poke Ball
+- Rock Slide
+- Dig
+- Fissure
+- Substitute
+
+BLO (SPECIES_PENDRAKEN) (M) @ Persim Berry
+Level: 97
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 221 HP / 238 Atk / 226 Def / 224 SpA / 224 SpD / 232 Spe
+Ball: Poke Ball
+- Surf
+- Dazzling Gleam
+- Wrap 
+- Hypnosis
+
+JRRZ (SPECIES_OMEGADGE) @ Leftovers
+Level: 95
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 190 HP / 196 Atk / 191 Def / 184 SpA / 184 SpD / 188 Spe
+Ball: Ultra Ball
+- Iron Head
+- Blizzard
+- Flamethrower
+- Strength
 
 === TRAINER_HALEY_5 ===
 Name: aa
