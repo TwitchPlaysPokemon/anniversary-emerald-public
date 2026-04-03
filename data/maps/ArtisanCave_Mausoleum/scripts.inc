@@ -58,6 +58,9 @@ MadioCave_Movement_Appears:
 	
 MadioCave_EventScript_SilentGrave::
 	setflag FLAG_CAUGHT_BMU
+	fadescreenswapbuffers(FADE_TO_BLACK)
+	removeobject LOCALID_BMU
+	fadescreenswapbuffers(FADE_FROM_BLACK)
 	msgbox MadioCave_Text_SilentGrave, MSGBOX_DEFAULT
 	release
 	end
@@ -68,6 +71,9 @@ MadioCave_EventScript_FeelPresence::
 	end
 	
 MadioCave_EventScript_ReturnToGrave::
+	fadescreenswapbuffers(FADE_TO_BLACK)
+	removeobject LOCALID_BMU
+	fadescreenswapbuffers(FADE_FROM_BLACK)
 	msgbox MadioCave_Text_ReturnToGrave, MSGBOX_DEFAULT
 	release
 	end

@@ -3,6 +3,7 @@ map_script MAP_SCRIPT_ON_TRANSITION, PetalburgSanctuary_OnTransition
 	.byte 0
 
 PetalburgSanctuary_OnTransition::
+applymovement LOCALID_CELEBI, PetalburgSanctuary_Movement_CelebiHide
 setflag FLAG_HIDE_SANCTUARY_TRAINER
 checkitem ITEM_GS_BALL
 goto_if_eq VAR_RESULT, TRUE, PetalburgSanctuary_EventScript_Spawn
@@ -28,9 +29,9 @@ PetalburgSanctuary_EventScript_ShrineLeft::
 	end
 	
 PetalburgSanctuary_EventScript_CelebiLeft::
+	msgbox PetalburgSanctuary_Text_Place, MSGBOX_DEFAULT
 	applymovement LOCALID_CELEBI, PetalburgSanctuary_Movement_CelebiLeft
-	setobjectmovementtype LOCALID_CELEBI, MOVEMENT_TYPE_FACE_LEFT
-	applymovement LOCALID_CELEBI, PetalburgSanctuary_Movement_Appears
+	waitmovement 0
 	goto PetalburgSanctuary_EventScript_CelebiBattle
 	end
 	
@@ -43,15 +44,14 @@ PetalburgSanctuary_EventScript_ShrineRight::
 	end
 	
 PetalburgSanctuary_EventScript_CelebiRight::
+	msgbox PetalburgSanctuary_Text_Place, MSGBOX_DEFAULT
 	applymovement LOCALID_CELEBI, PetalburgSanctuary_Movement_CelebiRight
-	setobjectmovementtype LOCALID_CELEBI, MOVEMENT_TYPE_FACE_RIGHT
-	applymovement LOCALID_CELEBI, PetalburgSanctuary_Movement_Appears
+	waitmovement 0
 	goto PetalburgSanctuary_EventScript_CelebiBattle
 	end
 
 PetalburgSanctuary_EventScript_CelebiBattle::
 	lock
-	faceplayer
 	setvar VAR_0x8004, 0
 	playmoncry SPECIES_CELEBI, CRY_MODE_ENCOUNTER
 	msgbox PetalburgSanctuary_Text_Celebi, MSGBOX_DEFAULT
@@ -69,20 +69,27 @@ PetalburgSanctuary_EventScript_CelebiBattle::
 	
 PetalburgSanctuary_EventScript_CelebiCatch::
 	setflag FLAG_CATCH_CELEBI
+	fadescreenswapbuffers(FADE_TO_BLACK)
+	removeobject LOCALID_CELEBI
+	fadescreenswapbuffers(FADE_FROM_BLACK)
 	release
 	end
 	
 PetalburgSanctuary_EventScript_CelebiEscape::
+	fadescreenswapbuffers(FADE_TO_WHITE)
+	playmoncry SPECIES_CELEBI, CRY_MODE_WEAK
+	removeobject LOCALID_CELEBI
+	fadescreenswapbuffers(FADE_FROM_WHITE)
     msgbox PetalburgSanctuary_Text_CelebiEscape, MSGBOX_DEFAULT
 	release
 	end
 
 PetalburgSanctuary_EventScript_NotHere::
-    msgbox PetalburgSanctuary_Text_NotHere, MSGBOX_DEFAULT
+    msgbox PetalburgSanctuary_Text_NotHere, MSGBOX_AUTOCLOSE
 	end
 
 PetalburgSanctuary_EventScript_ButYouKnow::
-    msgbox PetalburgSanctuary_Text_ButYouKnow, MSGBOX_DEFAULT
+    msgbox PetalburgSanctuary_Text_ButYouKnow, MSGBOX_AUTOCLOSE
 	end
 
 PetalburgSanctuary_Text_EntranceSign:
@@ -108,6 +115,9 @@ PetalburgSanctuary_Text_Shrine:
 	.string "There is a small divot where\n"
 	.string "something might fit…$"
 
+PetalburgSanctuary_Text_Place:
+    .string "You place the GS Ball into the divot.$"
+
 PetalburgSanctuary_Text_Celebi:
     .string "Biii!$"
 
@@ -115,23 +125,49 @@ PetalburgSanctuary_Text_CelebiEscape:
     .string "Celebi vanished somewhere…$"
 
 PetalburgSanctuary_Text_NotHere:
-    .string "But something tells you that\p"
-	.string "nothing would happen now.$"
+    .string "But something tells you that nothing\n"
+	.string "would happen now.$"
 
 PetalburgSanctuary_Text_ButYouKnow:
-    .string "But you already know where\p"
-	.string "the forest's guardian is.$"
+    .string "But you already know where the forest's\n"
+	.string "guardian is.$"
 
+PetalburgSanctuary_Movement_CelebiHide:
+	set_invisible
+	step_end
+	
 PetalburgSanctuary_Movement_CelebiLeft:
 	walk_down
+	face_player
+	delay_16
+	set_visible
+	delay_4
+	set_invisible
+	delay_4
+	set_visible
+	delay_4
+	set_invisible
+	delay_4
+	set_visible
+	delay_8
+	set_invisible
+	delay_8
+	set_visible
+	delay_8
+	set_invisible
+	delay_8
+	set_visible
+	delay_16
+	set_invisible
+	delay_16
+	set_visible
 	step_end
 	
 PetalburgSanctuary_Movement_CelebiRight:
 	walk_left
 	walk_down
-	step_end
-		
-PetalburgSanctuary_Movement_Appears:
+	face_player
+	delay_16
 	set_visible
 	delay_4
 	set_invisible
@@ -154,3 +190,4 @@ PetalburgSanctuary_Movement_Appears:
 	delay_16
 	set_visible
 	step_end
+
