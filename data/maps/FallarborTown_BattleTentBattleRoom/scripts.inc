@@ -98,11 +98,10 @@ FallarborTown_BattleTentBattleRoom_EventScript_AskContinueChallenge::
 	frontier_get FRONTIER_DATA_BATTLE_NUM
 	call_if_eq VAR_RESULT, 1, FallarborTown_BattleTentBattleRoom_EventScript_ReadyFor2ndOpponent
 	call_if_eq VAR_RESULT, 2, FallarborTown_BattleTentBattleRoom_EventScript_ReadyFor3rdOpponent
-	multichoice 20, 6, MULTI_GO_ON_REST_RETIRE, TRUE
+	multichoice 20, 6, MULTI_GO_ON_RETIRE, TRUE
 	switch VAR_RESULT
 	case 0, FallarborTown_BattleTentBattleRoom_EventScript_ContinueChallenge
-	case 1, FallarborTown_BattleTentBattleRoom_EventScript_AskPauseChallenge
-	case 2, FallarborTown_BattleTentBattleRoom_EventScript_AskRetireChallenge
+	case 1, FallarborTown_BattleTentBattleRoom_EventScript_AskRetireChallenge
 
 FallarborTown_BattleTentBattleRoom_EventScript_AskPauseChallenge::
 	msgbox BattleFrontier_BattleArenaBattleRoom_Text_SaveAndShutDown, MSGBOX_YESNO

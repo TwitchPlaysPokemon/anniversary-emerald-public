@@ -27320,6 +27320,80 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_SEVIPER
 
+// Extra Pokémon - SpaceWorld Gold
+
+#if P_FAMILY_CUBBURN
+    const u32 gMonFrontPic_Bruinus[] = INCBIN_U32("graphics/pokemon/bruinus/anim_front.4bpp.smol");
+    const u16 gMonPalette_Bruinus[] = INCBIN_U16("graphics/pokemon/bruinus/normal.gbapal");
+    const u32 gMonBackPic_Bruinus[] = INCBIN_U32("graphics/pokemon/bruinus/back.4bpp.smol");
+    const u16 gMonShinyPalette_Bruinus[] = INCBIN_U16("graphics/pokemon/bruinus/shiny.gbapal");
+    const u8 gMonIcon_Bruinus[] = INCBIN_U8("graphics/pokemon/bruinus/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Bruinus[] = INCBIN_U8("graphics/pokemon/bruinus/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Bruinus[] = INCBIN_COMP("graphics/pokemon/bruinus/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Bruinus[] = INCBIN_U16("graphics/pokemon/bruinus/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Bruinus[] = INCBIN_U16("graphics/pokemon/bruinus/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_CUBBURN
+
+#if P_FAMILY_KOTORA
+    const u32 gMonFrontPic_Raitora[] = INCBIN_U32("graphics/pokemon/raitora/anim_front.4bpp.smol");
+    const u16 gMonPalette_Raitora[] = INCBIN_U16("graphics/pokemon/raitora/normal.gbapal");
+    const u32 gMonBackPic_Raitora[] = INCBIN_U32("graphics/pokemon/raitora/back.4bpp.smol");
+    const u16 gMonShinyPalette_Raitora[] = INCBIN_U16("graphics/pokemon/raitora/shiny.gbapal");
+    const u8 gMonIcon_Raitora[] = INCBIN_U8("graphics/pokemon/raitora/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Raitora[] = INCBIN_U8("graphics/pokemon/raitora/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Raitora[] = INCBIN_COMP("graphics/pokemon/raitora/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Raitora[] = INCBIN_U16("graphics/pokemon/raitora/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Raitora[] = INCBIN_U16("graphics/pokemon/raitora/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_KOTORA
+
+#if P_FAMILY_MOLAMBINO
+    const u32 gMonFrontPic_Lurreel[] = INCBIN_U32("graphics/pokemon/lurreel/anim_front.4bpp.smol");
+    const u16 gMonPalette_Lurreel[] = INCBIN_U16("graphics/pokemon/lurreel/normal.gbapal");
+    const u32 gMonBackPic_Lurreel[] = INCBIN_U32("graphics/pokemon/lurreel/back.4bpp.smol");
+    const u16 gMonShinyPalette_Lurreel[] = INCBIN_U16("graphics/pokemon/lurreel/shiny.gbapal");
+    const u8 gMonIcon_Lurreel[] = INCBIN_U8("graphics/pokemon/lurreel/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Lurreel[] = INCBIN_U8("graphics/pokemon/lurreel/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Lurreel[] = INCBIN_COMP("graphics/pokemon/lurreel/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Lurreel[] = INCBIN_U16("graphics/pokemon/lurreel/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Lurreel[] = INCBIN_U16("graphics/pokemon/lurreel/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_MOLAMBINO
+
+#if P_FAMILY_STROMEN
+    const u32 gMonFrontPic_Phandarin[] = INCBIN_U32("graphics/pokemon/phandarin/anim_front.4bpp.smol");
+    const u16 gMonPalette_Phandarin[] = INCBIN_U16("graphics/pokemon/phandarin/normal.gbapal");
+    const u32 gMonBackPic_Phandarin[] = INCBIN_U32("graphics/pokemon/phandarin/back.4bpp.smol");
+    const u16 gMonShinyPalette_Phandarin[] = INCBIN_U16("graphics/pokemon/phandarin/shiny.gbapal");
+    const u8 gMonIcon_Phandarin[] = INCBIN_U8("graphics/pokemon/phandarin/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Phandarin[] = INCBIN_U8("graphics/pokemon/phandarin/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Phandarin[] = INCBIN_COMP("graphics/pokemon/phandarin/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Phandarin[] = INCBIN_U16("graphics/pokemon/phandarin/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Phandarin[] = INCBIN_U16("graphics/pokemon/phandarin/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_STROMEN
+
 // Extra Pokémon - Spheal Team Six
 
 #if P_FAMILY_COOLSPHEAL

@@ -3496,7 +3496,296 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
 
 // SpaceWorld Gold
 
+#if P_FAMILY_CUBBURN
+    [SPECIES_BRUINUS] =
+    {
+        .baseHP        = 85,
+        .baseAttack    = 103,
+        .baseDefense   = 85,
+        .baseSpeed     = 96,
+        .baseSpAttack  = 95,
+        .baseSpDefense = 70,
+        .types = MON_TYPES(TYPE_FIRE),
+        .catchRate = 45,
+        .expYield = 209,
+        .evYield_SpAttack = 3,
+		//.itemRare = ITEM_FIRE_TAIL,
+        .genderRatio = PERCENT_FEMALE(12.5),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_BLAZE, ABILITY_NONE, ABILITY_FLUFFY },
+        .bodyColor = BODY_COLOR_RED,
+        .speciesName = _("Bruinus"),
+        .cryId = CRY_BRUINUS, // Placeholder
+        .natDexNum = NATIONAL_DEX_BRUINUS,
+        .categoryName = _("Deep Flame"),
+        .height = 18,
+        .weight = 989,
+        .description = COMPOUND_STRING(
+			"Its body heat causes the air around it to\n" 
+			"become incredibly hot. The fibres of its\n"
+			"mane are infused with explosive material,\n"
+			"so it can explode its whole neck at will."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 268,
+        .trainerOffset = 1,
+        .frontPic = gMonFrontPic_Bruinus,
+        .frontPicSize = MON_COORDS_SIZE(56, 64),
+        .frontPicYOffset = 2,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 40),
+            ANIMCMD_FRAME(0, 5),
+        ),
+        .frontAnimId = ANIM_GROW_STUTTER,
+        .frontAnimDelay = 10,
+        .backPic = gMonBackPic_Bruinus,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_SHAKE_GLOW_RED,
+        .palette = gMonPalette_Bruinus,
+        .shinyPalette = gMonShinyPalette_Bruinus,
+        .iconSprite = gMonIcon_Bruinus,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(7, 8, SHADOW_SIZE_L)
+        FOOTPRINT(Bruinus)
+        /*OVERWORLD(
+            sPicTable_Bruinus,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Bruinus,
+            gShinyOverworldPalette_Bruinus
+        )*/
+        .levelUpLearnset = sBruinusLevelUpLearnset,
+        .teachableLearnset = sBruinusTeachableLearnset,
+    },
+#endif //P_FAMILY_CUBBURN
 
+#if P_FAMILY_KOTORA
+    [SPECIES_RAITORA] =
+    {
+        .baseHP        = 115,
+        .baseAttack    = 85,
+        .baseDefense   = 65,
+        .baseSpeed     = 70,
+        .baseSpAttack  = 85,
+        .baseSpDefense = 80,
+        .types = MON_TYPES(TYPE_ELECTRIC),
+        .catchRate = 45,
+        .expYield = 179,
+        .evYield_Speed = 3,
+        .itemCommon = ITEM_CHERI_BERRY,
+        //.itemRare = ITEM_THUNDER_TAIL,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_STATIC, ABILITY_NONE, ABILITY_LIGHTNING_ROD },
+        .bodyColor = BODY_COLOR_YELLOW,
+        .speciesName = _("Raitora"),
+        .cryId = CRY_RAITORA, // Placeholder
+        .natDexNum = NATIONAL_DEX_RAITORA,
+        .categoryName = _("Prowler"),
+        .height = 15,
+        .weight = 689,
+        .description = COMPOUND_STRING(
+			"Itss skin seems to give off a glow, even\n"
+			"in darker areas. Its golden color and\n"
+			"splendidly rotund shape made it a symbol\n"
+			"of royal superiority in ancient Nihon."),
+        .pokemonScale = 426,
+        .pokemonOffset = 13,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Raitora,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 4,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 20),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_SHAKE_FLASH_YELLOW,
+        .backPic = gMonBackPic_Raitora,
+        .backPicSize = MON_COORDS_SIZE(64, 56),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_SHAKE_FLASH_YELLOW,
+        .palette = gMonPalette_Raitora,
+        .shinyPalette = gMonShinyPalette_Raitora,
+        .iconSprite = gMonIcon_Raitora,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(3, 7, SHADOW_SIZE_L)
+        FOOTPRINT(Raitora)
+        /*OVERWORLD(
+            sPicTable_Raitora,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Raitora,
+            gShinyOverworldPalette_Raitora
+        )*/
+        .levelUpLearnset = sRaitoraLevelUpLearnset,
+        .teachableLearnset = sRaitoraTeachableLearnset,
+    },
+#endif //P_FAMILY_KOTORA
+
+#if P_FAMILY_MOLAMBINO
+    [SPECIES_LURREEL] =
+    {
+        .baseHP        = 75,
+        .baseAttack    = 75,
+        .baseDefense   = 115,
+        .baseSpeed     = 75,
+        .baseSpAttack  = 80,
+        .baseSpDefense = 115,
+        .types = MON_TYPES(TYPE_WATER, TYPE_STEEL),
+        .catchRate = 45,
+        .expYield = 189,
+        .evYield_Attack = 1,
+        .evYield_Defense = 1,
+        //.itemCommon = ITEM_STEEL_SHELL,
+        .itemRare = ITEM_METAL_COAT,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2, EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_SWIFT_SWIM, ABILITY_NONE, ABILITY_STRONG_JAW },
+        .bodyColor = BODY_COLOR_BLACK,
+        .speciesName = _("Lurreel"),
+        .cryId = CRY_LURREEL,
+        .natDexNum = NATIONAL_DEX_LURREEL,
+        .categoryName = _("Jaw Fish"),
+        .height = 8,
+        .weight = 327,
+        .description = COMPOUND_STRING(
+			"It has incredibly strong jaws that can tear\n"
+			"through rocks, metals, and other materials\n" 
+			"with ease. Any swallowed sand and other\n"
+			"minerals add to its metallic hide."),
+        .pokemonScale = 307,
+        .pokemonOffset = 1,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Lurreel,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 1,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_H_SLIDE_WOBBLE,
+        .backPic = gMonBackPic_Lurreel,
+        .backPicSize = MON_COORDS_SIZE(64, 56),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_CONVEX_DOUBLE_ARC,
+        .palette = gMonPalette_Lurreel,
+        .shinyPalette = gMonShinyPalette_Lurreel,
+        .iconSprite = gMonIcon_Lurreel,
+        .iconPalIndex = 0,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(8, 10, SHADOW_SIZE_L)
+        FOOTPRINT(Lurreel)
+        /*OVERWORLD(
+            sPicTable_Lurreel,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_SLITHER,
+            sAnimTable_Following,
+            gOverworldPalette_Lurreel,
+            gShinyOverworldPalette_Lurreel
+        )*/
+        .levelUpLearnset = sLurreelLevelUpLearnset,
+        .teachableLearnset = sLurreelTeachableLearnset,
+    },
+#endif //P_FAMILY_MOLAMBINO
+
+#if P_FAMILY_STROMEN
+    [SPECIES_PHANDARIN] =
+    {
+        .baseHP        = 75,
+        .baseAttack    = 100,
+        .baseDefense   = 90,
+        .baseSpeed     = 48,
+        .baseSpAttack  = 67,
+        .baseSpDefense = 77,
+        .types = MON_TYPES(TYPE_GHOST),
+        .catchRate = 45,
+        .expYield = 189,
+        .evYield_Attack = 2,
+        .itemRare = ITEM_SPELL_TAG,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 25,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS, EGG_GROUP_FIELD),
+        .abilities = { ABILITY_CURSED_BODY, ABILITY_NONE, ABILITY_CURSED_BODY},
+        .bodyColor = BODY_COLOR_BLACK,
+        .speciesName = _("Phandarin"),
+        .cryId = CRY_PHANDARIN,
+        .natDexNum = NATIONAL_DEX_PHANDARIN,
+        .categoryName = _("Talisman"),
+        .height = 9,
+        .weight = 109,
+        .description = COMPOUND_STRING(
+			"Beware when this POKéMON leaps; despite\n"
+			"its cute face and jolly hopping, it will\n"
+			"attempt to steal the life force of its\n"
+			"target."),
+        .pokemonScale = 262,
+        .pokemonOffset = 9,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Phandarin,
+        .frontPicSize = MON_COORDS_SIZE(56, 56),
+        .frontPicYOffset = 6,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_CIRCULAR_STRETCH_TWICE,
+        .backPic = gMonBackPic_Phandarin,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_H_VIBRATE,
+        .palette = gMonPalette_Phandarin,
+        .shinyPalette = gMonShinyPalette_Phandarin,
+        .iconSprite = gMonIcon_Phandarin,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 7, SHADOW_SIZE_S)
+        FOOTPRINT(Phandarin)
+        /*OVERWORLD(
+            sPicTable_Phandarin,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Phandarin,
+            gShinyOverworldPalette_Phandarin
+        )*/
+        .levelUpLearnset = sPhandarinLevelUpLearnset,
+        .teachableLearnset = sPhandarinTeachableLearnset,
+    },
+#endif //P_FAMILY_STROMEN
 
 // Spheal Team Six
 

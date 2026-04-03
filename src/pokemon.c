@@ -6085,6 +6085,7 @@ u16 GetBattleBGM(void)
         {
         case TRAINER_CLASS_AQUA_LEADER:
         case TRAINER_CLASS_MAGMA_LEADER:
+        case TRAINER_CLASS_SNAKEWOOD:
             return MUS_VS_AQUA_MAGMA_LEADER;
         case TRAINER_CLASS_TEAM_AQUA:
         case TRAINER_CLASS_TEAM_MAGMA:
@@ -6101,6 +6102,7 @@ u16 GetBattleBGM(void)
         case TRAINER_CLASS_LEADER:
             return MUS_VS_GYM_LEADER;
         case TRAINER_CLASS_JOHTO_LEADER:
+        case TRAINER_CLASS_SWDX:
             return MUS_VS_GYM_JOHTO;
         case TRAINER_CLASS_SINNOH_LEADER:
             return MUS_VS_GYM_SINNOH;
@@ -6147,6 +6149,7 @@ u16 GetBattleBGM(void)
             return MUS_NEMONA;
         case TRAINER_CLASS_PROF:
         case TRAINER_CLASS_WORLD_ELITE:
+        case TRAINER_CLASS_KEP:
             return MUS_VS_WORLD;
         case TRAINER_CLASS_SALON_MAIDEN:
         case TRAINER_CLASS_DOME_ACE:
@@ -6155,6 +6158,7 @@ u16 GetBattleBGM(void)
         case TRAINER_CLASS_FACTORY_HEAD:
         case TRAINER_CLASS_PIKE_QUEEN:
         case TRAINER_CLASS_PYRAMID_KING:
+        case TRAINER_CLASS_TRICK_MASTER:
             return MUS_VS_FRONTIER_BRAIN;
         case TRAINER_CLASS_UNOVA_BW3:
             return MUS_VS_VSBY;
