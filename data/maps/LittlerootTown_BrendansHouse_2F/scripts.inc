@@ -322,11 +322,41 @@ PlayersHouse_2F_EventScript_RespawnLegends::
 	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnCelebi
 	getcaughtmon SPECIES_MEWTWO
 	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnMewtwo
+	call PlayersHouse_2F_EventScript_TryRespawnLatis
 	call_if_ge VAR_0x8006, 1, PlayersHouse_2F_EventScript_DreamsOfLegends
 	return
 	
 PlayersHouse_2F_EventScript_DreamsOfLegends::
 	msgbox PlayersHouse_2F_Text_DreamsOfLegends, MSGBOX_DEFAULT
+	return
+	
+PlayersHouse_2F_EventScript_TryRespawnLatis::
+	call_if_eq VAR_ROAMER_POKEMON, 0, PlayersHouse_2F_EventScript_TryRespawnWithLatiasRoamer
+	call_if_ne VAR_ROAMER_POKEMON, 0, PlayersHouse_2F_EventScript_TryRespawnWithLatiosRoamer
+	return
+	
+PlayersHouse_2F_EventScript_TryRespawnWithLatiasRoamer::
+	getcaughtmon SPECIES_LATIAS
+	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnRoamer
+	getcaughtmon SPECIES_LATIOS
+	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnSouthernIsland
+	return
+	
+PlayersHouse_2F_EventScript_TryRespawnWithLatiosRoamer::
+	getcaughtmon SPECIES_LATIOS
+	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnRoamer
+	getcaughtmon SPECIES_LATIAS
+	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnSouthernIsland
+	return
+	
+PlayersHouse_2F_EventScript_RespawnRoamer::
+	setflag FLAG_LATIOS_OR_LATIAS_ROAMING
+	addvar VAR_0x8006, 1
+	return
+	
+PlayersHouse_2F_EventScript_RespawnSouthernIsland::
+	clearflag FLAG_DEFEATED_LATIAS_OR_LATIOS
+	addvar VAR_0x8006, 1
 	return
 	
 PlayersHouse_2F_EventScript_RespawnRegirock::
@@ -449,15 +479,6 @@ PlayersHouse_2F_Text_TakeRestOnBed:
 PlayersHouse_2F_Text_DreamsOfLegends:
 	.string "{PLAYER} dreams of creatures of\n"
 	.string "legend, coming awake…$"
-
-PlayersHouse_2F_Text_Kyogre:
-	.string "Kyogre respawned.$"
-	
-PlayersHouse_2F_Text_Groudon:
-	.string "Groudon respawned.$"
-	
-PlayersHouse_2F_Text_Rayquaza:
-	.string "Rayquaza respawned.$"
 
 PlayersHouse_2F_Text_TimeToGo:
 	.string "Ugh, five more minutes…\p"
