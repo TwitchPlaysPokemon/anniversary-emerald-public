@@ -320,6 +320,8 @@ PlayersHouse_2F_EventScript_RespawnLegends::
 	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnPhancero
 	getcaughtmon SPECIES_CELEBI
 	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnCelebi
+	getcaughtmon SPECIES_MEWTWO
+	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnMewtwo
 	call_if_ge VAR_0x8006, 1, PlayersHouse_2F_EventScript_DreamsOfLegends
 	return
 	
@@ -384,6 +386,11 @@ PlayersHouse_2F_EventScript_RespawnPhancero::
 	
 PlayersHouse_2F_EventScript_RespawnCelebi::
 	clearflag FLAG_RESPAWN_CELEBI
+	addvar VAR_0x8006, 1
+	return
+	
+PlayersHouse_2F_EventScript_RespawnMewtwo::
+	clearflag FLAG_RESPAWN_MEWTWO
 	addvar VAR_0x8006, 1
 	return
 	
