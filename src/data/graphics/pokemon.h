@@ -27376,6 +27376,24 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_MOLAMBINO
 
+#if P_FAMILY_STROMEN
+    const u32 gMonFrontPic_Phandarin[] = INCBIN_U32("graphics/pokemon/phandarin/anim_front.4bpp.smol");
+    const u16 gMonPalette_Phandarin[] = INCBIN_U16("graphics/pokemon/phandarin/normal.gbapal");
+    const u32 gMonBackPic_Phandarin[] = INCBIN_U32("graphics/pokemon/phandarin/back.4bpp.smol");
+    const u16 gMonShinyPalette_Phandarin[] = INCBIN_U16("graphics/pokemon/phandarin/shiny.gbapal");
+    const u8 gMonIcon_Phandarin[] = INCBIN_U8("graphics/pokemon/phandarin/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Phandarin[] = INCBIN_U8("graphics/pokemon/phandarin/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Phandarin[] = INCBIN_COMP("graphics/pokemon/phandarin/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u16 gOverworldPalette_Phandarin[] = INCBIN_U16("graphics/pokemon/phandarin/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Phandarin[] = INCBIN_U16("graphics/pokemon/phandarin/overworld_shiny.gbapal");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
+#endif //P_FAMILY_STROMEN
+
 // Extra Pokémon - Spheal Team Six
 
 #if P_FAMILY_COOLSPHEAL
