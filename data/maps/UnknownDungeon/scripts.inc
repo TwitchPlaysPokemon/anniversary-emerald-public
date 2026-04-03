@@ -5,6 +5,7 @@ UnknownDungeon_EventScript_Hug::
     lock
 	faceplayer
 	msgbox UnknownDungeon_Text_Hug, MSGBOX_DEFAULT
+	incrementgamestat GAME_STAT_HUGS_RECEIVED
 	release
 	end
 

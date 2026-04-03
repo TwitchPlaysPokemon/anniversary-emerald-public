@@ -1017,6 +1017,7 @@ LilycoveCity_ContestLobby_EventScript_LisiaGiveEonTicket::
 	goto_if_eq VAR_RESULT, FALSE, LilycoveCity_ContestLobby_EventScript_NotEnoughSpace
 	giveitem ITEM_EON_TICKET
 	setflag FLAG_RECEIVED_EON_TICKET
+	setflag FLAG_ENABLE_SHIP_SOUTHERN_ISLAND
 	setflag FLAG_HIDE_CONTEST_HALL_LISIA
 	msgbox LilycoveCity_ContestLobby_Text_KeepBeingDazzling, MSGBOX_DEFAULT
 	release
