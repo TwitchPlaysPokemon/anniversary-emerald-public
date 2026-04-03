@@ -25191,10 +25191,10 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRETA ===
-Name: GRETA
+Name: Y
 Class: Arena Tycoon
-Pic: Arena Tycoon Greta
-Gender: Female
+Pic: Ethan
+Gender: Male
 Music: Male
 Double Battle: No
 AI: Basic Trainer

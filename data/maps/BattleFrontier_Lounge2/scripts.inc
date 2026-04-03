@@ -250,21 +250,20 @@ BattleFrontier_Lounge2_Text_ArenaTycoonIsThere::
 BattleFrontier_Lounge2_Text_ArenaTycoonSilverMons::
 	.string "Have you battled the ARENA TYCOON\n"
 	.string "before?\p"
-	.string "When she's assessing the foe's ability,\n"
-	.string "she supposedly uses these POKéMON:\p"
-	.string "A BUG & FIGHTING SINGLE HORN POKéMON,\n"
-	.string "a DARK-type MOONLIGHT POKéMON,\l"
-	.string "and a BUG & GHOST SHED POKéMON.$"
+	.string "When he's assessing the foe's ability,\n"
+	.string "he supposedly uses these POKéMON:\p"
+	.string "A FLYING & NORMAL-type POKéMON,\n"
+	.string "a GRASS & WATER-type POKéMON,\l"
+	.string "and a STEEL & NORMAL-type POKéMON.$"
 
 BattleFrontier_Lounge2_Text_ArenaTycoonGoldMons::
 	.string "Have you battled the ARENA TYCOON\n"
-	.string "when she's serious?\p"
-	.string "When she battles for keeps,\n"
-	.string "she supposedly uses these POKéMON:\p"
-	.string "A DARK-type MOONLIGHT POKéMON,\n"
-	.string "a GHOST & POISON SHADOW POKéMON\l"
-	.string "and a GRASS- & FIGHTING-type\l"
-	.string "MUSHROOM POKéMON.$"
+	.string "when he's serious?\p"
+	.string "When he battles for keeps,\n"
+	.string "he supposedly uses these POKéMON:\p"
+	.string "A FLYING & NORMAL-type POKéMON,\n"
+	.string "a GRASS & WATER-type POKéMON,\l"
+	.string "and a STEEL & NORMAL-type POKéMON.$"
 
 BattleFrontier_Lounge2_Text_PalaceMavenIsThere::
 	.string "Bet you didn't know this!\p"
