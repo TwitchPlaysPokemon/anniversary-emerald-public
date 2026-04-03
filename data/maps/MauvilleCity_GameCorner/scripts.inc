@@ -894,4 +894,3 @@ MauvilleCity_GameCorner_Text_GoAway:
 MauvilleCity_GameCorner_Text_NoRoomForDice:
 	.string "Oh? No room for it?\p"
 	.string "I'm keeping it then. Heh.$"
-	
