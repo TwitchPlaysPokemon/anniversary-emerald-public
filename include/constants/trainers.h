@@ -182,8 +182,9 @@
 #define TRAINER_PIC_PINK                 164
 #define TRAINER_PIC_BIRCH                165
 #define TRAINER_PIC_LOGAN                166
+#define TRAINER_PIC_MAY_BLUE             167
 // End Hosts
-#define TRAINER_PIC_COUNT                167
+#define TRAINER_PIC_COUNT                168
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0
@@ -432,9 +433,11 @@ enum TrainerClassID
     TRAINER_CLASS_RS_PROTAG,
     TRAINER_CLASS_SUS,
     TRAINER_CLASS_ELF_COACH,
+    TRAINER_CLASS_MONSTER_FIGHTER,
     TRAINER_CLASS_PKMN_TRAINER_JP,
     TRAINER_CLASS_PKMN_TRAINER_DE,
     TRAINER_CLASS_DREAM_GIRL,
+    TRAINER_CLASS_VIRTUAL_BOY,
     TRAINER_CLASS_SURVEY_CORPS,
 	TRAINER_CLASS_TRICK_MASTER,
     TRAINER_CLASS_ORRE_TRAINER,
