@@ -816,12 +816,12 @@
 #define TRAINER_LUCY                        810
 #define TRAINER_BRANDON                     811
 #define TRAINER_LOGAN                       812
-#define TRAINER_ANDRES_3                    813
+#define TRAINER_SEAFLOOR_1                  813
 #define TRAINER_ANDRES_4                    814
 #define TRAINER_ANDRES_5                    815
-#define TRAINER_CORY_2                      816
-#define TRAINER_CORY_3                      817
-#define TRAINER_CORY_4                      818
+#define TRAINER_SEAFLOOR_2                  816
+#define TRAINER_SEAFLOOR_3A                 817
+#define TRAINER_SEAFLOOR_3B                 818
 #define TRAINER_CORY_5                      819
 #define TRAINER_PABLO_2                     820
 #define TRAINER_PABLO_3                     821

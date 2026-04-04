@@ -25311,26 +25311,74 @@ Jolly Nature
 - Swords Dance  
 - Tailwind  
 
-=== TRAINER_ANDRES_3 ===
-Name: ANDRES
-Class: Ruin Maniac
-Pic: Ruin Maniac
-Gender: Male
-Music: Hiker
+=== TRAINER_SEAFLOOR_1 ===
+Name: URF
+Class: Monster Fighter
+Pic: RS May
+Gender: Female
+Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Nosepass
-Level: 33
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+UwU (Kyogre) @ Sitrus Berry
+Level: 100
+Ability: Drizzle
+Ball: Master Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Ice Beam
+- Calm Mind
+- Thunder
 
-Sandshrew
-Level: 33
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+BUTT (Swampert) (M) @ Soft Sand
+Level: 100
+Ability: Torrent
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Waterfall
+- Surf
+- Ice Beam
 
-Sandshrew
-Level: 33
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+Racc (Zigzagoon) (F)
+Level: 100
+Ability: Pickup
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Tackle
+- Rock Smash
+- Cut
+- Tail Whip
+
+Neck (Tropius) (F) @ Pecha Berry
+Level: 100
+Ability: Chlorophyll
+Ball: Great Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fly
+- Razor Leaf
+- Flash
+- Sweet Scent
+
+WAH (Lileep) (M) @ Leftovers
+Level: 100
+Ability: Suction Cups
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Giga Drain
+- Protect
+- Toxic
+- Ingrain
+
+Tiny (Aron) (M) @ Chesto Berry
+Level: 100
+Ability: Sturdy
+Ball: Great Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dig
+- Strength
+- Mud-Slap
+- Headbutt
 
 === TRAINER_ANDRES_4 ===
 Name: ANDRES
@@ -25422,68 +25470,116 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Brick Break
 - Ice Punch
 
-=== TRAINER_CORY_2 ===
-Name: CORY
-Class: Sailor
-Pic: Sailor
-Gender: Male
-Music: Male
+=== TRAINER_SEAFLOOR_2 ===
+Name: MARINA
+Class: Dream Girl
+Pic: May Blue
+Gender: Female
+Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Wingull
-Level: 30
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+IIHBAAAMMM (Gengar Alt) (F)
+Level: 100
+Ability: Levitate
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Metronome
 
-Machop
-Level: 30
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+AAAAAAAAAA (Slowking) (F)
+Level: 100
+Ability: Own Tempo
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Metronome
 
-Tentacool
-Level: 30
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+MMMMMMMMGG (Mew)
+Level: 100
+Ability: Synchronize
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Metronome
 
-=== TRAINER_CORY_3 ===
-Name: CORY
-Class: Sailor
-Pic: Sailor
-Gender: Male
-Music: Male
+JJJJJJJJJJ (Scizor) (F)
+Level: 100
+Ability: Swarm
+Ball: Ultra Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Metronome
+
+CCCCCCCBBB (Furret) (F)
+Level: 100
+Ability: Keen Eye
+Ball: Great Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Metronome
+
+YYRRRRRQQ (Volbeat) (M)
+Level: 100
+Ability: Illuminate
+Ball: Ultra Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Metronome
+
+=== TRAINER_SEAFLOOR_3A ===
+Name: MARINA
+Class: Dream Girl
+Pic: May Blue
+Gender: Female
+Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Pelipper
-Level: 32
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+VVOOOOOOIC (Venusaur) (M)
+Level: 100
+Ability: Overgrow
+Ball: Ultra Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Metronome
 
-Machop
-Level: 32
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+KENNNNNNNN (Groudon)
+Level: 100
+Ability: Drought
+Ball: Dive Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Metronome
 
-Tentacool
-Level: 32
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+Jirachi @ Star Piece
+Level: 100
+Ability: Serene Grace
+Ball: Dive Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Metronome
 
-=== TRAINER_CORY_4 ===
-Name: CORY
-Class: Sailor
-Pic: Sailor
+=== TRAINER_SEAFLOOR_3B ===
+Name: SS
+Class: Virtual Boy
+Pic: RS Brendan
 Gender: Male
-Music: Male
+Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Pelipper
-Level: 34
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+D (Pikachu) (F)
+Level: 100
+Ability: Static
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Metronome
 
-Machop
-Level: 34
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+PPP (Sunkern) (F)
+Level: 100
+Ability: Chlorophyll
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Metronome
 
-Tentacruel
-Level: 34
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+GMMMMMMMMA (Aerodactyl) (M)
+Level: 100
+Ability: Rock Head
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Metronome
 
 === TRAINER_CORY_5 ===
 Name: NEEKO
