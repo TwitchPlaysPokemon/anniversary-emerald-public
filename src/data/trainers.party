@@ -25242,22 +25242,74 @@ Beldum
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_ANDRES_2 ===
-Name: ANDRES
-Class: Ruin Maniac
-Pic: Ruin Maniac
+=== TRAINER_LOGAN ===
+Name: LOGAN
+Class: Frontier Trainer
+Pic: Logan
 Gender: Male
-Music: Hiker
+Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Smart Switching
 
-Sandshrew
-Level: 31
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Froslass (F) @ Focus Sash  
+Ability: Cursed Body  
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Shadow Ball  
+- Icy Wind  
+- Spikes  
+- Destiny Bond  
 
-Sandshrew
-Level: 31
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Aggron (M) @ Assault Vest  
+Ability: Rock Head  
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 248 HP / 252 Atk / 8 SpD  
+Adamant Nature  
+- Head Smash  
+- Earthquake  
+- Body Press  
+- Dragon Tail  
+
+Mienshao @ Life Orb  
+Ability: Regenerator  
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Knock Off  
+- Triple Axel  
+- U-turn  
+
+Toxtricity (M) @ Wise Glasses  
+Ability: Punk Rock  
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+- Boomburst  
+- Overdrive  
+- Sludge Bomb  
+- Volt Switch  
+
+Flygon @ Clear Amulet  
+Ability: Levitate  
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- First Impression  
+- Scale Shot  
+- U-turn  
+
+Shiftry @ Sitrus Berry  
+Ability: Wind Rider
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Leaf Blade  
+- Sucker Punch  
+- Swords Dance  
+- Tailwind  
 
 === TRAINER_ANDRES_3 ===
 Name: ANDRES

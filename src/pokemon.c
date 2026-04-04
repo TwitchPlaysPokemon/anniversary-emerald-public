@@ -6189,6 +6189,7 @@ u16 GetBattleBGM(void)
         case TRAINER_CLASS_PIKE_QUEEN:
         case TRAINER_CLASS_PYRAMID_KING:
         case TRAINER_CLASS_TRICK_MASTER:
+        case TRAINER_CLASS_FRONTIER_TRAINER:
             return MUS_VS_FRONTIER_BRAIN;
         case TRAINER_CLASS_UNOVA_BW3:
             return MUS_VS_VSBY;

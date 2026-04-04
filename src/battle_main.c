@@ -404,6 +404,7 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_SNAKEWOOD] = { _("{PKMN} TRAINER"), 25 },
     [TRAINER_CLASS_SWDX] = { _("{PKMN} TRAINER"), 25 },
     [TRAINER_CLASS_KEP] = { _("{PKMN} TRAINER"), 35 },
+    [TRAINER_CLASS_FRONTIER_TRAINER] = { _("{PKMN} TRAINER"), 35 },
 };
 
 static void (*const sTurnActionsFuncsTable[])(void) =
