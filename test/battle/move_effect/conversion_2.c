@@ -102,7 +102,7 @@ SINGLE_BATTLE_TEST("Conversion 2's type change considers the type of moves calle
 
 SINGLE_BATTLE_TEST("Conversion 2's type change considers dynamic type moves")
 {
-    KNOWN_FAILING;
+    //KNOWN_FAILING;
     GIVEN {
         PLAYER(SPECIES_WOBBUFFET);
         OPPONENT(SPECIES_WOBBUFFET);
