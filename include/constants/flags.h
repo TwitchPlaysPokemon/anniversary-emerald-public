@@ -695,7 +695,8 @@
 #define FLAG_HIDE_WINSTRATE_VITO             0x280 // Previously Unused Flag
 #define FLAG_DEFEATED_SCOTT                  0x281 // Previously Unused Flag
 
-#define FLAG_UNUSED_0x282  0x282 // Unused Flag
+#define FLAG_METRONOME_BATTLE                0x282 // Previously Unused Flag
+
 #define FLAG_UNUSED_0x283  0x283 // Unused Flag
 #define FLAG_UNUSED_0x284  0x284 // Unused Flag
 #define FLAG_UNUSED_0x285  0x285 // Unused Flag
