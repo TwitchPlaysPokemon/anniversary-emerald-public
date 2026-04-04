@@ -1,6 +1,17 @@
 SeafloorCavern_Room9_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, SeafloorCavern_Room9_OnTransition
 	.byte 0
 
+SeafloorCavern_Room9_OnTransition:
+	call_if_unset FLAG_SYS_GAME_CLEAR, SeafloorCavern_Room9_EventScript_HideTrainer
+	setflag FLAG_HIDE_SEAFLOOR_TRAINER2
+	setflag FLAG_HIDE_SEAFLOOR_TRAINER3
+	cleartrainerflag TRAINER_SEAFLOOR_1
+	cleartrainerflag TRAINER_SEAFLOOR_2
+	cleartrainerflag TRAINER_SEAFLOOR_3A
+	cleartrainerflag TRAINER_SEAFLOOR_3B
+	end
+	
 SeafloorCavern_Room9_EventScript_ArchieAwakenKyogre::
 	lockall
 	setvar VAR_0x8004, LOCALID_SEAFLOOR_CAVERN_ARCHIE
@@ -146,6 +157,36 @@ SeafloorCavern_Room9_EventScript_ArchieAwakenKyogre::
 	waitstate
 	releaseall
 	end
+	
+SeafloorCavern_Room9_EventScript_HideTrainer::
+	setflag	FLAG_HIDE_SEAFLOOR_TRAINER1
+	return
+	
+SeafloorCavern_Room9_EventScript_SeafloorTrainer1::
+	lock
+	chattyenable
+	msgbox SeafloorCavern_Room9_Text_Trainer1, MSGBOX_DEFAULT
+	chattybattle_no_intro TRAINER_SEAFLOOR_1, SeafloorCavern_Room9_Text_Trainer1
+	setflag FLAG_METRONOME_BATTLE
+	fadescreen FADE_TO_BLACK
+	clearflag FLAG_HIDE_SEAFLOOR_TRAINER2
+	addobject LOCALID_SEAFLOOR_MARINA
+	fadescreen FADE_FROM_BLACK
+	msgbox SeafloorCavern_Room9_Text_Trainer2, MSGBOX_DEFAULT
+	chattybattle_no_intro TRAINER_SEAFLOOR_2, SeafloorCavern_Room9_Text_Trainer2
+	fadescreen FADE_TO_BLACK
+	clearflag FLAG_HIDE_SEAFLOOR_TRAINER3
+	addobject LOCALID_SEAFLOOR_SS
+	fadescreen FADE_FROM_BLACK
+	msgbox SeafloorCavern_Room9_Text_Trainer3, MSGBOX_DEFAULT
+	chattybattle_two_trainers TRAINER_SEAFLOOR_3A, SeafloorCavern_Room9_Text_Trainer2, TRAINER_SEAFLOOR_3B, SeafloorCavern_Room9_Text_Trainer3
+	msgbox SeafloorCavern_Room9_Text_Trainer3, MSGBOX_DEFAULT
+	clearflag FLAG_METRONOME_BATTLE
+	chattydisable
+	warp MAP_ROUTE128, 38, 22
+	release
+	end
+
 
 SeafloorCavern_Room9_Movement_ArchieApproachPlayer:
 	walk_right
@@ -340,3 +381,12 @@ SeafloorCavern_Room9_Text_MaxieWeDontHaveTimeToArgue:
 SeafloorCavern_Room9_Text_MaxieComeOnPlayer:
 	.string "MAXIE: {PLAYER}, come on, you have\n"
 	.string "to get out of here, too!$"
+
+SeafloorCavern_Room9_Text_Trainer1:
+	.string "…$"
+
+SeafloorCavern_Room9_Text_Trainer2:
+	.string "…$"
+
+SeafloorCavern_Room9_Text_Trainer3:
+	.string "…$"
