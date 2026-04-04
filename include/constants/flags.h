@@ -693,8 +693,8 @@
 #define FLAG_HIDE_LILYCOVE_CONTEST_HALL_VITAMIN_FAN  0x27F // Previously Unused Flag
 
 #define FLAG_HIDE_WINSTRATE_VITO             0x280 // Previously Unused Flag
+#define FLAG_DEFEATED_SCOTT                  0x281 // Previously Unused Flag
 
-#define FLAG_UNUSED_0x281  0x281 // Unused Flag
 #define FLAG_UNUSED_0x282  0x282 // Unused Flag
 #define FLAG_UNUSED_0x283  0x283 // Unused Flag
 #define FLAG_UNUSED_0x284  0x284 // Unused Flag

@@ -12,6 +12,7 @@ BattleFrontier_ScottsHouse_EventScript_Scott::
 
 BattleFrontier_ScottsHouse_EventScript_CheckGiveItems::
 	goto_if_unset FLAG_SCOTT_GIVES_BATTLE_POINTS, BattleFrontier_ScottsHouse_EventScript_WelcomeToFrontier
+	call_if_unset FLAG_DEFEATED_SCOTT, BattleFrontier_ScottsHouse_EventScript_TryScottBattle
 	goto_if_unset FLAG_COLLECTED_ALL_SILVER_SYMBOLS, BattleFrontier_ScottsHouse_EventScript_CheckSilverSymbols
 	goto_if_unset FLAG_COLLECTED_ALL_GOLD_SYMBOLS, BattleFrontier_ScottsHouse_EventScript_CheckGoldSymbols
 	goto BattleFrontier_ScottsHouse_EventScript_CheckGiveShield
@@ -189,6 +190,26 @@ BattleFrontier_ScottsHouse_EventScript_GiveBattlePoints::
 	release
 	end
 
+BattleFrontier_ScottsHouse_EventScript_TryScottBattle::
+	call BattleFrontier_Lounge3_EventScript_CountSilverSymbols
+	goto_if_ge VAR_0x8004, 3, BattleFrontier_ScottsHouse_EventScript_ScottBattle
+	return
+	
+BattleFrontier_ScottsHouse_EventScript_ScottBattle::
+	msgbox BattleFrontier_ScottsHouse_Text_MakingALotOfProgress, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, LilycoveCity_EventScript_DeclineBattle
+	msgbox BattleFrontier_ScottsHouse_Text_IWontHoldBack, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_LOGAN, BattleFrontier_ScottsHouse_Text_ScottDefeat
+	msgbox BattleFrontier_ScottsHouse_Text_ThankYouPlayer, MSGBOX_DEFAULT
+	setflag FLAG_DEFEATED_SCOTT
+	release
+	end
+	
+LilycoveCity_EventScript_DeclineBattle::
+	msgbox BattleFrontier_ScottsHouse_Text_BusyAreYou, MSGBOX_DEFAULT
+	release
+	end
+
 BattleFrontier_ScottsHouse_EventScript_ScottFaceAwayNorth::
 	applymovement LOCALID_SCOTTS_HOUSE_SCOTT, Common_Movement_WalkInPlaceFasterUp
 	waitmovement 0
@@ -345,3 +366,38 @@ BattleFrontier_ScottsHouse_Text_ComeBackForThisLater:
 	.string "Oops, well, if you have too much\n"
 	.string "stuff, come back for this later.$"
 
+BattleFrontier_ScottsHouse_Text_MakingALotOfProgress:
+	.string "LOGAN: Are you enjoying things in\n"
+	.string "the BATTLE FRONTIER?\p"
+	.string "Oh? Your FRONTIER PASS…\p"
+	.string "You are making a lot of progress,\n"
+	.string "I see!\p"
+	.string "I knew I was right to believe in\n"
+	.string "your potential.\p"
+	.string "In fact… Would you be willing to let\n"
+	.string "me witness you in action?$"
+	
+BattleFrontier_ScottsHouse_Text_IWontHoldBack:
+	.string "I won't hold back!$"
+
+BattleFrontier_ScottsHouse_Text_ScottDefeat:
+	.string "Incredible!$"
+
+BattleFrontier_ScottsHouse_Text_BusyAreYou:
+	.string "Busy, are you? Maybe another time\n"
+	.string "then.$"
+
+BattleFrontier_ScottsHouse_Text_ThankYouPlayer:
+	.string "…Thank you, {PLAYER}.\p"
+	.string "Seeing you battle with such passion…\n"
+	.string "How much you care for your POKéMON…\p"
+	.string "It helps remind me of my goals.\p"
+	.string "To guide people like you… like them…\n"
+	.string "to be the best version of themselves\l"
+	.string "they can be.\p"
+	.string "Even if one's life takes some wrong\n"
+	.string "turns, there's always a chance to\l"
+	.string "get back on the right track, don't\l"
+	.string "you think?\p"
+	.string "I hope the BATTLE FRONTIER can be\n"
+	.string "a symbol of that.$"
