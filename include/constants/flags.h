@@ -701,7 +701,8 @@
 #define FLAG_HIDE_SEAFLOOR_TRAINER2          0x284 // Previously Unused Flag
 #define FLAG_HIDE_SEAFLOOR_TRAINER3          0x285 // Previously Unused Flag
 
-#define FLAG_UNUSED_0x286  0x286 // Unused Flag
+#define FLAG_HIDE_PIKE_SNORLAX               0x286 // Previously Unused Flag
+
 #define FLAG_UNUSED_0x287  0x287 // Unused Flag
 #define FLAG_UNUSED_0x288  0x288 // Unused Flag
 #define FLAG_UNUSED_0x289  0x289 // Unused Flag
