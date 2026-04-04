@@ -301,19 +301,18 @@ BattleFrontier_Lounge2_Text_PyramidKingSilverMons::
 	.string "before?\p"
 	.string "When he's checking the foe's power,\n"
 	.string "he apparently uses these POKéMON:\p"
-	.string "A ROCK-type ROCK PEAK POKéMON,\n"
-	.string "an ICE-type ICEBERG POKéMON,\l"
-	.string "and a STEEL-type IRON POKéMON.$"
+	.string "A FIGHTING & STEEL-type POKéMON,\n"
+	.string "a GRASS & DRAGON-type POKéMON,\l"
+	.string "a ROCK & FLYING-type POKéMON.$"
 
 BattleFrontier_Lounge2_Text_PyramidKingGoldMons::
 	.string "Have you battled the PYRAMID KING\n"
 	.string "when he's serious?\p"
 	.string "When he's pumped with hot power,\n"
 	.string "he apparently uses these POKéMON:\p"
-	.string "An ICE & FLYING FREEZE POKéMON, an\n"
-	.string "ELECTRIC & FLYING ELECTRIC POKéMON,\l"
-	.string "and a FIRE- & FLYING-type FLAME\l"
-	.string "POKéMON.$"
+	.string "A FIGHTING & STEEL-type POKéMON,\n"
+	.string "a GRASS & DRAGON-type POKéMON,\l"
+	.string "a ROCK & FLYING-type POKéMON.$"
 
 BattleFrontier_Lounge2_Text_DoubleBattleAdvice1::
 	.string "Sure, there are several places where\n"

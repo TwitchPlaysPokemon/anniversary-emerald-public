@@ -57,6 +57,7 @@ BattleFrontier_BattlePyramidFloor_EventScript_ResetParty::
 	end
 
 BattleFrontier_BattlePyramid_EventScript_WarpToLobbyLost::
+	chattydisable
 	frontier_set FRONTIER_DATA_CHALLENGE_STATUS, CHALLENGE_STATUS_LOST
 	pyramid_set PYRAMID_DATA_TRAINER_FLAGS, 255
 BattleFrontier_BattlePyramid_EventScript_WarpToLobby::

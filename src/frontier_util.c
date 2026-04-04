@@ -225,23 +225,19 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
     [FRONTIER_FACILITY_PYRAMID] =
     {
         .trainerId = TRAINER_BRANDON,
-        .objEventGfx = OBJ_EVENT_GFX_BRANDON,
+        .objEventGfx = OBJ_EVENT_GFX_NATE,
         .isFemale = FALSE,
         .lostTexts = {
             COMPOUND_STRING(
-                "That's it! You've done great!\n"
-                "You've worked hard for this!"), //Silver
+                "y-"), //Silver
             COMPOUND_STRING(
-                "That's it! You've done it!\n"
-                "You kept working for this!")    //Gold
+                "Y-")    //Gold
         },
         .wonTexts = {
             COMPOUND_STRING(
-                "Hey! What's wrong with you!\n"
-                "Let's see some effort! Get up!"),       //Silver
+                "x+a"),       //Silver
             COMPOUND_STRING(
-                "Hey! Don't you give up now!\n"
-                "Get up! Don't lose faith in yourself!") //Gold
+                "X+A") //Gold
         },
         .battledBit = {1 << 12, 1 << 13},
         .streakAppearances = {21, 70, 35, 0},
@@ -777,55 +773,85 @@ static const struct FrontierBrainMon sFrontierBrainsMons[][2][FRONTIER_PARTY_SIZ
         // Silver Symbol.
         {
             {
-                .species = SPECIES_REGIROCK,
-                .heldItem = ITEM_QUICK_CLAW,
+                .species = SPECIES_LUCARIO,
+				.nickname = _("Sora"),
+				.gender = MON_MALE,
+				.abilityNum = 2,
+                .heldItem = ITEM_EXPERT_BELT,
+				.pokeball = BALL_POKE,
+				.isShiny = FALSE,
                 .fixedIV = 16,
-                .nature = NATURE_ADAMANT,
-                .evs = {152, 152, 0, 0, 106, 100},
-                .moves = {MOVE_EXPLOSION, MOVE_SUPERPOWER, MOVE_EARTHQUAKE, MOVE_ANCIENT_POWER},
+                .nature = NATURE_TIMID,
+                .evs = {0, 0, 0, 252, 252, 4},
+                .moves = {MOVE_AURA_SPHERE, MOVE_FLASH_CANNON, MOVE_SHADOW_BALL, MOVE_NASTY_PLOT},
             },
             {
-                .species = SPECIES_REGISTEEL,
-                .heldItem = ITEM_LEFTOVERS,
+                .species = SPECIES_SERPERIOR_DRAGON,
+				.nickname = _("Terumi"),
+				.gender = MON_MALE,
+				.abilityNum = 2,
+                .heldItem = ITEM_WISE_GLASSES,
+				.pokeball = BALL_PREMIER,
+				.isShiny = FALSE,
                 .fixedIV = 16,
-                .nature = NATURE_ADAMANT,
-                .evs = {152, 152, 0, 0, 6, 200},
-                .moves = {MOVE_EARTHQUAKE, MOVE_METAL_CLAW, MOVE_TOXIC, MOVE_IRON_DEFENSE},
+                .nature = NATURE_TIMID,
+                .evs = {0, 0, 0, 252, 252, 4},
+                .moves = {MOVE_LEAF_STORM, MOVE_DRAGON_PULSE, MOVE_SYNTHESIS, MOVE_REFLECT},
             },
             {
-                .species = SPECIES_REGICE,
-                .heldItem = ITEM_CHESTO_BERRY,
+                .species = SPECIES_ARCHEOPS,
+				.nickname = _("aooop $"),
+				.gender = MON_MALE,
+				.abilityNum = 0,
+                .heldItem = ITEM_NONE,
+				.pokeball = BALL_ULTRA,
+				.isShiny = FALSE,
                 .fixedIV = 16,
-                .nature = NATURE_MODEST,
-                .evs = {106, 0, 152, 0, 100, 152},
-                .moves = {MOVE_ICE_BEAM, MOVE_AMNESIA, MOVE_THUNDER, MOVE_REST},
+                .nature = NATURE_JOLLY,
+                .evs = {0, 252, 0, 252, 0, 4},
+                .moves = {MOVE_ROCK_SLIDE, MOVE_ACROBATICS, MOVE_EARTHQUAKE, MOVE_CRUNCH},
             },
         },
         // Gold Symbol.
         {
             {
-                .species = SPECIES_ARTICUNO,
-                .heldItem = ITEM_SCOPE_LENS,
+                .species = SPECIES_LUCARIO,
+				.nickname = _("Sora"),
+				.gender = MON_MALE,
+				.abilityNum = 2,
+                .heldItem = ITEM_EXPERT_BELT,
+				.pokeball = BALL_POKE,
+				.isShiny = FALSE,
                 .fixedIV = MAX_PER_STAT_IVS,
-                .nature = NATURE_MILD,
-                .evs = {6, 0, 252, 252, 0, 0},
-                .moves = {MOVE_BLIZZARD, MOVE_WATER_PULSE, MOVE_AERIAL_ACE, MOVE_REFLECT},
+                .nature = NATURE_TIMID,
+                .evs = {0, 0, 0, 252, 252, 4},
+                .moves = {MOVE_AURA_SPHERE, MOVE_FLASH_CANNON, MOVE_SHADOW_BALL, MOVE_NASTY_PLOT},
             },
             {
-                .species = SPECIES_ZAPDOS,
-                .heldItem = ITEM_LUM_BERRY,
+                .species = SPECIES_SERPERIOR_DRAGON,
+				.nickname = _("Terumi"),
+				.gender = MON_MALE,
+				.abilityNum = 2,
+                .heldItem = ITEM_WISE_GLASSES,
+				.pokeball = BALL_PREMIER,
+				.isShiny = FALSE,
                 .fixedIV = MAX_PER_STAT_IVS,
-                .nature = NATURE_MILD,
-                .evs = {6, 0, 252, 252, 0, 0},
-                .moves = {MOVE_THUNDER, MOVE_DETECT, MOVE_DRILL_PECK, MOVE_LIGHT_SCREEN},
+                .nature = NATURE_TIMID,
+                .evs = {0, 0, 0, 252, 252, 4},
+                .moves = {MOVE_LEAF_STORM, MOVE_DRAGON_PULSE, MOVE_SYNTHESIS, MOVE_REFLECT},
             },
             {
-                .species = SPECIES_MOLTRES,
-                .heldItem = ITEM_BRIGHT_POWDER,
+                .species = SPECIES_ARCHEOPS,
+				.nickname = _("aooop $"),
+				.gender = MON_MALE,
+				.abilityNum = 0,
+                .heldItem = ITEM_NONE,
+				.pokeball = BALL_ULTRA,
+				.isShiny = FALSE,
                 .fixedIV = MAX_PER_STAT_IVS,
-                .nature = NATURE_MILD,
-                .evs = {6, 0, 252, 252, 0, 0},
-                .moves = {MOVE_FIRE_BLAST, MOVE_HYPER_BEAM, MOVE_AERIAL_ACE, MOVE_SAFEGUARD},
+                .nature = NATURE_JOLLY,
+                .evs = {0, 252, 0, 252, 0, 4},
+                .moves = {MOVE_ROCK_SLIDE, MOVE_ACROBATICS, MOVE_EARTHQUAKE, MOVE_CRUNCH},
             },
         },
     },
