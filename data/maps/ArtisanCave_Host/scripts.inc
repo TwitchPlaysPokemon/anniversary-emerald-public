@@ -19,7 +19,9 @@ MadioCave_EventScript_1::
 	
 MadioCave_EventScript_1Gift::
 	goto_if_set FLAG_SNAKEWOOD_DOLL, MadioCave_EventScript_1Doll
+	chattydisable
 	givedecoration DECOR_SEEDOT_DOLL
+	chattyenable
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowNoRoomForDecor
 	setflag FLAG_SNAKEWOOD_DOLL
 	setflag FLAG_TEMP_B
