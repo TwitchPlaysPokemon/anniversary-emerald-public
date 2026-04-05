@@ -693,13 +693,16 @@
 #define FLAG_HIDE_LILYCOVE_CONTEST_HALL_VITAMIN_FAN  0x27F // Previously Unused Flag
 
 #define FLAG_HIDE_WINSTRATE_VITO             0x280 // Previously Unused Flag
+#define FLAG_DEFEATED_SCOTT                  0x281 // Previously Unused Flag
 
-#define FLAG_UNUSED_0x281  0x281 // Unused Flag
-#define FLAG_UNUSED_0x282  0x282 // Unused Flag
-#define FLAG_UNUSED_0x283  0x283 // Unused Flag
-#define FLAG_UNUSED_0x284  0x284 // Unused Flag
-#define FLAG_UNUSED_0x285  0x285 // Unused Flag
-#define FLAG_UNUSED_0x286  0x286 // Unused Flag
+#define FLAG_METRONOME_BATTLE                0x282 // Previously Unused Flag
+
+#define FLAG_HIDE_SEAFLOOR_TRAINER1          0x283 // Previously Unused Flag
+#define FLAG_HIDE_SEAFLOOR_TRAINER2          0x284 // Previously Unused Flag
+#define FLAG_HIDE_SEAFLOOR_TRAINER3          0x285 // Previously Unused Flag
+
+#define FLAG_HIDE_PIKE_SNORLAX               0x286 // Previously Unused Flag
+
 #define FLAG_UNUSED_0x287  0x287 // Unused Flag
 #define FLAG_UNUSED_0x288  0x288 // Unused Flag
 #define FLAG_UNUSED_0x289  0x289 // Unused Flag

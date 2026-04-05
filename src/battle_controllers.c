@@ -33,6 +33,7 @@
 #include "test/test.h"
 #include "test/test_runner_battle.h"
 #include "pokemon_animation.h"
+#include "event_data.h"
 
 static EWRAM_DATA u8 sLinkSendTaskId = 0;
 static EWRAM_DATA u8 sLinkReceiveTaskId = 0;
@@ -1373,8 +1374,14 @@ static u32 GetBattlerMonData(u32 battler, struct Pokemon *party, u32 monId, u8 *
         battleMon.item = GetMonData(&party[monId], MON_DATA_HELD_ITEM);
         for (size = 0; size < MAX_MON_MOVES; size++)
         {
-            battleMon.moves[size] = GetMonData(&party[monId], MON_DATA_MOVE1 + size);
-            battleMon.pp[size] = GetMonData(&party[monId], MON_DATA_PP1 + size);
+			if (FlagGet(B_FLAG_METRONOME_BATTLE)) {
+				battleMon.moves[size] = MOVE_METRONOME;
+				battleMon.pp[size] = 99;
+			} 
+			else {
+				battleMon.moves[size] = GetMonData(&party[monId], MON_DATA_MOVE1 + size);
+				battleMon.pp[size] = GetMonData(&party[monId], MON_DATA_PP1 + size);
+			}	
         }
         battleMon.ppBonuses = GetMonData(&party[monId], MON_DATA_PP_BONUSES);
         battleMon.friendship = GetMonData(&party[monId], MON_DATA_FRIENDSHIP);
@@ -1430,8 +1437,14 @@ static u32 GetBattlerMonData(u32 battler, struct Pokemon *party, u32 monId, u8 *
     case REQUEST_MOVES_PP_BATTLE:
         for (size = 0; size < MAX_MON_MOVES; size++)
         {
-            moveData.moves[size] = GetMonData(&party[monId], MON_DATA_MOVE1 + size);
-            moveData.pp[size] = GetMonData(&party[monId], MON_DATA_PP1 + size);
+			if (FlagGet(B_FLAG_METRONOME_BATTLE)) {
+				moveData.moves[size] = MOVE_METRONOME;
+				moveData.pp[size] = 99;
+			} 
+			else {
+				moveData.moves[size] = GetMonData(&party[monId], MON_DATA_MOVE1 + size);
+				moveData.pp[size] = GetMonData(&party[monId], MON_DATA_PP1 + size);
+			}
         }
         moveData.ppBonuses = GetMonData(&party[monId], MON_DATA_PP_BONUSES);
         src = (u8 *)(&moveData);

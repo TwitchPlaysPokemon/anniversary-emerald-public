@@ -6130,6 +6130,7 @@ u16 GetBattleBGM(void)
         case TRAINER_CLASS_CIPHER_ADMIN:
             return MUS_VS_CIPHER_ADMIN;
         case TRAINER_CLASS_LEADER:
+        case TRAINER_CLASS_MONSTER_FIGHTER:
             return MUS_VS_GYM_LEADER;
         case TRAINER_CLASS_JOHTO_LEADER:
         case TRAINER_CLASS_SWDX:
@@ -6145,6 +6146,7 @@ u16 GetBattleBGM(void)
         case TRAINER_CLASS_CHAMPION:
             return MUS_VS_CHAMP_HGSS;
         case TRAINER_CLASS_DREAM_GIRL:
+        case TRAINER_CLASS_VIRTUAL_BOY:
             return MUS_VS_CHAMPION;
         case TRAINER_CLASS_UNOVA_CHAMPION:
             return MUS_VS_IRIS;
@@ -6189,6 +6191,7 @@ u16 GetBattleBGM(void)
         case TRAINER_CLASS_PIKE_QUEEN:
         case TRAINER_CLASS_PYRAMID_KING:
         case TRAINER_CLASS_TRICK_MASTER:
+        case TRAINER_CLASS_FRONTIER_TRAINER:
             return MUS_VS_FRONTIER_BRAIN;
         case TRAINER_CLASS_UNOVA_BW3:
             return MUS_VS_VSBY;
