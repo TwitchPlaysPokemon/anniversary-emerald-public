@@ -393,6 +393,9 @@ LavaridgeTown_Gym_1F_Text_FlanneryRematchDefeatOld:
 	.string "On the verge of eruption!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryPostRematch:
+	.string "wait9$"
+
+LavaridgeTown_Gym_1F_Text_FlanneryPostRematchOld:
 	.string "FLANNERY: I lost the match,\n"
 	.string "but I'm completely satisfied.\p"
 	.string "It's not often I get to enjoy a battle\n"

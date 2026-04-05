@@ -410,6 +410,9 @@ SootopolisCity_Gym_1F_Text_JuanRematchDefeatOld:
 	.string "You have defeated me again!$"
 
 SootopolisCity_Gym_1F_Text_JuanPostRematch:
+	.string "minus$"
+
+SootopolisCity_Gym_1F_Text_JuanPostRematchOld:
 	.string "JUAN: If I told you to become my\n"
 	.string "apprentice, you will refuse, I am sure.\p"
 	.string "I would like to make a gift of my coat\n"

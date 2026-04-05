@@ -421,6 +421,9 @@ MauvilleCity_Gym_Text_WattsonRematchDefeatOld:
 	.string "Our batteries ran dry…$"
 
 MauvilleCity_Gym_Text_WattsonPostRematch:
+	.string "Wahahahaha…$"
+
+MauvilleCity_Gym_Text_WattsonPostRematchOld:
 	.string "WATTSON: We'll have to recharge our\n"
 	.string "batteries again.\p"
 	.string "When we're fully charged up, we'll\n"
