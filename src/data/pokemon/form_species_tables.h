@@ -3239,6 +3239,18 @@ static const u16 sSphealFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_SPHEAL
 
+// Extra forms - Photonic Sun
+
+#if P_FAMILY_SUNKERN
+static const u16 sSunfloraFormSpeciesIdTable[] = {
+    SPECIES_SUNFLORA,
+#if P_EXTRA_FORMS
+    SPECIES_SUNFLORA_FIRE,
+#endif
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_SUNKERN
+
 // Extra forms - Emerald Anniversary
 
 #if P_FAMILY_KECLEON
