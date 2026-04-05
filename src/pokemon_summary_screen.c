@@ -4734,6 +4734,7 @@ static inline bool32 ShouldShowMoveRelearner(void)
          && sMonSummaryScreen->mode != SUMMARY_MODE_BOX_CURSOR
          && sMonSummaryScreen->relearnableMovesNum > 0
          && !InBattleFactory()
+         && !InBattleFacility()
          && !InSlateportBattleTent()
          && !NoMovesAvailableToRelearn());
 }
