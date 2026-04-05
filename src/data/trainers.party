@@ -25650,43 +25650,144 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Slash
 - Bite
 
-=== TRAINER_PABLO_2 ===
-Name: PABLO
-Class: Triathlete
-Pic: Swimming Triathlete M
-Gender: Male
-Music: Swimmer
+=== TRAINER_SHOAL_CAVE_1 ===
+Name: ?ai2ujkyit
+Class: Alola Leader
+Pic: Serena
+Gender: Female
+Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Staryu
-Level: 37
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Funky Kong (Passimian) (F)
+Level: 92
+Ability: Receiver
+Ball: Great Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Close Combat
+- Acrobatics
+- U-turn
+- Bulk Up
 
-Staryu
-Level: 37
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Audacity (Flygon) (M) @ Bright Powder
+Level: 92
+Ability: Levitate
+Ball: Great Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Crunch
+- Dragon Dance
+- Roost
 
-=== TRAINER_PABLO_3 ===
-Name: PABLO
-Class: Triathlete
-Pic: Swimming Triathlete M
-Gender: Male
-Music: Swimmer
+Pomme (Oricorio Pom-Pom) (F) @ Wide Lens
+Level: 98
+Ability: Dancer
+Ball: Great Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Revelation Dance
+- Air Slash
+- Calm Mind
+- Roost
+
+Idoply (Corsola) (M) @ Leftovers
+Level: 98
+Ability: Natural Cure
+Ball: Dive Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Scald
+- Power Gem
+- Calm Mind
+- Recover
+
+Shiron (Ninetales Alola) (F) @ Icy Rock
+Level: 96
+Ability: Snow Warning
+Ball: Fast Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Blizzard
+- Dazzling Gleam
+- Calm Mind
+- Aurora Veil
+
+Crimson (Smeargle) (M) @ Fairium Z
+Level: 95
+Ability: Technician
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Boomburst
+- Core Enforcer
+- Spore
+- Geomancy
+
+=== TRAINER_SHOAL_CAVE_2 ===
+Name: !ggrrmrr4'
+Class: Alola Leader
+Pic: Serena
+Gender: Female
+Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Wingull
-Level: 39
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+AR4SEONEEEF (Zoroark) (M) @ Expert Belt
+Level: 92
+Ability: Illusion
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Night Daze
+- Grass Knot
+- Flamethrower
+- Nasty Plot
 
-Staryu
-Level: 39
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+A  HPONOZSE (Mudsdale) (M) @ Leftovers
+Level: 98
+Ability: Stamina
+Ball: Great Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Heavy Slam
+- Rock Slide
+- Double Kick
 
-Staryu
-Level: 39
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+Coldsteel (Sandslash Alola) (M) @ Quick Claw
+Level: 94
+Ability: Snow Cloak
+Ball: Dive Ball
+Shiny: Yes
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Iron Head
+- Icicle Crash
+- Leech Life
+- Swords Dance
+
+Flow (Comfey) (F) @ Big Root
+Level: 94
+Ability: Triage
+Ball: Nest Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Draining Kiss
+- Giga Drain
+- Calm Mind
+- Synthesis
+
+Emiya (Decidueye) (M) @ Decidium Z
+Level: 94
+Ability: Overgrow
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Leaf Blade
+- Spirit Shackle
+- Sucker Punch
+- Roost
+
+Liz (Salazzle) (F) @ Bright Powder
+Level: 94
+Ability: Corrosion
+Ball: Premier Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flamethrower
+- Sludge Bomb
+- Toxic
+- Nasty Plot
 
 === TRAINER_PABLO_4 ===
 Name: PABLO

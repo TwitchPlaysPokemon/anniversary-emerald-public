@@ -823,8 +823,8 @@
 #define TRAINER_SEAFLOOR_3A                 817
 #define TRAINER_SEAFLOOR_3B                 818
 #define TRAINER_CORY_5                      819
-#define TRAINER_PABLO_2                     820
-#define TRAINER_PABLO_3                     821
+#define TRAINER_SHOAL_CAVE_1                820
+#define TRAINER_SHOAL_CAVE_2                821
 #define TRAINER_PABLO_4                     822
 #define TRAINER_PABLO_5                     823
 #define TRAINER_KOJI_2                      824
