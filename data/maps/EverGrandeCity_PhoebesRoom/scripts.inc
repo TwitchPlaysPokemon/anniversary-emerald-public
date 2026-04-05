@@ -55,7 +55,6 @@ EverGrandeCity_PhoebesRoom_EventScript_PostBattleSpeech::
 
 EverGrandeCity_PhoebesRoom_EventScript_Defeated::
 	setflag FLAG_DEFEATED_ELITE_4_PHOEBE
-	clearflag FLAG_METRONOME_BATTLE
 	call PokemonLeague_EliteFour_SetAdvanceToNextRoomMetatiles
 	chattyenable
 	msgbox EverGrandeCity_PhoebesRoom_Text_PostBattleSpeech, MSGBOX_DEFAULT
