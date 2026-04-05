@@ -653,6 +653,45 @@ bool8 InBattleFactory(void)
         || gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_FACTORY_BATTLE_ROOM;
 }
 
+bool8 InBattleFacility(void)
+{
+    return gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_FACTORY_PRE_BATTLE_ROOM
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_FACTORY_BATTLE_ROOM
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_TOWER_CORRIDOR
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_TOWER_BATTLE_ROOM
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_DOME_CORRIDOR
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_DOME_PRE_BATTLE_ROOM
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_DOME_BATTLE_ROOM
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_PALACE_CORRIDOR
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_PALACE_BATTLE_ROOM
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_CORRIDOR
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_THREE_PATH_ROOM
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_ROOM_NORMAL
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_ROOM_FINAL
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_ARENA_CORRIDOR
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_ARENA_BATTLE_ROOM
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_ROOM_WILD_MONS
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_PYRAMID_SQUARE01
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_PYRAMID_SQUARE02
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_PYRAMID_SQUARE03
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_PYRAMID_SQUARE04
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_PYRAMID_SQUARE05
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_PYRAMID_SQUARE06
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_PYRAMID_SQUARE07
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_PYRAMID_SQUARE08
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_PYRAMID_SQUARE09
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_PYRAMID_SQUARE10
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_PYRAMID_SQUARE11
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_PYRAMID_SQUARE12
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_PYRAMID_SQUARE13
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_PYRAMID_SQUARE14
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_PYRAMID_SQUARE15
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_PYRAMID_SQUARE16
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_PYRAMID_TOP
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_TOWER_MULTI_PARTNER_ROOM
+        || gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_TOWER_MULTI_CORRIDOR;
+}
+
 static void RestorePlayerPartyHeldItems(void)
 {
     u8 i;
