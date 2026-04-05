@@ -1655,6 +1655,10 @@ static const struct SpriteFrameImage sPicTable_SeleneUltra[] = {
     overworld_ascending_frames(gObjectEventPic_SeleneUltra, 2, 4),
 };
 
+static const struct SpriteFrameImage sPicTable_UnboundM[] = {
+    overworld_ascending_frames(gObjectEventPic_UnboundM, 2, 4),
+};
+
 // Extra NPCs
 
 static const struct SpriteFrameImage sPicTable_Lisia[] = {

@@ -321,25 +321,26 @@
 #define OBJ_EVENT_GFX_HUG                        313
 #define OBJ_EVENT_GFX_SELENE                     314
 #define OBJ_EVENT_GFX_SELENE_ULTRA               315
+#define OBJ_EVENT_GFX_UNBOUND_M                  316
 // Extra NPCs
-#define OBJ_EVENT_GFX_LISIA                      316
-#define OBJ_EVENT_GFX_JASMINE                    317
-#define OBJ_EVENT_GFX_DAISY                      318
-#define OBJ_EVENT_GFX_FANTINA                    319
-#define OBJ_EVENT_GFX_NAOMI                      320
-#define OBJ_EVENT_GFX_JOHANNA                    321
-#define OBJ_EVENT_GFX_CASEY                      322
-#define OBJ_EVENT_GFX_LYDIA                      323
-#define OBJ_EVENT_GFX_PUMBLOOM                   324
-#define OBJ_EVENT_GFX_LOGAN                      325
-#define OBJ_EVENT_GFX_TRICK_MASTER               326
-#define OBJ_EVENT_GFX_COTTONBUN                  327
-#define OBJ_EVENT_GFX_SNORLAX_SHOES              328
+#define OBJ_EVENT_GFX_LISIA                      317
+#define OBJ_EVENT_GFX_JASMINE                    318
+#define OBJ_EVENT_GFX_DAISY                      319
+#define OBJ_EVENT_GFX_FANTINA                    320
+#define OBJ_EVENT_GFX_NAOMI                      321
+#define OBJ_EVENT_GFX_JOHANNA                    322
+#define OBJ_EVENT_GFX_CASEY                      323
+#define OBJ_EVENT_GFX_LYDIA                      324
+#define OBJ_EVENT_GFX_PUMBLOOM                   325
+#define OBJ_EVENT_GFX_LOGAN                      326
+#define OBJ_EVENT_GFX_TRICK_MASTER               327
+#define OBJ_EVENT_GFX_COTTONBUN                  328
+#define OBJ_EVENT_GFX_SNORLAX_SHOES              329
 
 // NOTE: The maximum amount of object events has been expanded from 255 to 65535.
 // Since dynamic graphics ids still require at least 16 free values, the actual limit
 // is 65519, but even considering follower Pokémon, this should be more than enough :)
-#define NUM_OBJ_EVENT_GFX                        329
+#define NUM_OBJ_EVENT_GFX                        330
 
 
 // These are dynamic object gfx ids.
@@ -539,6 +540,7 @@
 #define OBJ_EVENT_PAL_TAG_HUG                     0x1167
 #define OBJ_EVENT_PAL_TAG_SELENE                  0x1168
 #define OBJ_EVENT_PAL_TAG_SELENE_ULTRA            0x1169
+#define OBJ_EVENT_PAL_TAG_UNBOUND_M               0x1170
 // Extra NPCs
 #define OBJ_EVENT_PAL_TAG_LISIA                   0x1180
 #define OBJ_EVENT_PAL_TAG_JASMINE                 0x1181

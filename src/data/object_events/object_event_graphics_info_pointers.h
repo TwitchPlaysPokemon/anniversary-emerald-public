@@ -325,6 +325,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Pink;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Hug;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Selene;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SeleneUltra;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_UnboundM;
 // Extra NPCs
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lisia;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jasmine;
@@ -658,6 +659,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_HUG] =                      &gObjectEventGraphicsInfo_Hug,
     [OBJ_EVENT_GFX_SELENE] =                   &gObjectEventGraphicsInfo_Selene,
     [OBJ_EVENT_GFX_SELENE_ULTRA] =             &gObjectEventGraphicsInfo_SeleneUltra,
+    [OBJ_EVENT_GFX_UNBOUND_M] =             &gObjectEventGraphicsInfo_UnboundM,
 	// Extra NPCs
     [OBJ_EVENT_GFX_LISIA] =                    &gObjectEventGraphicsInfo_Lisia,
     [OBJ_EVENT_GFX_JASMINE] =                  &gObjectEventGraphicsInfo_Jasmine,

@@ -505,6 +505,8 @@ const u32 gObjectEventPic_Selene[] = INCBIN_U32("graphics/object_events/pics/peo
 const u16 gObjectEventPal_Selene[] = INCBIN_U16("graphics/object_events/palettes/selene.gbapal");
 const u32 gObjectEventPic_SeleneUltra[] = INCBIN_U32("graphics/object_events/pics/people/hosts/selene_ultra.4bpp");
 const u16 gObjectEventPal_SeleneUltra[] = INCBIN_U16("graphics/object_events/palettes/selene_ultra.gbapal");
+const u32 gObjectEventPic_UnboundM[] = INCBIN_U32("graphics/object_events/pics/people/hosts/unbound_m.4bpp");
+const u16 gObjectEventPal_UnboundM[] = INCBIN_U16("graphics/object_events/palettes/unbound_m.gbapal");
 // Extra NPCs
 const u32 gObjectEventPic_Lisia[] = INCBIN_U32("graphics/object_events/pics/people/contestants/lisia.4bpp");
 const u16 gObjectEventPal_Lisia[] = INCBIN_U16("graphics/object_events/palettes/lisia.gbapal");
