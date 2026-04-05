@@ -702,10 +702,10 @@
 #define FLAG_HIDE_SEAFLOOR_TRAINER3          0x285 // Previously Unused Flag
 
 #define FLAG_HIDE_PIKE_SNORLAX               0x286 // Previously Unused Flag
+#define FLAG_GIFT_CHARMELEON                 0x287 // Previously Unused Flag
+#define FLAG_HIDE_CHARMELEON_BALL            0x288 // Previously Unused Flag
+#define FLAG_RECEIVED_CHARMELEON             0x289 // Previously Unused Flag
 
-#define FLAG_UNUSED_0x287  0x287 // Unused Flag
-#define FLAG_UNUSED_0x288  0x288 // Unused Flag
-#define FLAG_UNUSED_0x289  0x289 // Unused Flag
 #define FLAG_UNUSED_0x28A  0x28A // Unused Flag
 #define FLAG_UNUSED_0x28B  0x28B // Unused Flag
 #define FLAG_UNUSED_0x28C  0x28C // Unused Flag

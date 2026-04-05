@@ -22,6 +22,7 @@
 #include "script.h"
 #include "sprite.h"
 #include "string_util.h"
+#include "strings.h"
 #include "tv.h"
 #include "wild_encounter.h"
 #include "constants/abilities.h"
@@ -328,6 +329,8 @@ void SetTeraType(struct ScriptContext *ctx)
         SetMonData(&gPlayerParty[partyIndex], MON_DATA_TERA_TYPE, &type);
 }
 
+#define TRAINER_RED_OTID 20152
+
 /* Creates a Pokemon via script
  * if side/slot are assigned, it will create the mon at the assigned party location
  * if slot == PARTY_SIZE, it will give the mon to first available party or storage slot
@@ -353,7 +356,9 @@ static u32 ScriptGiveMonParameterized(u8 side, u8 slot, u16 species, u8 level, u
     }
 
     // create a Pokémon with basic data
-    if ((gender == MON_MALE && genderRatio != MON_FEMALE && genderRatio != MON_GENDERLESS)
+    if (FlagGet(FLAG_GIFT_CHARMELEON))
+		CreateMonWithGenderNatureLetterOT(&mon, species, level, 32, gender, nature, 0, OT_ID_PRESET, TRAINER_RED_OTID);
+    else if ((gender == MON_MALE && genderRatio != MON_FEMALE && genderRatio != MON_GENDERLESS)
      || (gender == MON_FEMALE && genderRatio != MON_MALE && genderRatio != MON_GENDERLESS)
      || (gender == MON_GENDERLESS && genderRatio == MON_GENDERLESS))
         CreateMonWithGenderNatureLetter(&mon, species, level, 32, gender, nature, 0);
@@ -433,6 +438,13 @@ static u32 ScriptGiveMonParameterized(u8 side, u8 slot, u16 species, u8 level, u
     // assign OT name and gender
     SetMonData(&mon, MON_DATA_OT_NAME, gSaveBlock2Ptr->playerName);
     SetMonData(&mon, MON_DATA_OT_GENDER, &gSaveBlock2Ptr->playerGender);
+	
+	// Handling gift Charmeleon
+    if (FlagGet(FLAG_GIFT_CHARMELEON)){
+		SetMonData(&mon, MON_DATA_NICKNAME, gText_Abby);
+		SetMonData(&mon, MON_DATA_OT_NAME, gText_Red);
+		SetMonData(&mon, MON_DATA_OT_GENDER, 0);
+	}
 
     if (slot < PARTY_SIZE)
     {
