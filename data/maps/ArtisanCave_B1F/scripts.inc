@@ -11,7 +11,8 @@ MadioCave2_EventScript_Lax::
 
 MadioCave2_Text_Sign:
 	.string "It's absolutely slathered in paint.\n"
-	.string "Seems the Smeargle don't like the new layout…$"
+	.string "Seems the Smeargle don't like the new\p"
+	.string "layout…$"
 
 MadioCave2_Text_Lax:
 	.string "It's standing in for The Cutlerine.\n"
