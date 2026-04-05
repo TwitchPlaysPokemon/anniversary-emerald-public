@@ -183,8 +183,10 @@
 #define TRAINER_PIC_BIRCH                165
 #define TRAINER_PIC_LOGAN                166
 #define TRAINER_PIC_MAY_BLUE             167
+#define TRAINER_PIC_SELENE               168
+#define TRAINER_PIC_SELENE_ULTRA         169
 // End Hosts
-#define TRAINER_PIC_COUNT                168
+#define TRAINER_PIC_COUNT                170
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0

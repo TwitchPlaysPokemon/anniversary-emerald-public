@@ -323,6 +323,8 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jenna;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Anon;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Pink;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Hug;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Selene;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SeleneUltra;
 // Extra NPCs
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lisia;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jasmine;
@@ -649,11 +651,13 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_ETHAN_HGSS] =               &gObjectEventGraphicsInfo_EthanHGSS,
     [OBJ_EVENT_GFX_GREEN_RED] =                &gObjectEventGraphicsInfo_GreenRed,
     [OBJ_EVENT_GFX_ROBORED] =                  &gObjectEventGraphicsInfo_Robored,
-    [OBJ_EVENT_GFX_GHOST] =                  &gObjectEventGraphicsInfo_Ghost,
-    [OBJ_EVENT_GFX_JENNA] =                  &gObjectEventGraphicsInfo_Jenna,
-    [OBJ_EVENT_GFX_ANON] =                  &gObjectEventGraphicsInfo_Anon,
-    [OBJ_EVENT_GFX_PINK] =                  &gObjectEventGraphicsInfo_Pink,
-    [OBJ_EVENT_GFX_HUG] =                  &gObjectEventGraphicsInfo_Hug,
+    [OBJ_EVENT_GFX_GHOST] =                    &gObjectEventGraphicsInfo_Ghost,
+    [OBJ_EVENT_GFX_JENNA] =                    &gObjectEventGraphicsInfo_Jenna,
+    [OBJ_EVENT_GFX_ANON] =                     &gObjectEventGraphicsInfo_Anon,
+    [OBJ_EVENT_GFX_PINK] =                     &gObjectEventGraphicsInfo_Pink,
+    [OBJ_EVENT_GFX_HUG] =                      &gObjectEventGraphicsInfo_Hug,
+    [OBJ_EVENT_GFX_SELENE] =                   &gObjectEventGraphicsInfo_Selene,
+    [OBJ_EVENT_GFX_SELENE_ULTRA] =             &gObjectEventGraphicsInfo_SeleneUltra,
 	// Extra NPCs
     [OBJ_EVENT_GFX_LISIA] =                    &gObjectEventGraphicsInfo_Lisia,
     [OBJ_EVENT_GFX_JASMINE] =                  &gObjectEventGraphicsInfo_Jasmine,
