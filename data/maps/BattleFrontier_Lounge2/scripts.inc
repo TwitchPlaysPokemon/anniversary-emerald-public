@@ -147,24 +147,24 @@ BattleFrontier_Lounge2_Text_SalonMaidenIsThere::
 	.string "One of those top TRAINERS that LOGAN\n"
 	.string "calls the FRONTIER BRAINS is there.\p"
 	.string "It's this mysterious TRAINER called\n"
-	.string "the SALON MAIDEN that runs the place.$"
+	.string "the SALON KNIGHT that runs the place.$"
 
 BattleFrontier_Lounge2_Text_SalonMaidenSilverMons::
-	.string "Have you battled the SALON MAIDEN?\p"
-	.string "When she's measuring up her opponent,\n"
-	.string "she apparently uses these POKéMON:\p"
-	.string "A PSYCHIC-type PSI POKéMON,\n"
-	.string "a FIRE-type VOLCANO POKéMON,\l"
-	.string "and a NORMAL-type SLEEPING POKéMON.$"
+	.string "Have you battled the SALON KNIGHT?\p"
+	.string "When he's measuring up his opponent,\n"
+	.string "he apparently uses these POKéMON:\p"
+	.string "A DARK & ICE-type POKéMON,\n"
+	.string "a DRAGON & FLYING-type POKéMON,\l"
+	.string "and a GROUND & STEEL POKéMON.$"
 
 BattleFrontier_Lounge2_Text_SalonMaidenGoldMons::
-	.string "Have you battled the SALON MAIDEN\n"
-	.string "when she's serious?\p"
-	.string "When she's battling flat out,\n"
-	.string "she apparently uses these POKéMON:\p"
-	.string "A DRAGON & PSYCHIC EON POKéMON,\n"
-	.string "an ELECTRIC-type THUNDER POKéMON,\l"
-	.string "and a NORMAL-type SLEEPING POKéMON.$"
+	.string "Have you battled the SALON KNIGHT\n"
+	.string "when he's serious?\p"
+	.string "When he's battling flat out,\n"
+	.string "he apparently uses these POKéMON:\p"
+	.string "A DARK & ICE-type POKéMON,\n"
+	.string "a DRAGON & FLYING-type POKéMON,\l"
+	.string "and a GROUND & STEEL POKéMON.$"
 
 BattleFrontier_Lounge2_Text_DomeAceIsThere::
 	.string "Bet you didn't know this!\p"
