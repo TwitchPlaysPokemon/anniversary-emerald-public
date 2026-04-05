@@ -3279,6 +3279,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         )
         .levelUpLearnset = sSunfloraLevelUpLearnset,
         .teachableLearnset = sSunfloraTeachableLearnset,
+		.formSpeciesIdTable = sSunfloraFormSpeciesIdTable,
     },
 #endif //P_FAMILY_SUNKERN
 
