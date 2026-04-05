@@ -1310,24 +1310,24 @@
 #define FLAG_UNUSED_0x4DB                                           0x4DB // Unused Flag
 #define FLAG_UNUSED_0x4DC                                           0x4DC // Unused Flag
 #define FLAG_UNUSED_0x4DD                                           0x4DD // Unused Flag
-#define FLAG_UNUSED_0x4DE                                           0x4DE // Unused Flag
-#define FLAG_UNUSED_0x4DF                                           0x4DF // Unused Flag
-#define FLAG_UNUSED_0x4E0                                           0x4E0 // Unused Flag
-#define FLAG_UNUSED_0x4E1                                           0x4E1 // Unused Flag
-#define FLAG_UNUSED_0x4E2                                           0x4E2 // Unused Flag
-#define FLAG_UNUSED_0x4E3                                           0x4E3 // Unused Flag
-#define FLAG_UNUSED_0x4E4                                           0x4E4 // Unused Flag
-#define FLAG_UNUSED_0x4E5                                           0x4E5 // Unused Flag
-#define FLAG_UNUSED_0x4E6                                           0x4E6 // Unused Flag
-#define FLAG_UNUSED_0x4E7                                           0x4E7 // Unused Flag
-#define FLAG_UNUSED_0x4E8                                           0x4E8 // Unused Flag
-#define FLAG_UNUSED_0x4E9                                           0x4E9 // Unused Flag
-#define FLAG_UNUSED_0x4EA                                           0x4EA // Unused Flag
-#define FLAG_UNUSED_0x4EB                                           0x4EB // Unused Flag
-#define FLAG_UNUSED_0x4EC                                           0x4EC // Unused Flag
-#define FLAG_UNUSED_0x4ED                                           0x4ED // Unused Flag
-#define FLAG_UNUSED_0x4EE                                           0x4EE // Unused Flag
-#define FLAG_UNUSED_0x4EF                                           0x4EF // Unused Flag
+#define FLAG_SUICUNE_RESPAWN                                        0x4DE // Unused Flag
+#define FLAG_SUICUNE_CATCH                                          0x4DF // Unused Flag
+#define FLAG_SUICUNE_TIME                                           0x4E0 // Legendary Spawn/Respawn Flags
+#define FLAG_RAIKOU_RESPAWN                                         0x4E1 // Legendary Spawn/Respawn Flags
+#define FLAG_RAIKOU_CATCH                                           0x4E2 // Legendary Spawn/Respawn Flags
+#define FLAG_RAIKOU_TIME                                            0x4E3 // Legendary Spawn/Respawn Flags
+#define FLAG_ENTEI_REPSAWN                                          0x4E4 // Legendary Spawn/Respawn Flags
+#define FLAG_ENTEI_CATCH                                            0x4E5 // Legendary Spawn/Respawn Flags
+#define FLAG_ENTEI_TIME                                             0x4E6 // Legendary Spawn/Respawn Flags
+#define FLAG_ARTICUNO_RESPAWN                                       0x4E7 // Legendary Spawn/Respawn Flags
+#define FLAG_ARTICUNO_CATCH                                         0x4E8 // Legendary Spawn/Respawn Flags
+#define FLAG_ARTICUNO_TIME                                          0x4E9 // Legendary Spawn/Respawn Flags
+#define FLAG_ZAPDOS_RESPAWN                                         0x4EA // Legendary Spawn/Respawn Flags
+#define FLAG_ZAPDOS_CATCH                                           0x4EB // Legendary Spawn/Respawn Flags
+#define FLAG_ZAPDOS_TIME                                            0x4EC // Legendary Spawn/Respawn Flags
+#define FLAG_MOLTRES_RESPAWN                                        0x4ED // Legendary Spawn/Respawn Flags
+#define FLAG_MOLTRES_CATCH                                          0x4EE // Legendary Spawn/Respawn Flags
+#define FLAG_MOLTRES_TIME                                           0x4EF // Legendary Spawn/Respawn Flags
 
 #define FLAG_DEFEATED_RUSTBORO_GYM                                  0x4F0
 #define FLAG_DEFEATED_DEWFORD_GYM                                   0x4F1
@@ -1339,8 +1339,8 @@
 #define FLAG_DEFEATED_SOOTOPOLIS_GYM                                0x4F7
 #define FLAG_DEFEATED_METEOR_FALLS_STEVEN                           0x4F8
 
-#define FLAG_RESPAWN_MEWTWO                                         0x4F9 // Unused Flag
-#define FLAG_CATCH_MEWTWO                                           0x4FA // Unused Flag
+#define FLAG_RESPAWN_MEWTWO                                         0x4F9 
+#define FLAG_CATCH_MEWTWO                                           0x4FA 
 
 #define FLAG_DEFEATED_ELITE_4_SIDNEY                                0x4FB
 #define FLAG_DEFEATED_ELITE_4_PHOEBE                                0x4FC
