@@ -282,6 +282,9 @@ RustboroCity_Gym_Text_RoxanneRematchDefeatOld:
 	.string "Again, I have lost…$"
 
 RustboroCity_Gym_Text_RoxannePostRematch:
+	.string "ddown$"
+
+RustboroCity_Gym_Text_RoxannePostRematchOld:
 	.string "ROXANNE: I still have much to learn\n"
 	.string "when it comes to battling POKéMON.\p"
 	.string "That awareness makes me love battling\n"

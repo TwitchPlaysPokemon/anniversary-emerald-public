@@ -717,6 +717,9 @@ MossdeepCity_Gym_Text_LizaWantsToBattle:
 	.string "TATE: My partner wants to battle you!$"
 
 MossdeepCity_Gym_Text_TateAndLizaPostRematch:
+	.string "!bucket$"
+
+MossdeepCity_Gym_Text_TateAndLizaPostRematchOld:
 	.string "TATE: You can knock us down,\n"
 	.string "but we'll never stay down!\p"
 	.string "LIZA: Because the two of us,\n"

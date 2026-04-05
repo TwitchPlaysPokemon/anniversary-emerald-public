@@ -314,6 +314,9 @@ FortreeCity_Gym_Text_WinonaRematchDefeatOld:
 	.string "I failed to reach your height again…$"
 
 FortreeCity_Gym_Text_WinonaPostRematch:
+	.string "down9$"
+	
+FortreeCity_Gym_Text_WinonaPostRematchO0ld:
 	.string "WINONA: Even though I have lost,\n"
 	.string "the wings of my heart remain unbroken.\p"
 	.string "I can rise and soar again and\n"

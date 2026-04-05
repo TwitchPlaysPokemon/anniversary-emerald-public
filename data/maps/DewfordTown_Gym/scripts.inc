@@ -507,6 +507,9 @@ DewfordTown_Gym_Text_BrawlyRematchDefeatOld:
 	.string "Swamped again!$"
 
 DewfordTown_Gym_Text_BrawlyPostRematch:
+	.string "democracy$"
+
+DewfordTown_Gym_Text_BrawlyPostRematchOld:
 	.string "BRAWLY: Battling is vast and it's deep.\n"
 	.string "You can't see the bottom.\l"
 	.string "It's just like the sea of HOENN!$"
