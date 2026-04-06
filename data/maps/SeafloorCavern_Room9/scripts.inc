@@ -183,6 +183,7 @@ SeafloorCavern_Room9_EventScript_SeafloorTrainer1::
 	msgbox SeafloorCavern_Room9_Text_Trainer3, MSGBOX_DEFAULT
 	clearflag FLAG_METRONOME_BATTLE
 	chattydisable
+	special HealPlayerParty
 	warp MAP_ROUTE128, 38, 22
 	release
 	end
