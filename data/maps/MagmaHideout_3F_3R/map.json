@@ -26,6 +26,20 @@
       "trainer_sight_or_berry_tree_id": "ITEM_ESCAPE_ROPE",
       "script": "Common_EventScript_FindItem",
       "flag": "FLAG_ITEM_MAGMA_HIDEOUT_3F_3R_ECAPE_ROPE"
+    },
+    {
+      "local_id": "LOCALID_MOLTRES",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(MOLTRES)",
+      "x": 16,
+      "y": 2,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WALK_IN_PLACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MagmaHideout_3F_3R_EventScript_Moltres",
+      "flag": "FLAG_MOLTRES_TIME"
     }
   ],
   "warp_events": [

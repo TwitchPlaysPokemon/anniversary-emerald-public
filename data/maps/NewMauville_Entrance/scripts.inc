@@ -17,8 +17,37 @@ NewMauville_Entrance_EventScript_CloseDoor::
 	return
 
 NewMauville_Entrance_OnTransition:
+	special UpdateShoalTideFlag
+	call_if_set FLAG_SYS_SHOAL_TIDE, NewMauville_RaikouCatchCheck
+	call_if_unset FLAG_SYS_SHOAL_TIDE, NewMauville_ZapdosCatchCheck
 	setflag FLAG_LANDMARK_NEW_MAUVILLE
 	end
+	
+NewMauville_RaikouCatchCheck::
+	call_if_unset FLAG_RAIKOU_CATCH, NewMauville_RaikouFightCheck
+	return
+	
+NewMauville_RaikouFightCheck::
+	call_if_unset FLAG_RAIKOU_RESPAWN, NewMauville_RaikouSpawn
+	return
+
+NewMauville_RaikouSpawn::
+	clearflag FLAG_RAIKOU_TIME
+	setflag FLAG_ZAPDOS_TIME
+	return
+
+NewMauville_ZapdosCatchCheck::
+	call_if_unset FLAG_ZAPDOS_CATCH, NewMauville_ZapdosFightCheck
+	return
+	
+NewMauville_ZapdosFightCheck::
+	call_if_unset FLAG_ZAPDOS_RESPAWN, NewMauville_ZapdosSpawn
+	return
+
+NewMauville_ZapdosSpawn::
+	clearflag FLAG_ZAPDOS_TIME
+	setflag FLAG_RAIKOU_TIME
+	return
 
 NewMauville_Entrance_EventScript_Door::
 	lockall
