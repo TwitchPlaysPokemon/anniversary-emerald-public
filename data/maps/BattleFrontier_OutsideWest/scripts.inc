@@ -102,21 +102,6 @@ BattleFrontier_OutsideWest_EventScript_Boy1::
 BattleFrontier_OutsideWest_EventScript_Shoelax::
 	msgbox BattleFrontier_OutsideWest_Text_Shoelax, MSGBOX_NPC
 	end
-	
-BattleFrontier_OutsideWest_EventScript_PikeShoelax::
-	lock
-	msgbox BattleFrontier_OutsideWest_Text_PikeShoelax, MSGBOX_DEFAULT
-	closemessage
-	playmoncry SPECIES_SNORLAX, CRY_MODE_ENCOUNTER
-	delay 40
-	waitmoncry
-	fadescreen FADE_TO_BLACK
-	setflag FLAG_HIDE_PIKE_SNORLAX
-	removeobject LOCALID_PIKE_SNORLAX
-	fadescreen FADE_FROM_BLACK
-	msgbox BattleFrontier_OutsideWest_Text_PikeShoelaxGone, MSGBOX_DEFAULT
-	release
-	end
 
 BattleFrontier_OutsideWest_EventScript_Fisherman2::
 	lock
