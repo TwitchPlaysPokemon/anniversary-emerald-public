@@ -1316,7 +1316,7 @@
 #define FLAG_RAIKOU_RESPAWN                                         0x4E1 // Legendary Spawn/Respawn Flags
 #define FLAG_RAIKOU_CATCH                                           0x4E2 // Legendary Spawn/Respawn Flags
 #define FLAG_RAIKOU_TIME                                            0x4E3 // Legendary Spawn/Respawn Flags
-#define FLAG_ENTEI_REPSAWN                                          0x4E4 // Legendary Spawn/Respawn Flags
+#define FLAG_ENTEI_RESPAWN                                          0x4E4 // Legendary Spawn/Respawn Flags
 #define FLAG_ENTEI_CATCH                                            0x4E5 // Legendary Spawn/Respawn Flags
 #define FLAG_ENTEI_TIME                                             0x4E6 // Legendary Spawn/Respawn Flags
 #define FLAG_ARTICUNO_RESPAWN                                       0x4E7 // Legendary Spawn/Respawn Flags
