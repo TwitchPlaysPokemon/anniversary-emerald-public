@@ -20,6 +20,7 @@ MagmaHideout_1F_EnteiFightCheck::
 MagmaHideout_1F_EnteiSpawn::
 	clearflag FLAG_ENTEI_TIME
 	setflag FLAG_MOLTRES_TIME
+	cleartrainerflag TRAINER_MAGMA_HIDEOUT_HOST
 	return
 
 MagmaHideout_1F_MoltresCatchCheck::
@@ -33,6 +34,7 @@ MagmaHideout_1F_MoltresFightCheck::
 MagmaHideout_1F_MoltresSpawn::
 	clearflag FLAG_MOLTRES_TIME
 	setflag FLAG_ENTEI_TIME
+	cleartrainerflag TRAINER_MAGMA_HIDEOUT_HOST
 	return
 
 MagmaHideout_1F_EventScript_Grunt1::

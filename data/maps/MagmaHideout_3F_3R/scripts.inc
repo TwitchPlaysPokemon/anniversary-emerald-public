@@ -35,6 +35,21 @@ MagmaHideout_3F_3R_EventScript_MoltresEscape::
     msgbox MagmaHideout_3F_3R_Text_MoltresEscape, MSGBOX_DEFAULT
 	release
 	end
+	
+MagmaHideout_3F_3R_EventScript_MoltresGuard::
+	chattybattle_single TRAINER_MAGMA_HIDEOUT_HOST, MagmaHideout_3F_3R_Text_MoltresGuardIntro, MagmaHideout_3F_3R_Text_MoltresGuardDefeat
+	chattyenable
+	msgbox MagmaHideout_3F_3R_Text_MoltresGuardPostBattle, MSGBOX_AUTOCLOSE
+	end
 
 MagmaHideout_3F_3R_Text_MoltresEscape:
     .string "Moltres flew off somewhere…$"
+
+MagmaHideout_3F_3R_Text_MoltresGuardIntro:
+	.string "RIGHT$"
+
+MagmaHideout_3F_3R_Text_MoltresGuardDefeat:
+	.string "down+b$"
+
+MagmaHideout_3F_3R_Text_MoltresGuardPostBattle:
+	.string "…$"

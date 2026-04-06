@@ -44,6 +44,12 @@ MagmaHideout_3F_2R_EventScript_Grunt10::
 	msgbox MagmaHideout_3F_2R_Text_Grunt10PostBattle, MSGBOX_AUTOCLOSE
 	end
 
+MagmaHideout_3F_2R_EventScript_EnteiGuard::
+	chattybattle_single TRAINER_MAGMA_HIDEOUT_HOST, MagmaHideout_3F_2R_Text_EnteiGuardIntro, MagmaHideout_3F_2R_Text_EnteiGuardDefeat
+	chattyenable
+	msgbox MagmaHideout_3F_2R_Text_EnteiGuardPostBattle, MSGBOX_AUTOCLOSE
+	end
+
 MagmaHideout_3F_2R_Text_Grunt10Intro:
 	.string "I understand everything our leader\n"
 	.string "says. But you know what?\p"
@@ -62,3 +68,11 @@ MagmaHideout_3F_2R_Text_Grunt10PostBattle:
 	.string "The next time I see our leader,\n"
 	.string "I'm going to ask him about what we do.$"
 
+MagmaHideout_3F_2R_Text_EnteiGuardIntro:
+	.string "LEFT$"
+
+MagmaHideout_3F_2R_Text_EnteiGuardDefeat:
+	.string "up+a$"
+
+MagmaHideout_3F_2R_Text_EnteiGuardPostBattle:
+	.string "…$"
