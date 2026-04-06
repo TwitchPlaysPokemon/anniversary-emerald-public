@@ -17,12 +17,41 @@ NewMauville_Inside_EventScript_TryRemoveVoltorb::
 	return
 
 NewMauville_Inside_OnTransition:
+	special UpdateShoalTideFlag
+	call_if_set FLAG_SYS_SHOAL_TIDE, NewMauville_RaikouCatchCheck
+	call_if_unset FLAG_SYS_SHOAL_TIDE, NewMauville_ZapdosCatchCheck
 	setvar VAR_TEMP_1, 0
 	setvar VAR_TEMP_2, 0
 	call_if_unset FLAG_DEFEATED_VOLTORB_1_NEW_MAUVILLE, NewMauville_Inside_EventScript_ShowVoltorb1
 	call_if_unset FLAG_DEFEATED_VOLTORB_2_NEW_MAUVILLE, NewMauville_Inside_EventScript_ShowVoltorb2
 	call_if_unset FLAG_DEFEATED_VOLTORB_3_NEW_MAUVILLE, NewMauville_Inside_EventScript_ShowVoltorb3
 	end
+
+NewMauville_RaikouCatchCheck::
+	call_if_unset FLAG_RAIKOU_CATCH, NewMauville_RaikouSpawn
+	return
+	
+NewMauville_RaikouFightCheck::
+	call_if_unset FLAG_RAIKOU_RESPAWN, NewMauville_RaikouSpawn
+	return
+
+NewMauville_RaikouSpawn::
+	clearflag FLAG_RAIKOU_TIME
+	setflag FLAG_ZAPDOS_TIME
+	return
+
+NewMauville_ZapdosCatchCheck::
+	call_if_unset FLAG_ZAPDOS_CATCH, NewMauville_ZapdosSpawn
+	return
+	
+NewMauville_ZapdosFightCheck::
+	call_if_unset FLAG_ZAPDOS_RESPAWN, NewMauville_ZapdosSpawn
+	return
+
+NewMauville_ZapdosSpawn::
+	clearflag FLAG_ZAPDOS_TIME
+	setflag FLAG_RAIKOU_TIME
+	return
 
 NewMauville_Inside_EventScript_Robored::
 	chattybattle_single TRAINER_EXTRA_NEW_MAUVILLE, NewMauville_Inside_Text_RoboredIntro, NewMauville_Inside_Text_RoboredDefeat
@@ -287,3 +316,79 @@ NewMauville_Inside_Text_RoboredPostBattle:
 	.string "shell utilities and vital system\l"
 	.string "components comprising a full OS as\l"
 	.string "defined by POSIX.$"
+	
+NewMauville_EventScript_Raikou::
+	playmoncry SPECIES_RAIKOU, CRY_MODE_ENCOUNTER
+	waitmoncry
+	setwildbattle SPECIES_RAIKOU, 60
+	setflag FLAG_SYS_CTRL_OBJ_DELETE
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_CTRL_OBJ_DELETE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, NewMauville_EventScript_RaikouCatch
+	setflag FLAG_RAIKOU_RESPAWN
+	setflag FLAG_RAIKOU_TIME
+	goto NewMauville_EventScript_RaikouEscape
+	release
+	end
+	
+NewMauville_EventScript_RaikouCatch::
+	setflag FLAG_RAIKOU_RESPAWN
+	setflag FLAG_RAIKOU_CATCH
+	setflag FLAG_RAIKOU_TIME
+	fadescreenswapbuffers(FADE_TO_BLACK)
+	removeobject LOCALID_RAIKOU
+	fadescreenswapbuffers(FADE_FROM_BLACK)
+	release
+	end
+	
+NewMauville_EventScript_RaikouEscape::
+	fadescreenswapbuffers(FADE_TO_WHITE)
+	playmoncry SPECIES_RAIKOU, CRY_MODE_WEAK
+	removeobject LOCALID_RAIKOU
+	fadescreenswapbuffers(FADE_FROM_WHITE)
+    msgbox NewMauville_Text_RaikouEscape, MSGBOX_DEFAULT
+	release
+	end
+
+NewMauville_Text_RaikouEscape:
+    .string "Raikou ran off somewhere…$"
+	
+NewMauville_EventScript_Zapdos::
+	playmoncry SPECIES_ZAPDOS, CRY_MODE_ENCOUNTER
+	waitmoncry
+	setwildbattle SPECIES_ZAPDOS, 60
+	setflag FLAG_SYS_CTRL_OBJ_DELETE
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_CTRL_OBJ_DELETE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, NewMauville_EventScript_ZapdosCatch
+	setflag FLAG_ZAPDOS_RESPAWN
+	setflag FLAG_ZAPDOS_TIME
+	goto NewMauville_EventScript_ZapdosEscape
+	release
+	end
+	
+NewMauville_EventScript_ZapdosCatch::
+	setflag FLAG_ZAPDOS_RESPAWN
+	setflag FLAG_ZAPDOS_CATCH
+	setflag FLAG_ZAPDOS_TIME
+	fadescreenswapbuffers(FADE_TO_BLACK)
+	removeobject LOCALID_ZAPDOS
+	fadescreenswapbuffers(FADE_FROM_BLACK)
+	release
+	end
+	
+NewMauville_EventScript_ZapdosEscape::
+	fadescreenswapbuffers(FADE_TO_WHITE)
+	playmoncry SPECIES_ZAPDOS, CRY_MODE_WEAK
+	removeobject LOCALID_ZAPDOS
+	fadescreenswapbuffers(FADE_FROM_WHITE)
+    msgbox NewMauville_Text_ZapdosEscape, MSGBOX_DEFAULT
+	release
+	end
+
+NewMauville_Text_ZapdosEscape:
+    .string "Zapdos flew off somewhere…$"

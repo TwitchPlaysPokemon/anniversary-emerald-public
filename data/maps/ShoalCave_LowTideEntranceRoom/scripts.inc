@@ -5,7 +5,7 @@ ShoalCave_LowTideEntranceRoom_MapScripts::
 ShoalCave_LowTideEntranceRoom_OnTransition:
 	special UpdateShoalTideFlag
 	call_if_set FLAG_SYS_SHOAL_TIDE, ShoalCave_SuicuneCatchCheck
-	call_if_unset FLAG_SYS_SHOAL_TIDE,ShoalCave_ArticunoCatchCheck
+	call_if_unset FLAG_SYS_SHOAL_TIDE, ShoalCave_ArticunoCatchCheck
 	goto_if_set FLAG_SYS_SHOAL_TIDE, ShoalCave_LowTideEntranceRoom_EventScript_SetHighTide
 	goto ShoalCave_LowTideEntranceRoom_EventScript_SetLowTide
 

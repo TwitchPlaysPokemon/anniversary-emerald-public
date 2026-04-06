@@ -6,7 +6,7 @@ MagmaHideout_1F_OnTransition:
 	setvar VAR_JAGGED_PASS_ASH_WEATHER, 0
 	special UpdateShoalTideFlag
 	call_if_set FLAG_SYS_SHOAL_TIDE, MagmaHideout_1F_EnteiCatchCheck
-	call_if_unset FLAG_SYS_SHOAL_TIDE,MagmaHideout_1F_MoltresCatchCheck
+	call_if_unset FLAG_SYS_SHOAL_TIDE, MagmaHideout_1F_MoltresCatchCheck
 	end
 	
 MagmaHideout_1F_EnteiCatchCheck::
