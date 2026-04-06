@@ -10,7 +10,7 @@ ShoalCave_LowTideEntranceRoom_OnTransition:
 	goto ShoalCave_LowTideEntranceRoom_EventScript_SetLowTide
 
 ShoalCave_SuicuneCatchCheck::
-	call_if_unset FLAG_SUICUNE_CATCH, ShoalCave_SuicuneSpawn
+	call_if_unset FLAG_SUICUNE_CATCH, ShoalCave_SuicuneFightCheck
 	return
 	
 ShoalCave_SuicuneFightCheck::
@@ -23,7 +23,7 @@ ShoalCave_SuicuneSpawn::
 	return
 
 ShoalCave_ArticunoCatchCheck::
-	call_if_unset FLAG_ARTICUNO_CATCH, ShoalCave_ArticunoSpawn
+	call_if_unset FLAG_ARTICUNO_CATCH, ShoalCave_ArticunoFightCheck
 	return
 	
 ShoalCave_ArticunoFightCheck::
@@ -105,6 +105,11 @@ ShoalCave_LowTideEntranceRoom_EventScript_DeclineShellBell::
 	msgbox ShoalCave_LowTideEntranceRoom_Text_WantedToMakeShellBell, MSGBOX_DEFAULT
 	release
 	end
+	
+ShoalCave_EventScript_OldWoman::
+	msgbox ShoalCave_Text_OldWoman, MSGBOX_NPC
+	end
+
 
 ShoalCave_LowTideEntranceRoom_EventScript_ResetShoalItems::
 	clearflag FLAG_RECEIVED_SHOAL_SALT_1
@@ -155,3 +160,9 @@ ShoalCave_EventScript_SuicuneEscape::
 
 ShoalCave_Text_SuicuneEscape:
     .string "Suicune ran off somewhere…$"
+	
+ShoalCave_Text_OldWoman:
+	.string "The balance of ancient powers…\p"
+	.string "It ebbs and flows between land and sky,\n"
+	.string "just as the tides in here do.\p"
+	.string "You'll understand if you look.$"

@@ -3,14 +3,14 @@ MagmaHideout_1F_MapScripts::
 	.byte 0
 
 MagmaHideout_1F_OnTransition:
-	setvar VAR_JAGGED_PASS_ASH_WEATHER, 0
 	special UpdateShoalTideFlag
 	call_if_set FLAG_SYS_SHOAL_TIDE, MagmaHideout_1F_EnteiCatchCheck
 	call_if_unset FLAG_SYS_SHOAL_TIDE, MagmaHideout_1F_MoltresCatchCheck
+	setvar VAR_JAGGED_PASS_ASH_WEATHER, 0
 	end
 	
 MagmaHideout_1F_EnteiCatchCheck::
-	call_if_unset FLAG_ENTEI_CATCH, MagmaHideout_1F_EnteiSpawn
+	call_if_unset FLAG_ENTEI_CATCH, MagmaHideout_1F_EnteiFightCheck
 	return
 	
 MagmaHideout_1F_EnteiFightCheck::
@@ -23,7 +23,7 @@ MagmaHideout_1F_EnteiSpawn::
 	return
 
 MagmaHideout_1F_MoltresCatchCheck::
-	call_if_unset FLAG_MOLTRES_CATCH, MagmaHideout_1F_MoltresSpawn
+	call_if_unset FLAG_MOLTRES_CATCH, MagmaHideout_1F_MoltresFightCheck
 	return
 	
 MagmaHideout_1F_MoltresFightCheck::

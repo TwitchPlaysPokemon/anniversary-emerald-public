@@ -322,7 +322,19 @@ PlayersHouse_2F_EventScript_RespawnLegends::
 	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnCelebi
 	getcaughtmon SPECIES_MEWTWO
 	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnMewtwo
-	call PlayersHouse_2F_EventScript_TryRespawnLatis
+	getcaughtmon SPECIES_ARTICUNO
+	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnArticuno
+	getcaughtmon SPECIES_ZAPDOS
+	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnZapdos
+	getcaughtmon SPECIES_MOLTRES
+	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnMoltres
+	getcaughtmon SPECIES_SUICUNE
+	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnSuicune
+	getcaughtmon SPECIES_RAIKOU
+	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnRaikou
+	getcaughtmon SPECIES_ENTEI
+	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnEntei
+	call PlayersHouse_2F_EventScript_TryRespawnLatis	
 	call_if_ge VAR_0x8006, 1, PlayersHouse_2F_EventScript_DreamsOfLegends
 	return
 	
@@ -421,6 +433,36 @@ PlayersHouse_2F_EventScript_RespawnCelebi::
 	
 PlayersHouse_2F_EventScript_RespawnMewtwo::
 	clearflag FLAG_RESPAWN_MEWTWO
+	addvar VAR_0x8006, 1
+	return
+	
+PlayersHouse_2F_EventScript_RespawnArticuno::
+	clearflag FLAG_ARTICUNO_RESPAWN
+	addvar VAR_0x8006, 1
+	return
+	
+PlayersHouse_2F_EventScript_RespawnZapdos::
+	clearflag FLAG_ZAPDOS_RESPAWN
+	addvar VAR_0x8006, 1
+	return
+	
+PlayersHouse_2F_EventScript_RespawnMoltres::
+	clearflag FLAG_MOLTRES_RESPAWN
+	addvar VAR_0x8006, 1
+	return
+	
+PlayersHouse_2F_EventScript_RespawnSuicune::
+	clearflag FLAG_SUICUNE_RESPAWN
+	addvar VAR_0x8006, 1
+	return
+	
+PlayersHouse_2F_EventScript_RespawnRaikou::
+	clearflag FLAG_RAIKOU_RESPAWN
+	addvar VAR_0x8006, 1
+	return
+	
+PlayersHouse_2F_EventScript_RespawnEntei::
+	clearflag FLAG_ENTEI_RESPAWN
 	addvar VAR_0x8006, 1
 	return
 	
