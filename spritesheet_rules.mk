@@ -632,6 +632,9 @@ $(OBJEVENTGFXDIR)/people/hosts/selene_ultra.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/hosts/unbound_m.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+$(OBJEVENTGFXDIR)/people/hosts/maribel.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 
 $(OBJEVENTGFXDIR)/people/contestants/lisia.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
