@@ -40,6 +40,7 @@ const u8 gEasyChatWord_Confused[] = _("CONFUSED");
 const u8 gEasyChatWord_Opposite[] = _("OPPOSITE");
 const u8 gEasyChatWord_Left[] = _("LEFT");
 const u8 gEasyChatWord_Right[] = _("RIGHT");
+const u8 gEasyChatWord_Hell[] = _("HELL");
 
 const struct EasyChatWordInfo gEasyChatGroup_Misc[] = {
     [EC_INDEX(EC_WORD_HIGHS)] =
@@ -292,6 +293,12 @@ const struct EasyChatWordInfo gEasyChatGroup_Misc[] = {
     {
         .text = gEasyChatWord_Right,
         .alphabeticalOrder = EC_INDEX(EC_WORD_WHY),
+        .enabled = TRUE,
+    },
+    [EC_INDEX(EC_WORD_HELL)] =
+    {
+        .text = gEasyChatWord_Hell,
+        .alphabeticalOrder = EC_INDEX(EC_WORD_HELL),
         .enabled = TRUE,
     },
 };

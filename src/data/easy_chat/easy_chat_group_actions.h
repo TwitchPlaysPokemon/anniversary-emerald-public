@@ -76,6 +76,8 @@ const u8 gEasyChatWord_Forgets[] = _("FORGETS");
 const u8 gEasyChatWord_Appears[] = _("APPEARS");
 const u8 gEasyChatWord_Faint[] = _("FAINT");
 const u8 gEasyChatWord_Fainted[] = _("FAINTED");
+const u8 gEasyChatWord_Justify[] = _("JUSTIFY");
+const u8 gEasyChatWord_Apply[] = _("APPLY");
 
 const struct EasyChatWordInfo gEasyChatGroup_Actions[] = {
     [EC_INDEX(EC_WORD_MEETS)] =
@@ -544,6 +546,18 @@ const struct EasyChatWordInfo gEasyChatGroup_Actions[] = {
     {
         .text = gEasyChatWord_Fainted,
         .alphabeticalOrder = EC_INDEX(EC_WORD_WORRY),
+        .enabled = TRUE,
+    },
+    [EC_INDEX(EC_WORD_JUSTIFY)] =
+    {
+        .text = gEasyChatWord_Justify,
+        .alphabeticalOrder = EC_INDEX(EC_WORD_JUSTIFY),
+        .enabled = TRUE,
+    },
+    [EC_INDEX(EC_WORD_APPLY)] =
+    {
+        .text = gEasyChatWord_Apply,
+        .alphabeticalOrder = EC_INDEX(EC_WORD_APPLY),
         .enabled = TRUE,
     },
 };

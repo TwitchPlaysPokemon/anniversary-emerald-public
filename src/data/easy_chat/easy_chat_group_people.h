@@ -73,6 +73,7 @@ const u8 gEasyChatWord_ToHer[] = _("TO HER");
 const u8 gEasyChatWord_Hers[] = _("HERS");
 const u8 gEasyChatWord_SheIs[] = _("SHE IS");
 const u8 gEasyChatWord_Some[] = _("SOME");
+const u8 gEasyChatWord_IM[] = _("I'M");
 
 const struct EasyChatWordInfo gEasyChatGroup_People[] = {
     [EC_INDEX(EC_WORD_OPPONENT)] =
@@ -523,6 +524,12 @@ const struct EasyChatWordInfo gEasyChatGroup_People[] = {
     {
         .text = gEasyChatWord_Some,
         .alphabeticalOrder = EC_INDEX(EC_WORD_YOURS),
+        .enabled = TRUE,
+    },
+    [EC_INDEX(EC_WORD_I_M)] =
+    {
+        .text = gEasyChatWord_IM,
+        .alphabeticalOrder = EC_INDEX(EC_WORD_I_M),
         .enabled = TRUE,
     },
 };
