@@ -4,8 +4,36 @@ ShoalCave_LowTideEntranceRoom_MapScripts::
 
 ShoalCave_LowTideEntranceRoom_OnTransition:
 	special UpdateShoalTideFlag
+	call_if_set FLAG_SYS_SHOAL_TIDE, ShoalCave_SuicuneCatchCheck
+	call_if_unset FLAG_SYS_SHOAL_TIDE, ShoalCave_ArticunoCatchCheck
 	goto_if_set FLAG_SYS_SHOAL_TIDE, ShoalCave_LowTideEntranceRoom_EventScript_SetHighTide
 	goto ShoalCave_LowTideEntranceRoom_EventScript_SetLowTide
+
+ShoalCave_SuicuneCatchCheck::
+	call_if_unset FLAG_SUICUNE_CATCH, ShoalCave_SuicuneFightCheck
+	return
+	
+ShoalCave_SuicuneFightCheck::
+	call_if_unset FLAG_SUICUNE_RESPAWN, ShoalCave_SuicuneSpawn
+	return
+
+ShoalCave_SuicuneSpawn::
+	clearflag FLAG_SUICUNE_TIME
+	setflag FLAG_ARTICUNO_TIME
+	return
+
+ShoalCave_ArticunoCatchCheck::
+	call_if_unset FLAG_ARTICUNO_CATCH, ShoalCave_ArticunoFightCheck
+	return
+	
+ShoalCave_ArticunoFightCheck::
+	call_if_unset FLAG_ARTICUNO_RESPAWN, ShoalCave_ArticunoSpawn
+	return
+
+ShoalCave_ArticunoSpawn::
+	clearflag FLAG_ARTICUNO_TIME
+	setflag FLAG_SUICUNE_TIME
+	return
 
 ShoalCave_LowTideEntranceRoom_EventScript_SetHighTide::
 	setmaplayoutindex LAYOUT_SHOAL_CAVE_HIGH_TIDE_ENTRANCE_ROOM
@@ -77,6 +105,11 @@ ShoalCave_LowTideEntranceRoom_EventScript_DeclineShellBell::
 	msgbox ShoalCave_LowTideEntranceRoom_Text_WantedToMakeShellBell, MSGBOX_DEFAULT
 	release
 	end
+	
+ShoalCave_EventScript_OldWoman::
+	msgbox ShoalCave_Text_OldWoman, MSGBOX_NPC
+	end
+
 
 ShoalCave_LowTideEntranceRoom_EventScript_ResetShoalItems::
 	clearflag FLAG_RECEIVED_SHOAL_SALT_1
@@ -89,3 +122,47 @@ ShoalCave_LowTideEntranceRoom_EventScript_ResetShoalItems::
 	clearflag FLAG_RECEIVED_SHOAL_SHELL_4
 	clearflag FLAG_SYS_SHOAL_ITEM
 	return
+	
+ShoalCave_EventScript_Suicune::
+	playmoncry SPECIES_SUICUNE, CRY_MODE_ENCOUNTER
+	waitmoncry
+	setwildbattle SPECIES_SUICUNE, 60
+	setflag FLAG_SYS_CTRL_OBJ_DELETE
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_CTRL_OBJ_DELETE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, ShoalCave_EventScript_SuicuneCatch
+	setflag FLAG_SUICUNE_RESPAWN
+	setflag FLAG_SUICUNE_TIME
+	goto ShoalCave_EventScript_SuicuneEscape
+	release
+	end
+	
+ShoalCave_EventScript_SuicuneCatch::
+	setflag FLAG_SUICUNE_RESPAWN
+	setflag FLAG_SUICUNE_CATCH
+	setflag FLAG_SUICUNE_TIME
+	fadescreenswapbuffers(FADE_TO_BLACK)
+	removeobject LOCALID_SUICUNE
+	fadescreenswapbuffers(FADE_FROM_BLACK)
+	release
+	end
+	
+ShoalCave_EventScript_SuicuneEscape::
+	fadescreenswapbuffers(FADE_TO_WHITE)
+	playmoncry SPECIES_SUICUNE, CRY_MODE_WEAK
+	removeobject LOCALID_SUICUNE
+	fadescreenswapbuffers(FADE_FROM_WHITE)
+    msgbox ShoalCave_Text_SuicuneEscape, MSGBOX_DEFAULT
+	release
+	end
+
+ShoalCave_Text_SuicuneEscape:
+    .string "Suicune ran off somewhere…$"
+	
+ShoalCave_Text_OldWoman:
+	.string "The balance of ancient powers…\p"
+	.string "It ebbs and flows between land and sky,\n"
+	.string "just as the tides in here do.\p"
+	.string "You'll understand if you look.$"

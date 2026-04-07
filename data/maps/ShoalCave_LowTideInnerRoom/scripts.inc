@@ -4,6 +4,7 @@ ShoalCave_LowTideInnerRoom_MapScripts::
 	.byte 0
 
 ShoalCave_LowTideInnerRoom_OnTransition:
+	call_if_set FLAG_DEFEATED_HIGH_TIDE_TRAINER, ShoalCave_LowTideInnerRoom_EventScript_HighTideTrainerReposition
 	goto_if_set FLAG_SYS_SHOAL_TIDE, ShoalCave_LowTideInnerRoom_EventScript_SetHighTide
 	goto ShoalCave_LowTideInnerRoom_EventScript_SetLowTide
 
@@ -134,3 +135,57 @@ ShoalCave_LowTideInnerRoom_EventScript_ShoalSalt2::
 	setflag FLAG_RECEIVED_SHOAL_SALT_2
 	releaseall
 	end
+	
+ShoalCave_LowTideInnerRoom_EventScript_HighTideTrainer::
+	chattyenable
+	faceplayer
+	goto_if_unset FLAG_DEFEATED_HIGH_TIDE_TRAINER, ShoalCave_LowTideInnerRoom_EventScript_HighTideTrainerBattle
+	msgbox ShoalCave_LowTideInnerRoom_Text_HighTideTrainerPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+ShoalCave_LowTideInnerRoom_EventScript_HighTideTrainerBattle::
+	chattyenable
+	msgbox ShoalCave_LowTideInnerRoom_Text_HighTideTrainerIntro, MSGBOX_DEFAULT
+	chattybattle_no_intro TRAINER_SHOAL_CAVE_1, ShoalCave_LowTideInnerRoom_Text_HighTideTrainerDefeat
+	msgbox ShoalCave_LowTideInnerRoom_Text_HighTideTrainerPostBattle, MSGBOX_AUTOCLOSE
+	call_if_unset FLAG_DEFEATED_HIGH_TIDE_TRAINER, ShoalCave_LowTideInnerRoom_EventScript_HighTideTrainerMove
+	setflag FLAG_DEFEATED_HIGH_TIDE_TRAINER
+	end
+
+ShoalCave_LowTideInnerRoom_EventScript_HighTideTrainerReposition::
+	setobjectxyperm LOCALID_HIGH_TIDE_TRAINER, 41, 33
+	return
+
+ShoalCave_LowTideInnerRoom_EventScript_HighTideTrainerMove::
+	call_if_eq VAR_FACING, DIR_EAST, ShoalCave_LowTideInnerRoom_EventScript_HighTideTrainerMoveRight
+	call_if_ne VAR_FACING, DIR_EAST, ShoalCave_LowTideInnerRoom_EventScript_HighTideTrainerMoveLeft
+	return	
+	
+ShoalCave_LowTideInnerRoom_EventScript_HighTideTrainerMoveLeft::
+	applymovement LOCALID_HIGH_TIDE_TRAINER, ShoalCave_LowTideInnerRoom_Movement_StepLeft
+	waitmovement 0
+	return
+	
+ShoalCave_LowTideInnerRoom_EventScript_HighTideTrainerMoveRight::
+	applymovement LOCALID_HIGH_TIDE_TRAINER, ShoalCave_LowTideInnerRoom_Movement_StepRight
+	waitmovement 0
+	return
+	
+ShoalCave_LowTideInnerRoom_Movement_StepLeft:
+	walk_left
+	walk_in_place_faster_right
+	step_end
+	
+ShoalCave_LowTideInnerRoom_Movement_StepRight:
+	walk_right
+	walk_in_place_faster_left
+	step_end
+
+ShoalCave_LowTideInnerRoom_Text_HighTideTrainerIntro:
+	.string "MOVE1$"
+
+ShoalCave_LowTideInnerRoom_Text_HighTideTrainerDefeat:
+	.string "b$"
+
+ShoalCave_LowTideInnerRoom_Text_HighTideTrainerPostBattle:
+	.string "catch$"
