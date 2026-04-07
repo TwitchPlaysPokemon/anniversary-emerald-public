@@ -4515,7 +4515,7 @@
       "id": "LAYOUT_GENSOKYO",
       "name": "Gensokyo_Layout",
       "width": 33,
-      "height": 48,
+      "height": 52,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_BattleFrontierOutsideEast",
       "border_filepath": "data/layouts/Gensokyo/border.bin",
