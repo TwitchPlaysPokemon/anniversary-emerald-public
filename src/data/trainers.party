@@ -25652,7 +25652,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_SHOAL_CAVE_1 ===
 Name: ?ai2ujkyit
-Class: Alola Leader
+Class: Alola Trainer
 Pic: Selene
 Gender: Female
 Music: Female
@@ -25721,7 +25721,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_SHOAL_CAVE_2 ===
 Name: !ggrrmrr4'
-Class: Alola Leader
+Class: Alola Trainer
 Pic: Selene Ultra
 Gender: Female
 Music: Female
@@ -25789,26 +25789,72 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Toxic
 - Nasty Plot
 
-=== TRAINER_PABLO_4 ===
-Name: PABLO
-Class: Triathlete
-Pic: Swimming Triathlete M
-Gender: Male
-Music: Swimmer
+=== TRAINER_MAGMA_HIDEOUT_HOST ===
+Name: JUANA
+Class: Johto Trainer
+Pic: Kris
+Gender: Female
+Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Pelipper
-Level: 41
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+JRQM (Milotic) (M) @ Leftovers
+Level: 95
+Ability: Cute Charm
+Ball: Ultra Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Aeroblast
+- Flamethrower
+- Milk Drink
 
-Staryu
-Level: 41
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Cff{LEFT_PAREN}{LEFT_PAREN}t{RIGHT_PAREN} (Excadrill) (M) @ Soft Sand
+Level: 98
+Ability: Mold Breaker
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Meteor Mash
+- Hone Claws
+- Softboiled
 
-Staryu
-Level: 41
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+QQQ II (Moltres) @ Leftovers
+Level: 93
+Ability: Flame Body
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Heat Wave
+- Quiver Dance
+- Synthesis
+- Sunny Day
+
+Z-SSq (Salamence) (F) @ Scope Lens
+Level: 90
+Ability: Moxie
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Aeroblast
+- Drill Run
+- Cut
+- Swords Dance
+
+KENYA (Chatot) (M) @ Sharp Beak
+Level: 96
+Ability: Big Pecks
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Chatter
+- Fly
+- Swords Dance
+- False Swipe
+
+iD (Ditto) @ Metal Powder
+Level: 99
+Ability: Imposter
+Shiny: Yes
+Ball: Poke Ball
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Transform
 
 === TRAINER_PABLO_5 ===
 Name: {NBSP}{NBSP}{NBSP}♀Yss

@@ -6132,6 +6132,7 @@ u16 GetBattleBGM(void)
         case TRAINER_CLASS_LEADER:
         case TRAINER_CLASS_MONSTER_FIGHTER:
             return MUS_VS_GYM_LEADER;
+        case TRAINER_CLASS_JOHTO_TRAINER:
         case TRAINER_CLASS_JOHTO_LEADER:
         case TRAINER_CLASS_SWDX:
             return MUS_VS_GYM_JOHTO;
@@ -6170,6 +6171,7 @@ u16 GetBattleBGM(void)
             return MUS_VS_RIVAL;
         case TRAINER_CLASS_ELITE_FOUR:
             return MUS_VS_ELITE_FOUR;
+        case TRAINER_CLASS_ALOLA_TRAINER:
         case TRAINER_CLASS_ALOLA_LEADER:
         case TRAINER_CLASS_CYENN_ELITE:
         case TRAINER_CLASS_STAR:

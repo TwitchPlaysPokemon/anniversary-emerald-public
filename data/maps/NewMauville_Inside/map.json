@@ -131,6 +131,34 @@
       "trainer_sight_or_berry_tree_id": "6",
       "script": "NewMauville_Inside_EventScript_Robored",
       "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_ZAPDOS",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(ZAPDOS)",
+      "x": 31,
+      "y": 14,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WALK_IN_PLACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "NewMauville_EventScript_Zapdos",
+      "flag": "FLAG_ZAPDOS_TIME"
+    },
+    {
+      "local_id": "LOCALID_RAIKOU",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(RAIKOU)",
+      "x": 35,
+      "y": 14,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WALK_IN_PLACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "NewMauville_EventScript_Raikou",
+      "flag": "FLAG_RAIKOU_TIME"
     }
   ],
   "warp_events": [

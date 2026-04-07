@@ -825,7 +825,7 @@
 #define TRAINER_CORY_5                      819
 #define TRAINER_SHOAL_CAVE_1                820
 #define TRAINER_SHOAL_CAVE_2                821
-#define TRAINER_PABLO_4                     822
+#define TRAINER_MAGMA_HIDEOUT_HOST          822
 #define TRAINER_PABLO_5                     823
 #define TRAINER_KOJI_2                      824
 #define TRAINER_KOJI_3                      825

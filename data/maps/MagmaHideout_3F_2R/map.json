@@ -39,6 +39,33 @@
       "trainer_sight_or_berry_tree_id": "ITEM_PP_MAX",
       "script": "Common_EventScript_FindItem",
       "flag": "FLAG_ITEM_MAGMA_HIDEOUT_3F_2R_PP_MAX"
+    },
+    {
+      "local_id": "LOCALID_ENTEI",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(ENTEI)",
+      "x": 12,
+      "y": 2,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WALK_IN_PLACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MagmaHideout_3F_2R_EventScript_Entei",
+      "flag": "FLAG_ENTEI_TIME"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_KRIS",
+      "x": 8,
+      "y": 15,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "4",
+      "script": "MagmaHideout_3F_2R_EventScript_EnteiGuard",
+      "flag": "FLAG_ENTEI_TIME"
     }
   ],
   "warp_events": [

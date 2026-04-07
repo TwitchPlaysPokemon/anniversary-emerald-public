@@ -38,7 +38,7 @@ MiniKanto_EventScript_MewtwoEscape::
 	playmoncry SPECIES_MEWTWO, CRY_MODE_WEAK
 	removeobject LOCALID_MEWTWO
 	fadescreenswapbuffers(FADE_FROM_WHITE)
-    msgbox PetalburgSanctuary_Text_MewtwoEscape, MSGBOX_DEFAULT
+    msgbox MiniKanto_Text_MewtwoEscape, MSGBOX_DEFAULT
 	release
 	end
 
@@ -54,5 +54,5 @@ MiniKanto_Text_PinkPostBattle:
 MiniKanto_Text_Mewtwo:
 	.string "Mew!$"
 
-PetalburgSanctuary_Text_MewtwoEscape:
+MiniKanto_Text_MewtwoEscape:
     .string "Mewtwo vanished somewhere…$"
