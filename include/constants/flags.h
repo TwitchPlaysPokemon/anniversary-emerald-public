@@ -706,8 +706,9 @@
 #define FLAG_HIDE_CHARMELEON_BALL            0x288 // Previously Unused Flag
 #define FLAG_RECEIVED_CHARMELEON             0x289 // Previously Unused Flag
 
-#define FLAG_UNUSED_0x28A  0x28A // Unused Flag
-#define FLAG_UNUSED_0x28B  0x28B // Unused Flag
+#define FLAG_DEFEATED_HIGH_TIDE_TRAINER      0x28A // Previously Unused Flag
+#define FLAG_DEFEATED_LOW_TIDE_TRAINER       0x28B // Previously Unused Flag
+
 #define FLAG_UNUSED_0x28C  0x28C // Unused Flag
 #define FLAG_UNUSED_0x28D  0x28D // Unused Flag
 #define FLAG_UNUSED_0x28E  0x28E // Unused Flag

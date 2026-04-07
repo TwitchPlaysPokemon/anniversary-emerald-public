@@ -1,5 +1,10 @@
 ShoalCave_LowTideIceRoom_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, ShoalCave_LowTideIceRoom_OnTransition
 	.byte 0
+
+ShoalCave_LowTideIceRoom_OnTransition:
+	call_if_set FLAG_DEFEATED_LOW_TIDE_TRAINER, ShoalCave_LowTideIceRoom_EventScript_LowTideTrainerReposition
+	end
 
 ShoalCave_EventScript_Articuno::
 	playmoncry SPECIES_ARTICUNO, CRY_MODE_ENCOUNTER
@@ -35,6 +40,45 @@ ShoalCave_EventScript_ArticunoEscape::
     msgbox ShoalCave_Text_ArticunoEscape, MSGBOX_DEFAULT
 	release
 	end
+	
+ShoalCave_LowTideIceRoom_EventScript_LowTideTrainer::
+	chattyenable
+	faceplayer
+	goto_if_unset FLAG_DEFEATED_LOW_TIDE_TRAINER, ShoalCave_LowTideIceRoom_EventScript_LowTideTrainerBattle
+	msgbox ShoalCave_LowTideIceRoom_Text_HighTideTrainerPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+ShoalCave_LowTideIceRoom_EventScript_LowTideTrainerBattle::
+	chattyenable
+	msgbox ShoalCave_LowTideIceRoom_Text_HighTideTrainerIntro, MSGBOX_DEFAULT
+	chattybattle_no_intro TRAINER_SHOAL_CAVE_2, ShoalCave_LowTideIceRoom_Text_HighTideTrainerDefeat
+	msgbox ShoalCave_LowTideIceRoom_Text_HighTideTrainerPostBattle, MSGBOX_AUTOCLOSE
+	call_if_unset FLAG_DEFEATED_LOW_TIDE_TRAINER, ShoalCave_LowTideIceRoom_EventScript_LowTideTrainerMove
+	setflag FLAG_DEFEATED_LOW_TIDE_TRAINER
+	end
+
+ShoalCave_LowTideIceRoom_EventScript_LowTideTrainerReposition::
+	setobjectxyperm LOCALID_LOW_TIDE_TRAINER, 5, 12
+	return
+
+ShoalCave_LowTideIceRoom_EventScript_LowTideTrainerMove::
+	applymovement LOCALID_LOW_TIDE_TRAINER, ShoalCave_LowTideIceRoom_Movement_StepRight
+	waitmovement 0
+	return
+
+ShoalCave_LowTideIceRoom_Movement_StepRight:
+	walk_right
+	walk_in_place_faster_left
+	step_end
+
+ShoalCave_LowTideIceRoom_Text_HighTideTrainerIntro:
+	.string "move2$"
+
+ShoalCave_LowTideIceRoom_Text_HighTideTrainerDefeat:
+	.string "B$"
+
+ShoalCave_LowTideIceRoom_Text_HighTideTrainerPostBattle:
+	.string "reuse$"
 
 ShoalCave_Text_ArticunoEscape:
     .string "Articuno flew off somewhere…$"
