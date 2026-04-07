@@ -437,7 +437,6 @@ static const struct MenuAction MultichoiceList_TourneyWithRecord[] =
     {gText_Tourney_Tree},
     {gText_ReadyToStart},
     {gText_Record2},
-    {gText_Rest},
     {gText_Retire},
 };
 
@@ -446,7 +445,6 @@ static const struct MenuAction MultichoiceList_TourneyNoRecord[] =
     {gText_Opponent},
     {gText_Tourney_Tree},
     {gText_ReadyToStart},
-    {gText_Rest},
     {gText_Retire},
 };
 

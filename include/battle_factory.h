@@ -3,6 +3,7 @@
 
 void CallBattleFactoryFunction(void);
 bool8 InBattleFactory(void);
+bool8 InBattleFacility(void);
 u8 GetFactoryMonFixedIV(u8 challengeNum, bool8 isLastBattle);
 void FillFactoryBrainParty(void);
 u8 GetNumPastRentalsRank(u8 battleMode, u8 lvlMode);
