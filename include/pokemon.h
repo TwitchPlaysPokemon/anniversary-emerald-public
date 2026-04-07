@@ -929,6 +929,5 @@ struct Pokemon *GetSavedPlayerPartyMon(u32 index);
 u8 *GetSavedPlayerPartyCount(void);
 void SavePlayerPartyMon(u32 index, struct Pokemon *mon);
 bool32 IsSpeciesOfType(u32 species, enum Type type);
-bool32 HasShedinjaHPHandling(u32 species);
 
 #endif // GUARD_POKEMON_H

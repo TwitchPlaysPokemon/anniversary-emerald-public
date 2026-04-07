@@ -2145,7 +2145,7 @@ static void CalcDomeMonStats(const struct TrainerMon *fmon, int level, u8 ivs, i
             evs[i] = 0;
     }
 
-    if (HasShedinjaHPHandling(fmon->species))
+    if (fmon->species == SPECIES_SHEDINJA)
     {
         stats[STAT_HP] = 1;
     }
