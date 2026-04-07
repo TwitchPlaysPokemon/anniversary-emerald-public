@@ -1608,7 +1608,7 @@
               {
                 "min_level": 34,
                 "max_level": 34,
-                "species": "SPECIES_RATICATE_ALOLA"
+                "species": "SPECIES_TANGELA"
               },
               {
                 "min_level": 34,
@@ -3442,17 +3442,17 @@
               {
                 "min_level": 36,
                 "max_level": 37,
-                "species": "SPECIES_PINSIR"
-              },
-              {
-                "min_level": 37,
-                "max_level": 37,
                 "species": "SPECIES_SCYTHER"
               },
               {
                 "min_level": 37,
                 "max_level": 37,
-                "species": "SPECIES_SCYTHER"
+                "species": "SPECIES_HERACROSS"
+              },
+              {
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_HERACROSS"
               },
               {
                 "min_level": 38,
