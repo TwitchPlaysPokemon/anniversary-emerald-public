@@ -6,6 +6,7 @@ ScorchedSlab_OnTransition:
 	setflag FLAG_LANDMARK_SCORCHED_SLAB
 	setflag FLAG_HIDE_CHARMELEON_BALL
 	call_if_set FLAG_DEFEATED_MEW, ScorchedSlab_EventScript_TryShowMonBall
+	call_if_set FLAG_CAUGHT_MEW, ScorchedSlab_EventScript_TryShowMonBall
 	end
 
 ScorchedSlab_EventScript_TryShowMonBall::
