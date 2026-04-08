@@ -1433,6 +1433,89 @@ const struct SpeciesInfo gSpeciesInfoExtra[] =
     },
 #endif //P_FAMILY_PHANCERO
 
+// Storm Silver
+
+#if P_FAMILY_FARFETCHD
+    [SPECIES_FARFETCHD_FIGHTING] = // Moveset is not accurate
+    {
+        .baseHP        = 55,
+        .baseAttack    = 110,
+        .baseDefense   = 55,
+        .baseSpeed     = 105,
+        .baseSpAttack  = 60,
+        .baseSpDefense = 65,
+        .types = MON_TYPES(TYPE_FIGHTING, TYPE_FLYING),
+        .catchRate = 45,
+        .expYield = 144,
+        .evYield_Attack = 1,
+        .itemRare = ITEM_LEEK,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING, EGG_GROUP_FIELD),
+        .abilities = { ABILITY_SUPER_LUCK, ABILITY_INNER_FOCUS, ABILITY_DEFIANT },
+        .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Farfetch'd"),
+        .cryId = CRY_FARFETCHD,
+        .natDexNum = NATIONAL_DEX_FARFETCHD,
+        .categoryName = _("Wild Duck"),
+        .height = 8,
+        .weight = 150,
+        .description = COMPOUND_STRING(
+            "It is always seen with a stick from a plant.\n"
+            "Apparently, there are good sticks and bad\n"
+            "sticks. This Pokémon occasionally fights\n"
+            "with others over choice sticks."),
+        .pokemonScale = 330,
+        .pokemonOffset = 2,
+        .trainerScale = 293,
+        .trainerOffset = 2,
+        .frontPic = gMonFrontPic_Farfetchd,
+        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(48, 48) : MON_COORDS_SIZE(48, 56),
+        .frontPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 9 : 7,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+            ANIMCMD_FRAME(1, 5),
+            ANIMCMD_FRAME(0, 5),
+        ),
+        .frontAnimId = ANIM_BOUNCE_ROTATE_TO_SIDES_SMALL,
+        .backPic = gMonBackPic_Farfetchd,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(48, 48) : MON_COORDS_SIZE(64, 48),
+        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 10 : 9,
+        .backAnimId = BACK_ANIM_H_SLIDE,
+        .palette = gMonPalette_Farfetchd,
+        .shinyPalette = gMonShinyPalette_Farfetchd,
+        .iconSprite = gMonIcon_Farfetchd,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-3, 5, SHADOW_SIZE_M)
+        FOOTPRINT(Farfetchd)
+        OVERWORLD(
+            sPicTable_Farfetchd,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following_Asym,
+            gOverworldPalette_Farfetchd,
+            gShinyOverworldPalette_Farfetchd
+        )
+        .levelUpLearnset = sFarfetchdLevelUpLearnset,
+        .teachableLearnset = sFarfetchdTeachableLearnset,
+        .eggMoveLearnset = sFarfetchdEggMoveLearnset,
+        .formSpeciesIdTable = sFarfetchdFormSpeciesIdTable,
+    },
+#endif //P_FAMILY_FARFETCHD
+
 // Bronze
 
 #if P_FAMILY_MISSINGNO
