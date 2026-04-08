@@ -3,6 +3,7 @@ MtPyre_Summit_MapScripts::
 	.byte 0
 
 MtPyre_Summit_OnTransition:
+	call MtPyre_Summit_EventScript_TryShowMoltres
 	call_if_eq VAR_MT_PYRE_STATE, 2, MtPyre_Summit_EventScript_SetArchieMaxiePositions
 	end
 
@@ -296,6 +297,52 @@ MtPyre_Summit_EventScript_MaxieApproachArchie2::
 	waitmovement 0
 	return
 
+MtPyre_Summit_EventScript_TryShowMoltres::
+	clearflag FLAG_HIDE_GALAR_MOLTRES
+	call_if_set FLAG_CAUGHT_GALAR_MOLTRES, MtPyre_Summit_EventScript_HideMoltres
+	call_if_unset FLAG_GALAR_BIRDS_APPEAR, MtPyre_Summit_EventScript_HideMoltres
+	getcaughtmon SPECIES_MOLTRES
+	call_if_eq VAR_RESULT, FALSE, MtPyre_Summit_EventScript_HideMoltres
+	return
+	
+MtPyre_Summit_EventScript_HideMoltres::
+	setflag FLAG_HIDE_GALAR_MOLTRES
+	return
+	
+MtPyre_Summit_EventScript_Moltres::
+	lockall
+	playmoncry SPECIES_MOLTRES_GALAR, CRY_MODE_ENCOUNTER
+	delay 40
+	waitmoncry
+	setvar VAR_LAST_TALKED, LOCALID_GALAR_MOLTRES
+	setwildbattle SPECIES_MOLTRES_GALAR, 80
+	setflag FLAG_SYS_CTRL_OBJ_DELETE
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_CTRL_OBJ_DELETE
+	setvar VAR_TEMP_1, 0
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, MtPyre_Summit_EventScript_CaughtMoltres
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, MtPyre_Summit_EventScript_DefeatedMoltres
+	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, MtPyre_Summit_EventScript_RanFromMoltres
+	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, MtPyre_Summit_EventScript_RanFromMoltres
+	releaseall
+	end
+
+MtPyre_Summit_EventScript_CaughtMoltres::
+	setflag FLAG_CAUGHT_GALAR_MOLTRES
+	goto Common_EventScript_RemoveStaticPokemon
+	end
+
+MtPyre_Summit_EventScript_DefeatedMoltres::
+	goto Common_EventScript_RemoveStaticPokemon
+	end
+
+MtPyre_Summit_EventScript_RanFromMoltres::
+	setvar VAR_0x8004, SPECIES_MOLTRES
+	goto Common_EventScript_LegendaryFlewAway
+	end
+	
 MtPyre_Summit_Movement_PlayerFaceMaxie0:
 	delay_16
 	delay_16
