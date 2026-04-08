@@ -216,5 +216,5 @@ EverGrandeCity_PokemonLeague_1F_Text_RumorManGalarBirds:
 	.string "around certain areas…\p"
 	.string "Populated mossy islands…\p"
 	.string "Vast natural reserves…\p"
-	.string "High volcanic peaks…\p"
+	.string "Foggy mountain peaks…\p"
 	.string "Hope that helps!$"
