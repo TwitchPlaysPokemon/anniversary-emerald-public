@@ -114,6 +114,7 @@ static u8 GetLastAlphabetColumn(u8);
 static void ReduceToValidWordSelectColumn(void);
 static bool8 IsSelectedWordIndexInvalid(void);
 static int DidPlayerInputMysteryGiftPhrase(void);
+static int DidPlayerInputGalarBirdsPhrase(void);
 static u16 DidPlayerInputABerryMasterWifePhrase(void);
 static bool8 InitEasyChatScreenControl_(void);
 static void LoadEasyChatPalettes(void);
@@ -679,6 +680,18 @@ static const struct EasyChatScreenTemplate sEasyChatScreenTemplates[] = {
         .confirmText1 = gText_TheAnswer,
         .confirmText2 = gText_IsAsShownOkay,
     },
+    {
+        .type = EASY_CHAT_TYPE_GALAR_BIRDS,
+        .numColumns = 2,
+        .numRows = 2,
+        .frameId = FRAMEID_GENERAL_2x2,
+        .fourFooterOptions = FALSE,
+        .titleText = gText_Questionnaire,
+        .instructionsText1 = gText_CombineFourWordsOrPhrases,
+        .instructionsText2 = gText_AndFillOutTheQuestionnaire,
+        .confirmText1 = gText_TheAnswer,
+        .confirmText2 = gText_IsAsShownOkay,
+    },
 };
 
 // IDs are used indirectly as indexes into gEasyChatWordsByLetterPointers
@@ -696,6 +709,13 @@ static const u16 sMysteryGiftPhrase[NUM_QUESTIONNAIRE_WORDS] = {
     EC_WORD_TOGETHER,
     EC_WORD_WITH,
     EC_WORD_ALL,
+};
+
+static const u16 sGalarBirdsPhrase[NUM_QUESTIONNAIRE_WORDS] = {
+    EC_WORD_WHERE,
+    EC_WORD_ARE,
+    EC_WORD_GALAR,
+    EC_WORD_BIRDS,
 };
 
 static const u16 sBerryMasterWifePhrases[][2] = {
@@ -1540,6 +1560,9 @@ void ShowEasyChatScreen(void)
     case EASY_CHAT_TYPE_QUESTIONNAIRE:
         words = GetQuestionnaireWordsPtr();
         break;
+    case EASY_CHAT_TYPE_GALAR_BIRDS:
+        words = GetQuestionnaireWordsPtr();
+        break;
     default:
         return;
     }
@@ -2164,7 +2187,7 @@ static u16 TryConfirmWords(void)
         sEasyChatScreen->inputState = INPUTSTATE_CONFIRM_WORDS_YES_NO;
         return ECFUNC_PROMPT_CONFIRM;
     }
-    else if (sEasyChatScreen->type == EASY_CHAT_TYPE_QUESTIONNAIRE)
+    else if (sEasyChatScreen->type == EASY_CHAT_TYPE_QUESTIONNAIRE || sEasyChatScreen->type == EASY_CHAT_TYPE_GALAR_BIRDS)
     {
         sEasyChatScreen->inputState = INPUTSTATE_CONFIRM_WORDS_YES_NO;
         return ECFUNC_PROMPT_CONFIRM;
@@ -2983,12 +3006,20 @@ static void SetSpecialEasyChatResult(void)
     case EASY_CHAT_TYPE_GOOD_SAYING:
         gSpecialVar_0x8004 = DidPlayerInputABerryMasterWifePhrase();
         break;
+    case EASY_CHAT_TYPE_GALAR_BIRDS:
+        gSpecialVar_0x8004 = DidPlayerInputGalarBirdsPhrase();
+        break;
     }
 }
 
 static int DidPlayerInputMysteryGiftPhrase(void)
 {
     return !IsPhraseDifferentThanPlayerInput(sMysteryGiftPhrase, ARRAY_COUNT(sMysteryGiftPhrase));
+}
+
+static int DidPlayerInputGalarBirdsPhrase(void)
+{
+    return !IsPhraseDifferentThanPlayerInput(sGalarBirdsPhrase, ARRAY_COUNT(sGalarBirdsPhrase));
 }
 
 static u16 DidPlayerInputABerryMasterWifePhrase(void)

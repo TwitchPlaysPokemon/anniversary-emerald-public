@@ -39,6 +39,7 @@ const u16 gEasyChatWordsByLetter_A[] = {
     EC_MOVE(AEROBLAST),
     EC_POKEMON_NATIONAL(AERODACTYL),
     EC_WORD_AFTER,
+    EC_WORD_AGAIN,
     EC_WORD_AGE,
     EC_POKEMON(AGGRON),
     EC_MOVE(AGILITY),
@@ -84,6 +85,7 @@ const u16 gEasyChatWordsByLetter_A[] = {
     EC_WORD_APPEAL,
     EC_WORD_APPEAR,
     EC_WORD_APPEARS,
+    EC_WORD_APPLY,
     EC_WORD_APPRECIATE,
     EC_WORD_APPROVED,
     EC_POKEMON_NATIONAL(ARBOK),
@@ -172,6 +174,7 @@ const u16 gEasyChatWordsByLetter_B[] = {
     EC_WORD_BIG,
     EC_WORD_BIKE,
     EC_MOVE(BIND),
+    EC_WORD_BIRDS,
     EC_MOVE(BITE),
     EC_MOVE2(BLAST_BURN),
     EC_POKEMON_NATIONAL(BLASTOISE),
@@ -505,6 +508,7 @@ const u16 gEasyChatWordsByLetter_F[] = {
     EC_MOVE2(FEATHER_DANCE),
     EC_POKEMON(FEEBAS),
     EC_WORD_FEELING,
+    EC_WORD_FEELINGS,
     EC_POKEMON_NATIONAL(FERALIGATR),
     EC_WORD_FESTIVAL,
     EC_WORD_FEVER,
@@ -567,6 +571,7 @@ const u16 gEasyChatWordsByLetter_F[] = {
 };
 
 const u16 gEasyChatWordsByLetter_G[] = {
+    EC_WORD_GALAR,
     EC_WORD_GAME,
     EC_POKEMON(GARDEVOIR),
     EC_POKEMON_NATIONAL(GASTLY),
@@ -689,6 +694,7 @@ const u16 gEasyChatWordsByLetter_H[] = {
     EC_WORD_HEH,
     EC_WORD_HEHE,
     EC_WORD_HEHEHE,
+    EC_WORD_HELL,
     EC_WORD_HELLO,
     EC_MOVE2(HELPING_HAND),
     EC_WORD_HER,
@@ -761,6 +767,7 @@ const u16 gEasyChatWordsByLetter_H[] = {
 
 const u16 gEasyChatWordsByLetter_I[] = {
     EC_WORD_I,
+    EC_WORD_I_M,
     EC_WORD_I_AM,
     EC_WORD_I_CHOOSE_YOU,
     EC_WORD_I_WAS,
@@ -821,6 +828,7 @@ const u16 gEasyChatWordsByLetter_J[] = {
     EC_MOVE2(JUMP_KICK),
     EC_POKEMON_NATIONAL(JUMPLUFF),
     EC_WORD_JUST,
+    EC_WORD_JUSTIFY,
     EC_POKEMON_NATIONAL(JYNX),
 };
 
@@ -1321,6 +1329,7 @@ const u16 gEasyChatWordsByLetter_R[] = {
     EC_POKEMON(REGICE),
     EC_POKEMON(REGIROCK),
     EC_POKEMON(REGISTEEL),
+    EC_WORD_REGRET,
     EC_WORD_REJECT,
     EC_WORD_RELEASE,
     EC_POKEMON(RELICANTH),
@@ -1361,6 +1370,7 @@ const u16 gEasyChatWordsByLetter_R[] = {
     EC_WORD_RPG,
     EC_WORD_RUBY,
     EC_WORD_RULE,
+    EC_WORD_RULES,
     EC_WORD_RUN,
     EC_WORD_RUN_AWAY,
     EC_WORD_RUNS,
