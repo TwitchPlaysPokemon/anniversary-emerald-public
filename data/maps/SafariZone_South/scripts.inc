@@ -19,6 +19,7 @@ SafariZone_South_EventScript_EnterSafariZone::
 	end
 
 SafariZone_South_OnTransition:
+	call SafariZone_South_EventScript_TryShowZapdos
 	call_if_eq VAR_SAFARI_ZONE_STATE, 2, SafariZone_South_EventScript_SetExitAttendantAside
 	end
 
@@ -92,6 +93,52 @@ SafariZone_South_EventScript_Exit::
 	special ExitSafariMode
 	warpdoor MAP_ROUTE121_SAFARI_ZONE_ENTRANCE, 2, 5
 	waitstate
+	end
+
+SafariZone_South_EventScript_TryShowZapdos::
+	clearflag FLAG_HIDE_GALAR_ZAPDOS
+	call_if_set FLAG_CAUGHT_GALAR_ZAPDOS, SafariZone_South_EventScript_HideZapdos
+	call_if_unset FLAG_GALAR_BIRDS_APPEAR, SafariZone_South_EventScript_HideZapdos
+	getcaughtmon SPECIES_ZAPDOS
+	call_if_eq VAR_RESULT, FALSE, SafariZone_South_EventScript_HideZapdos
+	return
+	
+SafariZone_South_EventScript_HideZapdos::
+	setflag FLAG_HIDE_GALAR_ZAPDOS
+	return
+	
+SafariZone_South_EventScript_Zapdos::
+	lockall
+	playmoncry SPECIES_ZAPDOS_GALAR, CRY_MODE_ENCOUNTER
+	delay 40
+	waitmoncry
+	setvar VAR_LAST_TALKED, LOCALID_GALAR_ZAPDOS
+	setwildbattle SPECIES_ZAPDOS_GALAR, 80
+	setflag FLAG_SYS_CTRL_OBJ_DELETE
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_CTRL_OBJ_DELETE
+	setvar VAR_TEMP_1, 0
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, SafariZone_South_EventScript_CaughtZapdos
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, SafariZone_South_EventScript_DefeatedZapdos
+	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, SafariZone_South_EventScript_RanFromZapdos
+	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, SafariZone_South_EventScript_RanFromZapdos
+	releaseall
+	end
+
+SafariZone_South_EventScript_CaughtZapdos::
+	setflag FLAG_CAUGHT_GALAR_ZAPDOS
+	goto Common_EventScript_RemoveStaticPokemon
+	end
+
+SafariZone_South_EventScript_DefeatedZapdos::
+	goto Common_EventScript_RemoveStaticPokemon
+	end
+
+SafariZone_South_EventScript_RanFromZapdos::
+	setvar VAR_0x8004, SPECIES_ZAPDOS
+	goto Common_EventScript_LegendaryFlewAway
 	end
 
 SafariZone_South_Movement_PlayerExitNorth:
