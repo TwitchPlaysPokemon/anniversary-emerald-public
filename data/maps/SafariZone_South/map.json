@@ -115,7 +115,7 @@
       "x": 18,
       "y": 9,
       "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_WALK_SEQUENCE_RIGHT_DOWN_LEFT_UP",
+      "movement_type": "MOVEMENT_TYPE_FAST_SEQUENCE_RIGHT_DOWN_LEFT_UP",
       "movement_range_x": 12,
       "movement_range_y": 8,
       "trainer_type": "TRAINER_TYPE_NONE",

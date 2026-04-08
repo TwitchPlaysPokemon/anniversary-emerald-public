@@ -305,6 +305,7 @@ void MovementType_WalkSequenceUpRightDownLeft(struct Sprite *sprite);
 void MovementType_WalkSequenceDownLeftUpRight(struct Sprite *sprite);
 void MovementType_WalkSequenceLeftUpRightDown(struct Sprite *sprite);
 void MovementType_WalkSequenceRightDownLeftUp(struct Sprite *sprite);
+void MovementType_FastSequenceRightDownLeftUp(struct Sprite *sprite);
 void MovementType_CopyPlayer(struct Sprite *sprite);
 void MovementType_TreeDisguise(struct Sprite *sprite);
 void MovementType_MountainDisguise(struct Sprite *sprite);
@@ -454,6 +455,7 @@ u8 MovementType_WalkSequenceUpRightDownLeft_Step1(struct ObjectEvent *objectEven
 u8 MovementType_WalkSequenceDownLeftUpRight_Step1(struct ObjectEvent *objectEvent, struct Sprite *sprite);
 u8 MovementType_WalkSequenceLeftUpRightDown_Step1(struct ObjectEvent *objectEvent, struct Sprite *sprite);
 u8 MovementType_WalkSequenceRightDownLeftUp_Step1(struct ObjectEvent *objectEvent, struct Sprite *sprite);
+u8 MovementType_FastSequenceRightDownLeftUp_Step1(struct ObjectEvent *objectEvent, struct Sprite *sprite);
 u8 MovementType_CopyPlayer_Step0(struct ObjectEvent *objectEvent, struct Sprite *sprite);
 u8 MovementType_CopyPlayer_Step1(struct ObjectEvent *objectEvent, struct Sprite *sprite);
 u8 MovementType_CopyPlayer_Step2(struct ObjectEvent *objectEvent, struct Sprite *sprite);
