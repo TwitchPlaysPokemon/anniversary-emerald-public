@@ -6601,7 +6601,13 @@ static void InitCanReleaseMonVars(void)
     {
         // Pokémon knows at least one restricted release move
         // Need to check if another Pokémon has this move first
-        sStorage->releaseStatusResolved = FALSE;
+		if (GetMonData(&sStorage->tempMon, MON_DATA_FRIENDSHIP, NULL) > 120) {
+			sStorage->notReleasedMessage = MSG_TOO_FOND;
+			sStorage->releaseStatusResolved = TRUE;
+			sStorage->canReleaseMon = FALSE;
+		} else {
+			sStorage->releaseStatusResolved = FALSE;
+		}
     }
     else
     {
