@@ -403,6 +403,7 @@ PlayersHouse_2F_EventScript_RespawnRayquaza::
 	
 PlayersHouse_2F_EventScript_RespawnDeoxys::
 	clearflag FLAG_DEFEATED_DEOXYS
+	clearflag FLAG_BATTLED_DEOXYS
 	addvar VAR_0x8006, 1
 	return
 	
