@@ -373,6 +373,9 @@ static const u16 sFarfetchdFormSpeciesIdTable[] = {
 #if P_GALARIAN_FORMS
     SPECIES_FARFETCHD_GALAR,
 #endif
+#if P_EXTRA_FORMS
+    SPECIES_FARFETCHD_FIGHTING,
+#endif
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_FARFETCHD

@@ -1917,7 +1917,10 @@
 // Extra - Photonic Sun
 #define SPECIES_SUNFLORA_FIRE                           1734
 
-#define SPECIES_EGG                                     (SPECIES_SUNFLORA_FIRE + 1)
+// Extra - Storm Silver
+#define SPECIES_FARFETCHD_FIGHTING                      1735
+
+#define SPECIES_EGG                                     (SPECIES_FARFETCHD_FIGHTING + 1)
 
 #define NUM_SPECIES SPECIES_EGG
 
