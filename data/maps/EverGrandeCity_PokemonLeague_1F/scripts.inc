@@ -6,6 +6,9 @@ EverGrandeCity_PokemonLeague_1F_MapScripts::
 EverGrandeCity_PokemonLeague_1F_OnTransition:
 	call_if_set FLAG_HIDE_LEAGUE_RED, EverGrandeCity_PokemonLeague_1F_EventScript_SetRespawn
 	call_if_unset FLAG_ENTERED_ELITE_FOUR, EverGrandeCity_PokemonLeague_1F_EventScript_GuardsBlockDoor
+	call_if_set FLAG_HIDE_RUMOR_MAN, EverGrandeCity_PokemonLeague_1F_EventScript_TryShowRumorMan
+	call_if_unset FLAG_CAUGHT_HO_OH, EverGrandeCity_PokemonLeague_1F_EventScript_HideRumorMan
+	call_if_unset FLAG_CAUGHT_LUGIA, EverGrandeCity_PokemonLeague_1F_EventScript_HideRumorMan
 	end
 	
 EverGrandeCity_PokemonLeague_1F_EventScript_SetRespawn::
@@ -114,6 +117,42 @@ EverGrandeCity_PokemonLeague_1F_EventScript_GoForth::
 	releaseall
 	end
 
+EverGrandeCity_PokemonLeague_1F_EventScript_HideRumorMan::
+	setflag FLAG_HIDE_RUMOR_MAN
+	return
+
+EverGrandeCity_PokemonLeague_1F_EventScript_TryShowRumorMan::
+	clearflag FLAG_HIDE_RUMOR_MAN
+	return
+	
+EverGrandeCity_PokemonLeague_1F_EventScript_RumorMan::
+	lockall
+	faceplayer
+	msgbox EverGrandeCity_PokemonLeague_1F_Text_RumorMan, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EverGrandeCity_PokemonLeague_1F_EventScript_RumorManDecline
+	setvar VAR_0x8004, EASY_CHAT_TYPE_GALAR_BIRDS
+	call Common_ShowEasyChatScreen
+	lock
+	faceplayer
+	@specialvar VAR_0x8008, GetMartEmployeeObjectEventId
+	goto_if_eq VAR_0x8004, TRUE, EverGrandeCity_PokemonLeague_1F_EventScript_RumorManGalarBirds
+	msgbox EverGrandeCity_PokemonLeague_1F_Text_RumorManDontKnow, MSGBOX_DEFAULT
+	release
+	end
+
+EverGrandeCity_PokemonLeague_1F_EventScript_RumorManDecline::
+	msgbox EverGrandeCity_PokemonLeague_1F_Text_RumorManDecline, MSGBOX_DEFAULT
+	release
+	end
+
+EverGrandeCity_PokemonLeague_1F_EventScript_RumorManGalarBirds::
+	playse SE_DING_DONG
+	waitse
+	setflag FLAG_GALAR_BIRDS_APPEAR
+	msgbox EverGrandeCity_PokemonLeague_1F_Text_RumorManGalarBirds, MSGBOX_DEFAULT
+	release
+	end
+
 EverGrandeCity_PokemonLeague_1F_Movement_MoveToFrontFromRight:
 	walk_down
 	walk_left
@@ -158,3 +197,24 @@ VictoryRoad_1F_Text_RedIntro:
 VictoryRoad_1F_Text_RedDefeat:
 	.string "…$"
 
+EverGrandeCity_PokemonLeague_1F_Text_RumorMan:
+	.string "Hello, young fellow.\p"
+	.string "I am the RUMOR MAN.\p"
+	.string "Heard any rumors you'd want to know\n"
+	.string "about lately?$"
+
+EverGrandeCity_PokemonLeague_1F_Text_RumorManDontKnow:
+	.string "Hmm…\p"
+	.string "I don't know anything about that.$"
+
+EverGrandeCity_PokemonLeague_1F_Text_RumorManDecline:
+	.string "Come see me if you do!$"
+
+EverGrandeCity_PokemonLeague_1F_Text_RumorManGalarBirds:
+	.string "Ah, you heard about that too?\p"
+	.string "I heard it might be worth searching\n"
+	.string "around certain areas…\p"
+	.string "Populated mossy islands…\p"
+	.string "Vast natural reserves…\p"
+	.string "High volcanic peaks…\p"
+	.string "Hope that helps!$"

@@ -7,6 +7,7 @@ MossdeepCity_OnTransition:
 	clearflag FLAG_MOSSDEEP_GYM_SWITCH_2
 	clearflag FLAG_MOSSDEEP_GYM_SWITCH_3
 	clearflag FLAG_MOSSDEEP_GYM_SWITCH_4
+	call MossdeepCity_EventScript_TryShowArticuno
 	call_if_set FLAG_SYS_WEATHER_CTRL, Common_EventScript_SetAbnormalWeather
 	end
 
@@ -99,6 +100,52 @@ MossdeepCity_EventScript_TeamMagmaEnterSpaceCenter::
 	releaseall
 	end
 
+MossdeepCity_EventScript_TryShowArticuno::
+	clearflag FLAG_HIDE_GALAR_ARTICUNO
+	call_if_set FLAG_CAUGHT_GALAR_ARTICUNO, MossdeepCity_EventScript_HideArticuno
+	call_if_unset FLAG_GALAR_BIRDS_APPEAR, MossdeepCity_EventScript_HideArticuno
+	getcaughtmon SPECIES_ARTICUNO
+	call_if_eq VAR_RESULT, FALSE, MossdeepCity_EventScript_HideArticuno
+	return
+	
+MossdeepCity_EventScript_HideArticuno::
+	setflag FLAG_HIDE_GALAR_ARTICUNO
+	return
+	
+MossdeepCity_EventScript_Articuno::
+	lockall
+	playmoncry SPECIES_ARTICUNO_GALAR, CRY_MODE_ENCOUNTER
+	delay 40
+	waitmoncry
+	setvar VAR_LAST_TALKED, LOCALID_GALAR_ARTICUNO
+	setwildbattle SPECIES_ARTICUNO_GALAR, 80
+	setflag FLAG_SYS_CTRL_OBJ_DELETE
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_CTRL_OBJ_DELETE
+	setvar VAR_TEMP_1, 0
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, MossdeepCity_EventScript_CaughtArticuno
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, MossdeepCity_EventScript_DefeatedArticuno
+	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, MossdeepCity_EventScript_RanFromArticuno
+	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, MossdeepCity_EventScript_RanFromArticuno
+	releaseall
+	end
+
+MossdeepCity_EventScript_CaughtArticuno::
+	setflag FLAG_CAUGHT_GALAR_ARTICUNO
+	goto Common_EventScript_RemoveStaticPokemon
+	end
+
+MossdeepCity_EventScript_DefeatedArticuno::
+	goto Common_EventScript_RemoveStaticPokemon
+	end
+
+MossdeepCity_EventScript_RanFromArticuno::
+	setvar VAR_0x8004, SPECIES_ARTICUNO
+	goto Common_EventScript_LegendaryFlewAway
+	end
+	
 MossdeepCity_Movement_MaxieGestureToSpaceCenter:
 	delay_16
 	face_right

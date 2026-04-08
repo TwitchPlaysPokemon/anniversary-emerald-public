@@ -709,14 +709,15 @@
 #define FLAG_DEFEATED_HIGH_TIDE_TRAINER      0x28A // Previously Unused Flag
 #define FLAG_DEFEATED_LOW_TIDE_TRAINER       0x28B // Previously Unused Flag
 
-#define FLAG_UNUSED_0x28C  0x28C // Unused Flag
-#define FLAG_UNUSED_0x28D  0x28D // Unused Flag
-#define FLAG_UNUSED_0x28E  0x28E // Unused Flag
-#define FLAG_UNUSED_0x28F  0x28F // Unused Flag
-#define FLAG_UNUSED_0x290  0x290 // Unused Flag
-#define FLAG_UNUSED_0x291  0x291 // Unused Flag
-#define FLAG_UNUSED_0x292  0x292 // Unused Flag
-#define FLAG_UNUSED_0x293  0x293 // Unused Flag
+#define FLAG_HIDE_RUMOR_MAN                  0x28C // Previously Unused Flag
+#define FLAG_GALAR_BIRDS_APPEAR              0x28D // Previously Unused Flag
+#define FLAG_HIDE_GALAR_ARTICUNO             0x28E // Previously Unused Flag
+#define FLAG_HIDE_GALAR_ZAPDOS               0x28F // Previously Unused Flag
+#define FLAG_HIDE_GALAR_MOLTRES              0x290 // Previously Unused Flag
+#define FLAG_CAUGHT_GALAR_ARTICUNO           0x291 // Previously Unused Flag
+#define FLAG_CAUGHT_GALAR_ZAPDOS             0x292 // Previously Unused Flag
+#define FLAG_CAUGHT_GALAR_MOLTRES            0x293 // Previously Unused Flag
+
 #define FLAG_UNUSED_0x294  0x294 // Unused Flag
 #define FLAG_UNUSED_0x295  0x295 // Unused Flag
 #define FLAG_UNUSED_0x296  0x296 // Unused Flag

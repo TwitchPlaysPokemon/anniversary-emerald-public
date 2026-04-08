@@ -506,8 +506,11 @@ void BattleSetup_StartLegendaryBattle(void)
     case SPECIES_HO_OH:
     case SPECIES_CELEBI:
     case SPECIES_ARTICUNO:
+    case SPECIES_ARTICUNO_GALAR:
     case SPECIES_ZAPDOS:
+    case SPECIES_ZAPDOS_GALAR:
     case SPECIES_MOLTRES:
+    case SPECIES_MOLTRES_GALAR:
         CreateBattleStartTask(B_TRANSITION_BLUR, MUS_RG_VS_LEGEND);
         break;
     case SPECIES_MEW:
