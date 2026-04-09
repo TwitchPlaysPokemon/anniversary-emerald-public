@@ -11069,7 +11069,9 @@ static u32 GetMetronomeMove(void)
 {
     u32 move = MOVE_NONE;
 
-#if B_METRONOME_MOVES >= GEN_9
+#if B_METRONOME_MOVES >= GEN_EXTRA
+    u32 moveCount = MOVES_COUNT_EXTRA;
+#elif B_METRONOME_MOVES >= GEN_9
     u32 moveCount = MOVES_COUNT_GEN9;
 #elif B_METRONOME_MOVES >= GEN_8
     u32 moveCount = MOVES_COUNT_GEN8;
