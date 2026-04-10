@@ -19385,35 +19385,161 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tail Whip
 - Quick Attack
 
-=== TRAINER_JAMES_2 ===
-Name: JAMES
-Class: Bug Catcher
-Pic: Bug Catcher
-Gender: Male
-Music: Male
+=== TRAINER_MARIBEL ===
+Name: AAABBHM
+Class: Touhoumon
+Pic: Maribel
+Gender: Female
+Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Smart Switching / Prediction / Force Setup First Turn
 
-Ninjask
-Level: 27
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Sanae (F)
+Level: 100
+IVs: 21 HP / 2 Atk / 17 Def / 21 SpA / 10 SpD / 5 Spe
+EVs: 155 HP / 57 Atk / 22 Def / 111 SpA / 44 SpD / 121 Spe
+Nature: Quiet
+Ball: Revive
+- Extrasensory Faith
+- Thunder Wind
+- Water Pulse
+- Heat Wave
 
-=== TRAINER_JAMES_3 ===
-Name: JAMES
-Class: Bug Catcher
-Pic: Bug Catcher
-Gender: Male
-Music: Male
+BB (Cirno) (F) @ Nugget
+Level: 100
+IVs: 12 HP / 31 Atk / 21 Def / 5 SpA / 9 SpD / 14 Spe
+EVs: 41 HP / 57 Atk / 8 Def / 127 SpA / 97 SpD / 131 Spe
+Nature: Relaxed
+Ball: Revive
+- Surf
+- Sheer Cold
+- Blizzard
+- Ice Punch
+
+AUUUUABBBB (Momiji) (F) @ Normal Orb
+Level: 100
+IVs: 7 HP / 13 Atk / 24 Def / 10 SpA / 3 SpD / 9 Spe
+EVs: 73 HP / 71 Atk / 29 Def / 168 SpA / 62 SpD / 107 Spe
+Nature: Bold
+Ball: Revive
+- Fury Cutter Steel
+- Cut Steel
+- Crunch Beast 
+- Night Slash
+
+Chauzu (Satori) (F) @ Blazer
+Level: 100
+IVs: 18 HP / 10 Atk / 27 Def / 29 SpA / 27 SpD / 5 Spe
+EVs: 114 HP / 58 Atk / 16 Def / 194 SpA / 29 SpD / 99 Spe
+Nature: Calm
+Ball: Revive
+- Signal Beam Heart
+- Mana Burst
+- Shadow Ball
+- Dark Pulse
+
+A (Tokiko) (F)
+Level: 100
+IVs: 10 Atk / 20 Def / 11 SpA / 29 SpD / 20 Spe
+EVs: 153 HP / 70 Atk / 21 Def / 106 SpA / 22 SpD / 138 Spe
+Nature: Naive
+Ball: Revive
+- Soar 
+- Slash Beast 
+- Fly 
+- Roost
+
+Mima (F)
+Level: 100
+IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+EVs: 15 HP / 38 Atk / 7 Def / 33 SpA / 35 SpD / 58 Spe
+Nature: Naughty
+Ball: Fresh Water
+- Shadow Force
+- Shadow Ball
+- Dark Pulse
+- Shadow Hit
+
+=== TRAINER_MOEMON ===
+Name: AAtatat
+Class: Moemon
+Pic: Leaf
+Gender: Female
+Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Smart Switching / Prediction / Force Setup First Turn
 
-Dustox
-Level: 29
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+AHHHHHIIII (SPECIES_DUGTRIO_MOE) (F) @ Max Potion
+Level: 100
+IVs: 1 HP / 8 Atk / 6 Def / 25 SpA / 27 SpD / 5 Spe
+EVs: 6 HP / 16 Atk / 17 Def / 19 SpA / 21 SpD / 101 Spe
+Ability: Arena Trap
+Nature: Brave
+Ball: Soda Pop
+- Dig
+- Earthquake
+- Aerial Ace
+- Rock Tomb
 
-Ninjask
-Level: 29
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+ACCCIOOWWW (SPECIES_VAPOREON_MOE) (F) @ Poke Ball
+Level: 100
+IVs: 1 HP / 31 Atk / 20 Def / 9 SpA / 1 SpD / 5 Spe
+EVs: 33 HP / 74 Atk / 105 Def / 38 SpA / 33 SpD / 227 Spe
+Ability: Water Absorb
+Nature: Quiet
+Ball: Soda Pop
+- Surf
+- Blizzard
+- Water Pulse
+- Aurora Beam
+
+T (SPECIES_PIDGEOT_MOE) (F)
+Level: 100
+IVs: 11 HP / 31 Atk / 0 Def / 12 SpA / 8 SpD / 4 Spe
+EVs: 24 HP / 77 Atk / 63 Def / 24 SpA / 24 SpD / 255 Spe
+Ability: Keen Eye
+Nature: Lax
+Ball: Soda Pop
+- Double-Edge
+- Wing Attack
+- Quick Attack
+- Fly
+
+BUTTERBAE (SPECIES_BUTTERFREE_MOE) (F) @ Burn Heal
+Level: 100
+IVs: 25 HP / 30 Atk / 18 Def / 9 SpA / 19 SpD / 19 Spe
+EVs: 43 HP / 78 Atk / 52 Def / 48 SpA / 29 SpD / 181 Spe
+Ability: Compound Eyes
+Nature: Modest
+Ball: Soda Pop
+- Psychic
+- Sleep Powder
+- Psybeam
+- Confusion
+
+FFF    (SPECIES_CHARIZARD_MOE) (F) @ Poke Ball
+Level: 100
+IVs: 12 HP / 11 Atk / 12 Def / 1 SpA / 29 SpD / 24 Spe
+EVs: 68 HP / 53 Atk / 74 Def / 56 SpA / 12 SpD / 247 Spe
+Ability: Blaze
+Nature: Naughty
+Ball: Soda Pop
+- Flamethrower
+- Fly
+- Strength
+- Wing Attack
+
+AAAVX (SPECIES_ELECTABUZZ_MOE) (F) @ Poke Ball
+Level: 100
+IVs: 7 HP / 31 Atk / 24 Def / 6 SpA / 2 SpD / 10 Spe
+EVs: 35 HP / 34 Atk / 145 Def / 50 SpA / 100 SpD / 109 Spe
+Ability: Static
+Nature: Impish
+Ball: Soda Pop
+- Thunderbolt
+- Shock Wave
+- Thunder
+- Brick Break
 
 === TRAINER_JAMES_4 ===
 Name: JAMES
