@@ -7,6 +7,9 @@ MauvilleCity_GameCorner_MapScripts::
 	.set TM_FLAMETHROWER_COINS, 4000
 	.set TM_THUNDERBOLT_COINS, 4000
 	.set TM_ICE_BEAM_COINS, 4000
+	.set SERIOUS_MINT_COINS, 1000
+	.set ABILITY_CAPSULE_COINS, 1500
+	.set ABILITY_PATCH_COINS, 3000
 	.set DOLL_COINS, 1000
 
 	.set COINS_PRICE_50,  1000
@@ -367,6 +370,123 @@ MauvilleCity_GameCorner_EventScript_CancelTMSelect::
 	hidecoinsbox 0, 0
 	release
 	end
+
+@ START
+
+MauvilleCity_GameCorner_EventScript_PrizeCornerItems::
+	lock
+	faceplayer
+	msgbox MauvilleCity_GameCorner_Text_ExchangeCoinsForPrizes, MSGBOX_DEFAULT
+	checkitem ITEM_COIN_CASE
+	goto_if_eq VAR_RESULT, TRUE, MauvilleCity_GameCorner_EventScript_ChooseItemPrizeMessage
+	release
+	end
+
+MauvilleCity_GameCorner_EventScript_ChooseItemPrizeMessage::
+	message MauvilleCity_GameCorner_Text_WhichPrize
+	waitmessage
+	setvar VAR_TEMP_1, 0
+	showcoinsbox 1, 1
+	goto MauvilleCity_GameCorner_EventScript_ChooseItemPrize
+
+MauvilleCity_GameCorner_EventScript_ReturnToChooseItemPrize::
+	message MauvilleCity_GameCorner_Text_WhichPrize
+	waitmessage
+	goto MauvilleCity_GameCorner_EventScript_ChooseItemPrize
+
+MauvilleCity_GameCorner_EventScript_ChooseItemPrize::
+	multichoice 12, 0, MULTI_GAME_CORNER_ITEMS, FALSE
+	switch VAR_RESULT
+	case 0, MauvilleCity_GameCorner_EventScript_SeriousMint
+	case 1, MauvilleCity_GameCorner_EventScript_AbilityCapsule
+	case 2, MauvilleCity_GameCorner_EventScript_AbilityPatch
+	case 3, MauvilleCity_GameCorner_EventScript_CancelItemSelect
+	goto MauvilleCity_GameCorner_EventScript_CancelItemSelect
+	end
+
+MauvilleCity_GameCorner_EventScript_SeriousMint::
+	setvar VAR_TEMP_1, 1
+	bufferitemname STR_VAR_1, ITEM_SERIOUS_MINT
+	setvar VAR_0x8004, ITEM_SERIOUS_MINT
+	goto MauvilleCity_GameCorner_EventScript_ConfirmItemPrize
+
+MauvilleCity_GameCorner_EventScript_AbilityCapsule::
+	setvar VAR_TEMP_1, 2
+	bufferitemname STR_VAR_1, ITEM_ABILITY_CAPSULE
+	setvar VAR_0x8004, ITEM_ABILITY_CAPSULE
+	goto MauvilleCity_GameCorner_EventScript_ConfirmItemPrize
+
+MauvilleCity_GameCorner_EventScript_AbilityPatch::
+	setvar VAR_TEMP_1, 3
+	bufferitemname STR_VAR_1, ITEM_ABILITY_PATCH
+	setvar VAR_0x8004, ITEM_ABILITY_PATCH
+	goto MauvilleCity_GameCorner_EventScript_ConfirmItemPrize
+
+MauvilleCity_GameCorner_EventScript_ConfirmItemPrize::
+	msgbox MauvilleCity_GameCorner_Text_SoYourChoiceIsTheItem, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MauvilleCity_GameCorner_EventScript_CancelItemSelect
+	switch VAR_TEMP_1
+	case 1, MauvilleCity_GameCorner_EventScript_BuySeriousMint
+	case 2, MauvilleCity_GameCorner_EventScript_BuyAbilityCapsule
+	case 3, MauvilleCity_GameCorner_EventScript_BuyAbilityPatch
+	end
+
+MauvilleCity_GameCorner_EventScript_BuySeriousMint::
+	checkcoins VAR_TEMP_2
+	goto_if_lt VAR_TEMP_2, SERIOUS_MINT_COINS, MauvilleCity_GameCorner_EventScript_NotEnoughCoinsForItem
+	checkitemspace ITEM_SERIOUS_MINT
+	goto_if_eq VAR_RESULT, FALSE, MauvilleCity_GameCorner_EventScript_NoRoomForItem
+	removecoins SERIOUS_MINT_COINS
+	additem ITEM_SERIOUS_MINT
+	updatecoinsbox 1, 1
+	playse SE_SHOP
+	msgbox MauvilleCity_GameCorner_Text_HereYouGo, MSGBOX_DEFAULT
+	goto MauvilleCity_GameCorner_EventScript_ReturnToChooseItemPrize
+	end
+
+MauvilleCity_GameCorner_EventScript_BuyAbilityCapsule::
+	checkcoins VAR_TEMP_2
+	goto_if_lt VAR_TEMP_2, ABILITY_CAPSULE_COINS, MauvilleCity_GameCorner_EventScript_NotEnoughCoinsForItem
+	checkitemspace ITEM_ABILITY_CAPSULE
+	goto_if_eq VAR_RESULT, FALSE, MauvilleCity_GameCorner_EventScript_NoRoomForItem
+	removecoins ABILITY_CAPSULE_COINS
+	additem ITEM_ABILITY_CAPSULE
+	updatecoinsbox 1, 1
+	playse SE_SHOP
+	msgbox MauvilleCity_GameCorner_Text_HereYouGo, MSGBOX_DEFAULT
+	goto MauvilleCity_GameCorner_EventScript_ReturnToChooseItemPrize
+	end
+
+MauvilleCity_GameCorner_EventScript_BuyAbilityPatch::
+	checkcoins VAR_TEMP_2
+	goto_if_lt VAR_TEMP_2, ABILITY_PATCH_COINS, MauvilleCity_GameCorner_EventScript_NotEnoughCoinsForItem
+	checkitemspace ITEM_ABILITY_PATCH
+	goto_if_eq VAR_RESULT, FALSE, MauvilleCity_GameCorner_EventScript_NoRoomForItem
+	removecoins ABILITY_PATCH_COINS
+	additem ITEM_ABILITY_PATCH
+	updatecoinsbox 1, 1
+	playse SE_SHOP
+	msgbox MauvilleCity_GameCorner_Text_HereYouGo, MSGBOX_DEFAULT
+	goto MauvilleCity_GameCorner_EventScript_ReturnToChooseItemPrize
+	end
+
+MauvilleCity_GameCorner_EventScript_NotEnoughCoinsForItem::
+	msgbox MauvilleCity_GameCorner_Text_NotEnoughCoins, MSGBOX_DEFAULT
+	goto MauvilleCity_GameCorner_EventScript_ReturnToChooseItemPrize
+	end
+
+MauvilleCity_GameCorner_EventScript_NoRoomForItem::
+	call Common_EventScript_BagIsFull
+	goto MauvilleCity_GameCorner_EventScript_ReturnToChooseItemPrize
+	end
+
+MauvilleCity_GameCorner_EventScript_CancelItemSelect::
+	msgbox MauvilleCity_GameCorner_Text_OhIsThatSo, MSGBOX_DEFAULT
+	hidecoinsbox 0, 0
+	release
+	end
+	
+@ END
 
 MauvilleCity_GameCorner_EventScript_Woman2::
 	msgbox MauvilleCity_GameCorner_Text_CoinsAreNeededToPlay, MSGBOX_NPC
@@ -743,6 +863,10 @@ MauvilleCity_GameCorner_Text_WhichPrize:
 MauvilleCity_GameCorner_Text_SoYourChoiceIsTheTMX:
 	.string "So your choice is\n"
 	.string "the {STR_VAR_1} {STR_VAR_2}?$"
+
+MauvilleCity_GameCorner_Text_SoYourChoiceIsTheItem:
+	.string "So your choice is\n"
+	.string "the {STR_VAR_1}?$"
 
 MauvilleCity_GameCorner_Text_SendToYourHomePC:
 	.string "Thank you!\n"

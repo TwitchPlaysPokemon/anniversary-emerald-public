@@ -275,6 +275,14 @@ static const struct MenuAction MultichoiceList_GameCornerTMs[] =
     {gText_Exit},
 };
 
+static const struct MenuAction MultichoiceList_GameCornerItems[] =
+{
+    {COMPOUND_STRING("SERIOUS MINT    1,000 COINS")},
+    {COMPOUND_STRING("ABILITY CAPS.   1,500 COINS")},
+    {COMPOUND_STRING("ABILITY PATCH  3,000 COINS")},
+    {gText_Exit},
+};
+
 static const struct MenuAction MultichoiceList_GameCornerCoins[] =
 {
     {COMPOUND_STRING("  50 COINS    ¥1,000")},
@@ -904,6 +912,7 @@ static const struct MultichoiceListStruct sMultichoiceLists[] =
     [MULTI_FALLARBOR_TENT_RULES]       = MULTICHOICE(MultichoiceList_FallarborTentRules),
     [MULTI_TAG_MATCH_TYPE]             = MULTICHOICE(MultichoiceList_TagMatchType),
     [MULTI_BERRY_PLOT]                 = MULTICHOICE(MultichoiceList_BerryPlot),
+    [MULTI_GAME_CORNER_ITEMS]          = MULTICHOICE(MultichoiceList_GameCornerItems),
 };
 
 const u8 *const gStdStrings[] =
