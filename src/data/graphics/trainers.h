@@ -515,6 +515,9 @@ const u16 gTrainerPalette_SeleneUltra[] = INCBIN_U16("graphics/trainers/front_pi
 const u32 gTrainerFrontPic_UnboundM[] = INCBIN_U32("graphics/trainers/front_pics/unbound_m.4bpp.smol");
 const u16 gTrainerPalette_UnboundM[] = INCBIN_U16("graphics/trainers/front_pics/unbound_m.gbapal");
 
+const u32 gTrainerFrontPic_Maribel[] = INCBIN_U32("graphics/trainers/front_pics/maribel.4bpp.smol");
+const u16 gTrainerPalette_Maribel[] = INCBIN_U16("graphics/trainers/front_pics/maribel.gbapal");
+
 // End Hosts
 
 const u8 gTrainerBackPic_Brendan[] = INCBIN_U8("graphics/trainers/back_pics/brendan.4bpp");
@@ -719,6 +722,7 @@ const struct TrainerSprite gTrainerSprites[] =
     TRAINER_SPRITE(TRAINER_PIC_SELENE, gTrainerFrontPic_Selene, gTrainerPalette_Selene),
     TRAINER_SPRITE(TRAINER_PIC_SELENE_ULTRA, gTrainerFrontPic_SeleneUltra, gTrainerPalette_SeleneUltra),
     TRAINER_SPRITE(TRAINER_PIC_UNBOUND_M, gTrainerFrontPic_UnboundM, gTrainerPalette_UnboundM),
+    TRAINER_SPRITE(TRAINER_PIC_MARIBEL, gTrainerFrontPic_Maribel, gTrainerPalette_Maribel),
 };
 
 static const union AnimCmd sAnimCmd_Hoenn[] =
