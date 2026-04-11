@@ -664,7 +664,7 @@ static void Task_CreditsTheEnd6(u8 taskId)
 {
     if (!gPaletteFade.active)
     {
-        if (gTasks[taskId].tDelay == 0 || gMain.newKeys)
+        if (/*gTasks[taskId].tDelay == 0 ||*/ gMain.newKeys)
         {
             FadeOutBGM(4);
             BeginNormalPaletteFade(PALETTES_ALL, 8, 0, 16, RGB_WHITEALPHA);
