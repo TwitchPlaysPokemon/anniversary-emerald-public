@@ -336,7 +336,31 @@ PlayersHouse_2F_EventScript_RespawnLegends::
 	call_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_RespawnEntei
 	call PlayersHouse_2F_EventScript_TryRespawnLatis	
 	call_if_ge VAR_0x8006, 1, PlayersHouse_2F_EventScript_DreamsOfLegends
+	call_if_eq VAR_0x8006, 0, PlayersHouse_2F_EventScript_TryWarpToGensokyo
 	return
+
+PlayersHouse_2F_EventScript_TryWarpToGensokyo::
+	goto_if_unset FLAG_BATTLED_BIRCH, PlayersHouse_2F_EventScript_WakeUp
+	goto_if_unset FLAG_DEFEATED_METEOR_FALLS_STEVEN, PlayersHouse_2F_EventScript_WakeUp
+	goto_if_unset FLAG_COLLECTED_ALL_SILVER_SYMBOLS, PlayersHouse_2F_EventScript_WakeUp
+	checktrainerflag TRAINER_TRICK_MASTER_2
+	goto_if_eq VAR_RESULT, FALSE, PlayersHouse_2F_EventScript_WakeUp
+	goto PlayersHouse_2F_EventScript_WarpToGensokyo
+	return
+	
+PlayersHouse_2F_EventScript_WakeUp::
+	fadescreen FADE_FROM_BLACK
+	msgbox PlayersHouse_2F_Text_TimeToGo, MSGBOX_DEFAULT
+	releaseall
+	end
+	
+PlayersHouse_2F_EventScript_WarpToGensokyo::
+	msgbox PlayersHouse_2F_Text_DreamsOfFarawayLand, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_GENSOKYO, 10, 39
+	fadescreen FADE_FROM_BLACK
+	releaseall
+	end
 	
 PlayersHouse_2F_EventScript_DreamsOfLegends::
 	msgbox PlayersHouse_2F_Text_DreamsOfLegends, MSGBOX_DEFAULT
@@ -522,6 +546,10 @@ PlayersHouse_2F_Text_TakeRestOnBed:
 PlayersHouse_2F_Text_DreamsOfLegends:
 	.string "{PLAYER} dreams of creatures of\n"
 	.string "legend, coming awake…$"
+
+PlayersHouse_2F_Text_DreamsOfFarawayLand:
+	.string "{PLAYER} begins to dream of a\n"
+	.string "faraway land…$"
 
 PlayersHouse_2F_Text_TimeToGo:
 	.string "Ugh, five more minutes…\p"

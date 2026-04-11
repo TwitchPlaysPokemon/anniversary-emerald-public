@@ -625,8 +625,8 @@
 #define TRAINER_GREG                        619
 #define TRAINER_KENT                        620
 #define TRAINER_JAMES_1                     621
-#define TRAINER_JAMES_2                     622
-#define TRAINER_JAMES_3                     623
+#define TRAINER_MARIBEL                     622
+#define TRAINER_MOEMON                      623
 #define TRAINER_JAMES_4                     624
 #define TRAINER_JAMES_5                     625
 #define TRAINER_BRICE                       626

@@ -6197,6 +6197,10 @@ u16 GetBattleBGM(void)
             return MUS_VS_FRONTIER_BRAIN;
         case TRAINER_CLASS_UNOVA_BW3:
             return MUS_VS_VSBY;
+        case TRAINER_CLASS_TOUHOUMON:
+            return MUS_VS_YUMEGATARI;
+        case TRAINER_CLASS_MOEMON:
+            return MUS_RG_VS_CHAMPION;
         default:
             return MUS_VS_TRAINER;
         }
