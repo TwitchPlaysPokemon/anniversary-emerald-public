@@ -37,6 +37,7 @@ Gensokyo_EventScript_MerryDefeat::
    lockall
    msgbox Gensokyo_Text_MerryPostBattle
    chattydisable
+   setflag FLAG_SUPERCREDITS
    checkplayergender
    goto_if_eq VAR_RESULT, MALE, Gensokyo_HallOfFame_EventScript_GameClearMale
    goto_if_eq VAR_RESULT, FEMALE, Gensokyo_HallOfFame_EventScript_GameClearFemale
