@@ -1,5 +1,11 @@
 Gensokyo_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Gensokyo_OnTransition
 	.byte 0
+
+Gensokyo_OnTransition:
+	cleartrainerflag TRAINER_MOEMON
+	cleartrainerflag TRAINER_MARIBEL
+	end
 
 Gensokyo_EventScript_Leaf::
 	chattybattle_single TRAINER_MOEMON, Gensokyo_Text_LeafIntro, Gensokyo_Text_LeafDefeat
