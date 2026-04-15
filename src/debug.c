@@ -3669,6 +3669,7 @@ static void DebugAction_DestroyFollowerNPC(u8 taskId)
     X(MUS_VS_GYM_JOHTO)             \
     X(MUS_VS_CIPHER_ADMIN)          \
     X(MUS_VS_WORLD)                 \
+    X(MUS_HAKUREI)                  \
     X(MUS_VS_YUMEGATARI)
 
 #define SOUND_LIST_SE               \

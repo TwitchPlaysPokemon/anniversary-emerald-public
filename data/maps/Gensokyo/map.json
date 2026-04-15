@@ -2,7 +2,7 @@
   "id": "MAP_GENSOKYO",
   "name": "Gensokyo",
   "layout": "LAYOUT_GENSOKYO",
-  "music": "MUS_DUMMY",
+  "music": "MUS_HAKUREI",
   "region_map_section": "MAPSEC_PALLET_TOWN",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

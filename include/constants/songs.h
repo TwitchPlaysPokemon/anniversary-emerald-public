@@ -565,7 +565,8 @@
 #define MUS_VS_GYM_JOHTO            627
 #define MUS_VS_CIPHER_ADMIN         628
 #define MUS_VS_WORLD                629
-#define MUS_VS_YUMEGATARI           630
+#define MUS_HAKUREI                 630
+#define MUS_VS_YUMEGATARI           631
 
 #define END_MUS                     MUS_VS_YUMEGATARI
 

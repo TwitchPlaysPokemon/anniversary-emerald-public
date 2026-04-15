@@ -636,6 +636,7 @@ gSongTable::
 	song mus_vs_gym_johto, MUSIC_PLAYER_BGM, 0
 	song mus_vs_cipher_admin, MUSIC_PLAYER_BGM, 0
 	song mus_vs_world, MUSIC_PLAYER_BGM, 0
+	song mus_hakurei, MUSIC_PLAYER_BGM, 0
 	song mus_vs_yumegatari, MUSIC_PLAYER_BGM, 0
 
 	.align 2
