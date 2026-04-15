@@ -335,15 +335,15 @@ static void CB2_Credits(void)
     RunTasks();
     AnimateSprites();
 
-    if ((JOY_HELD(B_BUTTON))
-     && gHasHallOfFameRecords
-     && gTasks[sSavedTaskId].func == Task_CreditsMain)
-    {
-        // Speed up credits
-        VBlankCB_Credits();
-        RunTasks();
-        AnimateSprites();
-    }
+    // if ((JOY_HELD(B_BUTTON))
+    //  && gHasHallOfFameRecords
+    //  && gTasks[sSavedTaskId].func == Task_CreditsMain)
+    // {
+    //     // Speed up credits
+    //     VBlankCB_Credits();
+    //     RunTasks();
+    //     AnimateSprites();
+    // }
     BuildOamBuffer();
     UpdatePaletteFade();
 }
