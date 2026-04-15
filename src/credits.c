@@ -335,15 +335,15 @@ static void CB2_Credits(void)
     RunTasks();
     AnimateSprites();
 
-    if ((JOY_HELD(B_BUTTON))
-     && gHasHallOfFameRecords
-     && gTasks[sSavedTaskId].func == Task_CreditsMain)
-    {
-        // Speed up credits
-        VBlankCB_Credits();
-        RunTasks();
-        AnimateSprites();
-    }
+    // if ((JOY_HELD(B_BUTTON))
+    //  && gHasHallOfFameRecords
+    //  && gTasks[sSavedTaskId].func == Task_CreditsMain)
+    // {
+    //     // Speed up credits
+    //     VBlankCB_Credits();
+    //     RunTasks();
+    //     AnimateSprites();
+    // }
     BuildOamBuffer();
     UpdatePaletteFade();
 }
@@ -664,13 +664,13 @@ static void Task_CreditsTheEnd6(u8 taskId)
 {
     if (!gPaletteFade.active)
     {
-        if (/*gTasks[taskId].tDelay == 0 ||*/ gMain.newKeys)
-        {
-            FadeOutBGM(4);
-            BeginNormalPaletteFade(PALETTES_ALL, 8, 0, 16, RGB_WHITEALPHA);
-            gTasks[taskId].func = Task_CreditsSoftReset;
-            return;
-        }
+        // if (/*gTasks[taskId].tDelay == 0 ||*/ gMain.newKeys)
+        // {
+        //     FadeOutBGM(4);
+        //     BeginNormalPaletteFade(PALETTES_ALL, 8, 0, 16, RGB_WHITEALPHA);
+        //     gTasks[taskId].func = Task_CreditsSoftReset;
+        //     return;
+        // }
 
         if (gTasks[taskId].tDelay == 7144)
             FadeOutBGM(8);
@@ -678,7 +678,8 @@ static void Task_CreditsTheEnd6(u8 taskId)
         if (gTasks[taskId].tDelay == 6840)
             m4aSongNumStart(MUS_END);
 
-        gTasks[taskId].tDelay--;
+        if (gTasks[taskId].tDelay > 0)
+            gTasks[taskId].tDelay--;
     }
 }
 
