@@ -3125,6 +3125,7 @@ static const u16 sCorphishEggMoveLearnset[] = {
     MOVE_DOUBLE_EDGE,
     MOVE_AQUA_JET,
     MOVE_SWITCHEROO,
+    MOVE_MUSTARD_GAS,
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_CORPHISH
