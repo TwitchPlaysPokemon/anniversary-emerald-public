@@ -1271,6 +1271,9 @@ gCryTable::
 	cry Cry_Tepig
 	cry Cry_Pignite
 	cry Cry_Emboar
+.if P_MEGA_EVOLUTIONS == TRUE
+	cry Cry_EmboarMega
+.endif @ P_MEGA_EVOLUTIONS
 .endif @ P_FAMILY_TEPIG
 .if P_FAMILY_OSHAWOTT == TRUE
 	cry Cry_Oshawott
@@ -3841,6 +3844,9 @@ gCryTable_Reverse::
 	cry_reverse Cry_Tepig
 	cry_reverse Cry_Pignite
 	cry_reverse Cry_Emboar
+.if P_MEGA_EVOLUTIONS == TRUE
+	cry_reverse Cry_EmboarMega
+.endif @ P_MEGA_EVOLUTIONS
 .endif @ P_FAMILY_TEPIG
 .if P_FAMILY_OSHAWOTT == TRUE
 	cry_reverse Cry_Oshawott

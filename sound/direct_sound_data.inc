@@ -3354,6 +3354,12 @@ Cry_Pignite::
 	.align 2
 Cry_Emboar::
 	.incbin "sound/direct_sound_samples/cries/emboar.bin"
+	
+.if P_MEGA_EVOLUTIONS == TRUE
+	.align 2
+Cry_EmboarMega::
+	.incbin "sound/direct_sound_samples/cries/emboar_mega.bin"
+.endif @ P_MEGA_EVOLUTIONS
 .endif @ P_FAMILY_TEPIG
 
 .if P_FAMILY_OSHAWOTT == TRUE
