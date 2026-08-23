@@ -6,6 +6,7 @@ ShoalCave_LowTideEntranceRoom_OnTransition:
 	special UpdateShoalTideFlag
 	call_if_set FLAG_SYS_SHOAL_TIDE, ShoalCave_SuicuneCatchCheck
 	call_if_unset FLAG_SYS_SHOAL_TIDE, ShoalCave_ArticunoCatchCheck
+	call_if_unset FLAG_SYS_GAME_CLEAR, ShoalCave_HideLegends
 	goto_if_set FLAG_SYS_SHOAL_TIDE, ShoalCave_LowTideEntranceRoom_EventScript_SetHighTide
 	goto ShoalCave_LowTideEntranceRoom_EventScript_SetLowTide
 
@@ -32,6 +33,11 @@ ShoalCave_ArticunoFightCheck::
 
 ShoalCave_ArticunoSpawn::
 	clearflag FLAG_ARTICUNO_TIME
+	setflag FLAG_SUICUNE_TIME
+	return
+
+ShoalCave_HideLegends::
+	setflag FLAG_ARTICUNO_TIME
 	setflag FLAG_SUICUNE_TIME
 	return
 

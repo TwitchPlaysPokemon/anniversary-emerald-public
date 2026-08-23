@@ -6,6 +6,7 @@ MagmaHideout_1F_OnTransition:
 	special UpdateShoalTideFlag
 	call_if_set FLAG_SYS_SHOAL_TIDE, MagmaHideout_1F_EnteiCatchCheck
 	call_if_unset FLAG_SYS_SHOAL_TIDE, MagmaHideout_1F_MoltresCatchCheck
+	call_if_unset FLAG_SYS_GAME_CLEAR, MagmaHideout_1F_HideLegends
 	setvar VAR_JAGGED_PASS_ASH_WEATHER, 0
 	end
 	
@@ -37,6 +38,11 @@ MagmaHideout_1F_MoltresSpawn::
 	cleartrainerflag TRAINER_MAGMA_HIDEOUT_HOST
 	return
 
+MagmaHideout_1F_HideLegends::
+	setflag FLAG_MOLTRES_TIME
+	setflag FLAG_ENTEI_TIME
+	return
+	
 MagmaHideout_1F_EventScript_Grunt1::
 	trainerbattle_single TRAINER_GRUNT_MAGMA_HIDEOUT_1, MagmaHideout_1F_Text_Grunt1Intro, MagmaHideout_1F_Text_Grunt1Defeat
 	msgbox MagmaHideout_1F_Text_Grunt1PostBattle, MSGBOX_AUTOCLOSE

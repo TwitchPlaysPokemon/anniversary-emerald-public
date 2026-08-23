@@ -20,6 +20,7 @@ NewMauville_Entrance_OnTransition:
 	special UpdateShoalTideFlag
 	call_if_set FLAG_SYS_SHOAL_TIDE, NewMauville_RaikouCatchCheck
 	call_if_unset FLAG_SYS_SHOAL_TIDE, NewMauville_ZapdosCatchCheck
+	call_if_unset FLAG_SYS_GAME_CLEAR, NewMauville_HideLegends
 	setflag FLAG_LANDMARK_NEW_MAUVILLE
 	end
 	
@@ -46,6 +47,11 @@ NewMauville_ZapdosFightCheck::
 
 NewMauville_ZapdosSpawn::
 	clearflag FLAG_ZAPDOS_TIME
+	setflag FLAG_RAIKOU_TIME
+	return
+
+NewMauville_HideLegends::
+	setflag FLAG_ZAPDOS_TIME
 	setflag FLAG_RAIKOU_TIME
 	return
 
