@@ -137,7 +137,7 @@ GabbyAndTy_EventScript_GabbyBattle1::
 	playbgm MUS_ENCOUNTER_INTERVIEWER, FALSE
 	chattyenable
 	msgbox GabbyAndTy_Text_GabbyPreFirstBattle, MSGBOX_DEFAULT
-	chattybattle_two_trainers TRAINER_GABBY_1, GabbyAndTy_Text_GabbyDefeatFirstTime, TRAINER_TY_1, GabbyAndTy_Text_GabbyDefeatFirstTime
+	chattybattle_two_trainers TRAINER_TY_1, GabbyAndTy_Text_GabbyDefeatFirstTime, TRAINER_GABBY_1, GabbyAndTy_Text_GabbyDefeatFirstTime
 	goto GabbyAndTy_EventScript_FirstInterview
 	release
 	end
@@ -147,7 +147,7 @@ GabbyAndTy_EventScript_TyBattle1::
 	playbgm MUS_ENCOUNTER_INTERVIEWER, FALSE
 	chattyenable
 	msgbox GabbyAndTy_Text_GabbyPreFirstBattle, MSGBOX_DEFAULT
-	chattybattle_two_trainers TRAINER_GABBY_1, GabbyAndTy_Text_GabbyDefeatFirstTime, TRAINER_TY_1, GabbyAndTy_Text_GabbyDefeatFirstTime
+	chattybattle_two_trainers TRAINER_TY_1, GabbyAndTy_Text_GabbyDefeatFirstTime, TRAINER_GABBY_1, GabbyAndTy_Text_GabbyDefeatFirstTime
 	goto GabbyAndTy_EventScript_FirstInterview
 	release
 	end
@@ -157,7 +157,7 @@ GabbyAndTy_EventScript_GabbyBattle2::
 	playbgm MUS_ENCOUNTER_INTERVIEWER, FALSE
 	chattyenable
 	msgbox GabbyAndTy_Text_GabbyIntro, MSGBOX_DEFAULT
-	chattybattle_two_trainers TRAINER_GABBY_2, GabbyAndTy_Text_GabbyDefeat, TRAINER_TY_2, GabbyAndTy_Text_GabbyDefeat
+	chattybattle_two_trainers TRAINER_TY_2, GabbyAndTy_Text_GabbyDefeat, TRAINER_GABBY_2, GabbyAndTy_Text_GabbyDefeat
 	goto GabbyAndTy_EventScript_RequestInterview
 	release
 	end
@@ -167,7 +167,7 @@ GabbyAndTy_EventScript_TyBattle2::
 	playbgm MUS_ENCOUNTER_INTERVIEWER, FALSE
 	chattyenable
 	msgbox GabbyAndTy_Text_TyIntro, MSGBOX_DEFAULT
-	chattybattle_two_trainers TRAINER_GABBY_2, GabbyAndTy_Text_GabbyDefeat, TRAINER_TY_2, GabbyAndTy_Text_GabbyDefeat
+	chattybattle_two_trainers TRAINER_TY_2, GabbyAndTy_Text_GabbyDefeat, TRAINER_GABBY_2, GabbyAndTy_Text_GabbyDefeat
 	goto GabbyAndTy_EventScript_RequestInterview
 	release
 	end
@@ -177,7 +177,7 @@ GabbyAndTy_EventScript_GabbyBattle3::
 	playbgm MUS_ENCOUNTER_INTERVIEWER, FALSE
 	chattyenable
 	msgbox GabbyAndTy_Text_GabbyIntro, MSGBOX_DEFAULT
-	chattybattle_two_trainers TRAINER_GABBY_3, GabbyAndTy_Text_GabbyDefeat, TRAINER_TY_3, GabbyAndTy_Text_GabbyDefeat
+	chattybattle_two_trainers TRAINER_TY_3, GabbyAndTy_Text_GabbyDefeat, TRAINER_GABBY_3, GabbyAndTy_Text_GabbyDefeat
 	goto GabbyAndTy_EventScript_RequestInterview
 	release
 	end
@@ -187,7 +187,7 @@ GabbyAndTy_EventScript_TyBattle3::
 	playbgm MUS_ENCOUNTER_INTERVIEWER, FALSE
 	chattyenable
 	msgbox GabbyAndTy_Text_TyIntro, MSGBOX_DEFAULT
-	chattybattle_two_trainers TRAINER_GABBY_3, GabbyAndTy_Text_GabbyDefeat, TRAINER_TY_3, GabbyAndTy_Text_GabbyDefeat
+	chattybattle_two_trainers TRAINER_TY_3, GabbyAndTy_Text_GabbyDefeat, TRAINER_GABBY_3, GabbyAndTy_Text_GabbyDefeat
 	goto GabbyAndTy_EventScript_RequestInterview
 	release
 	end
@@ -197,7 +197,7 @@ GabbyAndTy_EventScript_GabbyBattle4::
 	playbgm MUS_ENCOUNTER_INTERVIEWER, FALSE
 	chattyenable
 	msgbox GabbyAndTy_Text_GabbyIntro, MSGBOX_DEFAULT
-	chattybattle_two_trainers TRAINER_GABBY_3, GabbyAndTy_Text_GabbyDefeat, TRAINER_TY_3, GabbyAndTy_Text_GabbyDefeat
+	chattybattle_two_trainers TRAINER_TY_3, GabbyAndTy_Text_GabbyDefeat, TRAINER_GABBY_3, GabbyAndTy_Text_GabbyDefeat
 	goto GabbyAndTy_EventScript_RequestInterview
 	release
 	end
@@ -207,7 +207,7 @@ GabbyAndTy_EventScript_TyBattle4::
 	playbgm MUS_ENCOUNTER_INTERVIEWER, FALSE
 	chattyenable
 	msgbox GabbyAndTy_Text_TyIntro, MSGBOX_DEFAULT
-	chattybattle_two_trainers TRAINER_GABBY_3, GabbyAndTy_Text_GabbyDefeat, TRAINER_TY_3, GabbyAndTy_Text_GabbyDefeat
+	chattybattle_two_trainers TRAINER_TY_3, GabbyAndTy_Text_GabbyDefeat, TRAINER_GABBY_3, GabbyAndTy_Text_GabbyDefeat
 	goto GabbyAndTy_EventScript_RequestInterview
 	release
 	end
@@ -217,7 +217,7 @@ GabbyAndTy_EventScript_GabbyBattle5::
 	playbgm MUS_ENCOUNTER_INTERVIEWER, FALSE
 	chattyenable
 	msgbox GabbyAndTy_Text_GabbyIntro, MSGBOX_DEFAULT
-	chattybattle_two_trainers TRAINER_GABBY_3, GabbyAndTy_Text_GabbyDefeat, TRAINER_TY_3, GabbyAndTy_Text_GabbyDefeat
+	chattybattle_two_trainers TRAINER_TY_3, GabbyAndTy_Text_GabbyDefeat, TRAINER_GABBY_3, GabbyAndTy_Text_GabbyDefeat
 	goto GabbyAndTy_EventScript_RequestInterview
 	release
 	end
@@ -227,7 +227,7 @@ GabbyAndTy_EventScript_TyBattle5::
 	playbgm MUS_ENCOUNTER_INTERVIEWER, FALSE
 	chattyenable
 	msgbox GabbyAndTy_Text_TyIntro, MSGBOX_DEFAULT
-	chattybattle_two_trainers TRAINER_GABBY_3, GabbyAndTy_Text_GabbyDefeat, TRAINER_TY_3, GabbyAndTy_Text_GabbyDefeat
+	chattybattle_two_trainers TRAINER_TY_3, GabbyAndTy_Text_GabbyDefeat, TRAINER_GABBY_3, GabbyAndTy_Text_GabbyDefeat
 	goto GabbyAndTy_EventScript_RequestInterview
 	release
 	end
@@ -237,7 +237,7 @@ GabbyAndTy_EventScript_GabbyBattle6::
 	playbgm MUS_ENCOUNTER_INTERVIEWER, FALSE
 	chattyenable
 	msgbox GabbyAndTy_Text_GabbyIntro, MSGBOX_DEFAULT
-	chattybattle_two_trainers TRAINER_GABBY_3, GabbyAndTy_Text_GabbyDefeat, TRAINER_TY_3, GabbyAndTy_Text_GabbyDefeat
+	chattybattle_two_trainers TRAINER_TY_3, GabbyAndTy_Text_GabbyDefeat, TRAINER_GABBY_3, GabbyAndTy_Text_GabbyDefeat
 	goto GabbyAndTy_EventScript_RequestInterview
 	release
 	end
@@ -247,7 +247,7 @@ GabbyAndTy_EventScript_TyBattle6::
 	playbgm MUS_ENCOUNTER_INTERVIEWER, FALSE
 	chattyenable
 	msgbox GabbyAndTy_Text_TyIntro, MSGBOX_DEFAULT
-	chattybattle_two_trainers TRAINER_GABBY_3, GabbyAndTy_Text_GabbyDefeat, TRAINER_TY_3, GabbyAndTy_Text_GabbyDefeat
+	chattybattle_two_trainers TRAINER_TY_3, GabbyAndTy_Text_GabbyDefeat, TRAINER_GABBY_3, GabbyAndTy_Text_GabbyDefeat
 	goto GabbyAndTy_EventScript_RequestInterview
 	release
 	end
