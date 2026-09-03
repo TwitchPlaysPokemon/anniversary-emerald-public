@@ -1174,7 +1174,7 @@ RustboroCity_Text_MayDefeat:
 RustboroCity_Text_MayMrBrineyHint:
 	.string "..hnv: …\p"
 	.string "DOWN$"
-	
+
 @@ Brendan's lines should be unused
 
 RustboroCity_Text_BrendanHiLetsRegister:
