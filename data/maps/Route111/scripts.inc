@@ -584,7 +584,7 @@ Route111_Text_BattleOurFamily:
 	.string "down100ms$"
 
 Route111_Text_IsThatSo:
-	.string "#spamb$"
+	.string "{EMOJI_IRRITATED}spamb$"
 
 Route111_Text_VictorIntro:
 	.string "start.a$"
@@ -608,16 +608,16 @@ Route111_Text_ViviIntro:
 	.string "south100ms a$"
 
 Route111_Text_ViviDefeat:
-	.string "[left100ms right100ms]*20$"
+	.string "(left100ms right100ms)×20$"
 
 Route111_Text_ViviPostBattle:
 	.string "right$"
 
 Route111_Text_VickyIntro:
-	.string "#spam(a)$"
+	.string "{EMOJI_IRRITATED}spam(a)$"
 
 Route111_Text_VickyDefeat:
-	.string "#dance$"
+	.string "{EMOJI_IRRITATED}dance$"
 
 Route111_Text_VickyPostBattle:
 	.string "n1s$"
