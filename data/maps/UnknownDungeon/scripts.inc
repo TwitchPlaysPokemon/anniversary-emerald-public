@@ -10,6 +10,6 @@ UnknownDungeon_EventScript_Hug::
 	end
 
 UnknownDungeon_Text_Hug:
-    .string "This is a odd looking Ditto…\p"
-	.string "… It hugged you with its long arms!\p"
+    .string "This is an odd-looking Ditto…\p"
+	.string "…It hugged you with its long arms!\p"
 	.string "You feel wonderful!$"
