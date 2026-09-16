@@ -93,7 +93,7 @@ PetalburgSanctuary_EventScript_ButYouKnow::
 	end
 
 PetalburgSanctuary_Text_EntranceSign:
-    .string "PETALBURG SANCTUARY\p"
+    .string "Petalburg Sanctuary\p"
 	.string "Created in honor of our\n"
 	.string "forest's sacred guardian.$"
 
