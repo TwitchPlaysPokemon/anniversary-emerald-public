@@ -2672,7 +2672,8 @@ Route120_Text_JeffreyRematchDefeat:
 
 Route120_Text_JeffreyPostRematch:
 	.string "… … … … … …\n"
-	.string "… … … … … …$"
+	.string "… … … … … …\p"
+	.string "!bucket"
 
 Route120_Text_JenniferIntro:
 	.string "Pokémon have many special abilities.\n"
