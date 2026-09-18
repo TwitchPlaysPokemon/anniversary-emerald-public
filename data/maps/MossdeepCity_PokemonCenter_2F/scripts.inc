@@ -25,5 +25,5 @@ MossdeepCity_PokemonCenter_2F_EventScript_Woman5::
 MossdeepCity_PokemonCenter_2F_Text_Woman5:
 	.string "Wow! It still is true!\n"
 	.string "Nobody looks up here for anything!\l"
-	.string "I thought it was just the DRAGONs.$"
+	.string "I thought it was just the Dragons.$"
 
