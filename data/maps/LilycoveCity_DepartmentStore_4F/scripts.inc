@@ -54,7 +54,7 @@ LilycoveCity_DepartmentStore_4F_Text_AttackOrDefenseTM:
 	.string "An attacking move…\n"
 	.string "Or a defensive move…\p"
 	.string "It's no easy matter to decide which TM\n"
-	.string "moves should be taught to POKéMON…$"
+	.string "moves should be taught to Pokémon…$"
 
 LilycoveCity_DepartmentStore_4F_Text_FiftyDifferentTMs:
 	.string "There are so many different kinds of\n"
@@ -62,11 +62,11 @@ LilycoveCity_DepartmentStore_4F_Text_FiftyDifferentTMs:
 	.string "A catalog I read said there are fifty\n"
 	.string "different kinds…\p"
 	.string "But my pen-pal in another region says\n"
-	.string "that their TM33 was ICE PUNCH.\p"
+	.string "that their TM33 was Ice Punch.\p"
 	.string "Are there more to collect if you\n"
 	.string "can find someone to import TMs?$"
 
 LilycoveCity_DepartmentStore_4F_Text_PokemonOnlyHaveFourMoves:
 	.string "I'd like to get all the different TMs,\n"
-	.string "but a POKéMON learns only four moves.$"
+	.string "but a Pokémon learns only four moves.$"
 

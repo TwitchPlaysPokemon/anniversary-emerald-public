@@ -1144,13 +1144,13 @@ LilycoveCity_ContestLobby_Text_LadyGaveMePokeblockCase:
 LilycoveCity_ContestLobby_Text_MakePokeblocksDifferentBerries:
 	.string "Make {POKEBLOCK}S and put them in there.\p"
 	.string "When you make a {POKEBLOCK}, everyone\n"
-	.string "has to put in a different BERRY.$"
+	.string "has to put in a different Berry.$"
 
 LilycoveCity_ContestLobby_Text_YourPokemonSpurredMeToPaint:
 	.string "Congratulations!\p"
-	.string "I did a painting of your POKéMON to\n"
+	.string "I did a painting of your Pokémon to\n"
 	.string "commemorate its victory…\p"
-	.string "Well, your POKéMON's appeals were\n"
+	.string "Well, your Pokémon's appeals were\n"
 	.string "so fantastic, it spurred me into\l"
 	.string "painting better than I usually do.\l"
 	.string "Look, see?$"
@@ -1176,13 +1176,13 @@ LilycoveCity_ContestLobby_Text_IllTakePaintingToMuseum:
 LilycoveCity_ContestLobby_Text_TakeMementoOfPainting:
 	.string "Oh, that's right!\p"
 	.string "As a memento of me painting your\n"
-	.string "POKéMON, please take this.$"
+	.string "Pokémon, please take this.$"
 
 LilycoveCity_ContestLobby_Text_ReceivedARibbon:
-	.string "{PLAYER} received a RIBBON.$"
+	.string "{PLAYER} received a Ribbon.$"
 
 LilycoveCity_ContestLobby_Text_PutTheRibbonOnMon:
-	.string "{PLAYER} put the RIBBON on\n"
+	.string "{PLAYER} put the Ribbon on\n"
 	.string "{STR_VAR_1}.$"
 
 LilycoveCity_ContestLobby_Text_OkaySeeYou:
@@ -1201,41 +1201,41 @@ LilycoveCity_ContestLobby_Text_FineThatsTheWayItIs:
 	.string "Well, be seeing you.$"
 
 LilycoveCity_ContestLobby_Text_OnlyEarnOneRibbon:
-	.string "A POKéMON can only earn one RIBBON for\n"
+	.string "A Pokémon can only earn one Ribbon for\n"
 	.string "each rank and category.\p"
 	.string "Thankfully, there's a whole selection\n"
 	.string "of extra prizes for those who win the\l"
-	.string "same CONTEST more than once!$"
+	.string "same Contest more than once!$"
 	
 LilycoveCity_ContestLobby_Text_MasterRankHereICome:
-	.string "Hoo, boy… Master Rank CONTESTS,\n"
+	.string "Hoo, boy… Master Rank Contests,\n"
 	.string "here I come.\p"
 	.string "The world will know that my dearest\n"
-	.string "POKéMON is the cutest being in all\l"
+	.string "Pokémon is the cutest being in all\l"
 	.string "existence. The time has come!\l"
 	.string "Uheheheh.$"
 
 LilycoveCity_ContestLobby_Text_WholeVarietyOfPokemonHere:
 	.string "You can see a whole variety of\n"
-	.string "POKéMON here.\p"
+	.string "Pokémon here.\p"
 	.string "That's why I make this place a regular\n"
 	.string "part of my daily stroll.$"
 
 LilycoveCity_ContestLobby_Text_ContestFeastForEyes:
-	.string "Wow, coming out to a CONTEST is\n"
+	.string "Wow, coming out to a Contest is\n"
 	.string "a feast for these eyes!\p"
-	.string "Would you look at all the POKéMON\n"
+	.string "Would you look at all the Pokémon\n"
 	.string "that just scream to be painted?$"
 
 LilycoveCity_ContestLobby_Text_ToughContestIsExtreme:
-	.string "The TOUGHNESS CONTEST is like\n"
+	.string "The Toughness Contest is like\n"
 	.string "extreme, man!\p"
 	.string "Those muscular appeals…\n"
 	.string "Cascading sweat… I swoon!$"
 
 LilycoveCity_ContestLobby_Text_LavishedCareOnMon:
 	.string "Day in and day out, I lavished my care\n"
-	.string "on this POKéMON.\p"
+	.string "on this Pokémon.\p"
 	.string "Its condition is peaking.\n"
 	.string "Today, victory is mine!$"
 
@@ -1256,16 +1256,16 @@ LilycoveCity_ContestLobby_Text_ThereWasThisGirl:
 	
 LilycoveCity_ContestLobby_Text_DontBlameMe:
 	.string "Well, alright… But don't blame me if\n"
-	.string "your POKéMON gets a tummyache!$"
+	.string "your Pokémon gets a tummyache!$"
 	
 LilycoveCity_ContestLobby_Text_GoodCall:
 	.string "Yeah, good call.$"
 	
 LilycoveCity_ContestLobby_Text_YouWereIncredible:
 	.string "{PLAYER}! You were incredible!\p"
-	.string "Your performance in that CONTEST…\n"
+	.string "Your performance in that Contest…\n"
 	.string "I couldn't tear my eyes away!\p"
-	.string "As a veteran IDOL CONTEST STAR,\n"
+	.string "As a veteran Idol Contest Star,\n"
 	.string "I want to encourage spectacular\l"
 	.string "talent such as yours!\p"
 	.string "Here! I want you to have this!$"
@@ -1311,7 +1311,7 @@ LilycoveCity_ContestLobby_Text_RichFan:
 LilycoveCity_ContestLobby_Text_VitaminFanGift:
 	.string "Oh, {PLAYER}! You did fantastic\n"
 	.string "on stage. I couln't take my eyes\l"
-	.string "off your POKéMON!\p"
+	.string "off your Pokémon!\p"
 	.string "Why don't you take this? Maybe\n"
 	.string "you'll have a use for it.$"
 
