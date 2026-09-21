@@ -17,18 +17,18 @@ MiniKanto_EventScript_Sign::
 	
 MiniKanto_Text_CoolDiscussion1:
 	.string "So, we finally got out of that cave, but\n"
-	.string "now we're in KANTO?\p"
+	.string "now we're in Kanto?\p"
 	.string "And there's nobody here? What the heck\n"
 	.string "is happening?$"
 MiniKanto_Text_CoolDiscussion2:
-	.string "Listen, I've been to KANTO before,\n"
+	.string "Listen, I've been to Kanto before,\n"
 	.string "and it's much bigger than this.\p"
-	.string "We must be in a… KANTO-themed theme park\n"
+	.string "We must be in a… Kanto-themed theme park\n"
 	.string "or something.$"
 	
 MiniKanto_Text_Sign:
-	.string "Project DONPONGON has begun!\n"
-	.string "Pre-order today at SILPH CO.!\p"
+	.string "Project Donpongon has begun!\n"
+	.string "Pre-order today at Silph Co.!\p"
 	.string "…\p"
 	.string "There's no way that's the final product\n"
 	.string "name, right?$"

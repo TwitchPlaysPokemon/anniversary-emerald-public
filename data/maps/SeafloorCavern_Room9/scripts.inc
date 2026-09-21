@@ -166,21 +166,21 @@ SeafloorCavern_Room9_EventScript_SeafloorTrainer1::
 	lock
 	chattyenable
 	msgbox SeafloorCavern_Room9_Text_Trainer1, MSGBOX_DEFAULT
-	chattybattle_no_intro TRAINER_SEAFLOOR_1, SeafloorCavern_Room9_Text_Trainer1
+	chattybattle_no_intro TRAINER_SEAFLOOR_1, SeafloorCavern_Room9_Text_TrainerDefeat1
 	setflag FLAG_METRONOME_BATTLE
 	fadescreen FADE_TO_BLACK
 	clearflag FLAG_HIDE_SEAFLOOR_TRAINER2
 	addobject LOCALID_SEAFLOOR_MARINA
 	fadescreen FADE_FROM_BLACK
 	msgbox SeafloorCavern_Room9_Text_Trainer2, MSGBOX_DEFAULT
-	chattybattle_no_intro TRAINER_SEAFLOOR_2, SeafloorCavern_Room9_Text_Trainer2
+	chattybattle_no_intro TRAINER_SEAFLOOR_2, SeafloorCavern_Room9_Text_TrainerDefeat2
 	fadescreen FADE_TO_BLACK
 	clearflag FLAG_HIDE_SEAFLOOR_TRAINER3
 	addobject LOCALID_SEAFLOOR_SS
 	fadescreen FADE_FROM_BLACK
 	msgbox SeafloorCavern_Room9_Text_Trainer3, MSGBOX_DEFAULT
-	chattybattle_two_trainers TRAINER_SEAFLOOR_3A, SeafloorCavern_Room9_Text_Trainer2, TRAINER_SEAFLOOR_3B, SeafloorCavern_Room9_Text_Trainer3
-	msgbox SeafloorCavern_Room9_Text_Trainer3, MSGBOX_DEFAULT
+	chattybattle_two_trainers TRAINER_SEAFLOOR_3A, SeafloorCavern_Room9_Text_TrainerDefeat2, TRAINER_SEAFLOOR_3B, SeafloorCavern_Room9_Text_TrainerDefeat2
+	msgbox SeafloorCavern_Room9_Text_TrainerEnd, MSGBOX_DEFAULT
 	clearflag FLAG_METRONOME_BATTLE
 	chattydisable
 	special HealPlayerParty
@@ -350,3 +350,12 @@ SeafloorCavern_Room9_Text_Trainer2:
 
 SeafloorCavern_Room9_Text_Trainer3:
 	.string "But on OUR terms.$"
+
+SeafloorCavern_Room9_Text_TrainerDefeat1:
+	.string "Brain games!$"
+
+SeafloorCavern_Room9_Text_TrainerDefeat2:
+	.string "move1$"
+
+SeafloorCavern_Room9_Text_TrainerEnd:
+	.string "… … …$"
