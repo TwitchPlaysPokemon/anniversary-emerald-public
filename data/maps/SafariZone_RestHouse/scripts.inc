@@ -53,8 +53,8 @@ SafariZone_RestHouse_EventScript_CottonbunBite::
 	end
 
 SafariZone_RestHouse_Text_HandedSomethingToYou:
-	.string "COTTONBUN: …?\p"
-	.string "COTTONBUN handed something to you!$"
+	.string "Cottonbun: …?\p"
+	.string "Cottonbun handed something to you!$"
 
 SafariZone_RestHouse_Text_CottonbunBite:
 	.string "What!?\n"
