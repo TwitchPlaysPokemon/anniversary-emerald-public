@@ -46,7 +46,7 @@ MagmaHideout_3F_3R_Text_MoltresEscape:
     .string "Moltres flew off somewhere…$"
 
 MagmaHideout_3F_3R_Text_MoltresGuardIntro:
-	.string "RIGHT$"
+	.string "HOLY SHIRT A MOLTRES$"
 
 MagmaHideout_3F_3R_Text_MoltresGuardDefeat:
 	.string "down+b$"

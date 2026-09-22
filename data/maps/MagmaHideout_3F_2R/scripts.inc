@@ -69,7 +69,7 @@ MagmaHideout_3F_2R_Text_Grunt10PostBattle:
 	.string "I'm going to ask him about what we do.$"
 
 MagmaHideout_3F_2R_Text_EnteiGuardIntro:
-	.string "LEFT$"
+	.string "HOLY SHIRT A ENTEI$"
 
 MagmaHideout_3F_2R_Text_EnteiGuardDefeat:
 	.string "up+a$"
