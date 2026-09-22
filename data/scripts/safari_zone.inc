@@ -192,8 +192,8 @@ SafariZone_South_Text_Boy:
 
 SafariZone_South_Text_Man:
 	.string "I want to keep going deeper, but I\n"
-	.string "forgot to bring a BIKE.\p"
-	.string "Something tells me that rare POKéMON\n"
+	.string "forgot to bring a bike.\p"
+	.string "Something tells me that rare Pokémon\n"
 	.string "live in the outlying areas.$"
 
 SafariZone_Southwest_Text_Woman:
