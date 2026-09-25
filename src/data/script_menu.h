@@ -622,7 +622,7 @@ static const struct MenuAction MultichoiceList_FrontierRules[] =
     {COMPOUND_STRING("Two Styles")},
     {COMPOUND_STRING("Lv. 50")},
     {COMPOUND_STRING("Open Level")},
-    {COMPOUND_STRING("{Pkmn} Type & No.")},
+    {COMPOUND_STRING("{PKMN} Type & No.")},
     {COMPOUND_STRING("Hold Items")},
     {gText_Exit},
 };
