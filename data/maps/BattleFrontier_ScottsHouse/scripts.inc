@@ -231,10 +231,10 @@ BattleFrontier_ScottsHouse_EventScript_ScottFaceAwayWest::
 	return
 
 BattleFrontier_ScottsHouse_Text_WelcomeToBattleFrontier:
-	.string "LOGAN: Well, hello and welcome!\n"
+	.string "Logan: Well, hello and welcome!\n"
 	.string "Heheh… Sorry about the cramped space.\p"
 	.string "Anyway, {PLAYER}{KUN}, let me formally\n"
-	.string "welcome you to the BATTLE FRONTIER.\p"
+	.string "welcome you to the Battle Frontier.\p"
 	.string "This is my dream come true.\n"
 	.string "It took me years and years, but I've\l"
 	.string "finally given shape to my dream.$"
@@ -243,7 +243,7 @@ BattleFrontier_ScottsHouse_Text_HowMuchEffortItTookToMakeReal:
 	.string "On reflection, it was a terribly long\n"
 	.string "journey…\p"
 	.string "I left home alone on a quest to find\n"
-	.string "strong TRAINERS.\p"
+	.string "strong Trainers.\p"
 	.string "No one can imagine how much effort\n"
 	.string "or time it took to make this real.$"
 
@@ -261,10 +261,10 @@ BattleFrontier_ScottsHouse_Text_ObtainedXBattlePoints:
 	.string "{STR_VAR_1} Battle Point(s).$"
 
 BattleFrontier_ScottsHouse_Text_ExplainBattlePoints:
-	.string "LOGAN: You can check your Battle\n"
-	.string "Points on your FRONTIER PASS.\p"
+	.string "Logan: You can check your Battle\n"
+	.string "Points on your Frontier Pass.\p"
 	.string "The more success you have here at\n"
-	.string "the BATTLE FRONTIER, the more Battle\l"
+	.string "the Battle Frontier, the more Battle\l"
 	.string "Points you will collect.\p"
 	.string "Use your Battle Points the way you\n"
 	.string "see fit, like trading them for items.$"
@@ -273,7 +273,7 @@ BattleFrontier_ScottsHouse_Text_ExpectingGreatThings:
 	.string "I'm expecting great things from you!$"
 
 BattleFrontier_ScottsHouse_Text_WhyIGoSeekingTrainers:
-	.string "LOGAN: Every TRAINER is an individual.\n"
+	.string "Logan: Every Trainer is an individual.\n"
 	.string "They all lead lives of their own.\p"
 	.string "But when they're in a battle,\n"
 	.string "it doesn't matter who they are.\p"
@@ -281,35 +281,35 @@ BattleFrontier_ScottsHouse_Text_WhyIGoSeekingTrainers:
 	.string "I love the purity of battle,\n"
 	.string "where everyone is equal.\p"
 	.string "That's why I go everywhere seeking\n"
-	.string "TRAINERS who are serious about\l"
+	.string "Trainers who are serious about\l"
 	.string "battling, and invite them here.$"
 
 BattleFrontier_ScottsHouse_Text_HaveYouMetFrontierBrain:
-	.string "LOGAN: Have you met any of\n"
-	.string "the FRONTIER BRAINS?\p"
+	.string "Logan: Have you met any of\n"
+	.string "the Frontier Brains?\p"
 	.string "Better yet, have you obtained any\n"
 	.string "symbols from them?\p"
-	.string "I handpicked the FRONTIER BRAINS\n"
-	.string "as the toughest TRAINERS anywhere.\p"
+	.string "I handpicked the Frontier Brains\n"
+	.string "as the toughest Trainers anywhere.\p"
 	.string "But I'm sure that seeing how tough\n"
 	.string "you are will startle even them!$"
 
 BattleFrontier_ScottsHouse_Text_MayFindWildMonsInFrontier:
-	.string "LOGAN: You don't just train for battle,\n"
+	.string "Logan: You don't just train for battle,\n"
 	.string "right?\p"
 	.string "I think I remember you working on\n"
-	.string "a POKéDEX as well.\p"
+	.string "a Pokédex as well.\p"
 	.string "Well, guess what?\p"
 	.string "You may run into wild POKéMON in\n"
-	.string "the BATTLE FRONTIER somewhere…\l"
+	.string "the Battle Frontier somewhere…\l"
 	.string "Fufufu!$"
 
 BattleFrontier_ScottsHouse_Text_YouveCollectedAllSilverSymbols:
-	.string "LOGAN: Are you enjoying things in\n"
-	.string "the BATTLE FRONTIER?\p"
+	.string "Logan: Are you enjoying things in\n"
+	.string "the Battle Frontier?\p"
 	.string "…Wait a second…\n"
 	.string "Oh!\p"
-	.string "Your FRONTIER PASS!\n"
+	.string "Your Frontier Pass!\n"
 	.string "You've collected the full set\l"
 	.string "of silver symbols!\p"
 	.string "That's more than impressive!\n"
@@ -320,11 +320,11 @@ BattleFrontier_ScottsHouse_Text_YouveCollectedAllSilverSymbols:
 	.string "I'm sure you can put it to proper use.$"
 
 BattleFrontier_ScottsHouse_Text_YouveCollectedAllGoldSymbols:
-	.string "LOGAN: I hope you're enjoying\n"
-	.string "everything in the BATTLE FRONTIER.\p"
+	.string "Logan: I hope you're enjoying\n"
+	.string "everything in the Battle Frontier.\p"
 	.string "…Wait a second…\n"
 	.string "Oh, my disbelieving eyes!\p"
-	.string "Your FRONTIER PASS!\n"
+	.string "Your Frontier Pass!\n"
 	.string "You've gathered up the full set\l"
 	.string "of gold symbols!\p"
 	.string "That's more than stupendous!\n"
@@ -336,25 +336,25 @@ BattleFrontier_ScottsHouse_Text_YouveCollectedAllGoldSymbols:
 
 BattleFrontier_ScottsHouse_Text_SoGladIBroughtYouHere:
 	.string "I must say I have the gift of knowing\n"
-	.string "a good TRAINER when I see one.\p"
+	.string "a good Trainer when I see one.\p"
 	.string "I'm so glad I had the foresight to\n"
 	.string "bring you here!$"
 
 BattleFrontier_ScottsHouse_Text_BerryPocketStuffed:
-	.string "Your BERRY POCKET seems to\n"
+	.string "Your Berry Pocket seems to\n"
 	.string "be stuffed.$"
 
 BattleFrontier_ScottsHouse_Text_Beat50TrainersInARow:
-	.string "LOGAN: Oh, I heard about you!\n"
-	.string "How you ruled the BATTLE TOWER!\l"
-	.string "You beat over 50 TRAINERS in a row?\p"
+	.string "Logan: Oh, I heard about you!\n"
+	.string "How you ruled the Battle Tower!\l"
+	.string "You beat over 50 Trainers in a row?\p"
 	.string "That's fantastic!\n"
 	.string "I want you to have this!$"
 
 BattleFrontier_ScottsHouse_Text_Beat100TrainersInARow:
-	.string "LOGAN: Oh, my! I heard about you!\n"
-	.string "How you overwhelmed the BATTLE TOWER!\l"
-	.string "You beat over 100 TRAINERS in a row?\p"
+	.string "Logan: Oh, my! I heard about you!\n"
+	.string "How you overwhelmed the Battle Tower!\l"
+	.string "You beat over 100 Trainers in a row?\p"
 	.string "That's ridiculously spectacular!\n"
 	.string "You've got to have this!$"
 
@@ -367,9 +367,9 @@ BattleFrontier_ScottsHouse_Text_ComeBackForThisLater:
 	.string "stuff, come back for this later.$"
 
 BattleFrontier_ScottsHouse_Text_MakingALotOfProgress:
-	.string "LOGAN: Are you enjoying things in\n"
-	.string "the BATTLE FRONTIER?\p"
-	.string "Oh? Your FRONTIER PASS…\p"
+	.string "Logan: Are you enjoying things in\n"
+	.string "the Battle Frontier?\p"
+	.string "Oh? Your Frontier Pass…\p"
 	.string "You are making a lot of progress,\n"
 	.string "I see!\p"
 	.string "I knew I was right to believe in\n"
@@ -390,7 +390,7 @@ BattleFrontier_ScottsHouse_Text_BusyAreYou:
 BattleFrontier_ScottsHouse_Text_ThankYouPlayer:
 	.string "…Thank you, {PLAYER}.\p"
 	.string "Seeing you battle with such passion…\n"
-	.string "How much you care for your POKéMON…\p"
+	.string "How much you care for your Pokémon…\p"
 	.string "It helps remind me of my goals.\p"
 	.string "To guide people like you… like them…\n"
 	.string "to be the best version of themselves\l"
@@ -399,5 +399,5 @@ BattleFrontier_ScottsHouse_Text_ThankYouPlayer:
 	.string "turns, there's always a chance to\l"
 	.string "get back on the right track, don't\l"
 	.string "you think?\p"
-	.string "I hope the BATTLE FRONTIER can be\n"
+	.string "I hope the Battle Frontier can be\n"
 	.string "a symbol of that.$"
