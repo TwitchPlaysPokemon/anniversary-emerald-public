@@ -46,8 +46,8 @@ FaroffRanch_OutsideWest_Text_Kecleon:
 	.string "KECLEON: Kack!$"
 	
 FaroffRanch_OutsideWest_Text_OldWoman:
-	.string "I'm the RANCH LADY.\n"
-	.string "We could raise your POKéMON…\p"
+	.string "I'm the Ranch Lady.\n"
+	.string "We could raise your Pokémon…\p"
 	.string "But aren't you on the wrong side of \n"
 	.string "the fence?$"
 
