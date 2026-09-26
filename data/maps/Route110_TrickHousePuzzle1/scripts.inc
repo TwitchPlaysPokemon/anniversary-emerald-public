@@ -83,13 +83,13 @@ Route110_TrickHousePuzzle1_EventScript_Robin::
 Route110_TrickHousePuzzle1_Text_WroteSecretCodeLockOpened::
 	.string "{PLAYER} wrote down the secret code\n"
 	.string "on the door.\p"
-	.string "“TRICK MASTER is fabulous.”\n"
+	.string "“Trick Master is fabulous.”\n"
 	.string "… … … … … … … …\p"
 	.string "The lock clicked open!$"
 
 Route110_TrickHousePuzzle1_Text_SallyIntro:
 	.string "AAACK!\n"
-	.string "Someone let a ZIGZAGOON loose in here!$"
+	.string "Someone let a Zigzagoon loose in here!$"
 
 Route110_TrickHousePuzzle1_Text_SallyDefeat:
 	.string "AAACK!$"
@@ -99,7 +99,7 @@ Route110_TrickHousePuzzle1_Text_SallyPostBattle:
 	.string "catch that crazy thing?$"
 
 Route110_TrickHousePuzzle1_Text_EddieIntro:
-    .string "I love ZIGZAGOON!\p"
+    .string "I love Zigzagoon!\p"
 	.string "I wanted to catch this one\n"
 	.string "but this is a dead-end…$"
 
@@ -111,7 +111,7 @@ Route110_TrickHousePuzzle1_Text_EddiePostBattle:
 	.string "Thanks a lot…$"
 
 Route110_TrickHousePuzzle1_Text_RobinIntro:
-	.string "Just who is the TRICK MASTER?$"
+	.string "Just who is the Trick Master?$"
 
 Route110_TrickHousePuzzle1_Text_RobinDefeat:
 	.string "I lost while I was lost in thought!$"
@@ -121,13 +121,13 @@ Route110_TrickHousePuzzle1_Text_RobinPostBattle:
 	.string "Just who are you?$"
 
 Route110_TrickHousePuzzle1_Text_ZiggyPickUpScroll:
-	.string "The ZIGZAGOON picked up the scroll!$"
+	.string "The Zigzagoon picked up the scroll!$"
 
 Route110_TrickHousePuzzle1_Text_ZiggyFound:
-	.string "{PLAYER} found the ZIGZAGOON.$"
+	.string "{PLAYER} found the Zigzagoon.$"
 
 Route110_TrickHousePuzzle1_Text_ZiggyHandOverScroll:
-	.string "ZIGZAGOON gives {PLAYER} the scroll.$"
+	.string "Zigzagoon gives {PLAYER} the scroll.$"
 
 Route110_TrickHousePuzzle1_Text_ZiggyTalk:
-	.string "ZIGZAGOON: Guguu$"
+	.string "Zigzagoon: Raracc!$"

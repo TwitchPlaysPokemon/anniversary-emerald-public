@@ -186,7 +186,7 @@ Route110_TrickHousePuzzle3_EventScript_Alan::
 Route110_TrickHousePuzzle3_Text_WroteSecretCodeLockOpened:
 	.string "{PLAYER} wrote down the secret code\n"
 	.string "on the door.\p"
-	.string "“TRICK MASTER is coveted.”\n"
+	.string "“Trick Master is coveted.”\n"
 	.string "… … … … … … … …\p"
 	.string "The lock clicked open!$"
 
@@ -212,13 +212,13 @@ Route110_TrickHousePuzzle3_Text_JustinPostBattle_WrongWay:
 	.string "Move aside? No way!\n"
 	.string "It's your bad choice that led you here.\p"
 	.string "Don't like it?\n"
-	.string "Pull the RESET lever at the start.$"
+	.string "Pull the reset lever at the start.$"
 
 Route110_TrickHousePuzzle3_Text_JustinPostBattle_RightWay:
 	.string "No no, you don't want to go this way.\n"
 	.string "This path is closed off.\p"
 	.string "But if you end up in a dead end, you can\n"
-	.string "always pull the RESET lever at the start!$"
+	.string "always pull the reset lever at the start!$"
 
 Route110_TrickHousePuzzle3_Text_MarthaIntro:
 	.string "I've had to reset seven times.\n"

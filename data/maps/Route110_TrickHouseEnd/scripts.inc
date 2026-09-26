@@ -257,7 +257,7 @@ Route110_TrickHouseEnd_Text_YouveMadeItToMe:
 
 Route110_TrickHouseEnd_Text_AllNightToPlantTrees:
 	.string "It took me all night to train that\n"
-	.string "ZIGZAGOON…\p"
+	.string "Zigzagoon…\p"
 	.string "You're almost my equal in greatness by\n"
 	.string "one, two, three, four, five, six places!$"
 
@@ -267,7 +267,7 @@ Route110_TrickHouseEnd_Text_AllNightToMakeMaze:
 	.string "one, two, three, four, five places!$"
 
 Route110_TrickHouseEnd_Text_AllNightToPreparePanels:
-	.string "It took me all night to get that RESET\n"
+	.string "It took me all night to get that reset\n"
 	.string "lever working…\p"
 	.string "You're almost my equal in greatness by\n"
 	.string "one, two, three, four places!$"
@@ -279,7 +279,7 @@ Route110_TrickHouseEnd_Text_AllNightToShoveBoulders:
 	.string "one, two, three places!$"
 
 Route110_TrickHouseEnd_Text_AllNightToMakeMechadolls:
-	.string "It took me all night to make MECHADOLLS\n"
+	.string "It took me all night to make Mechadolls\n"
 	.string "and another to think up the quiz…\p"
 	.string "and another to get all the candy those\n"
 	.string "trainers wanted…\p"
@@ -308,7 +308,7 @@ Route110_TrickHouseEnd_Text_TrickstersDefeated:
 Route110_TrickHouseEnd_Text_YouMayHaveTriumphed:
 	.string "…or are you?\p"
 	.string "You may have triumphed over my dear\n"
-	.string "TRICKSTERS TROUPE…\p"
+	.string "Tricksters Troupe…\p"
 	.string "So I took inspiration from a certain\n"
 	.string "enigmatic fellow from a faraway land\l"
 	.string "to conceive the ultimate obstacle!\p"
@@ -343,7 +343,7 @@ Route110_TrickHouseEnd_Text_DefeatedMePreferWhichTent:
 	.string "that is myself, I demand that you take\l"
 	.string "this keepsake!\p"
 	.string "Actually there are two--\n"
-	.string "a RED TENT and a BLUE TENT.\l"
+	.string "a Red Tent and a Blue Tent.\l"
 	.string "Which do you prefer?$"
 
 Route110_TrickHouseEnd_Text_NoRoomInPC:

@@ -886,7 +886,7 @@ Route110_TrickHousePuzzle5_Movement_MechadollShake:
 Route110_TrickHousePuzzle5_Text_WroteSecretCodeLockOpened:
 	.string "{PLAYER} wrote down the secret code\n"
 	.string "on the door.\p"
-	.string "“TRICK MASTER is a genius.”\n"
+	.string "“Trick Master is a genius.”\n"
 	.string "… … … … … … … …\p"
 	.string "The lock clicked open!$"
 
@@ -976,18 +976,18 @@ Route110_TrickHousePuzzle5_Text_Mechadoll4Intro:
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz1:
 	.string "MECHADOLL 4 QUIZ.\p"
-	.string "There are 49 POKéMON in a contest.\p"
-	.string "There are 36 more blue POKéMON\n"
+	.string "There are 49 Pokémon in a contest.\p"
+	.string "There are 36 more blue Pokémon\n"
 	.string "competing than of any other colors.\p"
-	.string "How many blue POKéMON are competing?$"
+	.string "How many blue Pokémon are competing?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz2:
 	.string "MECHADOLL 4 QUIZ.\p"
-	.string "There were 108 FEEBAS on ROUTE 119.\n"
+	.string "There were 108 Feebas on Route 119.\n"
 	.string "A fisherman catches one third of them.\p"
 	.string "Another fisherman catches\n"
 	.string "one half of what's left.\p"
-	.string "How many FEEBAS are left on ROUTE 119?$"
+	.string "How many Feebas are left on Route 119?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz3:
 	.string "MECHADOLL 4 QUIZ.\p"
