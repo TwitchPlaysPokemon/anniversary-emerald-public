@@ -34,16 +34,16 @@ FaroffRanch_EventScript_Anon::
 	end
 	
 FaroffRanch_OutsideWest_Text_Zigzagoon:
-	.string "ZIGZAGOON: Raccaracc?$"
+	.string "Zigzagoon: Raccaracc?$"
 	
 FaroffRanch_OutsideWest_Text_Azumarill:
-	.string "AZUMARILL: Azu.$"
+	.string "Azumarill: Azu.$"
 	
 FaroffRanch_OutsideWest_Text_Skitty:
-	.string "SKITTY: Meowowowow!$"
+	.string "Skitty: Meowowowow!$"
 	
 FaroffRanch_OutsideWest_Text_Kecleon:
-	.string "KECLEON: Kack!$"
+	.string "Kecleon: Kack!$"
 	
 FaroffRanch_OutsideWest_Text_OldWoman:
 	.string "I'm the Ranch Lady.\n"

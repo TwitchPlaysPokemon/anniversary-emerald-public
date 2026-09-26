@@ -331,7 +331,7 @@ RivalsHouse_1F_Text_OhYoureTheNewNeighbor:
 	.string "She is upstairs, I think.$"
 
 RivalsHouse_1F_Text_LikeChildLikeFather:
-	.string "My husband is as wild about POKéMON\n"
+	.string "My husband is as wild about Pokémon\n"
 	.string "as her assistant.\p"
 	.string "If he's not at his Lab, he's likely\n"
 	.string "scrabbling about in grassy places.$"
@@ -378,4 +378,4 @@ RivalsHouse_1F_Text_BrendanWhoAreYou:
 RivalsHouse_1F_Text_DoYouHavePokemon:
 	.string "Hi, neighbor!\p"
 	.string "Do you already have your\n"
-	.string "own POKéMON?$"
+	.string "own Pokémon?$"

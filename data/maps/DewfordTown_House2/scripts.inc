@@ -44,7 +44,7 @@ DewfordTown_House2_Text_NoRoom:
 DewfordTown_House2_Text_ExplainSilkScarf:
 	.string "The Silk Scarf raises the power of\n"
 	.string "Normal-type moves.\p"
-	.string "It's a marvelous SCARF that will go\n"
+	.string "It's a marvelous scarf that will go\n"
 	.string "with almost all Pokémon!$"
 
 DewfordTown_House2_Text_BrawlySoCool:

@@ -337,7 +337,7 @@ PetalburgWoods_Text_NotAOneToBeFound:
 	.string "Not a one to be found…$"
 
 PetalburgWoods_Text_HaveYouSeenShroomish:
-	.string "Hello, have you seen any POKéMON\n"
+	.string "Hello, have you seen any Pokémon\n"
 	.string "called Shroomish around here?\p"
 	.string "I really love that Pokémon.$"
 

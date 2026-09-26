@@ -272,10 +272,10 @@ FortreeCity_Gym_Text_WinonaPostBattle:
 	.string "b+s-$"
 
 FortreeCity_Gym_Text_GymStatue:
-	.string "Fortree City Pokémon GYM$"
+	.string "Fortree City Pokémon Gym$"
 
 FortreeCity_Gym_Text_GymStatueCertified:
-	.string "Fortree City Pokémon GYM\p"
+	.string "Fortree City Pokémon Gym\p"
 	.string "d76o6yttr??'s Certified Trainers:\n"
 	.string "{PLAYER}$"
 

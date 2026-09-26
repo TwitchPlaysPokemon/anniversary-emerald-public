@@ -168,7 +168,7 @@ BattleFrontier_BattleTowerLobby_Text_LookingForwardToNextBattle::
 
 BravoTrainerBattleTower_Text_Intro::
 	.string "Yeah!\n"
-	.string "It's BRAVO Trainer time!\p"
+	.string "It's Bravo Trainer time!\p"
 	.string "Today, we're going to profile {STR_VAR_1},\n"
 	.string "who took the Battle Tower challenge!\p"
 	.string "For the challenge, {STR_VAR_1} entered\n"
@@ -1588,7 +1588,7 @@ gTVPokemonLotteryWinnerFlashReportText00::
 	.string "It's exciting!\n"
 	.string "It's dramatic!\p"
 	.string "It's the Pokémon Lottery\n"
-	.string "WINNER FLASH REPORT!\p"
+	.string "Winner Flash Report!\p"
 	.string "Hello! We're coming at you live from\n"
 	.string "the Pokémon Lottery Corner on\l"
 	.string "the ground floor of the Lilycove\l"
@@ -2060,7 +2060,7 @@ gTVWhatsNo1InHoennTodayText05::
 gTVWhatsNo1InHoennTodayText06::
 	.string "In just one day, {STR_VAR_1} picked\n"
 	.string "{STR_VAR_2} Berries!\p"
-	.string "{STR_VAR_1}'s BAG became so filled\n"
+	.string "{STR_VAR_1}'s Bag became so filled\n"
 	.string "with Berries, the Trainer had trouble\l"
 	.string "walking afterward!$"
 
@@ -2326,7 +2326,7 @@ TVSecretBaseSecrets_Text_UsedTire::
 TVSecretBaseSecrets_Text_UsedStand::
 	.string "The visitor climbed a Stand!\p"
 	.string "The visitor is looking out across\n"
-	.string "{STR_VAR_1}'s BASE from high up!\p"
+	.string "{STR_VAR_1}'s Base from high up!\p"
 	.string "And…\p"
 	.string "Lets loose a roar!\n"
 	.string "The visitor is roaring!$"
@@ -2434,7 +2434,7 @@ gTVSafariFanClubText09::
 gTVSafariFanClubText10::
 	.string "Reporter: Quite right, it is!\n"
 	.string "Facing up to challenges is important!\p"
-	.string "Viewers, come on down to the SAFARI\n"
+	.string "Viewers, come on down to the Safari\n"
 	.string "and make the challenge yourself!\p"
 	.string "Until next time, cheerio!$"
 
@@ -2621,7 +2621,7 @@ ContestLiveUpdates_Text_LostBySmallMargin::
 	.string "were weeping over this outcome.$"
 
 ContestLiveUpdates_Text_RepeatedAppeals::
-	.string "It disappointed the JUDGE by\n"
+	.string "It disappointed the Judge by\n"
 	.string "repeating the same appeals.\p"
 	.string "It's an unforgivable error in any\n"
 	.string "Contest, and the Pokémon paid.\p"

@@ -173,7 +173,7 @@ SlateportCity_ContestHall_Text_MyPapaIsContestJudge:
 SlateportCity_ContestHall_Text_ImLikeMajorlyCheesed:
 	.string "Hey, man, I'm like majorly cheesed,\n"
 	.string "you know. Like, you know, I just\l"
-	.string "wanted to know why my POKéMON\l"
+	.String "Wanted To Know Why My Pokémon\l"
 	.string "never won, you know, like, hey?\p"
 	.string "So, like, I gave the Judge my two\n"
 	.string "cents, you know, they're free.\p"
@@ -205,7 +205,7 @@ SlateportCity_ContestHall_Text_JudgeWouldntDoToMissContest:
 	.string "Judge: Well, hello there!\n"
 	.string "I see that you're a Trainer!\p"
 	.string "Then, it just wouldn't do for you\n"
-	.string "to miss a POKéMON Contest!\p"
+	.string "to miss a Pokémon Contest!\p"
 	.string "Get a Contest Pass in Verdanturf\n"
 	.string "City and enter anytime!$"
 

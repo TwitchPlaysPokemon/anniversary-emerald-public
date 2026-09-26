@@ -469,7 +469,7 @@ SlateportCity_Harbor_Text_TeamAquaLeftNeedDive:
 	.string "You're not responsible for this.\p"
 	.string "Trying to catch a submarine…\n"
 	.string "It's impossible for most people.\p"
-	.string "You would need a POKéMON that knows\n"
+	.string "You would need a Pokémon that knows\n"
 	.string "how to dive…\p"
 	.string "Perhaps if you went out to\n"
 	.string "Mossdeep City…\p"
@@ -479,7 +479,7 @@ SlateportCity_Harbor_Text_TeamAquaLeftNeedDive:
 SlateportCity_Harbor_Text_NeedDiveToCatchSub:
 	.string "Capt. Stern: Trying to catch a\n"
 	.string "submarine… It's impossible.\p"
-	.string "You would need a POKéMON that knows\n"
+	.string "You would need a Pokémon that knows\n"
 	.string "how to dive…\p"
 	.string "Perhaps if you went out to\n"
 	.string "Mossdeep City…\p"
@@ -503,7 +503,7 @@ SlateportCity_Harbor_Text_FinishedMakingFerry:
 SlateportCity_Harbor_Text_WouldYouTradeScanner:
 	.string "Capt. Stern: Oh?\n"
 	.string "{PLAYER}{KUN}, that item you have…\p"
-	.string "That's a SCANNER! That would sure\n"
+	.string "That's a Scanner! That would sure\n"
 	.string "help us on our explorations.\p"
 	.string "{PLAYER}{KUN}, would you trade your\n"
 	.string "Scanner for something?\p"

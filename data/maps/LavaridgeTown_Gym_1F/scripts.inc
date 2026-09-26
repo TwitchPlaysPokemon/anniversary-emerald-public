@@ -338,10 +338,10 @@ LavaridgeTown_Gym_1F_Text_FlanneryPostBattle:
 	.string "E+S-$"
 
 LavaridgeTown_Gym_1F_Text_GymStatue:
-	.string "LAVARIDGE TOWN POKéMON GYM$"
+	.string "Lavaridge Town Pokémon Gym$"
 
 LavaridgeTown_Gym_1F_Text_GymStatueCertified:
-	.string "LAVARIDGE TOWN POKéMON GYM\p"
+	.string "Lavaridge Town Pokémon Gym\p"
 	.string "AAGMt's Certified Trainers:\n"
 	.string "{PLAYER}$"
 

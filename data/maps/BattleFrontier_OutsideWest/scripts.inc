@@ -308,7 +308,7 @@ BattleFrontier_OutsideWest_Text_BattleDomeSign:
 
 BattleFrontier_OutsideWest_Text_BattleFactorySign:
 	.string "This is the Battle Factory!\n"
-	.string "Seek out the toughest POKéMON!$"
+	.string "Seek out the toughest Pokémon!$"
 
 BattleFrontier_OutsideWest_Text_BattlePikeSign:
 	.string "This is the Battle Pike!\n"
@@ -389,7 +389,7 @@ BattleFrontier_OutsideWest_Text_BigGuySaidIllLendYouMons:
 
 BattleFrontier_OutsideWest_Text_WhosRaisingThoseRentalMons:
 	.string "That's the Battle Factory.\n"
-	.string "You can rent strong POKéMON there.\p"
+	.string "You can rent strong Pokémon there.\p"
 	.string "But it makes me wonder.\n"
 	.string "Who's raising those rental Pokémon?$"
 

@@ -434,8 +434,8 @@ MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterAction::
 MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterStory::
 	.string "This is a tale of a Trainer\n"
 	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer healed POKéMON\n"
-	.string "{STR_VAR_1} times at POKéMON Centers!\p"
+	.string "This Trainer healed Pokémon\n"
+	.string "{STR_VAR_1} times at Pokémon Centers!\p"
 	.string "There could be no greater lover of\n"
 	.string "Pokémon Centers than {STR_VAR_3}!$"
 

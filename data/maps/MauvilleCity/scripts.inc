@@ -528,7 +528,7 @@ MauvilleCity_Text_WallyIllGoBackToVerdanturf:
 MauvilleCity_Text_ThankYouNotEnoughToBattle:
 	.string "{PLAYER}, thank you.\n"
 	.string "Being a Trainer is tough, isn't it?\p"
-	.string "It's not enough just to have POKéMON\n"
+	.string "It's not enough just to have Pokémon\n"
 	.string "and make them battle. That isn't what\l"
 	.string "being a real Trainer is about.$"
 

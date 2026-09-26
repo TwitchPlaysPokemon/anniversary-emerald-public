@@ -274,10 +274,8 @@ MeteorFalls_1F_1R_Text_BossWeShouldChaseMagma:
 	.string "Team Magma…$"
 
 MeteorFalls_1F_1R_Text_ArchieYesNoTellingWhatMagmaWillDo:
-	.string "ARCHIE: Yes, yes, we must!\n"
-	.string "We've got to hurry.\p"
-	.string "There's no telling what TEAM MAGMA\n"
-	.string "will do at MT. CHIMNEY!$"
+	.string "”’ ’  …: a\p"
+	.string "b+e-$"
 
 MeteorFalls_1F_1R_Text_ArchieFarewell:
 	.string "”’ ’  …: run+a$"

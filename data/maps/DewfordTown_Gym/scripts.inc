@@ -464,10 +464,10 @@ DewfordTown_Gym_Text_BrawlyPostBattle:
 	.string "ANARCHY$"
 
 DewfordTown_Gym_Text_GymStatue:
-	.string "DEWFORD TOWN POKéMON GYM$"
+	.string "Dewford Town Pokémon Gym$"
 
 DewfordTown_Gym_Text_GymStatueCertified:
-	.string "DEWFORD TOWN POKéMON GYM\p"
+	.string "Dewford Town Pokémon Gym\p"
 	.string "Cyan's Certified Trainers:\n"
 	.string "{PLAYER}$"
 

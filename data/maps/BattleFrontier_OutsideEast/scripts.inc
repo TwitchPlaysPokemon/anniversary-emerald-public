@@ -267,7 +267,7 @@ BattleFrontier_OutsideEast_Text_ConquerLeagueAndFrontier:
 	.string "the Battle Frontier and the Pokémon\l"
 	.string "League.\p"
 	.string "And if my dream comes true…\p"
-	.string "I… I'm going to ask MIMI next door\n"
+	.string "I… I'm going to ask Mimi next door\n"
 	.string "if she will be friends with me!$"
 
 BattleFrontier_OutsideEast_Text_PyramidTooHarsh:
@@ -399,7 +399,7 @@ BattleFrontier_OutsideEast_Text_CanDoAnythingWithYou:
 BattleFrontier_OutsideEast_Text_PowerOfOurLoveWillOvercome:
 	.string "Ooh, darling, you are so wonderful!\p"
 	.string "Ooh, I just can't wait anymore!\p"
-	.string "Let's go to a Multi Battle ROOM\n"
+	.string "Let's go to a Multi Battle Room\n"
 	.string "right this instant!\p"
 	.string "If we get together in the Battle Salon,\n"
 	.string "the power of our love will overcome\l"

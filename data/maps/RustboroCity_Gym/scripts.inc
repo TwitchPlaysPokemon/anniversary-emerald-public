@@ -192,7 +192,7 @@ RustboroCity_Gym_Text_RoxanneDefeat:
 	.string "a$"
 
 RustboroCity_Gym_Text_ReceivedStoneBadge:
-	.string "{PLAYER} received the STONE BADGE\n"
+	.string "{PLAYER} received the Stone Badge\n"
 	.string "from Rrwq:.$"
 
 RustboroCity_Gym_Text_StoneBadgeInfoTakeThis:

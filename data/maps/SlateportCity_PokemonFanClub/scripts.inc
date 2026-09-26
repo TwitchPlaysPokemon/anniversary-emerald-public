@@ -254,7 +254,7 @@ SlateportCity_PokemonFanClub_EventScript_Azumarill::
 
 SlateportCity_PokemonFanClub_Text_MeetChairman:
 	.string "Er-hem! I am the Chairman of the\n"
-	.string "Pokémon FAN CLUB!\p"
+	.string "Pokémon Fan Club!\p"
 	.string "Being the Chairman, I am naturally\n"
 	.string "the most important!\p"
 	.string "No one can best me when it comes\n"

@@ -94,9 +94,9 @@ Route127_EventScript_Grayson::
 	end
 	
 Route127_Text_GraysonTrainer:
-	.string "I'm trying to teach my POKéMON\n"
-	.string "how to become a TRAINER!\p"
+	.string "I'm trying to teach my Pokémon\n"
+	.string "how to become a Trainer!\p"
 	.string "…It's not going great.$"
 
 Route127_Text_Grayson:
-	.string "GRAYSON: …glublub??$"
+	.string "Grayson: …glublub??$"
