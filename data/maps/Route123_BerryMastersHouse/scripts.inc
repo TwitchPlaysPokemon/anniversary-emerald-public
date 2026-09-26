@@ -171,8 +171,8 @@ Route123_BerryMastersHouse_EventScript_PumbloomGrrmpf::
 
 
 Route123_BerryMastersHouse_Text_HandedSomethingToYou:
-	.string "PUMBLOOM: …Grrmp?\p"
-	.string "PUMBLOOM handed something to you!$"
+	.string "Pumbloom: …Grrmp?\p"
+	.string "Pumbloom handed something to you!$"
 
 Route123_BerryMastersHouse_Text_Grrmpf:
-	.string "PUMBLOOM: Grrmpf!$"
+	.string "Pumbloom: Grrmpf!$"
