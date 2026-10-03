@@ -2436,7 +2436,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_EXTRA_PETALBURG ===
-Name: David
+Name: DAVID
 Class: Orre Trainer
 Pic: Michael
 Gender: Male
@@ -17499,7 +17499,7 @@ Ability: Rivalry
 -Fly
 -Steel Wing
 
-MAN (Jellicent) (M) @ Shell Bell
+Man (Jellicent) (M) @ Shell Bell
 Level: 94
 IVs: 12 HP / 24 Atk / 14 Def / 14 SpA / 30 SpD / 30 Spe
 EVs: 147 HP / 161 Atk / 154 Def / 160 SpA / 160 SpD / 142 Spe
@@ -17509,7 +17509,7 @@ Ability: Damp
 -Ice Beam
 -Giga Drain
 
-MLcdDMGx    (Durant) (F) @ Expert Belt
+MLcdDMGx (Durant) (F) @ Expert Belt
 Level: 94
 IVs: 2 HP / 8 Atk / 16 Def / 22 SpA / 22 SpD / 4 Spe
 EVs: 155 HP / 173 Atk / 174 Def / 137 SpA / 137 SpD / 147 Spe
@@ -17644,7 +17644,7 @@ Nature: Naive
 -Eruption
 -Soft-boiled
 
-Tea Barqan (M) @ Lax Incense
+Téa Barqán (Tea Barqan) (M) @ Lax Incense
 Level: 95
 Ability: Marvel Scale
 Ball: Ultra Ball
@@ -18915,7 +18915,7 @@ Nature: Careful
 -Light Screen
 
 === TRAINER_SSS ===
-Name: SSS
+Name: SSS $
 Class: SWDX
 Pic: Ethan
 Gender: Male
